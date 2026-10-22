@@ -36,15 +36,24 @@ export function validateContent(pkg: unknown): ContentPackage {
     });
   }
 
+  // unhashed slots must not also be hashed.
+  const unhashed = new Set(parsed.hashSpec.unhashed ?? []);
+  for (const s of unhashed) {
+    if (parsed.hashSpec.slots.includes(s)) {
+      issues.push({ path: "hashSpec.unhashed", message: `${s} is also in slots` });
+    }
+  }
+
   // origin-v2 block integrity: unique ids, exactly the A-D key letters, keyed
-  // families known, escape oid distinct from the key letters, and both derived
-  // slots (`<id>M`/`<id>L`) present in the hash-spec slot list.
+  // families known, escape oid distinct from the key letters, and the derived
+  // slots (`<id>M`/`<id>L`, or only `<id>M` for a most-only block) present in
+  // the hash-spec slot list or its unhashed list.
   const blocks = parsed.originBlocks;
   const fams = new Set(blocks.families);
   if (fams.size !== blocks.families.length) {
     issues.push({ path: "originBlocks.families", message: "duplicate family" });
   }
-  const slotSet = new Set(parsed.hashSpec.slots);
+  const slotSet = new Set([...parsed.hashSpec.slots, ...unhashed]);
   const seenIds = new Set<string>();
   for (const b of blocks.blocks) {
     if (seenIds.has(b.id)) {
@@ -72,7 +81,7 @@ export function validateContent(pkg: unknown): ContentPackage {
         });
       }
     }
-    for (const slot of [`${b.id}M`, `${b.id}L`]) {
+    for (const slot of b.mostOnly ? [`${b.id}M`] : [`${b.id}M`, `${b.id}L`]) {
       if (!slotSet.has(slot)) {
         issues.push({ path: "hashSpec.slots", message: `missing origin slot ${slot}` });
       }

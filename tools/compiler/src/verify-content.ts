@@ -84,6 +84,18 @@ function main(): void {
     join(content, "quiz", "blocks.origin.json"),
   );
   const prepared = prepareTrees(coping, blocks);
+  // Slots added after certification (hash.spec `unhashed`: K.P22, N15M) are absent
+  // from the certified answer sets, so the walk degrades them (confirm / escape)
+  // and records `missing_new_slot:<qid>`. That flag is the only expected
+  // difference from the certified records; every outcome field must still match.
+  const unhashed = new Set(
+    loadJson<{ unhashed?: string[] }>(join(content, "quiz", "hash.spec.json"))
+      .unhashed ?? [],
+  );
+  const certifiedFlags = (flags: string[]): string[] =>
+    flags.filter(
+      (f) => !(f.startsWith("missing_new_slot:") && unhashed.has(f.slice(17))),
+    );
 
   const personas = loadJson<
     { personaId: string; answers: AnswerMap }[]
@@ -145,7 +157,7 @@ function main(): void {
         (key) => canon(got[key]) === canon(want[key]),
       ) &&
       canon(askedGot) === canon(askedWant) &&
-      canon(walker.flags) === canon(flagsWant);
+      canon(certifiedFlags(walker.flags)) === canon(flagsWant);
     if (ok) copingPass++;
     else copingFails.push(persona.personaId);
   }

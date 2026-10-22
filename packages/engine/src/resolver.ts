@@ -5,7 +5,8 @@
  * (spec v0.5, Appendix A v3) — every branch maps 1:1 onto a `scorer.py`
  * construct; deviations are none.
  *
- * ORIGIN is the v2 recognition-block instrument (locked 2026-07-10): 14 blocks
+ * ORIGIN is the v2 recognition-block instrument (locked 2026-07-10; most-only
+ * block N15 added 2026-10-21, DECISIONS.md D12): 14 blocks
  * N01..N14, each with a most-mine slot (`N##M`, +1 to the keyed family, escape
  * "E" votes nothing) and a least-mine slot (`N##L`, -1, must differ from M
  * unless M escaped). Resolution = per-family sum, argmax with tie-break
@@ -600,10 +601,25 @@ export class Walker {
       const mOptions: Record<string, string> = {};
       for (const l of letters) mOptions[l] = b.key[l]!;
       mOptions[O.escape] = "ESCAPE";
-      const m = this.consume(`${b.id}M`, mOptions, null, "O", "most");
+      let m: string;
+      if (b.mostOnly && this.mode === "full" && !(`${b.id}M` in this.answers)) {
+        // most-only block absent from a full map = escape (new-slot degradation, D12)
+        this.flag(`missing_new_slot:${b.id}M`);
+        m = O.escape;
+      } else {
+        m = this.consume(`${b.id}M`, mOptions, null, "O", "most");
+      }
       if (m !== O.escape) {
         S[b.key[m]!]! += 1;
         most[b.key[m]!]! += 1;
+      }
+
+      if (b.mostOnly) {
+        // most-only block (N15): no least step.
+        const snap: Record<string, number> = {};
+        for (const f of fams) if (S[f] !== 0) snap[f] = S[f]!;
+        this.trace.push({ after: `${b.id}:${m}`, S: snap });
+        continue;
       }
 
       // <id>L — least-mine (-1); the M pick is display-filtered out unless

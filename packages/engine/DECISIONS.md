@@ -98,3 +98,30 @@ not comparable and nothing shipped under v1/v2.
 No `Date.now` / `Math.random` anywhere in `src/`. The §4.6 display permutation is
 a pure function of the answer prefix (xorshift32 + Fisher–Yates seeded from
 FNV-1a). `zod` is the sole runtime dependency.
+
+## D11. Origin v2 sum walk (locked 2026-07-10)
+
+Byte-faithful port of `origin_v2/score_v2.py`: per block, `<id>M` +1 (escape
+votes nothing) and `<id>L` −1 (must differ from M unless M escaped); argmax of the
+per-family sum, ties by most-pick count, then the canonical family order.
+
+## D12. Additions of 2026-10-21 (owner-approved structural unlock)
+
+- **K.P22** — WITHDRAW-exit function guard (a Wall-of-Anger / b Avoider /
+  c Self-Reliant), mapped in `function_guards` for resolved Avoider and
+  Self-Reliant. It is an ordinary multi-option guard (priority mask > shadow >
+  function, confirm iff it votes the resolved style, else flip). `new_slot`, so a
+  full answer map without it confirms (flag `missing_new_slot:K.P22`).
+- **N15** — a *most-only* origin block (`mostOnly: true`, loss screen: ABN / VC /
+  DEF-5 survivor guilt / ED). Only `N15M` is asked (+1, escape votes nothing); no
+  least step. Asked after N14 in session mode. In full mode a missing `N15M`
+  counts as the escape (flag `missing_new_slot:N15M`), so every earlier answer
+  set — including the 200 certified references — scores exactly as before.
+- **Unhashed slots** — `hash.spec.json` lists both in `unhashed` and keeps them
+  out of `slots`. The canonical answer string, the variant index and the §4.6
+  permutation seed are therefore byte-identical with or without them; no card a
+  user was served changes because the new questions exist.
+- Parity: `verify-content` replays the certified coping and origin references
+  200/200, ignoring only the `missing_new_slot:` flags of unhashed slots (the
+  references predate them). `test/additions-2026-10.test.ts` covers the
+  degradation, the K.P22 flip/confirm, the N15M order and the hash invariance.

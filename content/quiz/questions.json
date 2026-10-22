@@ -984,6 +984,32 @@
     "qid": "K.P21",
     "stemKey": "K.P21"
   },
+  "K.P22": {
+    "kind": "probe",
+    "options": [
+      {
+        "oid": "a",
+        "votes": {
+          "Wall-of-Anger": 1
+        }
+      },
+      {
+        "oid": "b",
+        "votes": {
+          "Avoider": 1
+        }
+      },
+      {
+        "oid": "c",
+        "votes": {
+          "Self-Reliant": 1
+        }
+      }
+    ],
+    "part": "K",
+    "qid": "K.P22",
+    "stemKey": "K.P22"
+  },
   "K.P3": {
     "kind": "probe",
     "options": [
@@ -2566,6 +2592,44 @@
     "qid": "N14M",
     "register": "stings",
     "stemKey": "N14M"
+  },
+  "N15M": {
+    "escapeOid": "E",
+    "kind": "most",
+    "options": [
+      {
+        "oid": "A",
+        "votes": {
+          "ABN": 1
+        }
+      },
+      {
+        "oid": "B",
+        "votes": {
+          "VC": 1
+        }
+      },
+      {
+        "oid": "C",
+        "votes": {
+          "DEF": 1
+        }
+      },
+      {
+        "oid": "D",
+        "votes": {
+          "ED": 1
+        }
+      },
+      {
+        "oid": "E",
+        "votes": {}
+      }
+    ],
+    "part": "O",
+    "qid": "N15M",
+    "register": "loss",
+    "stemKey": "N15M"
   },
   "V.CGROUP": {
     "kind": "pick",

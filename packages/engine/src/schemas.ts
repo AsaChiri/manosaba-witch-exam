@@ -75,6 +75,12 @@ export const OriginBlockSchema = z.object({
   register: NonEmpty,
   /** option letter -> keyed family (exactly A-D; the escape oid is NOT a key). */
   key: z.record(NonEmpty, NonEmpty),
+  /**
+   * Most-only block (2026-10-21, N15): only `${id}M` is asked (+1, escape votes
+   * nothing); there is no least step. In full mode a missing `${id}M` counts as
+   * the escape (new-slot degradation), so earlier answer sets score as before.
+   */
+  mostOnly: z.boolean().optional(),
 });
 export type OriginBlock = z.infer<typeof OriginBlockSchema>;
 
@@ -97,6 +103,12 @@ export const HashSpecSchema = z.object({
   sentinel: NonEmpty,
   fnv: z.object({ offset: z.number().int(), prime: z.number().int() }),
   newInV3: z.array(NonEmpty).optional(),
+  /**
+   * Asked slots deliberately left OUT of `slots` (2026-10-21: K.P22, N15M), so
+   * the canonical answer string — and every variant pick and permutation seed
+   * derived from it — stays byte-identical to the bank before they were added.
+   */
+  unhashed: z.array(NonEmpty).optional(),
   /** tag id -> variant count N (N=1 => index 0, no hash needed). */
   variantCounts: z.record(NonEmpty, z.number().int().positive()),
   permutation: z.object({

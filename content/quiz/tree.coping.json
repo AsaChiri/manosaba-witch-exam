@@ -252,9 +252,11 @@
     ]
   },
   "function_guards": {
+    "Avoider": "K.P22",
     "Catastrophizer": "K.P21",
     "Concealer": "K.P19",
     "Perfectionist": "K.P21",
+    "Self-Reliant": "K.P22",
     "Watcher": "K.P17"
   },
   "listed_pairs": [
@@ -519,6 +521,13 @@
       "c": "Catastrophizer",
       "category": "function-guard",
       "d": "Caretaker",
+      "new_slot": true
+    },
+    "K.P22": {
+      "a": "Wall-of-Anger",
+      "b": "Avoider",
+      "c": "Self-Reliant",
+      "category": "function-guard",
       "new_slot": true
     },
     "K.P3": {

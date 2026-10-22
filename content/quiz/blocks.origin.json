@@ -139,6 +139,17 @@
         "D": "ALN"
       },
       "register": "stings"
+    },
+    {
+      "id": "N15",
+      "key": {
+        "A": "ABN",
+        "B": "VC",
+        "C": "DEF",
+        "D": "ED"
+      },
+      "mostOnly": true,
+      "register": "loss"
     }
   ],
   "escape": "E",

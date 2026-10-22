@@ -129,19 +129,27 @@ function main(): void {
   const copingRaw = dropUnderscore(
     loadJson<CopingTreeRaw>(join(src.scorer, "questions_k.json")),
   );
-  const scorerSlots = loadJson<{ slots: string[] }>(
+  const slotsFile = loadJson<{ slots: string[]; new_in_v9?: string[] }>(
     join(src.scorer, "slots.json"),
-  ).slots;
+  );
+  const scorerSlots = slotsFile.slots;
   const originBlocks: OriginBlocks = loadOriginBlocks(src.originV2);
-  const nSlots = originBlocks.blocks.flatMap((block) => [
-    `${block.id}M`,
-    `${block.id}L`,
-  ]);
+  const nSlots = originBlocks.blocks.flatMap((block) =>
+    block.mostOnly ? [`${block.id}M`] : [`${block.id}M`, `${block.id}L`],
+  );
   const slots = [
     ...scorerSlots.filter((slot) => slot.startsWith("K.")),
     ...nSlots,
     ...scorerSlots.filter((slot) => slot.startsWith("V.")),
   ];
+  // Slots added 2026-10-21 (K.P22 guard, most-only N15M) are asked but kept out
+  // of the hash slot list, so every canonical answer string, variant pick and
+  // permutation seed stays byte-identical to the bank before they existed.
+  const unhashed = [
+    ...(slotsFile.new_in_v9 ?? []),
+    ...originBlocks.blocks.filter((b) => b.mostOnly).map((b) => `${b.id}M`),
+  ];
+  const hashSlots = slots.filter((slot) => !unhashed.includes(slot));
   const hashTemplate = loadJson<HashSpec>(
     join(C, "quiz", "hash.spec.json"),
   );
@@ -370,7 +378,8 @@ function main(): void {
   NeighborFileSchema.parse(neighbor);
   const hashSpec: HashSpec = {
     ...hashTemplate,
-    slots,
+    slots: hashSlots,
+    ...(unhashed.length ? { unhashed } : {}),
     variantCounts,
   };
   HashSpecSchema.parse(hashSpec);
