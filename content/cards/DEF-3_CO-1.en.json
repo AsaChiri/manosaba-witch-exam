@@ -10,24 +10,21 @@
     {
       "fields": {
         "crime": [
-          "When {WITCH_NAME} was twelve, her mother read a line from her diary aloud to her: she had pictured her sister under the bathwater. From then on, every morning, her mother held her face and searched it before letting her anywhere near her sister.",
-          "So she learned to use her Magic before anyone could look at her. She touched her temple and drew the thought out as a glass bead, and her face had nothing left to show.",
-          "In the prison, one girl sat by the courtyard fountain every evening and read the prisoners' faces, holding each one in both hands. She kept asking {WITCH_NAME} to sit in front of her. It was the only face she could never read.",
-          "Then, one evening at the fountain, she read it before the bead could come out. \"You pictured holding me under,\" she said. \"I'll read you every evening from now on, so you never hide it again.\"",
-          "The next evening, before the reading, {WITCH_NAME} set a crossbow on the upper railing and aimed it at the girl's seat by the fountain. She cocked it and rested the string on a bead of thought drawn from her temple.",
-          "At the reading, she sat down in front of the girl and took the thought back. The bead was gone from behind the string. The crossbow fired down from the railing and put a bolt into the girl's back. The prisoners saw the shot come from an empty railing while {WITCH_NAME}'s face was still held in the girl's hands.",
-          "In the trial court, a prisoner found a dent the size of a bead in the notch that holds the crossbow's drawn string. A bead of thought had held the string there, she said, and it was gone the moment {WITCH_NAME} took the thought back."
+          "Every night at half past nine, a prisoner sat at the upper railing and played her late mother's music box, a lullaby for the girls in the courtyard below. From down there, nobody could see that she cried while it played. {WITCH_NAME} sat beside her, holding the box, and saw.",
+          "When {WITCH_NAME} was nine, she had stood with a bread knife in her hand and told her mother she'd pictured stabbing her. Her mother took the knife from her hand, and from then on cut her bread for her. So now, before anyone so much as glanced her way, she drew each wicked thought out of her head as a glass bead and kept them in a tin in her pocket.",
+          "One night, while the tune played, she pictured her hands around the other girl's throat. It came too suddenly to draw out. The girl caught her looking at her tears. She took the music box out of {WITCH_NAME}'s hands and told her to listen from the courtyard from now on.",
+          "The next night, before half past nine, {WITCH_NAME} opened her tin, took the thought of that throat back into her head, and strangled the girl with both hands.",
+          "At half past nine, the prisoners heard the music box begin. {WITCH_NAME} was sitting among them in the courtyard, listening. The tune ran out, and the girl never came down. They found her at the railing, strangled against the wall, the music box run down beside her.",
+          "In the trial court, they ruled {WITCH_NAME} out: the girl had died after the tune began, while she sat below with them. Then one prisoner found a single tooth of the music box's comb bent aside, with nothing caught against it. Something had jammed it. A bead wedged against the comb had held the tune until {WITCH_NAME}, sitting among them, took her thought back and the box began to play. The girl had been dead before the music started."
         ],
-        "epitaph": "The thought was only ever glass, until she took it back.",
-        "epithet": "A face emptied before every glance",
+        "epitaph": "The thoughts were only ever glass. The wickedness was in taking one back.",
+        "epithet": "Keeper of Wicked Thoughts",
         "execution": [
-          "She was strapped upright between two iron hands. They closed around her face from either side and cupped it toward the spectators, holding it up to be read.",
-          "Then the iron palms pressed inward on her temples. The squeeze came slowly and did not let up.",
-          "At last she hung still in the iron hands, her face still turned toward the spectators."
+          "A giant pocket tin rises open in the trial court, its lid heaped with glass beads. She kneels inside. The lid swings shut on its hinge and tips the whole heap into the tin. The beads pour down over her, until only one raised hand is left above them. Then the tin stands shut and still. No sound comes from it."
         ],
         "magic": {
           "name": "Glass Thoughts",
-          "text": "She can draw her thoughts out of her head as glass beads and take them back whenever she wants."
+          "text": "She can draw thoughts out of her head as glass beads and take them back whenever she likes."
         }
       },
       "variant": 1

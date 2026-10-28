@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Wall-of-Anger",
+  "tag": "FAI-3_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At fourteen, {WITCH_NAME} painted the harbor at dawn and sent it in as her one entry for a scholarship. It was her only chance at an art academy. The judge rolled the painting up and handed it back to her: \"A lovely effort. Keep it for yourself.\" Afterward she was sent to work in a cannery.",
+          "In the prison she drew every day, and every day she dropped each new drawing down the garbage chute in the shower room before anyone could see it. Another prisoner, a girl who had once sorted rags beside her mother, went down to the incinerator room every evening before the Monday burn and fished those drawings out of the incinerator. She kept every one she saved in a box.",
+          "On Sunday afternoon in the lounge, the girl rolled up the drawings from her box and handed them back to {WITCH_NAME}. \"They're lovely. Keep them for yourself.\"",
+          "That evening the girl leaned into the steaming shower room and called out, as she did every night, that she was going down to the furnace if anyone wanted something saved. Then she went down. While she was leaning into the incinerator, {WITCH_NAME}'s hair came down the garbage chute, rose out of the ash and closed around the girl's throat like hands until she was dead.",
+          "When the showers ended, the prisoners found her beside the incinerator, a fresh drawing clenched in her fist. All of them had seen {WITCH_NAME} under the far shower beside the chute hatch, a shape in the thick steam, from the girl's call until she herself walked out. In the trial court, the prisoners ruled her out. Whoever had done it had strangled the girl by hand, down at the furnace.",
+          "Then a prisoner rubbed at the ash on the girl's throat. It had caked wet, in lines as thin as hair. The prisoners traced that wet grip back up the garbage chute to the far shower, and to {WITCH_NAME}."
+        ],
+        "epitaph": "She heard \"keep them\" as one more rejection, from the only girl who had kept them all.",
+        "epithet": "A Lovely Effort, Handed Back",
+        "execution": [
+          "A giant canvas rises in the trial court, painted with the harbor at dawn, a heavy roller lying across its top edge. The witch is tacked down on it by her sleeves and hem.",
+          "The roller starts forward, winding the canvas around itself. She makes her hair grow and clutch at the floor, but the strands are caught and wound in with the canvas. The roller reaches her and rolls her up, layer after layer of the harbor closing over her face.",
+          "Then the roll lies still, one limp lock of hair hanging out of it."
+        ],
+        "magic": {
+          "name": "Living Locks",
+          "text": "She can make her hair grow long and grab hold of things like extra hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

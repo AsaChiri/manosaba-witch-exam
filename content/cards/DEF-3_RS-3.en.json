@@ -10,19 +10,22 @@
     {
       "fields": {
         "crime": [
-          "At eight, {WITCH_NAME} pictured pushing her grandmother down the cellar stairs, then ran and hid. From then on, she tossed a coin for every choice.",
-          "In the prison, she spent every evening at the upper railing beside a girl who leaned out over the courtyard to catch whatever was thrown up to her. One evening a throw came high, and the girl asked her to hold her waistband so she could lean farther. Gripping the cloth, she saw it again: her own hands pushing at the girl's back. She let go and tossed her coin. Will I push her?",
-          "The prisoners in the courtyard saw her arm at the girl's back as the girl fell to her death. At trial she told the court, \"I let go.\" The prisoners convicted her of pushing.",
-          "But as the coin fell, her Magic made it swerve. It clipped the rail and flew out over the courtyard, and the girl, who snatched at every throw, snatched after it and went over the railing. She grabbed at the girl's back, too late; that was the arm the prisoners saw. Down in the courtyard lay the coin, and its answer was no."
+          "Every night at nine, a girl read picture books aloud in the library, like the one about the unwilting cherry tree, the way she once read her brothers to sleep at home. {WITCH_NAME} always sat closest.",
+          "At half past eight, {WITCH_NAME} tossed a coin in the lounge to pick the night's book, and the girls messaged the title to the reader. Her Magic made the coin land on the answer that would prove right, and it always landed on the reader's favorite.",
+          "At eight one night, the reader showed {WITCH_NAME} a picture book she had drawn herself in charcoal, her fingertips black from finishing the spine. She would read it to everyone first that night. On the last page, the girls sat beside a girl with a coin. Earlier pages showed that girl at ten, pushing a friend off a jetty. {WITCH_NAME} had confessed that to one friend, who retold it to the class. No one sat beside her after that.",
+          "At ten past eight, she set the coin down without tossing it. It was the first choice she had made without it: she strangled the reader with binding cord.",
+          "From twenty past eight until nine, the prisoners saw her on the lounge sofa. At half past eight, the girls read out the titles one by one, and she tossed the coin for each. It came up heads on the fox book, and the girls messaged the request to the reader.",
+          "At nine, they found the reader dead in the library, the fox book open on her lap. Everyone judged she had died after the request.",
+          "In the trial court, a prisoner held up the fox book from the reader's lap. Its pages were clean, though her fingertips were black with charcoal. The prisoner realized the reader had died before the toss, and the book had been laid on her lap before it. The coin had never answered what to read. It answered a question {WITCH_NAME} never said aloud: which book is on her lap?"
         ],
-        "epitaph": "She asked the coin whether she would push her. She never asked whether the girl would fall if she let go.",
-        "epithet": "The Girl Who Gave Her Hands to a Coin",
+        "epitaph": "The only choice she ever made without the coin was to keep anyone from hearing the page where they sat beside her.",
+        "epithet": "A Conscience Left to the Coin",
         "execution": [
-          "In the trial court, a giant iron coin stands on its edge. Beside it she lies chained flat, arms spread. An iron hand flicks the coin into a spin. It wobbles lower and faster, rattling, until it comes down flat on top of her. Beyond its rim, her open hand goes still."
+          "A giant coin rises in the trial court, spinning on its rim, and she lies bound flat beneath the spin. With each turn it wobbles lower, its rattling rim circling her. Then it settles flat onto her, face down, and rings once. The coin lies flat and still. Past its rim, one palm faces up."
         ],
         "magic": {
-          "name": "The Honest Toss",
-          "text": "She can leave any question to chance and always get the answer that will prove right."
+          "name": "The Right Call",
+          "text": "Any coin, die or lot she casts on a question lands on the answer that will prove right."
         }
       },
       "variant": 1

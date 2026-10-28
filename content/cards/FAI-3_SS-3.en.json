@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Self-Soother",
+  "tag": "FAI-3_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night from eight to nine, {WITCH_NAME} held story hour in the lounge, reading aloud from the reading chair with a picture book on her knees, and the room never fell quiet: each scene she read went on playing by itself long after she had turned the page. By the fire, one girl knitted her a scarf, a stripe for every story hour, eyes shut, mouthing every word. Back home she had read the same books to her little brother.",
+          "At twelve, {WITCH_NAME} had lost her line reading the lesson in the cathedral. The nave stayed silent a long time, until the choirmaster took the book away, and her place at the choir school with it.",
+          "At Tuesday's story hour, the knitting girl took the picture book from her hands and simply read it, the way she used to read to her brother at bedtime. The lounge went hushed, then asked her to read on Thursdays.",
+          "At half past seven on Wednesday, the girl was in the library choosing Thursday's book when {WITCH_NAME} pulled the scarf tight around the girl's throat.",
+          "From eight to nine, the prisoners watched the girl knit by the fireplace. She was already seated on the hearth when they came in, eyes shut, mouthing every word like always. At nine she said goodnight and went upstairs.",
+          "At twenty to ten, her roommate found her in the library, strangled with the scarf, while {WITCH_NAME} was still reading in the lounge. In the trial court, the prisoners ruled that she had died upstairs after nine; {WITCH_NAME} had been in plain sight the whole time.",
+          "Then a prisoner unwound the scarf taken from her throat. There was no stripe for Wednesday night, and Wednesday's ball of yarn was still wound whole. The prisoners understood: the girl knitting on the hearth had been one of {WITCH_NAME}'s scenes, playing on by itself. The real one had been dead upstairs by eight."
+        ],
+        "epitaph": "The girl knitting her scarf had listened with her eyes shut; her bare voice had always been enough.",
+        "epithet": "A storyteller afraid of her own bare voice",
+        "execution": [
+          "A reading chair rises in the trial court, towering, its padded wings spread wide. She sits bound upright in it, the picture book in her hands. The padded wings fold inward, closing over her face from both sides. The picture book slips from her hands and falls to the floor. The chair stands shut and silent, its closed wings never stirring."
+        ],
+        "magic": {
+          "name": "Living Pages",
+          "text": "Any words she reads rise off the page as living scenes that move and speak."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

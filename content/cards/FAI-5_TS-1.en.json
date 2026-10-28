@@ -1,0 +1,36 @@
+{
+  "cell": "FAI|Thrill-Seeker",
+  "copingSub": "TS-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Thrill-Seeker",
+  "tag": "FAI-5_TS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} climbed to the top of the tree in the courtyard and let go. As the ground rushed up, her Magic flooded her limbs with power, and she flipped and landed on her feet while the girls below cheered.",
+          "In the medical room, one girl patched up everyone's scrapes. After each drop, she bandaged {WITCH_NAME}'s torn palms.",
+          "One evening, {WITCH_NAME} came down short on the path and snapped her ankle. In the medical room, the other girls held her shoulders while the girl from the medical room pulled the bone and twisted it straight, then splinted it with a snapped pool cue. She told {WITCH_NAME} to rest, starting now, and asked the girls to stop watching the drops.",
+          "At eleven, {WITCH_NAME} had won the national vault title. At fifteen, her coach benched her to rest and gave her place to a younger girl.",
+          "At eight that evening, the girl from the medical room asked another girl to sit with {WITCH_NAME} and went up to the library to read a first-aid book. While the sitter fetched water, {WITCH_NAME} set her broken foot on the floor. Power flooded her legs.",
+          "At a quarter past eight, a prisoner found the girl from the medical room dead at the library table, her neck broken, the first-aid book in front of her.",
+          "In the trial court, suspicion fell first on the girl who found her. The prisoners ruled out {WITCH_NAME}: her ankle was broken, her sitter had been gone only a minute, and no harm had come near her to wake her Magic.",
+          "Then a prisoner rewrapped the pool-cue splint as the dead girl had, and found the ankle she had set straight bent outward again.",
+          "{WITCH_NAME} had run to the library on her broken ankle. Every step did it fresh harm, and every fresh harm poured more power into her. There she gave the girl's neck the same pull and twist that had set her own bone."
+        ],
+        "epitaph": "Her fastest run had no one watching, and she ran it on the bone that girl had set.",
+        "epithet": "The Prodigy Who Only Lived While Falling",
+        "execution": [
+          "A giant vaulting springboard rises in the trial court with her crouched on its end. The board snaps up and flings her into the air. She flips on the way down, lands, and the board flings her higher. Each landing sends her higher than the last, and on every drop she flips. From the highest fling she comes down short, across the edge of the board. Then she lies still beside it, and the board quivers, empty."
+        ],
+        "magic": {
+          "name": "Adrenaline Rush",
+          "text": "When real harm is coming, her body surges with superhuman strength and speed to match it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

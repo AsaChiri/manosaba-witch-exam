@@ -10,26 +10,23 @@
     {
       "fields": {
         "crime": [
-          "Every night at nine, a girl called one prisoner up to talk by the lounge fireplace, then ticked that name on her worn list. Every name had a tick but {WITCH_NAME}'s; she stayed in her cell, conjuring the girl's double each night and practising the talk until she came in on every beat.",
-          "After dinner one night, the girl brought the list to {WITCH_NAME}'s cell. Tonight's last name was hers; she would call it down the corridor until {WITCH_NAME} came up.",
-          "As a child, she jumped in a beat late when the girls chanted her name. The skipping rope caught her ankle, and they began the rhyme again without her. Ever since, she told herself the rope couldn't catch her if she never jumped in.",
-          "At half past eight, the girl laughed and began calling her name down the empty corridor. In the girl's own cell, {WITCH_NAME} pressed the pillow over her mouth until she lay still, then turned her to the wall under the blanket.",
-          "At nine, she climbed to the fire with the girl's double, which fetched her up as promised. They talked before the whole lounge; she came in on every beat, and the room laughed along. The double ticked the last name; a prisoner photographed the finished list. At half past nine it said good night and went down alone; she stayed by the fire until lockup.",
-          "At ten to ten, the girl's roommate found her in the lower bunk under the blanket, face to the wall, not breathing.",
-          "In the trial court, the prisoners concluded she was smothered in the twenty minutes after leaving the fire, and {WITCH_NAME} never left the lounge. Then the roommate laid the list from the girl's pocket beside the photo. {WITCH_NAME}'s name had no tick. The girl who ticked it was her double, and its list vanished with it; the real girl was dead in her bunk before nine."
+          "Every evening at eight, by the lounge fireplace, a girl did impressions of the prisoners, borrowing one thing from each. She had begun with voices for her bedridden sister. Lately her subject was {WITCH_NAME}.",
+          "Every afternoon in the library, {WITCH_NAME} wrote \"hello\" on her palm, conjured the girl's double in the empty chair across from her, and said hello to it, never to the real girl.",
+          "One night, the girl whispered hello to an empty chair, then tapped her own chest: \"I'm right here.\" The lounge laughed and called for an encore.",
+          "{WITCH_NAME} once rehearsed for a week to join a lunch table. A classmate repeated her words in a copy of her voice, and the whole table laughed. She never spoke at that table again.",
+          "The next afternoon, the double in the library answered her hello in a copy of her voice, laughing like the lounge.",
+          "That evening, before the encore, the girl practiced alone in the reception room as usual. {WITCH_NAME} scrubbed the hello off her own palm, then strangled the girl from behind, both hands on the throat that had copied her.",
+          "Just before eight, she conjured the girl's double outside the lounge door and was seated when it walked in. The double gave the encore, borrowed her pen and wrote \"hello\" on its own palm, a bit the first show hadn't had. The whole room laughed. At 8:40 it returned the pen with a bow and left for the reception room. She stayed in the audience until the alarm.",
+          "The girl was found strangled before lockup. At trial, the prisoners ruled she died after leaving the lounge, with {WITCH_NAME} in sight throughout. Then the prisoner who folded the girl's hands in the reception room remembered her palm: clean, no hello. The girl at the encore was a double; the real one died before the show. Only {WITCH_NAME} ever said hello to her double."
         ],
-        "epitaph": "She came in on the beat only once, with a girl who was already gone.",
-        "epithet": "Waiting Outside the Turning Rope",
+        "epitaph": "Only one girl ever learned her by heart, down to the hello on her palm.",
+        "epithet": "The Hello Kept on Her Palm",
         "execution": [
-          "Two iron turners rose on either side of her, swinging a heavy chain between them like a skipping rope, while a bell counted the beat.",
-          "The chain turned faster with every count, and she jumped each pass.",
-          "Then she jumped a beat late. The chain took her ankles and threw her down.",
-          "It came down across her on every pass.",
-          "When she lay still, the chain turned on over her, and the bell started the count again from one."
+          "Two towers of stacked chairs rise in the trial court, facing each other. She sits in the top chair of one; the top chair of the other is empty. Her tower begins to lean toward the empty chair, farther and farther, until it topples. She falls headfirst to the floor amid the tumbling chairs. She lies still beneath the scattered chairs, facing the tower whose top chair is still empty."
         ],
         "magic": {
-          "name": "Speaking Likeness",
-          "text": "She conjures a living double of anyone she pictures, and it answers just as they would."
+          "name": "Spitting Image",
+          "text": "She can conjure a living double of anyone she pictures, exactly as they really are."
         }
       },
       "variant": 1

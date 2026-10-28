@@ -10,23 +10,21 @@
     {
       "fields": {
         "crime": [
-          "Every evening a girl sang in the soundproof shower room, and the only one she let in was {WITCH_NAME}, who sat on the bench holding her towel.",
-          "At dinner one night in the dining hall, the singer leaned close. \"Tonight, hold both my hands while I sing. I want to keep my eyes shut, and the tiles get so wet.\"",
-          "When {WITCH_NAME} was little, she told her mother she had pictured pushing her baby sister down the stairs. That night her mother carried the cot into her own room and locked the door. \"A girl who pictures it is a girl who does it.\"",
-          "Now, at the table, she took out her coin, the one that always lands on the truth, and asked, \"Will I hurt her?\" It came up heads. The table fell silent.",
-          "That evening in the shower room, the singer shut her eyes and reached for her. {WITCH_NAME} struck the reaching hands away, and the singer's wrist cracked against the tap. Then {WITCH_NAME} went and stood at the door.",
-          "The prisoners found her kneeling on the wet tiles over the body, saying nothing. There was a fresh bruise on the dead girl's wrist.",
-          "In the trial court they reached their verdict: the coin had said she would hurt her, and she had struck her down on the tiles. Once she was condemned, they told her to ask the coin whether she had killed her. She closed her fist over it.",
-          "The singer had slipped mid-note on the wet tiles, alone, while {WITCH_NAME} stood at the door with her back turned."
+          "Every dusk, {WITCH_NAME}'s roommate leaned over the upper railing and blew bubbles from a soap jar down over the courtyard for the prisoners. She had made up the game for her little brother's nightmares: one pop for each bad thought. {WITCH_NAME} stood beside her, hands hidden in her sleeves.",
+          "One night after lockup, {WITCH_NAME} had told her roommate, and no one else, about a picture in her head. One dusk, her roommate blew a bubble and called that picture out to the girls below, so it could burst like anyone else's. It popped, and the courtyard laughed.",
+          "At thirteen, drying dishes with her grandmother, {WITCH_NAME} had pictured smashing a wet glass against the old woman's temple. She had set the glass down and walked out.",
+          "One evening the others went in to dinner, and her roommate stayed behind to finish the jar. The two of them were alone at the railing, the way they were every evening. When her roommate lifted the wand fresh from the soap, {WITCH_NAME} pressed a fingertip into the film, and her Magic kept it from bursting. Then she swung the jar against her roommate's temple. The girl crumpled at the foot of the railing and lay still.",
+          "{WITCH_NAME} went down to the dining hall alone and stayed at the table through dinner. Twenty minutes later, a prisoner found the girl dead at the foot of the railing, the film on her bubble wand still whole across the ring.",
+          "In the trial court, the prisoners took that film to mean the girl had been struck moments before she was found, long after {WITCH_NAME} sat down to dinner. Then a prisoner picked up the wand brought in as evidence. An hour later the film was still whole, and when she poked it, it didn't burst. The prisoners realized that {WITCH_NAME}'s touch had kept it whole: her roommate had been struck before dinner."
         ],
-        "epitaph": "She never asked the coin the one question whose answer was no.",
-        "epithet": "Guilty Before the Deed",
+        "epitaph": "The only bubble that never popped was the bad thought she kept from bursting.",
+        "epithet": "The Girl Afraid of Her Own Hands",
         "execution": [
-          "A giant coin spins on its edge, with her strapped spread-eagled across its face. She keeps one fist closed as the spin carries her round and round. The coin wobbles, lower and louder with every turn, until it slams flat, her face down. The rattling stops, and the coin lies still."
+          "A giant drinking glass, still wet, stood upside down over her as she knelt, her palms pressed flat against its inside. A crack spread outward from under her palms. The walls shattered and fell inward onto her in long wet shards. She lay still among them, her hands open and empty."
         ],
         "magic": {
-          "name": "Honest Coin",
-          "text": "Any coin she tosses lands on the true answer to whatever yes-or-no question she asks."
+          "name": "Safe Hands",
+          "text": "Any object she touches can no longer crack, tear or shatter."
         }
       },
       "variant": 1

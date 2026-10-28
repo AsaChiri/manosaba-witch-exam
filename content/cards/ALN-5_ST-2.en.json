@@ -10,23 +10,25 @@
     {
       "fields": {
         "crime": [
-          "Every evening, a girl climbed into the crook of the courtyard tree and called \"Good evening!\" down to {WITCH_NAME}, who sat at its foot. {WITCH_NAME} could see through the trunk as if it were clear glass. In the hollow, a pair of starlings fed their chicks; she watched them every evening and told no one.",
-          "At dinner in the dining hall, the girl told the whole table that tomorrow she would bring the chicks down for everyone to hold. \"{WITCH_NAME} will want to see them up close,\" she added.",
-          "{WITCH_NAME} remembered the swifts in her school wall. She had told her lunch table about them, and they were pulled out on a broom handle and passed from hand to hand until they stopped moving.",
-          "At twenty past seven, the girl climbed into the tree. {WITCH_NAME} climbed after her, caught her by the ankle and pulled her off the branch. The girl fell headfirst onto the stones of the path.",
-          "Whenever a prisoner went missing, the others came to {WITCH_NAME}. She would look through the walls and name the spot, and whoever was missing was always right where she said.",
-          "At twenty to eight, in the lounge, {WITCH_NAME} looked at the courtyard wall and told them the girl was sitting up by the hollow, against the trunk, out of the rain.",
-          "At nine, the prisoners went out with their phone lights and found the girl dead at the foot of the tree. She seemed to have slipped from the wet branch while {WITCH_NAME} sat with them.",
-          "One of them lifted her. The stones beneath her were dry, while all around they were dark with rain. She had been lying there since before the rain began, and the prisoners realized that {WITCH_NAME} had already seen her dead when she said the girl was sitting in the tree."
+          "Every evening in the lounge, {WITCH_NAME} looked straight through the plaster at the mice nesting inside the wall, and told no one.",
+          "Those same evenings, a prisoner who had spent years minding six younger siblings ran a game in the lounge, with {WITCH_NAME} as the caller. Looking through the walls, she called out where each of the others had gone in the mansion, and they checked every call with their own eyes. She was never once wrong.",
+          "One evening the girl who ran the game caught her smiling at the wall. \"Tomorrow's round,\" the girl told the whole lounge, \"is whatever lives inside these walls.\"",
+          "When {WITCH_NAME} was nine, she had told her family at supper about the dormice in her bedroom wall. Her father broke the wall open with a hammer and threw the nest into the stove.",
+          "The next evening, before the game, she strangled the girl with a bath towel in the shower room. At nine o'clock, back in the lounge, she looked through the walls and called that the girl was still washing her hair. The others played on without the girl, keeping {WITCH_NAME} in sight the whole time. At twenty to ten they found the girl in the shower room, strangled with a towel.",
+          "In the trial court, no one doubted a call from {WITCH_NAME}. The girl had died after nine, they ruled, at the hands of someone outside the lounge.",
+          "Then one prisoner told how she had lifted the dead girl's braid in the shower room: it was dry, and still pinned up. The prisoners understood. The girl was dead before nine, and {WITCH_NAME} had called her alive after killing her."
         ],
-        "epitaph": "She never learned that the one hand that ever reached for what she loved was reaching to share it.",
-        "epithet": "Keeper of the Nest No One Is Shown",
+        "epitaph": "The first person ever to ask what she saw inside the walls never lived to hear the answer.",
+        "epithet": "The Silent Watcher Behind the Walls",
         "execution": [
-          "In the trial court, a great tree trunk rises, split lengthwise and hanging open on its hinge. She lies bound in a straw nest in the hollow of one half. Slowly the halves swing shut, the solid half pressing her down into the hollow. Through the closing wood she watches the spectators outside, every face clear as glass, as the seam narrows. Then the trunk stands shut, straw caught in the seam, and nothing stirs inside."
+          "A stone wall rises in the trial court. In a hollow at its heart, she is curled up inside.",
+          "A hammer swings toward the wall. Through the stone, she watches it come.",
+          "It strikes, and strikes again, breaking the wall open blow after blow until the stone gives way onto her.",
+          "At last the wall stands broken open. In the hollow, nothing stirs."
         ],
         "magic": {
-          "name": "Clear as Glass",
-          "text": "She can see through walls, doors and anything solid."
+          "name": "Glass Walls",
+          "text": "She can see straight through walls, doors and anything solid, as if through clear glass."
         }
       },
       "variant": 1

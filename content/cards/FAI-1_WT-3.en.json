@@ -1,0 +1,39 @@
+{
+  "cell": "FAI|Watcher",
+  "copingSub": "WT-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Watcher",
+  "tag": "FAI-1_WT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} only ever watched from the sofa in the recreation room. The girl who had grown up in her father's pool hall noticed, and every night she racked up an extra game for her before practicing alone.",
+          "At eight one evening, {WITCH_NAME} finally took a shot. Her miscue sent the cue ball jumping, and it knocked in the black. The girl laughed, took a photo of her beaming over the table, and posted it to the group chat: \"Encore tomorrow, in front of everyone!\"",
+          "At twelve, {WITCH_NAME} had won a village prize for a watercolour the rain had smudged. Her teacher made her paint a second one in front of the class, and the class laughed at her shaking brush.",
+          "Now she turned her phone face down on her own smiling photo.",
+          "At a quarter past eight, she slipped back upstairs from the lounge. The girl stood at the rack, choosing a cue to practice with. {WITCH_NAME} struck her on the temple with the butt of a cue.",
+          "Whenever the prisoners mislaid something, they came to her, and she looked for it with her Magic; every item was exactly where she said. So at a quarter past nine, when someone in the lounge asked her to look in on the recreation room, nobody doubted her answer. The girl was practicing the fluke shot, she said. Another miss; she was setting the balls up again.",
+          "At ten to ten, the girl's roommate found her dead beside the cue rack.",
+          "In the trial court, the prisoners ruled {WITCH_NAME} out. After that sighting, she had never left the lounge.",
+          "Then a prisoner held the photo from the chat up beside the pool table. Every ball sat exactly where the fluke had left it. The girl had died before anyone claimed to see her practicing, and the prisoners named {WITCH_NAME} as her killer."
+        ],
+        "epitaph": "She could watch any room she pictured; the one picture she never looked at was her own.",
+        "epithet": "The Watcher Who Dreaded Encores",
+        "execution": [
+          "A picture frame rises in the trial court, lying flat, with white paper stretched tight across it. She lies bound on her back beneath the paper.",
+          "Above it, a painter's rinse jar tips, and a steady stream of water falls onto the center of the sheet. The paper sags under the water, down onto her face, until it clings over her mouth and nose.",
+          "Her bound hands go still. The water rests in the sagging paper.",
+          "The spectators look down into the frame, where her face has blurred into the wet paper."
+        ],
+        "magic": {
+          "name": "The Faraway Window",
+          "text": "She can watch any place she pictures, live, however far away it is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -10,22 +10,24 @@
     {
       "fields": {
         "crime": [
-          "Her roommate's favorite joke was playing dead, with her phone propped up to film whichever prisoner found her.",
-          "When {WITCH_NAME} found her \"dead\" in the lounge, she felt the giggle her roommate was holding in well up in her own chest, and she burst out laughing over the body. The phone caught all of it.",
-          "In the dining hall, the roommate replayed the clip for the whole table. \"She felt me giggling!\" Every face at the table turned to stare.",
-          "She had been stared at like that once before. At her grandmother's funeral, she felt her cousin's stifled giggle and laughed out loud, and every mourner turned to look at her. Since then she had worn whatever the nearest girl was feeling on her own face, and no one looked at her twice.",
-          "One morning before breakfast, her roommate was rinsing her face at the courtyard fountain. {WITCH_NAME} held her head under the water until she went still, then set her floating face down, just like her drowned-girl prank.",
-          "After breakfast, the prisoners crossed the courtyard and saw her floating there. {WITCH_NAME} laughed as though she could feel that giggle again. \"Don't give her the reaction,\" she said, and they walked on.",
-          "In the trial court, the prisoners concluded that the prank had gone wrong: the roommate had held her breath too long after they passed. Then a prisoner pointed out her phone, soaked through in her pocket instead of propped up to film anyone. The giggle {WITCH_NAME} claimed to feel had never been there. A dead girl has nothing for anyone to feel."
+          "Every evening, a prisoner hung a sheet across the recreation room and gave silent hand-shadow shows with the projector. The puppeteer stayed hidden behind it so the animals seemed real, and always left the emptied room last.",
+          "She had invited {WITCH_NAME} after seeing her melt into a shadow at a crowded party. Now, between the animals' turns, {WITCH_NAME} melted onto the sheet as a dancing shadow girl, then glided off and rose unseen at the back.",
+          "One evening, as she rose after the show, the puppeteer swung the projector beam onto her in front of the whole room. \"Take a bow in the light,\" the puppeteer said. \"Every night.\"",
+          "At her grandmother's funeral, {WITCH_NAME} had smiled back at a grinning cousin, and every mourner turned to her in the candlelight. Her mother told her to fix her face. After that, she read every face first.",
+          "The evening after the spotlight, before the show, {WITCH_NAME} strangled the puppeteer with the projector cord, leaving her still behind the sheet.",
+          "The puppeteer never took her sister's bead bracelet off her wrist. Every shadow wolf wore it as a collar.",
+          "That evening, the prisoners watched the usual show: the collared wolf, the shadow girl, the goodnight bird. {WITCH_NAME} rose at the back with the room lights and stayed with everyone until lockup. Then the puppeteer's roommate found her strangled behind the sheet, the bracelet still on her wrist.",
+          "In the trial court, the prisoners ruled {WITCH_NAME} out: the puppeteer had been alive through the goodnight bird.",
+          "Then a prisoner enlarged a photo of the shadow girl on her phone. Beads circled the shadow's wrist. The dancer had worn the bracelet, and so had the hand that collared the wolf. The puppeteer had died before the show, and the wolf was {WITCH_NAME}'s."
         ],
-        "epitaph": "The one time she laughed on her own, it was over the girl she drowned.",
-        "epithet": "A Face to Match the Room",
+        "epitaph": "The light is on her every night now, and the only face left waiting is hers, patient as wax.",
+        "epithet": "The Smile Waiting on Every Face",
         "execution": [
-          "She was strapped face up inside a glass-lidded coffin, a water spout at her head. The lid shut, and the spout began to run. The water rose around her, then over her upturned face. The spectators leaned over the glass to stare down at her, like the mourners at her grandmother's funeral. She stopped moving with her face still turned up to them beneath the lid."
+          "A funeral candle rose in the trial court with her pinned to it, back against the shaft, set waist-deep in its old drips. Molten wax spilled down the shaft, over her head and across her face. As it cooled, it set her face in a half-made smile. At last she stood still inside the white wax, the wick still burning above her."
         ],
         "magic": {
-          "name": "Fellow Feeling",
-          "text": "She feels what the people around her are feeling, as if it were her own."
+          "name": "Shadowslip",
+          "text": "She can melt into a flat shadow that glides across any surface."
         }
       },
       "variant": 1

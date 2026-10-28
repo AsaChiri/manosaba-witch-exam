@@ -1638,12 +1638,42 @@
       "family": "FAI",
       "style": "Pleaser"
     },
-    "FAI|Ruminator": {
+    "FAI|Resigned": {
       "authoredTags": [
-        "FAI-1_RU-1"
+        "FAI-1_RS-3",
+        "FAI-3_RS-3"
       ],
       "coveredCoping": [
-        "RU-1"
+        "RS-3"
+      ],
+      "coveredOrigin": [
+        "FAI-1",
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Resigned"
+    },
+    "FAI|Ritualist": {
+      "authoredTags": [
+        "FAI-3_RI-2"
+      ],
+      "coveredCoping": [
+        "RI-2"
+      ],
+      "coveredOrigin": [
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Ritualist"
+    },
+    "FAI|Ruminator": {
+      "authoredTags": [
+        "FAI-1_RU-1",
+        "FAI-1_RU-2"
+      ],
+      "coveredCoping": [
+        "RU-1",
+        "RU-2"
       ],
       "coveredOrigin": [
         "FAI-1"
@@ -1664,15 +1694,101 @@
       "family": "FAI",
       "style": "Self-Punisher"
     },
+    "FAI|Self-Soother": {
+      "authoredTags": [
+        "FAI-3_SS-3"
+      ],
+      "coveredCoping": [
+        "SS-3"
+      ],
+      "coveredOrigin": [
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Self-Soother"
+    },
+    "FAI|Sovereign": {
+      "authoredTags": [
+        "FAI-1_SV-3",
+        "FAI-3_SV-3"
+      ],
+      "coveredCoping": [
+        "SV-3"
+      ],
+      "coveredOrigin": [
+        "FAI-1",
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Sovereign"
+    },
+    "FAI|Thrill-Seeker": {
+      "authoredTags": [
+        "FAI-5_TS-1"
+      ],
+      "coveredCoping": [
+        "TS-1"
+      ],
+      "coveredOrigin": [
+        "FAI-5"
+      ],
+      "family": "FAI",
+      "style": "Thrill-Seeker"
+    },
+    "FAI|Trickster": {
+      "authoredTags": [
+        "FAI-1_TR-1"
+      ],
+      "coveredCoping": [
+        "TR-1"
+      ],
+      "coveredOrigin": [
+        "FAI-1"
+      ],
+      "family": "FAI",
+      "style": "Trickster"
+    },
+    "FAI|Wall-of-Anger": {
+      "authoredTags": [
+        "FAI-1_WA-1",
+        "FAI-3_WA-1"
+      ],
+      "coveredCoping": [
+        "WA-1"
+      ],
+      "coveredOrigin": [
+        "FAI-1",
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Wall-of-Anger"
+    },
+    "FAI|Watcher": {
+      "authoredTags": [
+        "FAI-1_WT-3"
+      ],
+      "coveredCoping": [
+        "WT-3"
+      ],
+      "coveredOrigin": [
+        "FAI-1"
+      ],
+      "family": "FAI",
+      "style": "Watcher"
+    },
     "MB|Avenger": {
       "authoredTags": [
-        "MB-2_AG-1"
+        "MB-10_AG-1",
+        "MB-2_AG-1",
+        "MB-6_AG-1"
       ],
       "coveredCoping": [
         "AG-1"
       ],
       "coveredOrigin": [
-        "MB-2"
+        "MB-2",
+        "MB-6",
+        "MB-10"
       ],
       "family": "MB",
       "style": "Avenger"
@@ -1689,6 +1805,19 @@
       ],
       "family": "MB",
       "style": "Avoider"
+    },
+    "MB|Catastrophizer": {
+      "authoredTags": [
+        "MB-2_CA-1"
+      ],
+      "coveredCoping": [
+        "CA-1"
+      ],
+      "coveredOrigin": [
+        "MB-2"
+      ],
+      "family": "MB",
+      "style": "Catastrophizer"
     },
     "MB|Concealer": {
       "authoredTags": [
@@ -4634,6 +4763,19 @@
       "tag": "FAI-1_PL-2",
       "variants": 1
     },
+    "FAI-1_RS-3": {
+      "cell": "FAI|Resigned",
+      "copingSub": "RS-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_RS-3",
+      "variants": 1
+    },
     "FAI-1_RU-1": {
       "cell": "FAI|Ruminator",
       "copingSub": "RU-1",
@@ -4645,6 +4787,71 @@
       ],
       "originSub": "FAI-1",
       "tag": "FAI-1_RU-1",
+      "variants": 1
+    },
+    "FAI-1_RU-2": {
+      "cell": "FAI|Ruminator",
+      "copingSub": "RU-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_RU-2",
+      "variants": 1
+    },
+    "FAI-1_SV-3": {
+      "cell": "FAI|Sovereign",
+      "copingSub": "SV-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_SV-3",
+      "variants": 1
+    },
+    "FAI-1_TR-1": {
+      "cell": "FAI|Trickster",
+      "copingSub": "TR-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_TR-1",
+      "variants": 1
+    },
+    "FAI-1_WA-1": {
+      "cell": "FAI|Wall-of-Anger",
+      "copingSub": "WA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_WA-1",
+      "variants": 1
+    },
+    "FAI-1_WT-3": {
+      "cell": "FAI|Watcher",
+      "copingSub": "WT-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_WT-3",
       "variants": 1
     },
     "FAI-3_AG-1": {
@@ -4751,6 +4958,71 @@
       "tag": "FAI-3_PF-2",
       "variants": 1
     },
+    "FAI-3_RI-2": {
+      "cell": "FAI|Ritualist",
+      "copingSub": "RI-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_RI-2",
+      "variants": 1
+    },
+    "FAI-3_RS-3": {
+      "cell": "FAI|Resigned",
+      "copingSub": "RS-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_RS-3",
+      "variants": 1
+    },
+    "FAI-3_SS-3": {
+      "cell": "FAI|Self-Soother",
+      "copingSub": "SS-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_SS-3",
+      "variants": 1
+    },
+    "FAI-3_SV-3": {
+      "cell": "FAI|Sovereign",
+      "copingSub": "SV-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_SV-3",
+      "variants": 1
+    },
+    "FAI-3_WA-1": {
+      "cell": "FAI|Wall-of-Anger",
+      "copingSub": "WA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_WA-1",
+      "variants": 1
+    },
     "FAI-5_AV-3": {
       "cell": "FAI|Avoider",
       "copingSub": "AV-3",
@@ -4829,6 +5101,32 @@
       "tag": "FAI-5_SP-1",
       "variants": 1
     },
+    "FAI-5_TS-1": {
+      "cell": "FAI|Thrill-Seeker",
+      "copingSub": "TS-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-5",
+      "tag": "FAI-5_TS-1",
+      "variants": 1
+    },
+    "MB-10_AG-1": {
+      "cell": "MB|Avenger",
+      "copingSub": "AG-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-10",
+      "tag": "MB-10_AG-1",
+      "variants": 1
+    },
     "MB-2_AG-1": {
       "cell": "MB|Avenger",
       "copingSub": "AG-1",
@@ -4853,6 +5151,19 @@
       ],
       "originSub": "MB-2",
       "tag": "MB-2_AV-2",
+      "variants": 1
+    },
+    "MB-2_CA-1": {
+      "cell": "MB|Catastrophizer",
+      "copingSub": "CA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-2",
+      "tag": "MB-2_CA-1",
       "variants": 1
     },
     "MB-2_CO-2": {
@@ -4970,6 +5281,19 @@
       ],
       "originSub": "MB-5",
       "tag": "MB-5_SV-1",
+      "variants": 1
+    },
+    "MB-6_AG-1": {
+      "cell": "MB|Avenger",
+      "copingSub": "AG-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-6",
+      "tag": "MB-6_AG-1",
       "variants": 1
     },
     "POW-2_AV-2": {

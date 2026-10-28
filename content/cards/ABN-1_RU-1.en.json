@@ -10,22 +10,23 @@
     {
       "fields": {
         "crime": [
-          "Every night, {WITCH_NAME} watched from the upper railing as a girl floated flowers from her basket on the courtyard fountain, one for each girl the prison had lost. When she was done, she always looked up and waved.",
-          "One night at half past nine, the girl called her down for the first time and put a flower in her hand. \"When it's my turn, you'll float one for me, won't you?\"",
-          "Long ago, at bedtime, {WITCH_NAME}'s mother had asked, \"You'll remember me, won't you?\" By morning she was gone. Ever since, every \"remember me\" had sounded like goodbye.",
-          "As the girl bent to set the first flower on the water, {WITCH_NAME} pushed her face under and held her there until she stopped moving. She laid her in the shadow under the tree, the basket beside her.",
-          "At a quarter to ten, as the other girls reached the upper railing on their way down, {WITCH_NAME} replayed last night's courtyard all around her. Looking down, they saw the girl alone at the fountain, floating flowers and waving up, while {WITCH_NAME} walked inside without her. She joined them on the stairs, and at ten she was locked in with them.",
-          "When the doors were unlocked, the prisoners found the girl lying drowned under the tree. In the trial court, they decided it must have happened at the fountain after a quarter to ten, while {WITCH_NAME} was on the stairs with them and then locked in.",
-          "Then one prisoner noticed the girl's basket. It was still full of fresh flowers, yet only last night's wilted ones floated on the fountain. They understood then: the girl they had watched floating flowers at a quarter to ten was a replay of the night before, playing out around {WITCH_NAME}, while the real one already lay beneath the tree."
+          "Every evening at seven, {WITCH_NAME}'s roommate went to the stretch of the perimeter wall nearest home and called goodnight over it to her little brothers, the way she used to tuck them in every night. {WITCH_NAME} waited for her at the tree line, then walked her back inside.",
+          "On the youngest brother's birthday, her roommate stopped her in the forest. \"Go in, you'll freeze. It's his birthday, so tonight's goodnight will be a long one. You don't have to wait for me.\"",
+          "Once, at the front door, her mother had kissed her twice and told her not to wait up. The key never turned in that lock again.",
+          "At seven, {WITCH_NAME} did not go inside. She followed her roommate to the wall, and in the middle of the goodnight she smashed the girl's head against the stones. There was one scream, then stillness.",
+          "At ten past seven she walked into the lounge alone and sat among the girls by the fireplace. At twenty to eight, when her roommate had been gone far longer than usual, she led the prisoners out into the forest to look for her. At twelve to eight, with {WITCH_NAME} standing right among them, they heard the roommate scream from the wall.",
+          "Before the trial, they asked her to replay the foot of the wall. She tried, but the wall cancels any Magic near it, and nothing came.",
+          "Moments after the scream, though, one prisoner had knelt by the body and touched the blood under the roommate's head. It was frozen hard all the way through.",
+          "The scream they heard at twelve to eight was from seven o'clock. {WITCH_NAME} had replayed the tree line as it was at that hour, dark and empty, while the scream carried to them from the wall."
         ],
-        "epitaph": "Remembering her meant letting her go. She kept her instead.",
-        "epithet": "The girl who hears goodbye in \"remember me\"",
+        "epitaph": "Beyond the wall, her roommate's little brothers are still waiting up for their sister.",
+        "epithet": "The Girl Who Always Waits Up",
         "execution": [
-          "A giant flower rose on a tall stem to the very top of the trial court. She knelt inside its open blossom. One by one, its petals fell away, each drifting slowly down. When the flower was bare, it bowed and tipped her out, and she dropped head first onto the stone floor. She lay still among the fallen petals, the bare stem still bowed above her."
+          "In the trial court, a weathered front door rises in its frame, a brass keyhole set at the height of a kneeling girl. She kneels before it, and a door chain holds her face to the keyhole. A key turns slowly in the lock. It does not stop. It slides on through the keyhole and into her. She hangs still in the door chain, and the door never opens."
         ],
         "magic": {
-          "name": "The Room Remembers",
-          "text": "She can replay any past moment of the place she stands in, all around her."
+          "name": "Here, Once More",
+          "text": "She can make the place she stands in replay any moment from its past, people, voices and all."
         }
       },
       "variant": 1

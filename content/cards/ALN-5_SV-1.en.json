@@ -10,22 +10,21 @@
     {
       "fields": {
         "crime": [
-          "Every night by the courtyard fountain, one girl leads a waltz, dancing with every girl in turn so no one is left standing by the wall. {WITCH_NAME} watches from the upper railing.",
-          "One night she walks up to the leader, hand held out. The leader steps aside with a curtsey. \"The floor is yours, princess.\" She claps for her, alone on the cleared floor, then dances on with the next girl.",
-          "At every ball of her girlhood, the guests had drawn back to the walls and clapped her onto an empty floor. She danced alone until the music ended, and never danced again.",
-          "After the dance, {WITCH_NAME} stands still by the fountain and holds out her hand, so the leader must come to her. The girl rises from the path and comes. At ten past nine, {WITCH_NAME} waltzes her to the rim, dips her back and holds her face under the water until she goes still, then lays her soaked on the path, where she lies after every dance.",
-          "At half past nine, she walks her nightly round of the courtyard, past the fountain. Girls at the upper railing watch a tree's branches lift out of her way on their own. Then she sits among them in the lounge until lockup. From the railing, they also saw the leader move off the path to let her pass, as she does every night.",
-          "In the trial court, the prisoners rule that the leader drowned after making way, while {WITCH_NAME} sat with them in the lounge. They turn on the girl who went down to call her in.",
-          "Then one prisoner looks again at the photo of the scene on her phone. On the path, where the leader lay before she made way, there is a wet outline in the shape of a girl lying down. They realize the leader had already drowned; her body had drawn aside before {WITCH_NAME} like any other thing in her path."
+          "Whenever fresh snow covered the courtyard, one girl tramped pictures into it, as she once had with her sisters. The prisoners crowded the upper railing to watch, {WITCH_NAME} among them.",
+          "After each snowfall, {WITCH_NAME} walked a straight line to the fountain's rim as the others watched, and the snow drew aside before her: bare stones, never a footprint. Snow that fell later lay thin in her lane.",
+          "Once her lane cut through the girl's picture. The girl laughed, sat her on the fountain's rim, and spelled out {WITCH_NAME} in footprints around her. In the first snow {WITCH_NAME} saw as a child, the gardener's children had stopped their snowball fight and stepped aside with a bow to let her through, and the gardener had swept her a path indoors.",
+          "One snowy night, the watchers went in at seven; the girl stayed out, tramping a picture beyond the fountain. {WITCH_NAME} came out along her usual line, held the girl's face down in the snow and knelt on her back until she went still. Then she walked back along her lane through the falling snow. When it stopped, she walked her line again with everyone watching, and the lane opened bare to the stones.",
+          "At lockup, the prisoners followed the lines of the girl's picture and found her face down under fresh snow, hand marks on the back of her neck. In the trial court they ruled she was killed while the snow fell, by someone walking in her tracks. Everyone had seen {WITCH_NAME} cut her bare lane after the snow stopped.",
+          "But at dawn a prisoner had followed a faint trough around the fountain to where the girl lay: thin snow on bare stones, no footprint anywhere. The prisoners realized the lane had been cut while it was still snowing, on the way back from the girl, and that {WITCH_NAME} had only walked over it again."
         ],
-        "epitaph": "She had only to stand still for someone to come to her; the one who came, she held under.",
-        "epithet": "Princess of the Cleared Floor",
+        "epitaph": "Of all her walks through the snow, only one left a trace: the lane back from the girl who drew in it.",
+        "epithet": "The Lady Who Left No Footprints",
         "execution": [
-          "A turning iron dance floor and a single iron partner rise. Its iron hand locks around hers, and its arm closes round her ribs. The partner walks into her and does not step aside; she steps backward to its lead. At every turn, its arm tightens round her ribs. It waltzes on around the floor with her hanging still in its hold, while iron guests at the edge clap."
+          "A high bank of snow rises across the trial court, a bare lane running along its top, its open end hanging high above the floor. She stands in the lane inside a ring of her own name, tramped in footprints. A giant twig broom sweeps down the lane toward her, snow heaping up before its twigs. It catches her at the shins and sweeps her along with the snow. She pitches off the open end and falls head first to the floor. She lies still in the swept snow, the bare lane above her swept clean."
         ],
         "magic": {
           "name": "Make Way",
-          "text": "People and things in her path move aside on their own to let her pass."
+          "text": "People and things in her path step aside to let her pass."
         }
       },
       "variant": 1

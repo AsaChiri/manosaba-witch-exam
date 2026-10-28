@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Sovereign",
+  "copingSub": "SV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Sovereign",
+  "tag": "FAI-1_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} won the school sprint only because the leader fell in front of her halfway through. Her champion photo went up in the school corridor, and everyone watched for her next loss. It came at the city race, where she finished last.",
+          "Every night in the dining hall she used her Magic to line the girls up by strength, then arm-wrestled only the smallest one, and won.",
+          "The strongest girl in the mansion had never been beaten. She arm-wrestled every girl after dinner, kept challenging the witch, and at last talked her into one match. Her elbow slipped on spilled soup, and the witch pinned her hand. While the hall cheered its champion, the girl posted a photo of the witch's raised arm on her phone: \"Strongest girl here.\" Then, on the same phone, she signed up every girl to take on the champion after dinner tomorrow. The witch asked her to call it off. She laughed.",
+          "At nine, the girl was alone in the shower room, washing her hair. The witch twisted the girl's towel around her throat and hung from it with her whole weight.",
+          "At a quarter past nine, the prisoners found her on the tiles, her nails torn from clawing at the towel. At twenty past, the girls asked the witch to line everyone up by strength, and she did. She ended up far down the line. The prisoners turned on the girl at the front: only strong hands could have held that towel, and the witch was too weak.",
+          "Then a prisoner noticed who was standing ahead of the witch: the smallest girl, the one she beat every night. In the trial court, the prisoners understood. The witch had spent her grip hauling on that towel."
+        ],
+        "epitaph": "Every night she lined up the room so she would never fall again; tonight her own line brought her down.",
+        "epithet": "Champion of One Lucky Race",
+        "execution": [
+          "Dining tables rise in the trial court, stacked one on another into a towering podium, each a step higher than the last. She stands alone on the top table. Spilled soup slicks its surface. Her foot slides in the soup, and she goes over the edge. She lies still below the lowest step."
+        ],
+        "magic": {
+          "name": "Pecking Order",
+          "text": "She can line up the people and things around her in true order of any quality she names."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

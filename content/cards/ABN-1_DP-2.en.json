@@ -10,23 +10,21 @@
     {
       "fields": {
         "crime": [
-          "Every evening, a girl climbed alone to the fork of the courtyard tree to watch the stars, and {WITCH_NAME} waited at its foot. Whenever she tried to follow, she fell off the first branch. She could only climb if someone told her how.",
-          "One night the girl dropped her blanket down to her. \"It's yours now.\"",
-          "Years ago, her mother had given her the coat off her own back with the same words. The next morning, her mother left her at the door of a children's home.",
-          "{WITCH_NAME} called up into the branches. \"Tell me to come up.\"",
-          "\"Come up,\" the girl called, and the instant she said it, {WITCH_NAME}'s hands and feet found every hold and carried her flawlessly to the fork. There she pushed the girl off. The girl struck the stone rim of the fountain below.",
-          "With no one left to tell her how, she started down, slipped and fell, tearing her palms raw. She ran inside crying, \"She fell!\"",
-          "In the trial court, the prisoners settled on what had happened: the girl had fallen from the fork alone, and {WITCH_NAME} had torn her palms trying to climb up to her. Then one prisoner spoke up. The morning after the fall, from the upper railing, she had seen a strip of {WITCH_NAME}'s sleeve snagged in the fork, high above the first branch.",
-          "The prisoners understood. The girl had called her up, and {WITCH_NAME} had been right beside her when she fell."
+          "Every evening at dusk, a prisoner who had grown up climbing orchard trees took {WITCH_NAME} up the tree in the courtyard. She called out each hold on the way up, and at her word {WITCH_NAME}'s clumsy hands found it, all the way to the crown. But whenever {WITCH_NAME} tried the bare trunk unguided, she fell off in front of the other prisoners.",
+          "One night, after dark, {WITCH_NAME} sat shivering in the crown. The other girl climbed down first. \"Wait here,\" she said. \"I'll get your blanket.\" Then she turned her back and headed for the mansion.",
+          "Long ago, {WITCH_NAME}'s mother had lifted her onto the top of a wardrobe and told her to wait. The first time, her mother came back within the hour. The second time, she never came back, and it was days before the neighbors lifted the child down.",
+          "The girl returned with the blanket over her arm and called out each hold from below, and {WITCH_NAME} climbed down without a slip. To {WITCH_NAME}, this return was only the first time. The next time she was left, no one would come back. As the girl walked ahead toward the door, {WITCH_NAME} seized her scarf from behind, pulled it tight, and held on past the last struggle.",
+          "Before lockup, the prisoners found the girl strangled on the path, the blanket still over her arm. They found {WITCH_NAME} waiting in the crown; when they called out the holds, she climbed down flawlessly. In the trial court, the prisoners ruled that the girl had been killed before she ever reached the tree, while {WITCH_NAME} was stuck up there the whole time.",
+          "Then a prisoner found threads from {WITCH_NAME}'s dress in the bark of the bare lower trunk, matching a fresh tear in her hem. The prisoners understood: after coming down at the girl's call, {WITCH_NAME} had climbed back up with no one guiding her."
         ],
-        "epitaph": "The blanket was never a goodbye; it was for all the nights she meant to stay.",
-        "epithet": "The Girl Who Heard Goodbye in Every Gift",
+        "epitaph": "The only climb she ever made on her own took her back up to wait.",
+        "epithet": "The Girl Waiting Up High to Be Called Down",
         "execution": [
-          "A tall, bare tree rises, its fork heaped with folded blankets. She is bound sitting among the roots at its foot. The tree tips its blankets down one after another, each unfolding over her as it falls. She paws clumsily at the folds over her face. No one calls a single word to her. The tree lets its last blanket settle on the still mound, and the fork stands empty."
+          "A towering wardrobe rises in the trial court with her seated on top, the floor far below. She waits up there, hugging her knees, while the court below stays silent. Slowly, the wardrobe tips forward. Her palms slide across the polished wood. She pitches headfirst down the full height of the court to the floor, and lies still at the foot of the wardrobe."
         ],
         "magic": {
-          "name": "Say the Word",
-          "text": "She can do anything perfectly the moment someone tells her to."
+          "name": "Talk Me Through It",
+          "text": "She does any task flawlessly the moment someone tells her how, however clumsy she is."
         }
       },
       "variant": 1

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Ritualist",
+  "copingSub": "RI-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Ritualist",
+  "tag": "FAI-3_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night after lock, a girl in the cell across the corridor counted her grandmother's buttons into a tin, one clink at a time, the way her grandmother had counted them with her at bedtime. From her own cell, {WITCH_NAME} counted along under her breath.",
+          "One evening during free time in the dining hall, {WITCH_NAME} gave her a gift: in a single breath, she made every button fly out of the tin and land in neat rows by colour. The girl laughed and tipped the rows back into the tin. \"Grandma always kept them jumbled.\"",
+          "Years before, {WITCH_NAME} had been given one trial for a printing apprenticeship. The master gave her proof a single glance and swept the page she had set into the scrap bin. She was sent to work in a cannery instead.",
+          "Before lock, while the girl's roommate was in the shower, {WITCH_NAME} strangled the girl on the lower bunk, counting to a hundred.",
+          "At lock, the roommate climbed to the upper bunk in the dark. Below her, the girl lay under her blanket, facing the wall. Then, as on every night, a hundred buttons clinked into the tin one by one.",
+          "At unlock, the girl was found cold. In the trial court, the prisoners turned on the roommate, the only one in the cell with her after lock.",
+          "Then a prisoner lifted the lid of the tin. The buttons stood in columns, stacked by colour. The girl had died before lock. {WITCH_NAME}'s Magic had dropped those buttons into the tin, in the colour order she had laid out in the dining hall."
+        ],
+        "epitaph": "The jumble of buttons had never been out of place. She was the only one who saw a mess.",
+        "epithet": "The Swept-Away Page",
+        "execution": [
+          "A giant page of lead type rises in the trial court, the witch set inside it face up between the rows of letters. Beside it waits a pot of molten lead. A giant brass rule slides across the page and sweeps it, letters and witch together, into the pot. The surface settles, smooth and still. Nothing comes back up."
+        ],
+        "magic": {
+          "name": "Everything in Its Place",
+          "text": "She makes scattered loose things fly on their own into the exact order she pictures."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

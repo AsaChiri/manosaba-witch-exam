@@ -1166,9 +1166,31 @@
         "auto": "FAI-1"
       }
     },
+    "FAI|Resigned": {
+      "coping": {
+        "auto": "RS-3"
+      },
+      "origin": {
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
+      }
+    },
+    "FAI|Ritualist": {
+      "coping": {
+        "auto": "RI-2"
+      },
+      "origin": {
+        "auto": "FAI-3"
+      }
+    },
     "FAI|Ruminator": {
       "coping": {
-        "auto": "RU-1"
+        "options": [
+          "RU-1",
+          "RU-2"
+        ]
       },
       "origin": {
         "auto": "FAI-1"
@@ -1182,17 +1204,83 @@
         "auto": "FAI-5"
       }
     },
+    "FAI|Self-Soother": {
+      "coping": {
+        "auto": "SS-3"
+      },
+      "origin": {
+        "auto": "FAI-3"
+      }
+    },
+    "FAI|Sovereign": {
+      "coping": {
+        "auto": "SV-3"
+      },
+      "origin": {
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
+      }
+    },
+    "FAI|Thrill-Seeker": {
+      "coping": {
+        "auto": "TS-1"
+      },
+      "origin": {
+        "auto": "FAI-5"
+      }
+    },
+    "FAI|Trickster": {
+      "coping": {
+        "auto": "TR-1"
+      },
+      "origin": {
+        "auto": "FAI-1"
+      }
+    },
+    "FAI|Wall-of-Anger": {
+      "coping": {
+        "auto": "WA-1"
+      },
+      "origin": {
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
+      }
+    },
+    "FAI|Watcher": {
+      "coping": {
+        "auto": "WT-3"
+      },
+      "origin": {
+        "auto": "FAI-1"
+      }
+    },
     "MB|Avenger": {
       "coping": {
         "auto": "AG-1"
       },
       "origin": {
-        "auto": "MB-2"
+        "options": [
+          "MB-2",
+          "MB-6",
+          "MB-10"
+        ]
       }
     },
     "MB|Avoider": {
       "coping": {
         "auto": "AV-2"
+      },
+      "origin": {
+        "auto": "MB-2"
+      }
+    },
+    "MB|Catastrophizer": {
+      "coping": {
+        "auto": "CA-1"
       },
       "origin": {
         "auto": "MB-2"
@@ -1325,30 +1413,21 @@
     "ED|Ritualist": "ED|Perfectionist",
     "FAI|Caretaker": "FAI|Pleaser",
     "FAI|Clinger": "FAI|Depender",
-    "FAI|Resigned": "FAI|Self-Punisher",
-    "FAI|Ritualist": "FAI|Perfectionist",
     "FAI|Self-Reliant": "FAI|Concealer",
-    "FAI|Self-Soother": "FAI|Detacher",
-    "FAI|Sovereign": "FAI|Performer",
-    "FAI|Striker": "FAI|Avenger",
-    "FAI|Thrill-Seeker": "FAI|Detacher",
-    "FAI|Trickster": "FAI|Avenger",
-    "FAI|Wall-of-Anger": "FAI|Avenger",
-    "FAI|Watcher": "FAI|Catastrophizer",
+    "FAI|Striker": "FAI|Wall-of-Anger",
     "MB|Caretaker": "MB|Depender",
-    "MB|Catastrophizer": "MB|Sovereign",
     "MB|Clinger": "MB|Depender",
     "MB|Fantasist": "MB|Sovereign",
-    "MB|Perfectionist": "MB|Sovereign",
+    "MB|Perfectionist": "MB|Catastrophizer",
     "MB|Performer": "MB|Sovereign",
     "MB|Pleaser": "MB|Depender",
     "MB|Resigned": "MB|Doomer",
-    "MB|Ritualist": "MB|Sovereign",
+    "MB|Ritualist": "MB|Catastrophizer",
     "MB|Ruminator": "MB|Doomer",
     "MB|Self-Punisher": "MB|Doomer",
     "MB|Self-Reliant": "MB|Concealer",
     "MB|Thrill-Seeker": "MB|Self-Soother",
-    "MB|Watcher": "MB|Sovereign",
+    "MB|Watcher": "MB|Catastrophizer",
     "POW|Avenger": "POW|Catastrophizer",
     "POW|Caretaker": "POW|Avoider",
     "POW|Clinger": "POW|Avoider",

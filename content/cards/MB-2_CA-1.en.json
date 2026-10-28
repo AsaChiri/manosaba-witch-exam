@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Catastrophizer",
+  "tag": "MB-2_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every Sunday in the recreation room, {WITCH_NAME}'s friend performed a one-girl play built from {WITCH_NAME}'s words. The prisoners made a nightly game of it: at nine, the friend rehearsed behind a soundproof door, {WITCH_NAME} recited each line her Magic carried to her ear, and the friend confirmed every one.",
+          "By the courtyard fountain, {WITCH_NAME} whispered to her friend what she had told no one since a childhood New Year's dinner. Back then she had whispered it only to her aunt: her mother cried in the bath every night. Her aunt raised her New Year glass and repeated it aloud, and the whole table turned to her mother.",
+          "One afternoon in free time, in the library, {WITCH_NAME} heard her friend's voice at her ear. In the shower room, the friend was rehearsing that whisper as the aunt's line for Sunday's audience.",
+          "At half past eight in the shower room, {WITCH_NAME} took the towel her friend wore as the aunt's shawl and pulled it tight around her throat. By twenty to nine she sat with the prisoners in the recreation room. At nine she spoke the lines as though her Magic were carrying them, down to the line about snow. At twenty to ten, a prisoner found the friend dead on the shower room floor, the towel still on her.",
+          "In the trial court, the prisoners took the recital as proof the friend was alive and rehearsing while {WITCH_NAME} sat with them.",
+          "A prisoner opened the last photo on the friend's phone, sent to {WITCH_NAME} from the shower room at eight twenty: a script page with the snow line crossed out and rewritten. It was not the only change. By then the friend had put every line she took from {WITCH_NAME} into her own words, so not one of {WITCH_NAME}'s words was left for her Magic to carry. The prisoners saw it: she had made up the recital."
+        ],
+        "epitaph": "She killed to silence a whisper her friend had already given back, its last line rewritten in the friend's own voice.",
+        "epithet": "An Ear Turned Toward Every Retelling",
+        "execution": [
+          "Towering New Year toasting glasses rise in a ring around her chair in the trial court. Together they tip inward, and their rims meet above her head with a clink. The glass bursts, and shards rain down onto her neck and shoulders. She sits motionless under the glittering shards while the glass is still ringing."
+        ],
+        "magic": {
+          "name": "Word Gets Back",
+          "text": "She hears her own words wherever anyone repeats them, in that person's voice."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1203,12 +1203,32 @@
       "FAI-1|PL-2": 0
     }
   },
-  "FAI|Ruminator": {
+  "FAI|Resigned": {
     "table": {
-      "FAI-1|RU-1": "FAI-1_RU-1"
+      "FAI-1|RS-3": "FAI-1_RS-3",
+      "FAI-3|RS-3": "FAI-3_RS-3"
     },
     "tiers": {
-      "FAI-1|RU-1": 0
+      "FAI-1|RS-3": 0,
+      "FAI-3|RS-3": 0
+    }
+  },
+  "FAI|Ritualist": {
+    "table": {
+      "FAI-3|RI-2": "FAI-3_RI-2"
+    },
+    "tiers": {
+      "FAI-3|RI-2": 0
+    }
+  },
+  "FAI|Ruminator": {
+    "table": {
+      "FAI-1|RU-1": "FAI-1_RU-1",
+      "FAI-1|RU-2": "FAI-1_RU-2"
+    },
+    "tiers": {
+      "FAI-1|RU-1": 0,
+      "FAI-1|RU-2": 0
     }
   },
   "FAI|Self-Punisher": {
@@ -1219,12 +1239,68 @@
       "FAI-5|SP-1": 0
     }
   },
-  "MB|Avenger": {
+  "FAI|Self-Soother": {
     "table": {
-      "MB-2|AG-1": "MB-2_AG-1"
+      "FAI-3|SS-3": "FAI-3_SS-3"
     },
     "tiers": {
-      "MB-2|AG-1": 0
+      "FAI-3|SS-3": 0
+    }
+  },
+  "FAI|Sovereign": {
+    "table": {
+      "FAI-1|SV-3": "FAI-1_SV-3",
+      "FAI-3|SV-3": "FAI-3_SV-3"
+    },
+    "tiers": {
+      "FAI-1|SV-3": 0,
+      "FAI-3|SV-3": 0
+    }
+  },
+  "FAI|Thrill-Seeker": {
+    "table": {
+      "FAI-5|TS-1": "FAI-5_TS-1"
+    },
+    "tiers": {
+      "FAI-5|TS-1": 0
+    }
+  },
+  "FAI|Trickster": {
+    "table": {
+      "FAI-1|TR-1": "FAI-1_TR-1"
+    },
+    "tiers": {
+      "FAI-1|TR-1": 0
+    }
+  },
+  "FAI|Wall-of-Anger": {
+    "table": {
+      "FAI-1|WA-1": "FAI-1_WA-1",
+      "FAI-3|WA-1": "FAI-3_WA-1"
+    },
+    "tiers": {
+      "FAI-1|WA-1": 0,
+      "FAI-3|WA-1": 0
+    }
+  },
+  "FAI|Watcher": {
+    "table": {
+      "FAI-1|WT-3": "FAI-1_WT-3"
+    },
+    "tiers": {
+      "FAI-1|WT-3": 0
+    }
+  },
+  "MB|Avenger": {
+    "table": {
+      "MB-10|AG-1": "MB-10_AG-1",
+      "MB-2|AG-1": "MB-2_AG-1",
+      "MB-6|AG-1": "MB-6_AG-1"
+    },
+    "tiers": {
+      "MB-10|AG-1": 0,
+      "MB-2|AG-1": 0,
+      "MB-6|AG-1": 0
     }
   },
   "MB|Avoider": {
@@ -1233,6 +1309,14 @@
     },
     "tiers": {
       "MB-2|AV-2": 0
+    }
+  },
+  "MB|Catastrophizer": {
+    "table": {
+      "MB-2|CA-1": "MB-2_CA-1"
+    },
+    "tiers": {
+      "MB-2|CA-1": 0
     }
   },
   "MB|Concealer": {
