@@ -10,25 +10,20 @@
     {
       "fields": {
         "crime": [
-          "Every dawn, one girl walked out first onto the frozen lake, finding a new way each time, and waved the others on. {WITCH_NAME} followed right behind her, holding the end of her scarf.",
-          "One dawn, {WITCH_NAME} let go of the scarf and took one step of her own. The ice cracked under her.",
-          "At fifteen, she had chosen where to score her guild's great window pane, and it split crooked across the hall floor. Her master took her cutter away. \"From now on, you cut where I mark.\"",
-          "Out on the cracking ice, the girl flung the end of her scarf back to her and hauled her in by it. Then, in front of the others, the girl told her, \"From now on, you watch from the shore.\"",
-          "At dusk that day, {WITCH_NAME} stood on the shore, reached out and spoke the girl's name. An unseen hand, the girl's own, closed over hers and led her out onto the ice, along the line the girl would walk next. Where the hand stopped, she chopped a hole through the ice with a sword.",
-          "The next dawn, the prisoners waited on the shore for the girl's wave, {WITCH_NAME} standing among them. The girl walked out alone, a new way, and far out she dropped through the ice. She did not come up. They took it that she had broken through untested ice alone; it had cracked under {WITCH_NAME} only the previous dawn.",
-          "Then one prisoner crawled flat to the hole and looked at its rim. It had been chopped square by a blade, under a skin of new ice.",
-          "In the trial court, the prisoners understood. The hole had been cut overnight, on a line no one could have known, unless {WITCH_NAME}'s hand had been led to the girl's own choice."
+          "Every dawn, one girl led a walk out onto the frozen lake, taking a new line where no one had stepped before, and {WITCH_NAME} followed behind her, holding the end of her scarf. As a foundling, the girl had walked the same path to the chapel every dawn, stepping into the footprints of the girl ahead. She had not walked in anyone's footprints since.",
+          "One dawn, {WITCH_NAME} let go of the scarf and took a single step on her own. The ice cracked under her foot. At fifteen, in the glass guild, she had once chosen her own score line on a window pane, and it split crooked in the middle of the guild hall. From then on she cut only where a master marked. Out on the ice, the girl pushed the loose end of the scarf back into her hand and hauled her back by it, in front of the others. \"From now on, watch from the shore.\"",
+          "At dusk that day, {WITCH_NAME} stood at the lake and spoke the girl's name. Her Magic found the line the girl would choose the next dawn, and she walked it out across the ice. Far out along it, she chopped a hole with a sword.",
+          "The next dawn, the prisoners waited on the shore for the girl to wave, {WITCH_NAME} standing among them. The girl walked out alone on a new line and dropped through the ice far from shore. She never came up. The prisoners decided the ice had simply been too thin on a line no one had tested.",
+          "Then one prisoner crawled flat to the edge of the hole. Under a skin of new ice, its rim was square, cut by a blade. In the trial court, the prisoners understood: the hole had been cut the evening before, on a line the girl had not yet walked. Only someone who could name the girl and find her choice could have known where it would run, and that was {WITCH_NAME}."
         ],
-        "epitaph": "One last time, she walked behind her on the ice, hand in hand, all the way to where she would fall.",
-        "epithet": "The Glass Cutter Who Waits for the Mark",
+        "epitaph": "Told to watch from the shore, she followed the girl's lead one last time, to the place where the girl would fall.",
+        "epithet": "The Glass Cutter Waiting for the Master's Mark",
         "execution": [
-          "A glass-cutting table rises in the trial court. She lies bound on her back on a great window pane, and a chalk line runs across the glass, straight through her throat.",
-          "A cutter wheel taller than she is rolls along the chalk line, scoring the glass. It rolls on across her throat without slowing.",
-          "It stops at the far edge. One straight score runs through the pane where she lies still."
+          "A glass-cutting table rises in the trial court with a window pane laid across it, and she is bound to the glass. A chalk line runs across her throat. A cutter wheel taller than she is sets down at the edge of the pane and rolls along the chalk, scoring the glass as it goes. It crosses her throat without slowing. At the far edge it stops. One straight score runs through the pane and through her, and she lies still."
         ],
         "magic": {
-          "name": "Led by the Hand",
-          "text": "When she says someone's name, their unseen hand takes hers and guides it to whatever they would choose."
+          "name": "In Their Shoes",
+          "text": "She can find whatever anyone she names would choose."
         }
       },
       "variant": 1

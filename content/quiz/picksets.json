@@ -1051,7 +1051,10 @@
     },
     "FAI|Avoider": {
       "coping": {
-        "auto": "AV-3"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
         "options": [
@@ -1059,6 +1062,14 @@
           "FAI-3",
           "FAI-5"
         ]
+      }
+    },
+    "FAI|Caretaker": {
+      "coping": {
+        "auto": "CT-1"
+      },
+      "origin": {
+        "auto": "FAI-6"
       }
     },
     "FAI|Catastrophizer": {
@@ -1128,7 +1139,8 @@
       "origin": {
         "options": [
           "FAI-1",
-          "FAI-3"
+          "FAI-3",
+          "FAI-5"
         ]
       }
     },
@@ -1201,7 +1213,19 @@
         "auto": "SP-1"
       },
       "origin": {
-        "auto": "FAI-5"
+        "options": [
+          "FAI-1",
+          "FAI-3",
+          "FAI-5"
+        ]
+      }
+    },
+    "FAI|Self-Reliant": {
+      "coping": {
+        "auto": "SR-1"
+      },
+      "origin": {
+        "auto": "FAI-1"
       }
     },
     "FAI|Self-Soother": {
@@ -1223,6 +1247,14 @@
         ]
       }
     },
+    "FAI|Striker": {
+      "coping": {
+        "auto": "ST-1"
+      },
+      "origin": {
+        "auto": "FAI-2"
+      }
+    },
     "FAI|Thrill-Seeker": {
       "coping": {
         "auto": "TS-1"
@@ -1236,7 +1268,10 @@
         "auto": "TR-1"
       },
       "origin": {
-        "auto": "FAI-1"
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
       }
     },
     "FAI|Wall-of-Anger": {
@@ -1272,7 +1307,10 @@
     },
     "MB|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
         "auto": "MB-2"
@@ -1411,10 +1449,7 @@
     "ALN|Depender": "ALN|Clinger",
     "ED|Catastrophizer": "ED|Watcher",
     "ED|Ritualist": "ED|Perfectionist",
-    "FAI|Caretaker": "FAI|Pleaser",
     "FAI|Clinger": "FAI|Depender",
-    "FAI|Self-Reliant": "FAI|Concealer",
-    "FAI|Striker": "FAI|Wall-of-Anger",
     "MB|Caretaker": "MB|Depender",
     "MB|Clinger": "MB|Depender",
     "MB|Fantasist": "MB|Sovereign",

@@ -10,23 +10,21 @@
     {
       "fields": {
         "crime": [
-          "Every morning, {WITCH_NAME}'s mother braided her hair, until the day she put the brush in her daughter's hand. \"You can do it yourself now.\" After that, her mother came to her room less each week, and then not at all.",
-          "In the prison, one girl sat on the upper railing above the courtyard every evening, her back to the drop, wearing a crown of daisies until the flowers closed at dusk. She threaded one for {WITCH_NAME} too, and kept her company there.",
-          "One morning, as the cells opened, the girl put the daisies in {WITCH_NAME}'s hands and showed her how to thread them. \"You can make your own now.\"",
-          "While the others queued for the first hot water, {WITCH_NAME} gripped her wrists at the railing and pushed her back until she was tipping over the drop, then faded her out of the world. The girl was gone before she could fall.",
-          "{WITCH_NAME} sat among the prisoners through dinner, and afterward by the courtyard fountain until after dark, never once out of their sight. Without getting up from the fountain, she brought the girl back at the railing, tipping backward over the drop just as she had left her. The girl fell screaming from the empty railing, landed head first on the path, and lay still.",
-          "The prisoners decided she had slipped from her perch, just as they had always warned her she would.",
-          "A prisoner took out her phone and photographed the daisy crown lying beside the body. Hours after dusk, every flower in it was wide open.",
-          "In the trial court, they realized what had happened: she had faded the girl mid-fall long before dusk, and let her fall after dark."
+          "{WITCH_NAME}'s mother used to braid her hair every morning. One morning she handed her the hairbrush instead and told her she could braid it herself now. After that, her mother's visits grew rarer week by week, and then stopped.",
+          "In the prison, a girl who had grown up walking a circus wire sat on top of the upper railing above the courtyard every evening in the last of the sunlight, facing {WITCH_NAME}, threading a crown of daisies for her before the flowers folded shut at dusk. One evening before dinner, the girl put a handful of daisies into {WITCH_NAME}'s hands and showed her how to thread the stems. \"There. Now you can make your own.\"",
+          "It was the hour when the others were in the shower room. {WITCH_NAME} gripped the girl's wrists and pushed her backward off the railing, and as she toppled, {WITCH_NAME} made her vanish, crown and all.",
+          "Then {WITCH_NAME} went down to dinner and stayed among the other prisoners, at the table and afterward by the fountain, in plain sight until well after dark. From the fountain, she brought the girl back at the railing, still toppling backward. The girl fell screaming and landed head-first on the path. She never moved again.",
+          "Everyone by the fountain, {WITCH_NAME} included, had watched the girl fall alone from the railing, so the prisoners blamed a slip from a perch she had been warned to stay off. But one prisoner had used her phone to photograph the daisy crown lying beside the body, every flower wide open, hours after dusk.",
+          "In the trial court, the prisoners saw what it meant: the daisies had never closed because the crown had vanished before dusk and come back unchanged, so her fall had begun in daylight and ended only after nightfall, when {WITCH_NAME} let it."
         ],
-        "epitaph": "She let go first, and was left all the same.",
-        "epithet": "The Girl Handed Her Own Brush",
+        "epitaph": "She let go before anyone could let go of her, and was left alone all the same.",
+        "epithet": "The Girl Handed the Hairbrush",
         "execution": [
-          "A giant daisy rises over the fountain, its stem arching above the basin. She lies bound face up in its open heart. The light dims to dusk. One by one, the petals fold shut over her, until the flower is a closed bud. Then the daisy nods, bowing its head down into the basin until the bud is under the water. It hangs there, bowed and still, as the water settles calm over the bud."
+          "A giant daisy rises over the basin of a fountain, and she lies bound face-up in the heart of the flower. The light dims to dusk. One by one, the white petals fold shut over her, until she is sealed inside a closed bud. The flower bows its closed head into the basin, and the bud sinks under the water. It hangs there, bowed and still, while the water settles calm over the bud."
         ],
         "magic": {
           "name": "Into Thin Air",
-          "text": "She can fade anyone or anything she touches out of the world, and back again unchanged."
+          "text": "She can make anyone or anything she touches vanish, then bring them back unchanged."
         }
       },
       "variant": 1

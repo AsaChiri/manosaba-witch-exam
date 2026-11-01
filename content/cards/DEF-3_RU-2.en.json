@@ -10,20 +10,23 @@
     {
       "fields": {
         "crime": [
-          "As a child, {WITCH_NAME} held her dying grandmother's hand through one long afternoon and thought: die, so I can go out. Her grandmother died that night. I thought it, so it was me. She has not touched anyone since, and she tells the other girls her Magic works only on objects.",
-          "One prisoner skips dinner every evening to sit at the upper railing and write a page to her little sister, adding it to a stack of letters she never sends. Each page ends with one line written as the sun goes down, and she has never missed one. {WITCH_NAME} carries her own dinner plate up from the dining hall to hear it.",
-          "Tonight, after sunset, the girl reads her the line, \"Stay till the red's gone, then you can go in,\" and takes her hand. The old thought comes back: die, so I can go in. She closes both hands around the girl's throat and holds on until the girl stops. Then she lays a hand on tonight's page, and that page alone goes back to how it was before sunset, when it still broke off mid-sentence.",
-          "When {WITCH_NAME} cries out, the prisoners run up and find the page stopping short of its sunset line. The girl was strangled before sundown, they decide, while {WITCH_NAME} sat at dinner with them.",
-          "In the trial court, one prisoner lifts tonight's page and tilts the one beneath it to the light. Pressed into yesterday's page, tonight's writing runs on past where the page now stops, all the way down to the sunset line. Now the prisoners know the girl was still alive after {WITCH_NAME} came up."
+          "{WITCH_NAME} mended whatever the other prisoners broke. She never told them her Magic worked on people too.",
+          "On their first night, her roommate tore the endpaper printed with swallows out of a picture book and wrote a farewell on it. The prisoners pulled her back from the upper railing and filled the back of the page with lines asking her to stay. After that, she sat on the railing every evening, legs swinging over the courtyard, with {WITCH_NAME} beside her.",
+          "One night after dark, she swung round to face {WITCH_NAME}, her back to the courtyard. \"Then I'll keep you where I can see you.\" {WITCH_NAME} had just told her about the stairs at home: as a child she had stood behind her little sister at the top and pictured pushing her. From then on, her mother always sent her down first, in plain view.",
+          "Moments later, {WITCH_NAME} shoved her roommate backward off the railing. She fell head first onto the path below.",
+          "Back in their cell, {WITCH_NAME} took the farewell from the picture book on the shelf and laid her hand on it. The page turned back to that first night, its back bare, the paper crisp. She folded it and left it on the railing.",
+          "Before lockup, the prisoners found her roommate dead on the path below the railing, the crisp farewell folded above. She had written a new one and jumped, they decided.",
+          "One prisoner took the farewell to the picture book to compare it with the old page. The old page was gone, and the new one's torn edge fit the stub left in the binding.",
+          "In the trial court, the prisoners understood. There was no new farewell, only the page from that first night, turned back to before they had written on it. Her roommate had not jumped. And the girl who could turn a thing back was the one who mended all their broken things: {WITCH_NAME}."
         ],
-        "epitaph": "The thought never killed anyone. Her hands did, once.",
-        "epithet": "The Girl Whose Hands Touch Only Things",
+        "epitaph": "She confessed only what she never did; the one thing she did, she left in someone else's handwriting.",
+        "epithet": "The Child Always Kept in Sight",
         "execution": [
-          "A stack of blank letter pages stands as tall as the trial court. Beneath it, she lies bound on her back on a single blank page, her hands spread open. The stack comes down flat onto her and keeps pressing, and her spread fingers flatten against the page. Then it lies flat and still. Nothing moves beneath it. When the stack lifts away, the page under her holds the deep press of her two open hands."
+          "A giant picture book rises in the trial court, lying open, and she lies lashed across it with binding thread. Its huge pages begin to turn back one at a time, each settling onto her body, each heavier on her chest than the last. The last to come down is the endpaper printed with swallows, without a single line written on it, and it falls over her face. Then the back cover swings down and shuts, pressing the stack of pages down on her. The book lies closed and still, a strand of hair caught at its edge."
         ],
         "magic": {
-          "name": "As It Was",
-          "text": "Any person, animal or thing she touches goes back to how it was at a moment she chooses; nothing else does."
+          "name": "Turn Back the Clock",
+          "text": "With a touch, she returns a person or thing to exactly how it was at any earlier moment."
         }
       },
       "variant": 1

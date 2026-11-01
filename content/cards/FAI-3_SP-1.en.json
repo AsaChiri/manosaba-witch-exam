@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Self-Punisher",
+  "tag": "FAI-3_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At fourteen, under the stage footlights, {WITCH_NAME} went blank at the third verse of her scholarship recitation. The chairman rang a brass bell to send her off. The scholarship went to the next girl, and by spring she was working in a cannery.",
+          "Her roommate on the upper bunk had forgotten her grandmother's voice. Every evening in the lounge she recorded one girl's voice on her phone and played it back there at nine. After supper, on her turn, {WITCH_NAME} stopped at the third verse again and dismissed herself aloud in the chairman's place. As always, her Magic wiped the moment from everyone's memory, and the lounge blinked blankly.",
+          "At 8:20, in their cell, her roommate played it back to her: \"It plays at nine tonight. Every night, no matter who forgets.\" {WITCH_NAME} begged her to delete it. \"I've never erased a voice,\" her roommate said.",
+          "At 8:40 the prisoners lined up at the shower-room door, her roommate alone inside. At 8:45 {WITCH_NAME} walked in past them; the whole line blinked blankly, remembering only a shut door. She found her roommate bent over the bench on the dry side and, without asking again, drove her head onto the wet tiles. At 8:47 she stepped out to the back of the line, which blinked again and took her for a newcomer.",
+          "At nine, the next girl's knock went unanswered. They found the roommate dead on the wet tiles, skull cracked beside the drain. The trial court ruled it an accidental fall: no one had gone in after her.",
+          "Her phone wasn't in the shower room. In the incinerator room, a prisoner lifted the incinerator lid and found it on the trash. It had come down the garbage chute from the shower room, and on it {WITCH_NAME} stopped at the third verse, which no one in the lounge remembered; the court realized the line had forgotten her twice."
+        ],
+        "epitaph": "Her roommate was never keeping the bell, only her voice.",
+        "epithet": "Her Own Closing Bell",
+        "execution": [
+          "A giant stage rose in the trial court, a row of footlights along its edge, and she stood bound just behind them. The footlights flared up into tall flames. Fire caught the hem of her skirt and climbed. Then the footlights sank back to a low glow over a blackened body on the boards."
+        ],
+        "magic": {
+          "name": "That Never Happened",
+          "text": "She can wipe a moment from the memory of everyone who just saw it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

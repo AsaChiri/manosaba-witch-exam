@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Striker",
+  "copingSub": "ST-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Striker",
+  "tag": "FAI-2_ST-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning during free time, {WITCH_NAME}'s roommate climbed the courtyard tree to its top fork. She had picked her family's orchard from the treetops since she was little, every dawn before the heat set in. Here the mansion kept the courtyard in shadow at sunrise, and the top fork was the only spot the first sun touched. The prisoners gathered below to cheer the climber who never slipped.",
+          "One morning her roommate called down and invited her to climb up after her, copying her holds. She remembered her mother pointing at her sister on a climbing frame and telling her to copy her. She watched her roommate reach for the top fork and, with her Magic, made the hand slip. The bark tore her roommate's palm open. In front of the cheering prisoners, she said the slip had been her Magic.",
+          "At noon in the dining hall, her roommate held up her wrapped palm. \"Watch me this evening,\" she said. \"I won't slip twice.\"",
+          "At dusk she sat at the fountain with her back to the tree and her hands over her eyes. Her roommate climbed alone in the fading light and fell from the top fork onto the path. The prisoners ran out from dinner and found her alone at the fountain beside the body. In the trial court, they condemned her for watching: her Magic, they said, had made that grip slip.",
+          "But nothing had made it slip. No one had been watching. Her roommate's wrapped palm had lost its hold on its own."
+        ],
+        "epitaph": "A lifetime of watching, and they condemned her for the one fall she didn't see.",
+        "epithet": "Forever the Onlooker",
+        "execution": [
+          "A climbing frame rises in the trial court, hoisting her by a bandage wound around her neck. Her own hands are wrapped in bandages. She grabs for the top rung, but it turns in her grip, and at the last instant her wrapped hands slip. Each slip drops her weight onto the bandage, and it jerks taut around her throat. She grabs the turning rung again, and slips again. Then she dangles still beneath it, her bandaged hands hanging at her sides."
+        ],
+        "magic": {
+          "name": "Butterfingers",
+          "text": "She can make any person or animal she watches fumble what they're attempting."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

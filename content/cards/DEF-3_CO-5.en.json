@@ -10,21 +10,20 @@
     {
       "fields": {
         "crime": [
-          "At twelve, {WITCH_NAME} told her best friend she'd pictured pushing her under an oncoming train. The friend stepped back and never stood beside her again. Afterward, such thoughts went into a notebook hidden in her hand. Once seen, a thought made people step back.",
-          "Girls left their finds on a prisoner's table in the library; she sorted them alone at noon, and at five each evening called them out from the upper railing till all were claimed. Only {WITCH_NAME} had never gotten anything back. One evening, alone in the cell corridor, she gave {WITCH_NAME} a torn notebook page found at her spot on the railing: \"I picture tipping her over the railing as she leans out calling.\" \"I won't tell anyone,\" she said softly. \"I'll stand at the far end from now on.\" Next evening she called from there. Asked why, she only glanced at {WITCH_NAME}, and every eye followed.",
-          "At 12:05 the next day, {WITCH_NAME} came up behind her as she sorted alone and strangled her with the cord of her finds bag. She hid her slumped over the table and walked out. From 12:20 to 2:30, prisoners reading under the library's unwilting cherry tree saw her table empty. {WITCH_NAME} had been at the recreation room pool table since 12:15. At 2:35 she released her Magic so the body would be found before the 3:00 lockup, with every girl there to vouch for her. At 2:40, a girl bringing a find discovered the body.",
-          "In the trial court, the prisoners cleared {WITCH_NAME}: between 2:30 and 2:40, while she shot pool, the girl had come to her table and been strangled. A prisoner pointed to a ribbon lying on top of the dead girl's shoulder. She'd found it herself and dropped it on the empty table as she left at 2:30. They realized the girl had lain there dead, within reach, every eye sliding past her, hidden by {WITCH_NAME}."
+          "At twelve, {WITCH_NAME} told her best friend she had pictured pushing her under an incoming train. The friend backed away for good. After that, every thought of hurting someone went into a notebook her Magic hid. Once seen, such thoughts drove people away.",
+          "A girl kept a lost-and-found table in a library corner, as her mother had kept a station's lost-property counter, and checked it every noon. {WITCH_NAME} alone never lost anything. On days with new finds, the girl stood at the upper railing at five, {WITCH_NAME} beside her, drew each item from a drawstring bag, and called it out to the courtyard.",
+          "One day she found a page from that notebook at the railing and, as she did with every find, returned it to its owner in the cell corridor. On it, {WITCH_NAME} had pictured tipping her over the railing. The girl promised to say nothing and keep away. Next time, she called from the railing's far end, and the girls below looked from her to {WITCH_NAME}.",
+          "At 12:05 the next day, {WITCH_NAME} came up behind her at the corner table and strangled her with the bag's drawstring. She hid the body with her Magic and left. From 12:20 to 2:30, prisoners reading under the unwilting cherry tree saw the corner table empty. {WITCH_NAME} had been playing pool with others in the recreation room since 12:15. At 2:35, at the pool table, she stopped hiding the body, so it would be found before free time ended at three. At 2:40, a prisoner bringing a find came upon the body slumped over the table.",
+          "In the trial court, the prisoners ruled {WITCH_NAME} out: the strangling had to be between 2:30 and 2:40. Then one pointed to a ribbon on the dead girl's shoulder: leaving at 2:30, she had tossed it from the door onto the empty-looking table. They understood: the body had lain there, hidden, since noon."
         ],
-        "epitaph": "None of the thoughts she hid ever happened, only what she did to keep one hidden.",
-        "epithet": "Keeper of a Notebook No Eye May See",
+        "epitaph": "It was never her thoughts that hurt anyone. It was the hiding.",
+        "epithet": "Keeper of the Notebook No One Could See",
         "execution": [
-          "On the execution stand, a giant notebook falls open, every page filled with her own handwriting. She lies strapped across its open left page.",
-          "Page after page lifts from the right, stands upright, and lays itself down on her, and the stack on her chest grows heavier with each one. As every page stands, the spectators read the thought written on it in her hand. Nothing she wrote is hidden from any eye.",
-          "Then the cover swings over and closes on her, and the notebook lies still."
+          "A giant notebook rose in the trial court and fell open, its pages covered in handwriting. She was strapped to the open left page. One page after another lifted, stood upright, and came down on her, and the stack on her chest grew heavier with each one. As each page stood, the spectators read it: every thought she had written, laid bare. At last the cover swung over and closed on her, and the notebook lay still."
         ],
         "magic": {
-          "name": "Plain Sight",
-          "text": "She can make anything she chooses go unnoticed by everyone but her, even in plain sight."
+          "name": "Hidden in Plain Sight",
+          "text": "She can hide anything she chooses from every eye but hers, even in her hand."
         }
       },
       "variant": 1

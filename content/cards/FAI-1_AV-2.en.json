@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every dusk at the upper railing, one prisoner logged every girl's paper-plane flight, as she once had her little brother's at home. She logged {WITCH_NAME}'s nose-dives too. Whenever anyone praised {WITCH_NAME}, she folded herself flat as paper and the prisoners carried her around; no one had ever seen her slide anywhere while folded.",
+          "One dusk, a gust carried {WITCH_NAME}'s plane farther than anyone's. The girl with the logbook pinned a paper rosette to the winner's coat and announced a final flight for tomorrow, with the whole railing watching. At twelve, {WITCH_NAME} had won her school's kite prize on a lucky gust. Sent up again before the crowd at the town festival, her kite nose-dived.",
+          "She folded flat. In the library, the girl with the logbook tucked her between last week's pages and headed down to shower. Out at the railing, the others flew planes until the lockup call, the library door in full view.",
+          "Behind their backs, {WITCH_NAME} slid out under that door, still folded, crossed the second-floor hall, and unfolded at the shower-room door. Inside, she begged to call off tomorrow's flight. The girl with the logbook laughed it off: the whole railing would be watching. While the hot water ran, {WITCH_NAME} twisted a towel around the girl's throat until she went still. Then she folded again and slid back into the logbook, her coat damp from the spray.",
+          "At the lockup call, the prisoners found the girl in the shower room, strangled with a towel. Only after that did {WITCH_NAME} unfold from the logbook.",
+          "In the trial court, they ruled her out. She had been folded in the logbook all evening. Then one prisoner opened the logbook. Last week's pages had dried wrinkled, puckered by water in one neat square. {WITCH_NAME} had come back folded, wet from the shower room."
+        ],
+        "epitaph": "The logbook kept every nose-dive she ever made, and never once laughed.",
+        "epithet": "The Accidental Champion Who Folded Out of Sight",
+        "execution": [
+          "A giant paper rosette rises in the trial court, its pin bared. Before it stands a logbook page taller than a door, and she is bound upright against it. The rosette drives its pin through her chest and fixes her to the page. She hangs there, still, beneath the rosette, while its ribbon tails stir."
+        ],
+        "magic": {
+          "name": "Fold Away",
+          "text": "She can fold herself, clothes and all, flat as paper, then unfold again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

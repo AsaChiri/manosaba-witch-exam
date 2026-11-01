@@ -10,26 +10,26 @@
     {
       "fields": {
         "crime": [
-          "Every evening {WITCH_NAME} sets an empty bowl at every place on the long table in the dining hall, always more than anyone needs. Each fills as it touches the table, with a dish she never names beforehand.",
-          "One girl slips a bowl off the end of the table and carries it up to the library to eat alone beneath the unwilting cherry tree. She pins every sketch she draws of the others to its branches; only she ever draws {WITCH_NAME}.",
-          "One evening before supper, the girl calls her in from the hall to see a new sketch: {WITCH_NAME}'s hand resting on the neck of a girl dozing over her bowl. The girl reaches up to pin it with the others.",
-          "At nine, {WITCH_NAME} pictured holding her baby brother's face under his bathwater, and lifted him out. She told her mother, who never let her bathe him again. Since then she has believed that what she pictures is what she is.",
-          "Beneath the tree, she closes both hands around the girl's throat until the girl is still. She sets last night's empty bowl beside her and pictures pumpkin soup; it brims. Then she takes the sketch and goes down to lay supper.",
-          "Every bowl at supper fills with pumpkin soup, a dish never seen before. She never leaves the table until the body is found.",
-          "After supper, a prisoner goes up and finds the girl strangled, a bowl of tonight's pumpkin soup untouched beside her.",
-          "In the trial court, the prisoners rule the girl fetched her bowl at supper and was strangled before tasting it. {WITCH_NAME}, who never left the table, is cleared.",
-          "A prisoner points to the bowl beside the body: still brimming to the rim, not a drop down its side, though any bowl carried even two steps to a seat slops over. The prisoners realize it never came up the stairs. It filled where it was found, so {WITCH_NAME} set it there before supper."
+          "Every evening until lockup, a girl in the prison drank {WITCH_NAME}'s hot milk, then dropped a pebble into the courtyard fountain for each ugly thought she said aloud. It was her grandmother's way of sinking them.",
+          "At nine each night, {WITCH_NAME} set the girl's empty cup on the fountain's rim, and it filled to the brim with hot honey milk. She was back inside within a minute.",
+          "At half past nine, on her way from the other prisoners to the shower, she stepped out for the empty cup. Laughing, the girl confessed she had wanted to tip {WITCH_NAME} into the fountain. Then she held out a pebble. \"Your turn. You've never said a single one.\"",
+          "When she was nine, {WITCH_NAME} had pictured pushing her baby brother's head under his bathwater. She told her mother at once, and was never allowed to bathe him again.",
+          "Now she pictured pushing the girl's face under the fountain water. The girl laughed at the look on {WITCH_NAME}'s face, the pebble still held out. From behind, over the rim, {WITCH_NAME} held her face under the water until she went still.",
+          "She set the emptied cup back on the rim, and it filled to the brim with honey milk, cold this time. Then she went in to shower.",
+          "Before lockup, the prisoners found the girl face down in the fountain, her cup brimming on the rim, cold. In the trial court, they ruled she had died soon after nine: her milk sat untouched and cold, and {WITCH_NAME} had been with them since nine.",
+          "Then a prisoner lifted the cold cup. The honey milk had no skin on it. The prisoners saw it then: this milk had never been hot. Someone had filled that cup a second time after nine, and only {WITCH_NAME}'s Magic could fill an empty cup."
         ],
-        "epitaph": "The sketch showed only a resting hand. The killer was what she saw in it.",
-        "epithet": "The Gentle Hands She Feared",
+        "epitaph": "Said aloud, a thought sinks to the bottom. She kept hers, and a girl went under instead.",
+        "epithet": "Every Cup Full, One Thought Unsaid",
         "execution": [
-          "A long table rises into the trial court, lined with bowls of boiling soup that tower to the ceiling. At its end sits the one empty bowl, and she kneels inside it.",
-          "One after another, the great bowls tip into hers. Boiling soup pours down over her, bowl after bowl.",
-          "When the last has emptied, her bowl stands brimming to the rim, steam rising off a still surface."
+          "A white teacup rises, tall as the trial court. She stands alone at the bottom of it. Above the rim, a second cup tilts, heaped with pebbles.",
+          "The upper cup tips, and grey pebbles pour down on her.",
+          "They rise past her knees, past her chest, past her mouth.",
+          "The teacup stands full to the brim, pebbles level with its rim. Nothing of her shows."
         ],
         "magic": {
-          "name": "Brimful",
-          "text": "Any empty cup or bowl she sets down brims with whatever food or drink she pictures."
+          "name": "Set the Table",
+          "text": "She can fill any empty cup or plate with whatever food or drink she pictures."
         }
       },
       "variant": 1

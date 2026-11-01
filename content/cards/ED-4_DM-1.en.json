@@ -10,28 +10,25 @@
     {
       "fields": {
         "crime": [
-          "Every evening a girl sat on the iron upper railing above the courtyard, folding any sad girl's worry into a paper plane and sending it off, calling \"Let it go!\" She kept {WITCH_NAME} sitting on the floor beside her seat.",
-          "One evening during free time, she read the postcard {WITCH_NAME} had kept for years, kissed her cheek and folded the card into a plane. She sent it off, laughing: \"There. Now you can stop waiting.\"",
-          "When {WITCH_NAME} was nine, her mother hugged her on a station platform. \"You'll hardly notice I'm gone,\" she said, and waved from the departing train. {WITCH_NAME} stood still and didn't run after it; once a train moves, it is already gone. A postcard came later with the same words.",
-          "{WITCH_NAME} used her Magic to stop the plane dead in the air, an arm's length past the rail at the girl's seat. She stepped back without reaching for it as the girl laughed, \"It's waiting for you.\"",
-          "At half past nine one night, the girl leaned out from her seat, calling to the plane, \"Go on, fly!\" {WITCH_NAME} put both hands on her back and pushed her off the railing.",
-          "Before lockup, the prisoners found her dead on the stone path below her seat, the plane still hanging beyond the rail above her.",
-          "At the trial, they ruled she had fallen alone, leaning out toward the plane. Anyone in that seat could reach it. Had {WITCH_NAME} gone there, it would have flown on; it still hung where it had stopped, so she had never come.",
-          "But that morning, a prisoner had held up her phone at the railing beside the plane, showing a photo she'd taken from the courtyard the afternoon before the fall. The plane now hung lower, further out along its glide.",
-          "The prisoners realized {WITCH_NAME} had come to that seat after all: the plane had flown on, and she had stopped it again."
+          "Weeks ago, during her first game of pool in the recreation room, {WITCH_NAME} used her Magic to stop her own rolling ball on the lip of a corner pocket. She never walked round to it, and it stayed there.",
+          "Her roommate had taught her that game. She was at the pool table every evening until lockup, and whenever {WITCH_NAME} missed a shot, she told her, \"There, all better.\"",
+          "One evening, when the two of them had the recreation room to themselves, her roommate kept calling her over, and at last {WITCH_NAME} walked round to the waiting ball. It dropped into the pocket as she reached it. She began telling her roommate about a train station. Her roommate squeezed her hand, said, \"There, all better,\" and turned to fish the ball out.",
+          "When {WITCH_NAME} was nine, a friend's train had pulled out of that station. She longed to run after it, but it was gone before she could take a step. Her mother walked her home, squeezed her hand and told her it was all better.",
+          "{WITCH_NAME} pressed a pool cue across her roommate's neck and pinned her throat against the cushion rail until the girl went still. Then she took the ball to the far end of the table, rolled it back toward the corner and stopped it on the lip again. She left without going near it.",
+          "Before lockup, a prisoner found the roommate slumped over that corner with the mark of a cue across her neck. The ball sat beside her head. The prisoner tapped it, and it would not budge.",
+          "In the trial court, the prisoners ruled out {WITCH_NAME}: the ball was still waiting for her, so she had never reached that corner. Then one prisoner remembered a clean circle in the chalk dust on the felt, a finger's width from the ball. The ball had been let go and stopped again, and {WITCH_NAME} had stood at that corner."
         ],
-        "epitaph": "Only once did she catch up with what was waiting for her, and even within reach she did not take it; she only made it wait again.",
-        "epithet": "The Girl Who Never Runs After the Train",
+        "epitaph": "She could make anything wait for her; she could never make anyone listen.",
+        "epithet": "Keeper of the Departures She Never Chased",
         "execution": [
-          "A giant paper plane rises from the execution stand to the top of a long wire that slants down across the trial court. She lies strapped along its spine, her head out past its nose.",
-          "The plane is let go. It races down the wire, away from everyone, faster and faster.",
-          "At the end of the wire it stops dead. The straps hold her body, and her head snaps forward over the nose.",
-          "She hangs limp over the nose, her arms swinging, then still.",
-          "The plane hangs still at the end of the wire, waiting. No one goes to it."
+          "A single train carriage rises on a ring of track in the trial court, beside a short platform. Its door stands open, and her wrist is bound just inside.",
+          "The door slides shut on her wrist and grips her hand.",
+          "The carriage pulls away around the ring, dragging her behind it, faster with every lap.",
+          "At last it slows into the platform and the door slides open. Her hand slips free, and she lies still on the platform."
         ],
         "magic": {
           "name": "Wait for Me",
-          "text": "Anyone or anything moving away from her stops where it is and waits until she catches up."
+          "text": "She can make anyone or anything leaving her stop and wait until she catches up."
         }
       },
       "variant": 1

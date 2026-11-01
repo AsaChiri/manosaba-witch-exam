@@ -10,21 +10,22 @@
     {
       "fields": {
         "crime": [
-          "Every evening at half past eight, the same girl found the jug on the library table already full: {WITCH_NAME} had melted into it. The girl carried it to the upper railing and poured it into the courtyard fountain, loving to watch {WITCH_NAME} fall, shining. Once the courtyard emptied, {WITCH_NAME} rose from the fountain.",
-          "Long ago, {WITCH_NAME}'s father had held her floating in a river. \"I've got you,\" he said. She looked up and saw him on the bank, lacing his shoes. That week he was gone.",
-          "One night in the courtyard, the girl put the empty jug into {WITCH_NAME}'s hands. \"Tomorrow, pour yourself wherever you like.\" The hands that held her had let go.",
-          "The next evening at half past eight, the girl poured the full jug from the railing into the fountain while the prisoners below watched, as always. Then she sat reading in the library by the unwilting cherry tree, and {WITCH_NAME} strangled her from behind with both hands.",
-          "The prisoners sat round the basin from the pour until the shout; no girl rose from the water. At half past nine, a prisoner found the body in the library, the jug on the table beside it, and shouted. {WITCH_NAME} appeared in the second-floor hall behind the running crowd, saying she had risen at the shout.",
-          "In the trial court, the prisoners concluded that {WITCH_NAME} had lain in the fountain as water while someone else went upstairs. Then a prisoner tilted the jug: water still sat in the bottom. When {WITCH_NAME} reformed, she gathered back every drop; once she rose, the jug was always dry. The prisoner understood. Plain water had been poured, and {WITCH_NAME} had never left the second floor."
+          "Every evening in the library, under the unwilting cherry tree, a prisoner read one chapter aloud to {WITCH_NAME}, who lay melted into clear water in the jug on the reading table. When the chapter ended, the reader poured her out.",
+          "Before melting, {WITCH_NAME} always asked, \"Where will you pour me tonight?\" She never chose for herself. The reader always chose the fountain: at half past eight she tipped the jug over the upper railing into the basin, and {WITCH_NAME} drifted in its current until she rose, whole, before the cells were locked.",
+          "Once, her father had held her floating in a river and promised to keep holding on. Then he was on the bank, lacing his shoes, and then he was gone.",
+          "The night before, in the courtyard, the reader put the empty jug into {WITCH_NAME}'s hands and said, \"Tomorrow, you choose.\" Then she let go.",
+          "The next evening the reader found the jug full on the table anyway. At half past eight she poured it from the upper railing into the fountain while girls on the basin's rim watched, then carried it back to the library to read alone under the cherry tree. {WITCH_NAME} came up behind her and strangled her with both hands.",
+          "The girls stayed around the basin, and no one rose from the water. At half past nine a prisoner found the reader dead, the jug beside her on the table, and screamed. As the others ran up, {WITCH_NAME} appeared in the second-floor hall behind them, saying she had risen from the fountain at the scream.",
+          "At trial, the prisoners concluded she had been in the fountain while the reader died. Then one girl tilted the jug, and water sloshed in the bottom. Whenever {WITCH_NAME} rose, she took back every drop, leaving the jug dry. The reader had poured plain water; {WITCH_NAME} had never left the second floor."
         ],
-        "epitaph": "Asked only where she would run, she chose the one way that stopped the hands.",
-        "epithet": "Water that waits to be poured",
+        "epitaph": "The one time she chose for herself, she chose to stop the hands that offered her the choice.",
+        "epithet": "Water That Waits to Be Poured",
         "execution": [
-          "A tall glass tank of river water rose. She floated face up inside it on two iron palms, her ankles shackled. One palm slid out from under her, then the other. The water closed over her face, and the shackles drew her down to the floor of the tank. She lay still at the bottom, the two iron palms open and empty above her."
+          "A giant water jug rises in the middle of the trial court with her inside, wrists and ankles bound, its lip high above a dry stone basin. Slowly, the jug tips toward the basin. She slides along its curve and pours out over the lip. She strikes the dry stone head first. She lies still in the empty basin, and above her the jug stands upright again, empty."
         ],
         "magic": {
-          "name": "Meltwater",
-          "text": "She can melt into running water and gather herself back again."
+          "name": "Running Water",
+          "text": "She can turn her body into water and back into herself."
         }
       },
       "variant": 1

@@ -10,20 +10,25 @@
     {
       "fields": {
         "crime": [
-          "{WITCH_NAME} won the forest race every year from the age of nine. At fourteen, after her father took her ribbons off the wall, she ran it again and froze at a fork in the trail. The whole field ran past her while he shouted, \"Choose! You always know the way!\" She still wears that race's compass and never reads it. \"If I choose,\" she says, \"they all pass me.\"",
-          "In the prison, another girl throws a paper plane from the upper railing every dusk and walks wherever it lands, with {WITCH_NAME} sunk into her shadow, riding along behind her. Tonight, the girl presses the plane into {WITCH_NAME}'s hand and leans out to watch. \"You always knew the way. From tomorrow, you lead and I follow.\"",
-          "{WITCH_NAME} drops the plane and shoves the girl over the railing. As the girl falls, {WITCH_NAME} sinks into her shadow and rides down at her heels.",
-          "At the cry and the thud, the prisoners run out of the dining hall into the courtyard. Seconds after the fall, they find the girl dead on the path and see {WITCH_NAME} rise out of her shadow at her heels. In the trial court, they take it that the girl fell leaning out after her plane, carrying {WITCH_NAME} down inside her shadow.",
-          "Then a prisoner brings what she found hanging from the upper railing where the girl went over: {WITCH_NAME}'s compass, its cord snapped. Everything {WITCH_NAME} wears sinks with her. The compass stayed on the rail, so she had been standing there in the flesh. The prisoners realize she shoved the girl, then sank into her falling shadow."
+          "At ten {WITCH_NAME} won the national junior skating title. After each later meet, her mother asked, \"What happened to the girl who won that gold?\"",
+          "She never walked ahead of anyone. With her Magic she spent evenings riding other girls' shadows, safe behind someone where no one could measure her.",
+          "Most nights she rode the shadow of a girl who knocked snow off the courtyard tree with the cleaning tools. The girl's father once lost an orchard tree to snow.",
+          "One evening, about to sink into the girl's shadow, she slipped on the icy path by the doorway and caught herself with an old competition spin. \"You were the junior champion! What happened to that girl?\" Prisoners in the doorway heard.",
+          "At nine that night {WITCH_NAME} told the girl she'd stay in. The girl stood so close behind {WITCH_NAME}'s roommate that her shadow lay inside the roommate's. Prisoners in the doorway watched {WITCH_NAME} sink into the roommate's shadow. Until nine-forty the roommate sat by the lounge fireplace with the prisoners, and no one saw {WITCH_NAME} rise.",
+          "In falling snow the girl walked alone to the tree, leaving a lone track. Under the branches {WITCH_NAME} rose at the girl's heels, slammed the girl's head into the trunk, and sank into the dead girl's shadow.",
+          "At nine-forty the roommate led everyone out before lockup and knelt by the body. {WITCH_NAME} rose beside her, out of what everyone took for the roommate's shadow. The prisoners decided the girl had slipped on her own and hit the trunk; to them, {WITCH_NAME} had never left the roommate's shadow.",
+          "A prisoner found {WITCH_NAME}'s prints under the branches, softened by snow like the girl's track; the roommate's and the crowd's were sharp. In the trial court they understood: she had ridden out in the girl's shadow, not the roommate's, and waited."
         ],
-        "epitaph": "In all those years she made one choice, and it was to follow her down.",
-        "epithet": "The Champion Who Froze at the Fork",
+        "epitaph": "It was the first time anyone had asked her that question wanting to hear the answer.",
+        "epithet": "The Child Champion Who Skates Behind Everyone",
         "execution": [
-          "A giant compass rises in the trial court, its iron needle as long as the court itself. She is tied to the needle's tip by a compass cord knotted round her throat. The needle swings round the dial, seeking north, and she walks after its tip, step for step. It swings faster. She cannot keep up. She falls, and the needle drags her round the dial by the throat. At last it settles, pointing north. She lies still at its tip."
+          "A winners' podium rises in the trial court with her on the top step, her ankles fixed to it. The two lower steps are empty. A giant gold medal lies on the floor, its ribbon looped around her neck.",
+          "The top step keeps rising, higher and higher above the empty steps. The ribbon draws taut across her throat. The medal does not move from the floor.",
+          "The top step stops high in the air. She stands there, still, held by the ribbon."
         ],
         "magic": {
           "name": "Shadow Rider",
-          "text": "She can sink into a person's or animal's shadow and ride along wherever they go."
+          "text": "She can sink into a person's or animal's shadow and ride along unseen at their heels."
         }
       },
       "variant": 1

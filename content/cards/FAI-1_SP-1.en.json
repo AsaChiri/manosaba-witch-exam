@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Punisher",
+  "tag": "FAI-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When {WITCH_NAME} was twelve, her father praised the crackle glaze from her kiln, and from then on every firing had to match it. She never managed it again. With the whole street watching, he painted over her name on the shop sign.",
+          "After that she called out her own faults first: a crooked hem, a puckered cuff. At her words, her Magic pulled each straight before another eye saw it.",
+          "Every night after dinner, at the library reading table, a prisoner rewove torn clothes with threads from inside the hem, each piece whole within the hour. She had learned it at her grandmother's mending shop and was teaching {WITCH_NAME}. In the dining hall she held up her pupil's first mend, a lucky one no one could find, and torn clothes began lining up for {WITCH_NAME}. Then the girl handed her a needle: tomorrow, by the lounge fire, she would mend by hand in front of everyone. {WITCH_NAME} begged her to call it off. Her teacher laughed: the usual self-blame.",
+          "At seven, the girl carried a scarf to the library—the whole dining hall had seen its hole—and offered {WITCH_NAME} the needle for practice. Before a thread was drawn, {WITCH_NAME} twisted the scarf around the girl's throat until she was still, then named the hole aloud. It closed. She folded the scarf beside the body and was at the lounge fire by half past seven.",
+          "When the girl hadn't come to the lounge by eight, a prisoner went looking and at half past found her dead at the reading table, the scarf folded whole beside her. The girl must have died after an hour's mending, so the prisoners ruled {WITCH_NAME} out.",
+          "In the trial court, a prisoner seeking the girl's last mend turned back the hem: every thread inside was still in place. The prisoners realized that just after seven a word from {WITCH_NAME}, not thread, had closed the hole."
+        ],
+        "epitaph": "She called out every flaw but one: that her best work was luck, the only one that would have cost her nothing to admit.",
+        "epithet": "Her Own First Critic",
+        "execution": [
+          "A brick kiln rises in the center of the trial court, its mouth open around a huge glazed bowl. She stands bound upright inside the bowl. Flames climb its walls until the bowl glows red-hot around her. As it cools, the bowl pings again and again, and crackle spreads through the glaze like a web. Inside that web, her body is still."
+        ],
+        "magic": {
+          "name": "Named and Mended",
+          "text": "Say what's wrong with a thing or a body, and that flaw alone is fixed on the spot."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

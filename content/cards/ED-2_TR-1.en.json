@@ -10,21 +10,22 @@
     {
       "fields": {
         "crime": [
-          "{WITCH_NAME}'s roommate spent her days hidden in the leaves of the far tree in the courtyard, humming from noon until it was time to return to the cells. Call a song up to her and she hummed it back. Say anything else and she answered with a hum and a sugar cube from her pocket.",
-          "Whenever {WITCH_NAME} had started to tell her mother something, her mother pressed a sweet into her hand and turned the radio up. A sweet in her hand meant stop talking.",
-          "One noon, while the others were at lunch, she climbed up beside her roommate for the first time, to tell her about that radio. Her roommate dropped a sugar cube into her palm and hummed louder. {WITCH_NAME} pulled the girl's scarf tight around her throat until the humming stopped.",
-          "From half past twelve to one, the prisoners stood at the fountain calling songs up into the tree, and each one came back hummed, faint through the leaves. {WITCH_NAME} was already there when they came out from lunch, and she sat among them, chatting between songs. Just after one, the humming stopped, and the next song went unanswered. A prisoner climbed up and found the roommate in the fork of the branches, strangled with her own scarf.",
-          "In the trial court, the prisoners ruled that she had been strangled after her last song, while {WITCH_NAME} sat right there among them. Then one prisoner, who recorded the tree every afternoon to fall asleep to, played that afternoon back on her phone. Every time {WITCH_NAME} said something beside her, the hum broke off, and it picked up again when she stopped.",
-          "The prisoners saw it then: the roommate had died at noon, while they ate, and {WITCH_NAME} had used her Magic to hum every song since out of the scarf at the dead girl's throat."
+          "{WITCH_NAME}'s mother worked nights. Each evening before her shift, she left her daughter a cassette recorder so they could talk every day. Later, {WITCH_NAME} found the tapes boxed up in her mother's wardrobe. Every one was still rewound to the start.",
+          "In the mansion, one prisoner spent every evening reading in the library with a pot of tea. From the pool table in the recreation room, {WITCH_NAME} kept her company, telling stories in her own voice out of the girl's teacup. The girl said it was like the night radio she used to fall asleep to as a child.",
+          "One evening, {WITCH_NAME} asked through the cup how she thought the story should end. The girl admitted she hadn't been listening. She only wanted a voice in the background.",
+          "At eight the next evening, {WITCH_NAME} left the pool table and walked into the library herself, for the first time not as a voice in a teacup. She swung the cast-iron teapot into the girl's temple, again and again, until the girl lay slumped and still, one hand in the spilled tea. At a quarter past eight, {WITCH_NAME} rejoined the game in the recreation room.",
+          "At nine, bent over a shot, she screamed out of the teacup. The scream rang out from the library, and her cue jerked and slid off the ball. She ran with the others to the library, where they found the girl slumped over the table beside the overturned teapot. Seeing the scream jolt her cue, no one thought of her teacup voice; all agreed the blow came at nine, while she played pool.",
+          "Then a prisoner lifted the girl's hand to feel for a pulse. Around it, the spilled tea had dried into a brown ring. Under her palm, it was still wet.",
+          "In the trial court, the prisoners understood. The girl had died while {WITCH_NAME} was away from the game, and the scream had been her voice, coming out of the teacup."
         ],
-        "epitaph": "Only her own voice ever fell quiet to let her speak.",
-        "epithet": "The Girl Given a Sweet Instead of an Ear",
+        "epitaph": "Just once, everyone listened to her voice, and no one knew it was hers.",
+        "epithet": "The Girl with the Unplayed Tapes",
         "execution": [
-          "A giant wooden radio rises in the trial court, with her bound against its brass speaker grille by its own cord. The volume knob turns itself up, notch by notch. At every notch the grille sparks into her back, and the music swells over her shouting. The knob stops at full. The radio plays on, loud and bright, and she hangs still against the grille."
+          "A cassette recorder as tall as the room rises in the trial court, its lid open. She is bound upright against the hub of one reel. The rewind key snaps down. The reel spins, winding brown tape around her, layer over layer, up over her face. The tape counter rolls back to zero. With a click, the rewind key pops up. The reel is full, and nothing on it has been played."
         ],
         "magic": {
-          "name": "The Walls Have Ears",
-          "text": "She can speak and listen through any object she pictures, wherever it is."
+          "name": "Long-Distance Call",
+          "text": "She can speak through any object she pictures and hear every sound around it."
         }
       },
       "variant": 1

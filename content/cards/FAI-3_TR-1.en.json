@@ -1,0 +1,37 @@
+{
+  "cell": "FAI|Trickster",
+  "copingSub": "TR-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Trickster",
+  "tag": "FAI-3_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every dusk, a girl walked the iron of the upper railing, a balance she had learned on her father's roofs; nothing else in the prison was as narrow as a roof ridge. Whenever she wobbled, she dropped to her knees on the rail until it passed. Her roommate, {WITCH_NAME}, watched from the courtyard below, and for weeks used her Magic to steady each wobble unseen, so the girl came down every night with clean knees.",
+          "Then, mid-wobble, the girl felt her feet pushed back into place. She laughed and called down in front of the whole courtyard: \"Stop holding my feet!\"",
+          "The next dusk she walked alone. The prisoners cheered her on, roaring at every wobble, and afterward she showed off her rust-orange knees, laughing.",
+          "At fifteen, {WITCH_NAME} had wobbled twice on her debut wire, arms flung wide, while the circus crowd laughed. After that she pulled ropes behind the curtain.",
+          "Now, at her roommate's request, she sat under the tree for every walk. The girls beside her saw only leaves; the canopy hid the railing.",
+          "On the last dusk, she watched her roommate's reflection cross the still basin of the fountain and pictured a wobble: twice, arms flung wide. Up on the rail, the girl lurched twice and toppled outward. The girls on the path watched her fall. She lay dead on the stones.",
+          "In the trial court, the prisoners ruled that she had fallen from a wobble of her own; {WITCH_NAME} had sat under the canopy the whole time.",
+          "Then a prisoner looked at the dead girl's bare knees. There was no rust on them. Both times she lurched, she had never dropped to her knees. The prisoners saw then that the wobble was never hers. It was the one from {WITCH_NAME}'s debut wire, pictured through the water of the fountain."
+        ],
+        "epitaph": "The cheering was for the wobble, the one thing she never let anyone have.",
+        "epithet": "The Hand Behind the Curtain",
+        "execution": [
+          "In the middle of the trial court, a circus curtain looms up from the floor, towering and still closed. A sandbag hangs behind its folds, and the curtain's rope is looped in a noose around her neck.",
+          "The curtain starts to lift. The rope hauls her up with it, higher and higher, into full view of the spectators.",
+          "The curtain stands fully raised. Beneath its bar, her body hangs still."
+        ],
+        "magic": {
+          "name": "Stage Direction",
+          "text": "She can make anyone in sight move exactly the way she pictures it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

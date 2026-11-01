@@ -10,20 +10,21 @@
     {
       "fields": {
         "crime": [
-          "At fifteen, at her conservatory audition, {WITCH_NAME}'s hands slid into a wrong chord on the last page. The jury chair reached past her and closed the piano lid. Afterwards she turned pages for the girl given her place.",
-          "Every night at nine, one girl played her grandmother's tune on water glasses in the dining hall for the girls listening from the lounge, then warmed her wet hands at the fireplace. In the afternoons she taught {WITCH_NAME} the tune alone; {WITCH_NAME} let no one else hear her practise. The girl recorded every pupil on her phone so they could hear themselves.",
-          "One evening by the fire, she played the others {WITCH_NAME}'s recorded lesson. \"You sounded perfect to me,\" she told {WITCH_NAME}, \"but the phone kept every slip, and I love it. I'll put it in the chat after my tune tonight.\"",
-          "Before nine, as the girl bent over the glasses to wet her fingertip, {WITCH_NAME} pushed her face down into the finger bowl and held it there until she was still. At nine, she played the tune on those glasses over the body. Her wet finger squealed and slipped, but her Magic carried every note to the lounge clean. Within a minute of the last note, she walked into the lounge, sat by the fire with the others, and stayed. At half past nine, when the girl never came to warm her hands, a prisoner went to fetch her and found her drowned, face down in the finger bowl.",
-          "In the trial court, the prisoners concluded the girl had drowned after her last note, while {WITCH_NAME} sat with them. Then a prisoner played that night's recording on her phone; she recorded the tune every night to fall asleep to. It squealed and stumbled over wrong notes none of them had heard. They saw it: only {WITCH_NAME}'s slips never reach a listener. She had played the tune over a girl already dead."
+          "At fifteen, {WITCH_NAME} struck a wrong chord on the last page of her conservatory audition. The jury chair reached past her to close the piano lid, and she ended the day turning pages for her replacement.",
+          "One prisoner played her grandmother's bedtime tune on water glasses in the dining hall every night at nine while the others listened by the lounge fireplace, then warmed her wet hands at the fire. Her grandmother had played it from the kitchen for the family by the parlour fire. That girl alone would sit through {WITCH_NAME}'s practice, and soon taught her the tune every afternoon in the dining hall, recording each lesson on her phone for her pupil.",
+          "One evening in the lounge, the teacher fondly played a lesson for the girls. All of {WITCH_NAME}'s slips were on it: her Magic let listeners hear only what she meant, but the phone had kept them all. The teacher promised to post it in the group chat that night.",
+          "Before nine, as her teacher bent to wet a fingertip in the water bowl, {WITCH_NAME} held her face under the water. At nine she played the tune over the body; the glasses squealed under her fingers, but the lounge heard it clean. Within a minute of the last note, she sat down by the lounge fireplace, and she stayed there with the girls while, at half past nine, a prisoner went to fetch the missing player and found her drowned, face down in the bowl.",
+          "In the trial court, the prisoners concluded the player had drowned after her own last note, and the fireside alibi cleared {WITCH_NAME}.",
+          "Then a prisoner played back the phone recording she made each night to fall asleep to. That night's recording had caught squeals and wrong notes no one had heard. The prisoners understood: the tune had been {WITCH_NAME}'s, slips and all, played over a dead girl."
         ],
-        "epitaph": "Those who listened that night still remember the tune as flawless, just as she meant it.",
-        "epithet": "Page-Turner at Another Girl's Piano",
+        "epitaph": "Everyone by the fire that night still remembers the tune as flawless, exactly as she meant it to sound.",
+        "epithet": "The Page-Turner at Another Girl's Piano",
         "execution": [
-          "A grand piano rises in the trial court, its heavy lid propped open above her. She lies bound across its strings. The keys begin to sink with no hands on them, and the piano plays a piece by itself, nearing its last page. At a wrong chord, the lid comes down on her. It stays shut, and the chord hums out beneath it into silence."
+          "A grand piano rises in the trial court with its lid propped open and her bound across its strings. Its keys sink with no hands on them, and it plays itself on toward the last page. When it strikes the wrong chord, the lid drops on her. It stays shut while the chord hums out into silence."
         ],
         "magic": {
-          "name": "No Wrong Notes",
-          "text": "Her audience sees and hears her perform exactly as she meant to, never her slips."
+          "name": "Note-Perfect",
+          "text": "Everyone watching her perform sees and hears it exactly as she meant it, never her slips."
         }
       },
       "variant": 1

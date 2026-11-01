@@ -10,29 +10,26 @@
     {
       "fields": {
         "crime": [
-          "Each evening, after the others went in, one girl lay on her back in the dark courtyard, phone held over her face, answering everyone's messages. Only she ever answered {WITCH_NAME}'s.",
-          "From the upper railing, {WITCH_NAME} used her Magic to draw the girl's face close as she read, to see what her words did to it.",
-          "One night the reply came: \"I can see you up there. No more messages. Come down and say it to my face.\"",
-          "{WITCH_NAME} came down and stood over her, unable to speak. The girl laughed softly up at her. \"It's only me.\"",
-          "A classmate had once read {WITCH_NAME}'s notes and smiled at her across the room. But when {WITCH_NAME} spoke to her face, the classmate laughed with the class and pulled her own desk away. Her words, {WITCH_NAME} learned, reached people only from far away.",
-          "{WITCH_NAME} knelt over the girl, shrank her face to a faint, far-off speck, and closed both hands on her throat until the speck stopped moving.",
-          "Another prisoner joined {WITCH_NAME} at the railing and messaged the girl: \"Lockup in ten minutes. Come in.\" {WITCH_NAME} drew the girl close and read it off her phone word for word. The prisoner confirmed it. \"She's reading it now,\" {WITCH_NAME} said.",
-          "The prisoner went down and found the girl dead in the grass.",
-          "In the trial court, the prisoners ruled the girl was killed after she read that message, which placed {WITCH_NAME} at the railing beside the prisoner who went down.",
-          "A prisoner noted that {WITCH_NAME}'s Magic brought things nearer but never showed their other side. A phone held over a face shows the railing only its back.",
-          "The prisoners understood: the screen {WITCH_NAME} read had lain face up on a still chest. The girl was dead before the message came, and {WITCH_NAME} had already been down."
+          "Every evening until lockup, a girl lay alone on her back in the courtyard, holding her phone above her face. She was the only one who answered {WITCH_NAME}'s messages. Under the stone ceiling of her cell she couldn't sleep; as a child in a crowded house, she had slept alone on the flat roof under the open sky.",
+          "{WITCH_NAME} watched from the upper railing. With her Magic she brought the girl's face up close while the girl read, close enough to see what each message she sent did to it.",
+          "One evening the girl spotted her up there and typed: No more messages. Come down and say it out loud, to my face.",
+          "She went down and stood over the girl, and nothing came out. The girl laughed softly, kindly. At school, a classmate had once laughed when {WITCH_NAME} spoke aloud, then moved their desk away. After that, she wrote notes, and the classmate read them from across the room, smiling.",
+          "She knelt. With her Magic she sent the girl's face off to a speck on the horizon and strangled her until the speck went still.",
+          "Ten minutes before lockup, a prisoner beside {WITCH_NAME} at the railing texted the girl to come in. {WITCH_NAME} peered down and read it out word for word: the girl was reading it now. It was exact. The two went down to wait in the cells; when the girl never came, the prisoner went out and found her dead.",
+          "In the trial court, the prisoners ruled that the killing came after the message, since {WITCH_NAME} had stayed with the sender. Then a prisoner pointed out that her Magic brought things close only from where she stood, and a phone held over an upturned face hides its screen from above.",
+          "The prisoners understood. She could only have read it if the phone lay face up on a chest that had stopped moving. The girl had died before the message, when {WITCH_NAME} went down earlier."
         ],
-        "epitaph": "Close enough to touch her, and still too far away to speak.",
-        "epithet": "The Girl Who Loved from the Railing",
+        "epitaph": "She could bring anyone close enough to touch, and never close enough to speak to.",
+        "epithet": "A Love Kept at Railing's Length",
         "execution": [
-          "An iron board rises, and she is chained upright against it, a folded iron note in her hand. Before her runs a long iron rail, with a small iron face at its far end.",
-          "The face glides along the rail. It grows until it fills her sight, its mouth open in a laugh, until it meets her face and keeps pressing.",
-          "She lets the folded iron note fall, unopened, beneath the face.",
-          "The iron face rests against hers. Behind it, she hangs still."
+          "An iron railing rose in the trial court, and she was chained upright against it. Facing her stood a second railing.",
+          "The second railing slid toward her, bars first. It reached her and kept pressing.",
+          "She opened her mouth toward it. No words came.",
+          "At last the two railings stood pressed together, bar to bar, and she was still between them."
         ],
         "magic": {
           "name": "Near and Far",
-          "text": "She can choose how close or far anyone or anything looks and sounds to her."
+          "text": "She can make anything she sees or hears seem as close or as far away as she wants."
         }
       },
       "variant": 1
