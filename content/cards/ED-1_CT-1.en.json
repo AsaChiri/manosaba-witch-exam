@@ -17,7 +17,7 @@
           "From twenty to nine she sat with the girls in the dining hall. At nine she wrote the night's note in front of them, and it vanished from her open palm. She stayed in their sight until lockup.",
           "At ten to ten, on their way to lockup, the prisoners found her roommate dead, face down on her puzzle, a red welt round her neck. Beside her hand lay the note, \"Five more minutes\" on its back.",
           "In the trial court they agreed the roommate had answered the nine o'clock note and been strangled while {WITCH_NAME} sat with them.",
-          "Then one prisoner held the note to the light: a pinhole in its top corner. So it was an old reply off their bunk, and the nine o'clock note had gone into the hand {WITCH_NAME} pictured—her own."
+          "Then one prisoner held the note to the light: a pinhole in its top corner. So it was an old reply off their bunk, and {WITCH_NAME} had sent the nine o'clock note into her own hand."
         ],
         "epitaph": "The only hand her \"Come down and keep me company\" ever really reached was her own.",
         "epithet": "The Girl Who Asked for Company and Was Sent a Parcel",
@@ -26,7 +26,7 @@
         ],
         "magic": {
           "name": "Hand Delivery",
-          "text": "She sends whatever she's holding into the hand of anyone she pictures, wherever they are."
+          "text": "She can send whatever she's holding into anyone's hand, wherever they are."
         }
       },
       "variant": 1

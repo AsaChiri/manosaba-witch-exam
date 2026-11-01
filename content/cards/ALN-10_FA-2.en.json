@@ -16,7 +16,7 @@
           "At ten past nine, as the girl kneels at the fire, {WITCH_NAME} takes the crossbow from the wall and shoots her in the back.",
           "At half past nine, walking with the other prisoners to the cells, she lays the smell of burning paper behind the shut lounge door.",
           "At ten to ten, the girl's roommate finds her dead by the fire with a bolt in her back.",
-          "In the trial court, the prisoners rule that she was shot after burning her letter, while {WITCH_NAME} was walking with them.",
+          "In the trial court, the prisoners rule that she was shot after burning her letter, while {WITCH_NAME} was with them from the walk to the cells until the body was found.",
           "Then the roommate finds that day's letter in the dead girl's pocket, unburnt, written before she ever came to the fire: \"Air the spare futon. I'm bringing her home.\"",
           "The prisoners understand. Nothing burned at half past nine. The smell came from a place {WITCH_NAME} imagined."
         ],
@@ -30,7 +30,7 @@
         ],
         "magic": {
           "name": "Anywhere But Here",
-          "text": "She can wrap the place around her in the sights, sounds and smells of anywhere she imagines."
+          "text": "She can make the place around her look, sound and smell like anywhere she imagines."
         }
       },
       "variant": 1

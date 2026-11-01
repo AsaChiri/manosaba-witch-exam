@@ -11,7 +11,7 @@
       "fields": {
         "crime": [
           "Every evening, a prisoner hung a sheet across the recreation room and gave silent hand-shadow shows with the projector. The puppeteer stayed hidden behind it so the animals seemed real, and always left the emptied room last.",
-          "She had invited {WITCH_NAME} after seeing her melt into a shadow at a crowded party. Now, between the animals' turns, {WITCH_NAME} melted onto the sheet as a dancing shadow girl, then glided off and rose unseen at the back.",
+          "She had invited {WITCH_NAME} after seeing her turn into a shadow at a crowded party. Now, between the animals' turns, {WITCH_NAME} melted onto the sheet as a dancing shadow girl, then glided off and rose unseen at the back.",
           "One evening, as she rose after the show, the puppeteer swung the projector beam onto her in front of the whole room. \"Take a bow in the light,\" the puppeteer said. \"Every night.\"",
           "At her grandmother's funeral, {WITCH_NAME} had smiled back at a grinning cousin, and every mourner turned to her in the candlelight. Her mother told her to fix her face. After that, she read every face first.",
           "The evening after the spotlight, before the show, {WITCH_NAME} strangled the puppeteer with the projector cord, leaving her still behind the sheet.",
@@ -27,7 +27,7 @@
         ],
         "magic": {
           "name": "Shadowslip",
-          "text": "She can melt into a flat shadow that glides across any surface."
+          "text": "She can turn into a shadow and slide along any surface."
         }
       },
       "variant": 1

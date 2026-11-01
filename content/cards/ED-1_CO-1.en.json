@@ -14,7 +14,7 @@
           "One night, for once, she said she wasn't all right. The girl didn't turn from the sky. \"Go cry in your empty world. Come back when you're done.\"",
           "At eight, after a nightmare, {WITCH_NAME} had knocked on her mother's door. Lamplight showed underneath it. Her mother answered without opening it: \"Go back and cry in your room. Come out when you're done.\" Since then she had cried only where no one could hear.",
           "The girl turned on the rail to shoo her off, and slipped. She caught herself with both hands and hung outside the railing, her hands an arm's length away. \"{WITCH_NAME}! Grab my hands!\"",
-          "{WITCH_NAME} looked at the hands. Then she used her Magic and stepped sideways into the empty copy of the hall, and the voice stopped mid-word. No one was there. Nothing made a sound.",
+          "{WITCH_NAME} looked at the hands. Then she used her Magic and went into the empty copy of the hall, and the voice stopped mid-word. No one was there. Nothing made a sound.",
           "Back in the real hall, the girl lost her grip and fell, screaming {WITCH_NAME}'s name, with no one at the rail. At the fountain, the prisoners looked up at the scream and saw her fall from an empty railing. Minutes later, {WITCH_NAME} stepped back out at the same spot, right above the body. Every face below turned up toward her.",
           "In the trial court, the prisoners laid it out: the scream was her name, and she had come back right where the girl fell. She had pushed her and stepped away.",
           "{WITCH_NAME} kept her face composed and said nothing. Not one word about the hands."
@@ -26,7 +26,7 @@
         ],
         "magic": {
           "name": "Step Aside",
-          "text": "She can step into an exact copy of the space where she stands, with everyone else gone."
+          "text": "She can go into an exact copy of wherever she is, with no one else in it."
         }
       },
       "variant": 1

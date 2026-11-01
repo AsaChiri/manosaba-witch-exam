@@ -10,7 +10,7 @@
     {
       "fields": {
         "crime": [
-          "Every night, one girl took the last hot shower and sang at full voice where no one could hear her, and she let {WITCH_NAME} share it with her. In the lounge, {WITCH_NAME} lay limp on the sofa while her Magic carried her into the girl's senses: the hot water, the song from inside her chest.",
+          "Every night, one girl took the last hot shower and sang at full voice where no one could hear her, and she let {WITCH_NAME} share it with her. In the lounge, {WITCH_NAME} lay limp on the sofa and, by her Magic, felt it all through the girl's senses: the hot water, the song from inside her chest.",
           "At nine o'clock one night, the girl stopped at the lounge door. \"Not tonight,\" she said quietly. \"Let me have it to myself, just once.\"",
           "\"Not tonight,\" {WITCH_NAME}'s foster mother used to say. \"You go in after us.\" And {WITCH_NAME} would wait on the cold step while they sang in the steam; by her turn, the bath was cold. Warm rooms were always on the other side of a wall.",
           "At five past nine, {WITCH_NAME} followed the girl into the shower room and pressed the girl's towel over her mouth until the song stopped and she was still, then left the water running. At nine fifteen, she lay down limp on the lounge sofa as always, eyes shut, in sight of every girl.",
@@ -27,7 +27,7 @@
         ],
         "magic": {
           "name": "Borrowed Senses",
-          "text": "She can slip into the senses of any person or animal she thinks of."
+          "text": "She can share the senses of any person or animal."
         }
       },
       "variant": 1
