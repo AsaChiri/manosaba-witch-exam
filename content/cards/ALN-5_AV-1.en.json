@@ -10,24 +10,26 @@
     {
       "fields": {
         "crime": [
-          "When {WITCH_NAME} was a child, she opened her matchbox of pill bugs for her classmates. They passed it from hand to hand, laughing, and it came back to her empty. Whatever you open, they pass around until it's gone.",
-          "In the prison, one girl posted a close-up of something tiny to the prison chat every dusk, the kind she used to send home to her little brother. {WITCH_NAME} studied every one on her phone and never replied.",
-          "Then one dusk the close-up was of {WITCH_NAME} herself, shrunk to beetle size and asleep in a blossom of the library's unwilting cherry tree. \"Look who lives in the cherry tree,\" the girl wrote. The photo went round the chat to laughter, and the prisoners crowded the tree, tapping its branches to make her come out.",
-          "The next dusk, as the girl walked into the library, {WITCH_NAME} shrank into a blossom in front of the girls reading there. The girl photographed only the blossoms. \"I won't post you again,\" she said, and walked out into the hall, the only one the readers saw leave. At the upper railing, she posted a close-up of a ladybird on the iron rail. It was her last post.",
-          "Behind her, {WITCH_NAME} grew back to full size, took her by the legs and heaved her over. Prisoners in the courtyard saw her fall headfirst onto the path. The railing above was already empty.",
-          "In the trial court, the prisoners ruled {WITCH_NAME} out: at beetle size, she could never have crossed from the tree to the railing in three minutes. They turned on the girls of the second floor instead. Then one prisoner zoomed in on the ladybird post on her phone. On the dead girl's cuff sat a figure no bigger than the ladybird, wearing {WITCH_NAME}'s clothes. The prisoners saw it then: she had never crossed at all, only ridden out of the library on the girl's cuff."
+          "Other prisoners' hands passed through {WITCH_NAME} and her notebook of stories; she let only her roommate's hands touch her.",
+          "The roommate had worked in her family's bakery instead of going to school, and she read slowly, only picture books. She had fallen on the stairs as a child, so she would only go down stairs holding someone's shoulders. Each evening she came from the pool table with blue chalk on her fingers and went down to the basement holding {WITCH_NAME}'s. The prisoners often saw blue chalk prints on the back of {WITCH_NAME}'s dark coat before the roommate brushed them off downstairs.",
+          "One evening, a prisoner saw the roommate reach for {WITCH_NAME}'s shoulders at the top of the basement stairs and then went into the dining hall. Soon prisoners in the cells heard a cry and a crash, and they found the roommate dead at the foot of the stairs, with {WITCH_NAME} a few steps above her. \"She slipped holding my shoulders and fell past me while I braced against the wall,\" she told them. The prisoners believed her: the girl in front could not have pushed the girl behind.",
+          "At the trial, a prisoner pointed to the roommate's fingertips, thick with fresh blue chalk, and to the clean shoulders of the dark coat.",
+          "At the top of the stairs, as the roommate leaned on {WITCH_NAME}'s shoulders, {WITCH_NAME} let the roommate pass straight through her, and the roommate fell headfirst.",
+          "Before she came to the prison, {WITCH_NAME} had spent a year writing one long story in her notebooks and had given them to her mother to read. At a family dinner, her mother read the first page aloud, the relatives laughed, and her mother said, \"I didn't read any further.\"",
+          "On the day the roommate died, {WITCH_NAME} let her take the notebook of stories. \"I love that it ends happily,\" the roommate said, handing it back. The story ended sadly.",
+          "At dinner, the roommate told the prisoners how the story began, and they laughed. \"I'll tell you the rest tomorrow,\" she said, \"because everyone should know how good {WITCH_NAME}'s story is!\""
         ],
-        "epitaph": "Every dusk, someone showed her the small world, and never learned she was watching.",
-        "epithet": "The Girl Who Kept Her Matchbox Shut",
+        "epitaph": "All she wanted was one reader who stayed until the last page.",
+        "epithet": "The Storyteller No One Read to the End",
         "execution": [
-          "An iron matchbox the size of a coffin rose inside a ring of iron schoolgirls. They shut her in its tray and passed the box from hand to hand, laughing. Every grip crushed its walls further in. When the box came back to the center, it was crushed flat and silent."
+          "A book with iron covers, taller than she was, rose from the execution stand and stood open. Its pages were blank. She was laid on the right-hand page. The left cover swung over and came down on her, and the covers pressed together until they met."
         ],
         "magic": {
-          "name": "Small as a Beetle",
-          "text": "She can shrink to the size of a beetle and grow back whenever she likes."
+          "name": "Like Mist",
+          "text": "Other people pass straight through her and through anything she is touching."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

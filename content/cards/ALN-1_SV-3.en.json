@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Sovereign",
+  "tag": "ALN-1_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day in the lounge, with the prisoners watching, {WITCH_NAME} used her Magic to outdo each girl at what she had just done: her roommate's sketch, one girl's song, another's handstand. After that, her roommate stopped drawing in the lounge and hardly spoke to anyone.",
+          "One evening, a prisoner found the roommate dead on the courtyard path, and on the floor of the second-floor hall above lay a note: \"I'm sorry. I can't talk to anyone anymore.\" The prisoners held it beside her notebook, saw the same handwriting and believed she had jumped.",
+          "At the trial, a prisoner turned over the pages of the notebook. The roommate had pressed so hard with her pen that every word stood out on the back of the page, but the back of the note was smooth. Someone had written the note in her hand, more lightly and steadily than she ever wrote, and the prisoners remembered the lounge and turned to {WITCH_NAME}.",
+          "Each evening she had watched from the upper bunk as her roommate wrote below with her back turned. With her Magic she wrote the note in that hand. Then one evening she found her roommate alone at the upper railing, pushed her over it and left the note there.",
+          "It had begun when she was small. Her parents praised her only when she came first, and she learned no other way to answer anyone. When her mother came home tired and told her about her day, {WITCH_NAME} answered by talking about whatever she had come first in. Then one evening her mother stopped in the middle of her story and said, \"It's all right, you don't have to listen.\" After that, her mother told only her sister about her day.",
+          "In the prison, her roommate, a quiet girl, drew in a sketchbook in their cell each evening and showed her every drawing. Each time, {WITCH_NAME} answered the way she had always answered her mother: she took the pencil and used her Magic to draw the picture again, only finer.",
+          "On the evening of that day in the lounge, her roommate closed her sketchbook and said gently, \"It's all right, you don't have to keep drawing mine better.\""
+        ],
+        "epitaph": "She could do anything she saw better than anyone, yet never saw what anyone wanted from her.",
+        "epithet": "The Winner Who Never Listened",
+        "execution": [
+          "A three-step winner's podium rose from the execution stand, with an iron bar high above its top step. {WITCH_NAME} was placed on the top step, and the two lower steps stood empty beside her. A gold medal was hung around her neck on a long ribbon tied to the bar. Then the top step sank into the podium beneath her feet, the ribbon snapped tight, and she hung there with the medal at her throat."
+        ],
+        "magic": {
+          "name": "Encore",
+          "text": "Whatever she sees someone do, she can do herself, only better."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

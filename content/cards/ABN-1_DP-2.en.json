@@ -10,21 +10,27 @@
     {
       "fields": {
         "crime": [
-          "Every evening at dusk, a prisoner who had grown up climbing orchard trees took {WITCH_NAME} up the tree in the courtyard. She called out each hold on the way up, and at her word {WITCH_NAME}'s clumsy hands found it, all the way to the crown. But whenever {WITCH_NAME} tried the bare trunk unguided, she fell off in front of the other prisoners.",
-          "One night, after dark, {WITCH_NAME} sat shivering in the crown. The other girl climbed down first. \"Wait here,\" she said. \"I'll get your blanket.\" Then she turned her back and headed for the mansion.",
-          "Long ago, {WITCH_NAME}'s mother had lifted her onto the top of a wardrobe and told her to wait. The first time, her mother came back within the hour. The second time, she never came back, and it was days before the neighbors lifted the child down.",
-          "The girl returned with the blanket over her arm and called out each hold from below, and {WITCH_NAME} climbed down without a slip. To {WITCH_NAME}, this return was only the first time. The next time she was left, no one would come back. As the girl walked ahead toward the door, {WITCH_NAME} seized her scarf from behind, pulled it tight, and held on past the last struggle.",
-          "Before lockup, the prisoners found the girl strangled on the path, the blanket still over her arm. They found {WITCH_NAME} waiting in the crown; when they called out the holds, she climbed down flawlessly. In the trial court, the prisoners ruled that the girl had been killed before she ever reached the tree, while {WITCH_NAME} was stuck up there the whole time.",
-          "Then a prisoner found threads from {WITCH_NAME}'s dress in the bark of the bare lower trunk, matching a fresh tear in her hem. The prisoners understood: after coming down at the girl's call, {WITCH_NAME} had climbed back up with no one guiding her."
+          "Every evening in the lounge, one girl called out dance steps, and {WITCH_NAME} danced them while the other prisoners watched. On evenings when the caller was in the shower room waiting for the hot water, she phoned {WITCH_NAME} and called the steps from there.",
+          "One evening the caller's voice came over the speaker of {WITCH_NAME}'s phone again, and {WITCH_NAME} danced every step perfectly. One girl stood through the whole dance without a word, watching to learn the steps. Afterward {WITCH_NAME} sat down on a sofa, and the girl who had been learning went to wash. In the shower room she found the caller strangled.",
+          "The prisoners had heard the caller right up to the end of the dance, so they believed she had been killed after it, while {WITCH_NAME} was sitting in the lounge.",
+          "At the trial, a girl who had filmed the dance played her video. The girl who had found the body asked to hear it again. Behind the calls, faintly, someone was singing.",
+          "\"That's me,\" she said. \"I sing in the shower. But that night I was standing in the lounge, and I never made a sound.\"",
+          "\"Then it's an old call,\" said another girl, \"and she only ever called the steps to {WITCH_NAME}'s phone. She could have been dead before the dance.\"",
+          "Before the dance that evening, {WITCH_NAME} had gone to the shower room, strangled the caller with a towel and dropped her phone down the garbage chute. Then she went to the lounge, played her recording of an earlier evening's call on her own phone, and danced to it.",
+          "Years before the prison, when {WITCH_NAME} was a child, her aunt gave her a piano lesson every Sunday and told her which key to press for every note. One Sunday her aunt said, \"From next week, you'll have lessons with a teacher instead.\" Her aunt never gave her another lesson.",
+          "In the prison, {WITCH_NAME} and the caller sat together after each dance, and the caller told her what to do the next day. The caller saw that she talked with no one else and wanted her to have a second friend, so she privately asked a girl to learn the steps.",
+          "On the afternoon before the last dance, the caller smiled and pointed that girl out to her across the courtyard.",
+          "\"From tomorrow,\" she said, \"she will call your steps.\"",
+          "Across the courtyard, the girl waved."
         ],
-        "epitaph": "The only climb she ever made on her own took her back up to wait.",
-        "epithet": "The Girl Waiting Up High to Be Called Down",
+        "epitaph": "No one had to tell her to keep the voice that told her what to do.",
+        "epithet": "The Dancer Who Waits to Be Told",
         "execution": [
-          "A towering wardrobe rises in the trial court with her seated on top, the floor far below. She waits up there, hugging her knees, while the court below stays silent. Slowly, the wardrobe tips forward. Her palms slide across the polished wood. She pitches headfirst down the full height of the court to the floor, and lies still at the foot of the wardrobe."
+          "An iron signpost rises from the execution stand, and all of its many arms point the same way along a rail. {WITCH_NAME} stands chained to a cart on the rail. At the far end stands an iron wall of spikes. The cart rolls the way every arm points and carries her, chest first, into the spikes."
         ],
         "magic": {
-          "name": "Talk Me Through It",
-          "text": "She does any task flawlessly the moment someone tells her how, however clumsy she is."
+          "name": "At Your Word",
+          "text": "She does any task perfectly, the moment someone tells her to do it."
         }
       },
       "variant": 1

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Concealer",
+  "copingSub": "CO-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Concealer",
+  "tag": "FAI-3_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore a white blouse with pearl buttons and mended clothes for any girl who asked, and whenever someone asked how she was, she smiled and said, \"It's all fine.\"",
+          "When her roommate, a plain-spoken girl, called some flowers pretty, {WITCH_NAME} set them on the dining hall table and touched them with her Magic, and a week later they still looked fresh, though their petals crumbled dry under the girls' fingers.",
+          "One evening, just before the cells were locked, she came into the lounge in dry clothes and asked if her roommate was back from the shower. The girls found her roommate on the shower room floor under the running water, and they believed she had slipped and hit her head on the tiles.",
+          "At the trial, a prisoner showed a small pearl-white button she had found in the drain under the body. Only {WITCH_NAME}'s blouse had buttons like it, and every one of them looked to be in place, until another prisoner ran her fingers down the blouse and found only a torn thread where one of the buttons appeared to be. Like the flowers, {WITCH_NAME}'s clothes had kept a look they no longer had.",
+          "On the evening of the death, her roommate had gone to shower last and alone, as always, and {WITCH_NAME} had followed her in and touched her own clothes with her Magic so they would keep looking dry. She pushed her roommate, whose hand caught at the front of her blouse, and her roommate's head struck the tiles. She looked down and saw every button in its place.",
+          "Years before, the first time her mother let her hem a customer's dress in their sewing shop, the customer held the dress up and pointed at the crooked stitches. From then on, her mother turned over everything {WITCH_NAME} sewed and looked at the inside seam before she said a word.",
+          "In the prison, her roommate brought her a cardigan torn at the elbow. \"My sister knitted it. It's all I have of her.\" She mended it, but at dinner her roommate reached for an apple, the new stitches came open, and her roommate laughed. \"I'll check every seam from now on.\" After that, her roommate turned each mended thing inside out before she said thank you, and {WITCH_NAME} smiled and said, \"It's all fine.\""
+        ],
+        "epitaph": "All she wanted was one person who would take her work without turning it over.",
+        "epithet": "The Seamstress Who Always Said It Was Fine",
+        "execution": [
+          "A sewing machine taller than a person rose from the execution stand, its steel needle raised over a flat iron plate. Steel clamps held her on her back under the needle, and the needle drove down through her and up again, over and over, as the plate fed her forward, until a line of stitches ran from her waist to her throat."
+        ],
+        "magic": {
+          "name": "Kept Look",
+          "text": "Anything she touches goes on looking exactly as it did when she touched it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

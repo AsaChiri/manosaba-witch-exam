@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-5",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Concealer",
+  "tag": "ED-4_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a friend gave {WITCH_NAME} a hair ribbon, her Magic voice said \"I'm so happy\" through her closed lips, and the whole dining hall heard it.",
+          "One evening she told the girls in the lounge, \"I have a headache,\" and lay down in the dark medical room. When the hot water came on, her friend went to shower first, as always. The girls by the fireplace sat with their backs to the back corridor, and from that corridor they heard {WITCH_NAME}'s shaking voice: \"I feel sick.\"",
+          "Later a girl found {WITCH_NAME}'s friend dead on the shower room floor, with a wound on her head and soap under her foot. Everyone believed her friend had slipped on the soap while {WITCH_NAME} lay sick.",
+          "At the trial, that girl recalled turning on the medical room light and seeing that the soles of {WITCH_NAME}'s shoes were wet. Only the shower room floor was wet, and no one had showered before her friend. While the girls in the lounge were hearing her Magic voice, {WITCH_NAME} crossed the back corridor into the soundproof shower room, pushed her friend, whose head struck the floor, and put the soap under her foot.",
+          "Years before, a couple took her in as a child and hugged her whenever she played their dead daughter's piano. When she said, \"I hate the piano. I want to draw,\" her foster mother cried, and hugged her again only once she went back to it.",
+          "In the prison, she sat beside her friend at every horror film, saying, \"I love them too.\" Her friend once said, \"I can forgive anything but a lie.\" Then, alone in the shower room, {WITCH_NAME} used her Magic to hear her own true feelings, and her friend outside heard them too: \"I hate these films. I only watch them so she'll like me.\"",
+          "Her friend said, \"So it was all a lie,\" and at the next film moved away when {WITCH_NAME} sat down beside her."
+        ],
+        "epitaph": "At last her voice told the truth, and no one stayed to love it.",
+        "epithet": "The Stand-In Daughter",
+        "execution": [
+          "A grand piano rose with its heavy lid propped open, and she lay on her back across the strings with her wrists tied to its frame. The keys played by themselves, louder and louder, until the prop snapped and the lid slammed onto her chest."
+        ],
+        "magic": {
+          "name": "Heart's Voice",
+          "text": "She can make her unspoken feelings speak aloud in her own voice, for everyone nearby to hear."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

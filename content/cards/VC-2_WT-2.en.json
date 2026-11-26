@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Watcher",
+  "tag": "VC-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME}'s roommate had weak legs, and every morning {WITCH_NAME} carried her up the stairs from the cells. Her roommate often said, \"One day I'll climb these stairs on my own legs.\" At meals, whenever {WITCH_NAME} looked at a girl, the others saw a pale double of that girl reach for her cup a moment before the real girl did.",
+          "Lately the roommate had been climbing the stairs alone, after everyone else, holding the railing. One morning the last girl to go up passed the roommate, who was still on her way up. After breakfast a girl going down found her dead at the foot of the stairs. Everyone believed she had lost her hold on the railing and fallen, and {WITCH_NAME} said, \"I went up first. I didn't see anything.\"",
+          "At the trial, a girl held up the roommate's phone, which had been found under her body. It was still recording a video of the roommate's feet on the steps, a video she had been making in secret for {WITCH_NAME}. In it, a pale double of her foot slipped off a step a moment before the real foot did, so {WITCH_NAME} had been looking at her as she fell.",
+          "{WITCH_NAME} had slipped out of the dining hall during breakfast and waited at the top of the stairs, watching her roommate's double. The moment her roommate's hand left the railing, she pushed her backward.",
+          "Before she came to the prison, she had been a gymnast. One day her right knee gave way on a landing she had made many times, and she fell off the balance beam in front of the stands. Her coach said, \"It's for your own good,\" and kept her on the bench, and another girl took her place on the beam.",
+          "Not long before her roommate died, {WITCH_NAME} was carrying her up the stairs one morning when her right knee gave way again, and the two of them slid down several steps in front of the other girls. Her roommate told her, \"I don't want you hurting your knee for me. From now on, you go up first.\"",
+          "A week later, her roommate smiled at her and said, \"Soon I won't need anyone to help me.\""
+        ],
+        "epitaph": "She knew everyone's next step, and never trusted her own legs.",
+        "epithet": "The Gymnast Who Could Not Bear to Be Spared",
+        "execution": [
+          "A narrow wooden beam rose from the execution stand, high above a bed of iron spikes. She was made to stand in the middle of it with her arms tied to her sides. A wooden rod swung out behind her and struck the back of her right knee. The knee bent, and she tipped sideways off the beam and fell face down onto the spikes."
+        ],
+        "magic": {
+          "name": "One Step Ahead",
+          "text": "Any living thing she looks at casts a pale double that makes its next move first."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

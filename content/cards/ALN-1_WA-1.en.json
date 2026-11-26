@@ -1,0 +1,36 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-1_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl who grew up climbing orchard trees sat each morning high in the courtyard tree below the upper railing, drawing in a sketchbook on her knees.",
+          "One evening in the lounge, the other prisoners saw the orchard girl reach for {WITCH_NAME}'s hand while {WITCH_NAME} cried, and saw {WITCH_NAME} glare her backward across the floor.",
+          "After a night of rain, the orchard girl climbed up early, while the courtyard was empty. A prisoner found her dead by the fountain, her head against its rim, and the prisoners believed she had slipped from a wet branch.",
+          "At the trial, a prisoner pointed out that the sketchbook lay at the foot of the tree, several steps from her body. If she had slipped, she and the sketchbook would have fallen together, so something must have pushed her away from the upper railing without the sketchbook, the way {WITCH_NAME}'s glare had pushed her across the lounge.",
+          "That morning {WITCH_NAME} had stood at the railing and glared her off the branch.",
+          "Long before she came to the prison, on the night before her brother left home, {WITCH_NAME} went to tell him she would miss him, but no words came, and she stood at his door with her fists clenched and her face red. He said, \"Don't be angry, I'll go quietly,\" and she never saw him again.",
+          "In the prison, whenever a girl asked how she was, she went red the same way and glared the girl back across the room.",
+          "The orchard girl sat beside her at every meal and talked even when {WITCH_NAME} didn't answer, and in time {WITCH_NAME} began to wait under the tree while the orchard girl drew.",
+          "The morning after that evening in the lounge, {WITCH_NAME} went to the orchard girl's cell to say sorry, but no words came, and she stood at the bars with her fists clenched and her face red. The orchard girl said, \"Don't be angry, I won't come near you again,\" and from that day she sat at another table."
+        ],
+        "epitaph": "All she ever meant to say was \"Don't go.\"",
+        "epithet": "Sorrow with an Angry Face",
+        "execution": [
+          "A heavy wooden door stood wide open in its frame. She stood strapped to the frame, her neck in the gap where the door's edge would close. The door began to swing shut, slowly, then faster, until its edge slammed into the frame."
+        ],
+        "magic": {
+          "name": "Repelling Glare",
+          "text": "With one hard look, she can push away any person or thing she glares at."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

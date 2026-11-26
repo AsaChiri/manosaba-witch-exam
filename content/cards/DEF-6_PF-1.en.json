@@ -10,20 +10,16 @@
     {
       "fields": {
         "crime": [
-          "After every recital, her father told her one note had been wrong. He never said which. She would play the piece until dawn, and in the end she decided the wrong note was her.",
-          "Every evening, straight after supper, the girl who sat across from {WITCH_NAME} at the table went up to the library, wrote one numbered line about one of the girls, and posted it into her iron money box. She never missed a day. The box had rusted shut; she would break it open and read every line aloud the day they were freed.",
-          "One evening in the dining hall she laughed. \"Tonight's line is yours. There's something about you I can't put my finger on.\" Then she went up to the library with her pen.",
-          "From supper until half past seven, {WITCH_NAME} sat among the girls in the lounge, opening a girl's stopped wristwatch and closing it without a trace, again and again. At half past seven she went up to the library, opened the money box the same way, and read that night's slip: \"Something in her is off, and I can't find where.\"",
-          "She struck the writer in the temple with the iron box, again and again, until the girl lay still. Then she opened the box once more and lifted out that night's slip. She closed the box again without a trace, so no one would ever read that line aloud.",
-          "In the trial court, she opened the box so it wouldn't have to be broken: eighty-seven numbered slips, the last from yesterday. From that, the prisoners concluded the girl had died before posting that night's line, soon after supper, while {WITCH_NAME} sat in the lounge.",
-          "Then a prisoner found a fingertip smear of blood on yesterday's slip, inside a box rusted shut. Now the prisoners understood: the box had been opened after the girl bled, to lift out a line already posted, and only {WITCH_NAME}'s Magic could open it."
+          "Every evening, straight after supper, the girl across from {WITCH_NAME} went to the library, wrote a dated line about one of the girls and posted it into her money box. It had rusted shut, and she meant to break it open and read every line aloud the day they were freed.",
+          "One night a girl found her in the library, beaten to death with the box. At the trial that night, {WITCH_NAME} opened the box so it wouldn't have to be broken open. The last slip was a day old. The girls believed the dead girl had been killed before she could post another, while {WITCH_NAME} was still sitting with them in the lounge, where she had stayed until half past seven.",
+          "Then a girl found a smear of blood left by a fingertip on that slip. \"Someone opened the box after she bled,\" she said, \"and took a line out.\" Only {WITCH_NAME}'s Magic could do that.",
+          "At half past seven, in the library, she had opened the box behind its owner's back and read the new slip: \"Something in her is off, and I can't tell where.\" She shut the slip back in the box and struck its owner with the box until she died. Then she opened the box and took the slip, so no one would ever hear it read.",
+          "Years before, after every recital, her father would tell her one note had been wrong. He never said which. She played each piece until dawn, and decided the wrong note was her. At supper on the night she died, the girl across from {WITCH_NAME} laughed. \"Tonight's line is yours. There's something about you I can't put my finger on.\""
         ],
-        "epitaph": "At last there was a wrong in her that anyone could point to.",
-        "epithet": "Listening for the Wrong Note No One Will Name",
+        "epitaph": "At last, anyone could point to what was wrong with her.",
+        "epithet": "The Wrong Note No One Would Name",
         "execution": [
-          "A giant grand piano stood with its lid raised. She lay bound beneath its strings, one string drawn across her throat.",
-          "A tuning hammer turned that string's pin a notch at a time, and after every turn its single note was struck. Notch by notch, the string drew taut and down into her throat.",
-          "At last the string rang true. She lay still beneath the strings."
+          "A giant grand piano rose with {WITCH_NAME} bound beneath its strings, one across her throat. A tuning hammer turned that string's pin notch by notch, and at each turn the note was struck. The string sank into her throat until it rang true, and she lay still."
         ],
         "magic": {
           "name": "Open and Shut",

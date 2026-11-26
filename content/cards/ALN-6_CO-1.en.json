@@ -1,0 +1,38 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Concealer",
+  "tag": "ALN-6_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever anyone in the prison stared at {WITCH_NAME}, she blurred herself, and the other girls learned to leave her soft grey shape alone. Every evening she waited like that in one corner of the lounge sofa while a friend showered, and then the two walked down to the cells together.",
+          "One evening the friend's roommate looked into the lounge and saw the grey blur in its corner. Later she went to shower and found the friend lying dead under the running water. She ran out into the lounge, where {WITCH_NAME} got up from the sofa.",
+          "The girls believed that the friend had slipped, and that {WITCH_NAME} had sat there all evening.",
+          "At the trial, the roommate held up a wooden toggle. She had found it in the friend's closed hand, which had been under her body. \"Nobody showers holding this,\" she said. \"She grabbed it from someone who was in there with her.\"",
+          "The girls began checking one another's clothes. {WITCH_NAME} could not blur hers now without drawing suspicion, and under her grey cardigan they found a blouse fastened with the same toggles. One was missing.",
+          "So the blur the roommate had seen was not {WITCH_NAME}. That evening she had wrapped the cardigan around a cushion in her corner and blurred it. Then she went into the shower room and pushed the friend, whose head hit the tiles. She stayed until the friend died. She left the shower running, went back to the sofa, put the cardigan on and blurred herself.",
+          "Years before the prison, her mother's family and her father's family hated each other, and each called her the other side's child. When her grandmother lay dying, her aunt stopped her at the bedroom door. \"Only our own,\" the aunt said, and while the others went in to say goodbye, {WITCH_NAME} stood in the corridor holding their coats.",
+          "The evening before the killing, the friend sat down beside her on the sofa with a letter she had written to her roommate. \"Tell me if it sounds all right,\" she said, and read it aloud. \"If I die here, please be the one with me at the end. You're the one who sleeps beside me.\"",
+          "\"It sounds fine,\" said {WITCH_NAME}.",
+          "On the way down to the cells, she decided to kill the friend and be the one with her at the end. \"You'll wait for me tomorrow?\" the friend asked at her cell door.",
+          "\"I'll be there,\" said {WITCH_NAME}."
+        ],
+        "epitaph": "At the very end, just this once, I was the one inside the room.",
+        "epithet": "The Granddaughter Left in the Corridor",
+        "execution": [
+          "A doorframe rises, with a heavy iron door hinged on each side. {WITCH_NAME} stands chained in the middle of the doorway. Both doors start to swing shut toward her, and their edges meet her shoulders from either side. The doors keep closing and press her chest between them, until there is no room left in it for a breath."
+        ],
+        "magic": {
+          "name": "Soft Focus",
+          "text": "With one touch, she can make anyone or anything look blurred to everyone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

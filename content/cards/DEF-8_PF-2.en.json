@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Perfectionist",
+  "tag": "DEF-8_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} beat a shield without making a sound and told the girls a story, and when the thunder came in it, the shield boomed. She practised by day and kept several endings ready, until one day she lost her voice. That evening a girl from a travelling theatre, where the actors stood in for anyone who was hoarse, told the story from {WITCH_NAME}'s notebook, and the girls said she was lovely to watch.",
+          "The theatre girl had a cell to herself and slept in her coat, even at noon. One night, just before lockup, she lent it to a girl with a cold, who saw that it was undamaged and slept in it. Later, while {WITCH_NAME} was talking with her roommate, the theatre girl cried out, and in the morning the girls found her dead on her bunk, stabbed through her dress, a blade in the blood below. She had been locked in alone, so they believed she had stabbed herself.",
+          "At the trial the girl with the cold took off the coat and saw a bloodless slit in the front, at the chest, in the same place as the cut in the dress. It had been undamaged when she put it on, so someone must have stabbed the theatre girl before that and put off the wound, as {WITCH_NAME} put off the booming.",
+          "At noon, while the theatre girl napped, {WITCH_NAME} had pushed the blade through her coat and dress, put off every cut, and hidden the blade under the bunk. After lockup, she let the wound come.",
+          "The day before, the theatre girl had heard {WITCH_NAME} coughing. Though {WITCH_NAME} said her voice was back, the theatre girl told her, \"You will ruin it. Just write, and from now on I'll tell the stories for you.\" That evening she told one, and a girl said to {WITCH_NAME}, \"Hurry and write the next one. We want to hear her tell it.\" That night {WITCH_NAME} decided to kill the theatre girl, so that she would never again stand in front of the girls and tell {WITCH_NAME}'s stories. When {WITCH_NAME} was eleven, her teacher said people at the school play would look only at the mark across half her face. A classmate moved her lips on stage while {WITCH_NAME} spoke the leading part behind the curtain, and the teacher kept {WITCH_NAME} there until the audience had clapped for the classmate and gone home."
+        ],
+        "epitaph": "Of all the endings she prepared, there was none in which someone only wanted her to rest.",
+        "epithet": "The Voice Behind the Curtain",
+        "execution": [
+          "A theatre stage rises, and above its front edge hangs an iron curtain with a bottom edge as sharp as an axe. Straps hold {WITCH_NAME} face down with her neck under the curtain and her face turned to the spectators. The bell rings for the end of the play, and the curtain comes down."
+        ],
+        "magic": {
+          "name": "On Cue",
+          "text": "She can put off the effect of anything she does until the moment she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-7",
+  "style": "Performer",
+  "tag": "DEF-7_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dark recreation room, a quiet girl ran the projector at the back, its picture falling across the top half of the doorway. Horror films scared her, so during every scary part she slipped out to lean on the upper railing in the dark hall, and her shadow crossed the screen.",
+          "One night, during a scary part, a prisoner in the back row took a photo of the screen. When the film ended, every prisoner was in her seat, and {WITCH_NAME} sat in the front row in her red hooded coat, lit by her own light, but a prisoner who went looking for the quiet girl found her dead on the courtyard path below. No other shadow had crossed the screen, so the prisoners believed she had leaned too far over the railing and fallen.",
+          "At the trial, a prisoner noticed that in the photo, the lit red coat in the front row lay with its hood flat and no one inside it. Only {WITCH_NAME}'s Magic could make light fall from thin air. She had slipped out of the coat and left her light on it so the others would think she was still in her seat. Then she crawled under the projector's beam to the door, pushed the quiet girl over the railing, and crawled back in.",
+          "For weeks before that night, every evening in the recreation room, {WITCH_NAME} had acted out stories in her own light for all the prisoners, with the quiet girl always in the front row. Then one evening the quiet girl, who had grown up threading reels in her uncle's cinema, threaded the projector and told {WITCH_NAME}, \"Tonight you can sit and watch for once, instead of performing.\" After that the prisoners asked for a film every evening, and when {WITCH_NAME} offered a show, they said they would rather see a film.",
+          "As a child, she had been the best skater on her village's frozen pond, and every winter the other children gathered to watch her. One winter a new girl came who skated better, and the children went to watch her. When {WITCH_NAME} called to them, they did not turn around, and she skated alone until dark."
+        ],
+        "epitaph": "She only ever wanted them to watch her light, and the one time she stepped out of it, they finally saw her.",
+        "epithet": "The Skater Who Needed Every Eye",
+        "execution": [
+          "A round pool of black water, frozen over with white ice, rose from the execution stand with {WITCH_NAME} standing on it in skates. A bright spotlight fell on her from above. She skated in circles inside it until the ice cracked under her blades and she dropped through into the freezing water. The hole froze shut over her head, and inside the circle of light, her hands pressed against the ice from below."
+        ],
+        "magic": {
+          "name": "Spotlight",
+          "text": "She can light up anything she sees with a spotlight from nowhere that follows it everywhere."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

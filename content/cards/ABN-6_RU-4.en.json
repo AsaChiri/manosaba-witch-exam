@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Ruminator",
+  "tag": "ABN-6_RU-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a girl in the courtyard heard a scream and saw the girl who tended a patch of the flower field fall from the upper railing to her death. {WITCH_NAME} and some others heard the scream from the lounge, and those of them who ran upstairs found no one. The flower girl liked to lean far out there and wave to people below, so everyone believed she had leaned too far and fallen.",
+          "At the trial, a girl who had run upstairs said the flower girl's shoes were thick with wet earth from the field, yet the stairs and the upstairs floor were clean. So someone had carried her up, but was not with her when she fell. In games of hide-and-seek {WITCH_NAME} used to turn girls into buttons and coins. The girls had only ever seen her turn someone back while she held the button or coin in her hand, but a button can also be left at a railing.",
+          "That evening, meaning to kill the flower girl, {WITCH_NAME} had turned her into a locket, carried it upstairs, reached through the railing and laid it half over the edge, above the stone path. Then she sat down in the lounge and turned it back from there.",
+          "Before the prison, {WITCH_NAME} was raised by her older sister, who took her out every Sunday when she was single and forgot her when she had a boyfriend. {WITCH_NAME} kept every ticket. One Sunday, as they laughed on a Ferris wheel, her sister's old boyfriend phoned to make up. At the bottom her sister gave her the bus fare and ran to him.",
+          "In the prison, the flower girl quarreled with her roommate and then spent every day with {WITCH_NAME}, who pressed a flower in her notebook for each day. Then the roommates made up, the flower girl stopped coming, and for each day without her {WITCH_NAME} left a page blank. After a second quarrel she came back.",
+          "On the evening the flower girl died, {WITCH_NAME} found her standing among her freshly watered flowers. \"We made up at last, so I'll be with her again from tomorrow,\" the flower girl said happily. \"Thank you for keeping me company.\""
+        ],
+        "epitaph": "She could turn anyone into something to keep, but no one into someone who would stay.",
+        "epithet": "A Seat Kept Warm for Someone Else",
+        "execution": [
+          "A wooden book longer than {WITCH_NAME} is tall rises, lying open, with one cover flat and the other standing upright. Straps hold her down on her back on the blank page, where a flower would be laid. Slowly the upright cover comes down over her and presses her flat against the page. Two clasps pull the covers together until the book is shut."
+        ],
+        "magic": {
+          "name": "Keepsake",
+          "text": "She can turn any person into an object of her choosing, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

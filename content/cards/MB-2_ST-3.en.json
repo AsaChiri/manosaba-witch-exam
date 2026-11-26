@@ -1,0 +1,36 @@
+{
+  "cell": "MB|Striker",
+  "copingSub": "ST-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Striker",
+  "tag": "MB-2_ST-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "After lockup, the girl in the solo cell told everyone stories from the girls' lives, without names, stopping at \"The rest tomorrow.\" When one story was about a lost dog and they guessed whose it was, the dog's owner was happy and asked to hear the story again. The girls brought her flowers. She told her stories at the bars, since the farthest cell couldn't hear her from her bunk.",
+          "One night she began one about a girl who dirtied eight plates for guests who never came. The girls laughed and asked who it was. \"The rest tomorrow,\" she said.",
+          "The next night her voice told the rest, clear even in the farthest cell. \"That girl was me,\" it ended. \"I have no more stories.\"",
+          "In the morning a girl found the storyteller dead in her bunk, photographed her, and then discovered an empty bottle of sleeping drug under the blanket, in the dead girl's hand. Everyone believed the storyteller had confessed and taken the drug.",
+          "At the trial the dog's owner first saw the photograph. \"I scattered those flowers through the bars before lockup,\" she said. \"They're still as they fell.\" They lay on the dead girl's blanket and hair, so she had never got up, and someone else had used her voice. {WITCH_NAME} had once taken the voice of a girl who told her to stop giving orders, and had used that voice to answer everyone until morning.",
+          "Earlier on the night the ending was told, while the storyteller was asleep, as she usually was until lockup, {WITCH_NAME} had taken her voice so that she would never tell the rest. Then {WITCH_NAME} had smothered her with the pillow and smoothed the blanket over her and the emptied bottle. Then she told the ending from the next cell.",
+          "Years before, on her ninth birthday, {WITCH_NAME} invited eight classmates. None came, so she dirtied eight plates to fool her mother. Weeks later she cried and told her mother the truth, then heard her mother telling the story in the hair salon her mother ran, and heard everyone laughing. When a boy at school asked about her guests, she slammed a desk lid on his hand.",
+          "In prison only the storyteller wasn't afraid of her, and held her hand around the wall at night. On her own birthday {WITCH_NAME} whispered to the storyteller about the plates and cried. Some nights later the storyteller began the story, as she had the dog's.",
+          "At breakfast the girls were laughing about the plates again. \"Is it you?\" they asked one another."
+        ],
+        "epitaph": "She could take any voice, but none ever called her to the table.",
+        "epithet": "The Feared Hostess of an Empty Table",
+        "execution": [
+          "A great bronze bell with no clapper rises in a frame at the center of the trial court. {WITCH_NAME} hangs head down inside it, chained by her ankles where the clapper should be. \"Stop!\" she orders, and the bell begins to swing. Her head strikes the bronze on one side, then the other, and each blow rings the bell. It swings faster, until the ringing covers her voice. Then the bell stops, and she hangs without moving."
+        ],
+        "magic": {
+          "name": "Stolen Voice",
+          "text": "She can take any living creature's voice as her own, leaving it mute."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

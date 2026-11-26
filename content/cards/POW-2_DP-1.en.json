@@ -1,0 +1,36 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Depender",
+  "tag": "POW-2_DP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} did nothing without asking her roommate, who chose her meals and tied her ribbon every morning.",
+          "Once, when a girl panicked and ran for the stairs, {WITCH_NAME} touched her because her roommate told her to, and the girl stood there blankly until someone told her to sit down.",
+          "When her roommate lay sick with a fever, {WITCH_NAME} sat all day in the dining hall and ate nothing.",
+          "The next evening, her roommate went alone to the courtyard fountain, telling her, \"Go find something of your own to do.\" Later a girl found the roommate lying over the fountain's rim with her face in the water, dead. The prisoners believed she had fainted there, still weak from the fever, and drowned.",
+          "At the trial, a girl pointed out moss from the rim packed under the dead girl's nails on both hands. A girl who faints lets go, so the roommate must have been awake and gripping hard, yet she never lifted her face. Awake, she would have pushed herself up, unless someone had taken her will and told her to stay, like the girl at the stairs.",
+          "That evening, {WITCH_NAME} had taken her roommate's hand at the fountain, taken away her will, told her to keep her face in the water and walked away.",
+          "Before {WITCH_NAME} came to the prison, an aunt had raised her, choosing her clothes and food and tying her ribbon every morning. When she was sixteen, her aunt moved away, telling her, \"You're old enough now to look after yourself.\" That evening she sat by the door until morning, holding her untied ribbon.",
+          "Her roommate had once done everything for her younger brothers and sisters until each could manage alone. On the morning of her death, she heard about {WITCH_NAME}'s day in the dining hall and told her, \"From now on, choose for yourself. I won't tie your ribbon again.\"",
+          "That evening {WITCH_NAME} brought her ribbon to the fountain and asked her roommate to tie it just one more time. Her roommate said, \"No. Never again. Choose for yourself.\""
+        ],
+        "epitaph": "The one choice she made for herself left her alone for good.",
+        "epithet": "The Ribbon Waiting to Be Tied",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, strings hanging from its high crossbar. The strings tied themselves to {WITCH_NAME}'s wrists and ankles and lifted her up to the crossbar, high above the stone floor. One by one, they moved her arms and legs, then turned her face down. Then every string let go at once, and she fell face first onto the stone."
+        ],
+        "magic": {
+          "name": "Awaiting Orders",
+          "text": "With a touch, she can take away a person's will to choose, leaving them waiting for orders."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

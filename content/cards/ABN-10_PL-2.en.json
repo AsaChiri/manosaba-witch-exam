@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Pleaser",
+  "tag": "ABN-10_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening after dinner, a girl sat with {WITCH_NAME} on a lounge sofa and talked with her until lockup. Once, {WITCH_NAME} stopped a dining-hall quarrel by making a girl's insult sound like an apology, and when that girl denied saying sorry and the fight began again, {WITCH_NAME} admitted it was her Magic.",
+          "Weeks later at dinner, a girl asked the girl from the sofa to play pool, and everyone heard the answer: \"Not tonight. I can't sleep, so I'll take something in the medical room and lie down there alone.\" Before lockup, another girl found her dead on the medical-room bed, with one cup and an empty bottle of the sleeping drug beside her. Everyone believed she had gone there alone and taken too much.",
+          "At the trial, a girl checked the dead girl's phone and found her last message to {WITCH_NAME}, sent from the medical room: \"I'm here. I told the others I was meeting you, so take your time.\" So the words heard at dinner were not her words, and only {WITCH_NAME} had said her Magic changed spoken words.",
+          "The evening before, {WITCH_NAME} had asked her to the medical room after dinner to talk, meaning to kill her, and she had said yes. At dinner she had really said, \"Not tonight, I'm meeting her in the medical room,\" and {WITCH_NAME} had changed the words. In the medical room {WITCH_NAME} gave her tea with the sleeping drug in it, laid her on the bed once she was asleep, set the cup and the empty bottle beside her and took her own cup away.",
+          "Before the prison, {WITCH_NAME} had walked home every day with her best friend, until one autumn the friend began leaving her at a corner, then walking with other girls, then answering her messages a day late, then not at all; by spring they no longer spoke, though they had never quarreled or said goodbye. Since then she had kept her phone face down and her messages unread.",
+          "In the prison, in the weeks after the quarrel, the girl on the sofa began going off to play pool, first after an hour, then sooner, and some evenings she never came. Then one evening she said kindly to {WITCH_NAME}, \"You don't have to wait for me every evening. You always give way to everyone, but you don't have to for me.\""
+        ],
+        "epitaph": "All she wanted was one moment to say goodbye in, and she never said it.",
+        "epithet": "The Friend Who Waited for an Ending",
+        "execution": [
+          "A tall glass hourglass rose from the execution stand with {WITCH_NAME} shut inside its lower half. A thin stream of sand began to fall on her through the narrow neck. The sand rose over her feet, then her knees, then her chest, and covered her mouth and nose. The last grains fell, and the upper half stood empty."
+        ],
+        "magic": {
+          "name": "Kind Words",
+          "text": "She can make everyone listening hear words spoken near her as other words she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

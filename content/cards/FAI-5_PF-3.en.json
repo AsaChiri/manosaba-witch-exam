@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Perfectionist",
+  "tag": "FAI-5_PF-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In {WITCH_NAME}'s first week, a girl whose father had made her sing asked {WITCH_NAME}, in front of everyone, to take away her singing. Afterward the girl couldn't hold a note, and {WITCH_NAME} sang just as she had.",
+          "Every evening {WITCH_NAME} taught ballet in the lounge, and most of the girls came.",
+          "Then a girl who had grown up picking fruit high in the trees of her family's orchard climbed to the top of the tallest tree in the courtyard, while the others got stuck in the middle branches and {WITCH_NAME} never got past the lowest. The tree's sap always left the orchard girl's palms sticky, so she washed them in the fountain. She said that every morning at first light she climbed up alone, tied her hair ribbon to a branch at the top, then untied it and brought it down. Soon the girls spent their evenings learning to climb from her, and the lounge stayed empty.",
+          "One morning a girl found her dead on the path below the tree, her ribbon tied at the top, and everyone believed she had fallen.",
+          "At the trial, the girl who found her said the dead girl's palms were clean when she turned her over. No one came down that tree without sticky palms, so she hadn't climbed it that morning. Someone else had tied her ribbon at a height only someone with her skill could reach, so her skill had been taken from her, and taking skills was what {WITCH_NAME}'s Magic did.",
+          "At first light, as the orchard girl reached for the lowest branch, {WITCH_NAME} hit the back of her head with a stone from the path. While the girl lay face down, still breathing, {WITCH_NAME} touched her cheek and took away her climbing. She untied the ribbon from the girl's hair, climbed to the top and tied it there, then washed the sap off her palms in the fountain and dropped the stone in.",
+          "Years before, as a child, she had danced the lead in her ballet school's show every year, always at the front of the class, until her teacher gave the lead to a younger girl, put her in the back row to dance with the others, and never looked at her again.",
+          "The evening before the death, the orchard girl found her sitting alone in the empty lounge and held out her hand. \"Come and learn climbing with everyone else,\" she said."
+        ],
+        "epitaph": "She took every skill but the one that made them look at her first.",
+        "epithet": "The Lead Sent to the Back Row",
+        "execution": [
+          "A small wooden stage rose from the execution stand, with a heavy iron curtain hanging over its front edge. Chained by the ankles at the front of the stage, facing the other girls, she danced the lead part from a children's ballet show alone, to the show's music. Then the curtain dropped onto her head and shoulders and pressed her down into the boards."
+        ],
+        "magic": {
+          "name": "Skill Theft",
+          "text": "With a touch, she can take someone's skill for herself, and they lose it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

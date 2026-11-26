@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Resigned",
+  "copingSub": "RS-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Resigned",
+  "tag": "POW-3_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever too much came at {WITCH_NAME} at once, she sat down and raised a column of light, and one girl always followed it straight to her.",
+          "One evening the light stood over the courtyard so long that the other prisoners followed it too. They found her on the edge of the fountain, and that girl dead on the path below the upper railing. She said she had sat there with her light up the whole time and watched the girl lean out over the railing and fall. The girl's sketchbook lay in the second-floor hall, and its last page showed {WITCH_NAME} at the fountain under her own light; the prisoners believed the girl had leaned out too far while drawing the light.",
+          "At the trial, a prisoner noticed a small sketch in the corner of that page: the fountain edge with no one on it and no light above. The girl had drawn it before she fell.",
+          "That evening {WITCH_NAME} had put out her light, gone upstairs and pushed the girl over the railing, and the sketchbook had dropped to the floor. Then she came back down, sat on the fountain edge and raised her light again.",
+          "Years before, as a little girl, she had helped at her father's market stall, and whenever a crowd came he stood beside her and said, \"One at a time.\" One market day he told her she was old enough to manage alone and went to sit at a café. When customers crowded the stall, she raised her hand to him, and he raised his cup to her and stayed in his seat. She stood still until they left, and he never stood beside her there again.",
+          "The girl had brought up her younger sisters by letting them try things alone. In the prison, the evening before she died, she told {WITCH_NAME}, \"Next time I won't come. I'll watch from the railing and draw you, so you can see you can manage alone.\"",
+          "The next evening {WITCH_NAME} sat on the fountain edge and raised her light, and up at the railing the girl stayed where she was, drew her, and waved."
+        ],
+        "epitaph": "I only ever lit the way to me, and never once the way to her.",
+        "epithet": "The Girl Who Waited in Her Own Light",
+        "execution": [
+          "A tall iron tube with a closed bottom rose around her, its top far above her head. She raised her light with her Magic, and it rose out of the open top. Sand began to pour into the tube from a funnel above it. The sand rose over her mouth and nose and filled the tube to the top, and the light above the tube went out."
+        ],
+        "magic": {
+          "name": "Homing Light",
+          "text": "She can raise a column of light over herself that shows through walls and leads anyone to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

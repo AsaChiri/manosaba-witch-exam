@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Doomer",
+  "copingSub": "DM-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Doomer",
+  "tag": "POW-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} always said things would go badly, then used her Magic to see how they would end. When her roommate had a fever, {WITCH_NAME} said the roommate would be well by morning.",
+          "Each dawn her roommate tended her flower bed, then napped on the lounge sofa under a heavy shield that hung on the wall.",
+          "At breakfast one morning, the prisoners, {WITCH_NAME} among them, heard a crash from the lounge and found her roommate dead under the fallen shield, with the nail that had held it lying on the floor.",
+          "At the trial, one prisoner said the blood on the roommate's wound had been dry when the prisoners found her, though a wound from the crash would still have been wet. The prisoner also said that a loose nail could fall at any moment, yet this one fell just as everyone sat at breakfast. Only {WITCH_NAME} could have known when it would fall.",
+          "Early that morning, {WITCH_NAME} had struck her sleeping roommate with the shield, wiped it, hung it back and loosened the nail until her Magic showed the shield falling at breakfast.",
+          "Long before the prison, her mother chose her clothes and meals and bandaged every cut right away. Once, she chose on her own to knit a scarf in the evenings, but her mother unravelled it when it was half done, saying it would come out crooked.",
+          "In the prison, her roommate gave her a corner of her flower bed and a seed. She planted it and chose not to look at how it would end.",
+          "The morning before the shield fell, she found her shoot pulled up and one from her roommate's bed in its place. Kneeling there, her roommate said, \"Its root turned yellow. On my farm we pull sick plants before they rot. I'll tend this corner now.\""
+        ],
+        "epitaph": "Just once, she wanted not to know the ending.",
+        "epithet": "Foreteller of Every Ending",
+        "execution": [
+          "A glass hourglass rose with {WITCH_NAME} shut in its lower bulb. Sand poured in a thin stream from the full upper bulb onto her head. She looked at it with her Magic, then sat down on the glass floor. The sand rose over her knees, her shoulders, her face."
+        ],
+        "magic": {
+          "name": "Ending Sight",
+          "text": "She can see how anything that has already begun is going to end."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

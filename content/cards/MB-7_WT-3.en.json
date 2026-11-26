@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-7",
+  "style": "Watcher",
+  "tag": "MB-7_WT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} ran down the stairs into the lounge and told the girls there that she had felt a branch fall from the courtyard tree onto her roommate. They hurried out to the courtyard and found her roommate dead on the path beside the tree, with a dead branch lying across her.",
+          "The next morning, a girl looked down into the tree from the upper railing and saw no place in its branches where a branch had broken off. So the branch had never come from the tree, and someone had dropped it from the railing. At night no one standing there could see a girl on the dark path or hear her over the fountain. Whoever dropped it must have felt where the roommate was, as {WITCH_NAME} could through her Magic, and {WITCH_NAME} was the one who had said the branch fell from the tree.",
+          "That evening, through her Magic, she had felt her roommate walking beside the tree below the railing. She had brought a heavy dead branch in from the forest, lifted it over the railing and dropped it onto her roommate.",
+          "Years before, when she was twelve, her parents were deciding whether to send her away. The night before they decided, her elder sister promised to ask them to keep her, but the next morning her sister told them to send her away.",
+          "Long after, in the prison, she told the other girls that her Magic reached only the room she stood in, and she proved it by naming which cup one of them had moved. Each evening she walked round the courtyard fountain with her roommate, a girl who never told a lie. One night in their cell, she told her roommate that her Magic reached the whole mansion.",
+          "Then one evening in the lounge, a girl asked the roommate whether {WITCH_NAME}'s Magic reached beyond the room she stood in, and the roommate answered that it reached the whole mansion. After that, the girls told {WITCH_NAME} not to come to the lounge in the evenings.",
+          "So she spent her evenings alone in the library, and through her Magic she felt her roommate stay in the lounge with the others, then walk round the fountain by herself."
+        ],
+        "epitaph": "I felt every door in the mansion open, and never felt her turn away.",
+        "epithet": "The Watcher Who Was Never Warned",
+        "execution": [
+          "A tall black dome rose from the execution stand and closed around {WITCH_NAME}, who stood chained at its center in total darkness. High above her head, one great curved blade on a long arm began to swing back and forth. With each swing the arm lowered the blade a little, and through her Magic she felt exactly where it passed. At last it swung low enough to pass across her throat."
+        ],
+        "magic": {
+          "name": "Sensing Every Change",
+          "text": "She feels every change in the place around her, the very instant it happens."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

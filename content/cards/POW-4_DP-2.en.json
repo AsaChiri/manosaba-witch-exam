@@ -1,0 +1,39 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-4",
+  "style": "Depender",
+  "tag": "POW-4_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "After the evening film, two girls put out the last lights upstairs and sat drawing at the foot of the stair. Another girl went up past them alone, and one of the two fixed the girl's collar, then saw that three of her own fingers, inky from a leaking pen, had marked the girl's neck.",
+          "No one else went up before they heard a cry from the courtyard. The girl lay dead on the fountain's edge, below the upper railing where she sat every evening, and everyone believed she had fallen.",
+          "At the fountain {WITCH_NAME} bowed her head, and the girl with the pen saw three ink marks under her hair.",
+          "\"I touched only the dead girl,\" the girl with the pen said at the trial, but the same fingers had marked both necks. Once before, when {WITCH_NAME} merged two friends, jam on one chin had ended up on both.",
+          "{WITCH_NAME} had gone up as one body with the dead girl, parted them, pushed her off the railing when she sat on it, and come down after the two ran out.",
+          "At the age of nine she had gone out alone for the first time and told her family how she had bought a cake herself. \"I walked behind you and paid the baker first,\" said her father, who always rescued her. The table laughed, and she was never sent out alone again.",
+          "In the prison she asked the girl who later died what to wear, but asked no one before planting apple pips in a cup. She showed everyone the sprout, and the two girls who drew at the foot of the stair planted some pips too.",
+          "The girl who later died, who had raised her brothers, once told a funny story about how she had redone another girl's sewing. Everyone laughed, and no one let that girl sew again.",
+          "That last evening the two girls from the stair asked why their pips hadn't sprouted, and {WITCH_NAME} couldn't answer. In the courtyard the other girl told her, \"Pips rot here. I put a wild sprout in your cup so you wouldn't cry. I'll tell everyone at breakfast, and nobody will ask again.\"",
+          "{WITCH_NAME} decided that the other girl would not tell anyone. Crying, she asked to go up as one body, so the two on the stair wouldn't see. \"Of course,\" said the other girl."
+        ],
+        "epitaph": "I only wanted one small thing to have grown because of me.",
+        "epithet": "The Child Always Carried Home",
+        "execution": [
+          "Two iron dolls dressed as nursemaids rise back to back, their arms held out. \"Arms up,\" says one, and {WITCH_NAME} lifts hers.",
+          "The dolls turn to her. One closes its arms around her chest, the other around her hips, and they lift her between them.",
+          "\"I will carry you,\" both say, and each steps away from the other without letting go. Her body stretches, her dress tears across the waist, and then each doll is carrying half of her."
+        ],
+        "magic": {
+          "name": "One Body",
+          "text": "She can merge any two people, herself included, into one body for as long as she wishes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

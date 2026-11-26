@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Striker",
+  "copingSub": "ST-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Striker",
+  "tag": "MB-10_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On {WITCH_NAME}'s first day, a girl took her arm, and the girl's hand jumped back. {WITCH_NAME} told everyone that her Magic made whatever she touched sting. Her sketchbook stung the girls who touched it, too, and she took the sting off it only for her roommate.",
+          "At breakfast one day, her roommate pinned a drawing to the dining hall wall. \"She draws her roommate asleep!\" a girl in the crowd laughed.",
+          "After lunch the next day, the roommate went for her daily nap. {WITCH_NAME} stayed with the others until free time ended, then went back to her cell ahead of them and cried out from there. They found the roommate dead under her upper bunk, on top of her phone, and believed she had slipped climbing up and hit her head while {WITCH_NAME} was still with them.",
+          "At the trial, a girl played the phone's last video. The roommate was filming herself as she practiced a speech. She reached for the bunk with her free hand, the hand jumped back, and she fell. But the edge of the bunk was smooth wood, and her palm had no cut or splinter. The girls remembered the sketchbook.",
+          "At noon, after her roommate left, {WITCH_NAME} had touched the bunk and made it sting, so that the roommate would fall to her death. Before crying out, she took the sting away.",
+          "Before prison, her sisters had passed her hidden sketchbook round the dinner table, and her parents had laughed at her drawings of a boy. In prison she opened her new one only for her roommate, a school actress. It was full of the other girls. \"They think you're cold,\" the roommate said. \"I wish they saw the real you.\" {WITCH_NAME} drew the roommate asleep and gave her the drawing. The night after it went on the wall, the roommate said, \"At supper tomorrow I'll tell them they're all in your book. They'll stop thinking you're cold.\" \"Don't,\" {WITCH_NAME} said. \"Don't be shy,\" said the roommate, and climbed into bed."
+        ],
+        "epitaph": "Every drawing she hid was one she wanted someone to see.",
+        "epithet": "The Artist of the Closed Sketchbook",
+        "execution": [
+          "A frame of iron hands rose around her and took hold of her arms and chest. She made her body sting. The hands held on, closed tighter on her chest, and kept closing."
+        ],
+        "magic": {
+          "name": "Nettle Touch",
+          "text": "She can make anything she touches, even herself, sting every other hand that touches it, until she takes the sting away."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

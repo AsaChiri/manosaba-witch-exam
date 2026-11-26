@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Depender",
+  "copingSub": "DP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-9",
+  "style": "Depender",
+  "tag": "FAI-9_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the lounge, a girl who was writing a picture book showed {WITCH_NAME} a half-done drawing of the fountain, and {WITCH_NAME} finished it in a moment with her Magic. The girl said it was just as she had pictured it. Then she asked her to draw the book's pictures by hand, in pencil, and told her what went on each page.",
+          "Weeks later, at dinner, the author told her in front of everyone that she would spend the whole evening in the library drawing the last twenty pages herself, so {WITCH_NAME} need not struggle any more.",
+          "After dinner, {WITCH_NAME} came into the lounge, said the author wanted the library to herself, and stayed with the others all evening. Near the end of free time, a prisoner found the author dead on the library floor beside the book, with all twenty pages drawn. Everyone believed she had drawn all evening and been killed near the end of it, while {WITCH_NAME} was in the lounge.",
+          "At the trial, a prisoner pointed out that the side of the author's right hand, which had lain under her body, was clean. Twenty pages in pencil would have left it grey, so she had not drawn them, and drawing pages without a hand touching them was just what {WITCH_NAME}'s Magic had done with the fountain.",
+          "Right after dinner, {WITCH_NAME} had taken a pool cue into the library and struck the author on the back of the head as she bent over the book. The author fell dead, and {WITCH_NAME} finished the book with her Magic, all twenty pages in a moment.",
+          "Back when she was a child, whenever something she was making went wrong, she put it aside and began again, and her mother kept those pieces in a box. The night before her father's birthday, her mother took her half-knitted scarf, said gently that she did not have to finish it, and put it in the box. After that, her mother never gave her anything to make again. One evening before that dinner, the author found her in the library beside a pile of spoiled pages she had torn out to draw again. Then at that dinner, the author leaned close and said quietly, \"I'll make the next book alone too. You can just sit and watch.\""
+        ],
+        "epitaph": "All she ever wanted was for someone to wait until she was done.",
+        "epithet": "The Unfinished Daughter",
+        "execution": [
+          "A huge sewing machine rose from the execution stand with a long white cloth under its needle, the seam sewn only halfway. She was strapped face up along the cloth, over the unsewn half. The machine started by itself and sewed toward her, its needle coming down through her again and again as the seam ran on beneath her to the end of the cloth."
+        ],
+        "magic": {
+          "name": "Last Stitch",
+          "text": "She can finish anything someone left half made, just the way its maker meant it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

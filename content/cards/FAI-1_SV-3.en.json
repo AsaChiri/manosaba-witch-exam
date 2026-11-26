@@ -10,21 +10,22 @@
     {
       "fields": {
         "crime": [
-          "{WITCH_NAME} won the school sprint only because the leader fell in front of her halfway through. Her champion photo went up in the school corridor, and everyone watched for her next loss. It came at the city race, where she finished last.",
-          "Every night in the dining hall she used her Magic to line the girls up by strength, then arm-wrestled only the smallest one, and won.",
-          "The strongest girl in the mansion had never been beaten. She arm-wrestled every girl after dinner, kept challenging the witch, and at last talked her into one match. Her elbow slipped on spilled soup, and the witch pinned her hand. While the hall cheered its champion, the girl posted a photo of the witch's raised arm on her phone: \"Strongest girl here.\" Then, on the same phone, she signed up every girl to take on the champion after dinner tomorrow. The witch asked her to call it off. She laughed.",
-          "At nine, the girl was alone in the shower room, washing her hair. The witch twisted the girl's towel around her throat and hung from it with her whole weight.",
-          "At a quarter past nine, the prisoners found her on the tiles, her nails torn from clawing at the towel. At twenty past, the girls asked the witch to line everyone up by strength, and she did. She ended up far down the line. The prisoners turned on the girl at the front: only strong hands could have held that towel, and the witch was too weak.",
-          "Then a prisoner noticed who was standing ahead of the witch: the smallest girl, the one she beat every night. In the trial court, the prisoners understood. The witch had spent her grip hauling on that towel."
+          "{WITCH_NAME} ranked all the girls in a notebook, with herself first. They had all seen her use her Magic to fly higher than birds. One of the girls climbed the tallest tree in the courtyard every morning to draw a nest, and hung her sketchbook on a high branch. As a gift, she was drawing the girls a picture book of things that had happened to them, and for each one she asked everyone who had been there what they had seen.",
+          "One morning, when the ground was all mud after rain, a girl saw her go out with the sketchbook. After breakfast the girls found her dead under the tree beside a broken branch, with the sketchbook high above, near the break. They believed she had fallen.",
+          "At the trial, a girl pointed out that the dead girl's soles were thick with mud, but that there was none on the lower branches she always stepped on. No one had climbed the tree that morning, so someone had flown up there.",
+          "{WITCH_NAME} had offered to fly the girl with the sketchbook up past the wet bark. She let the girl hang up the sketchbook, carried her higher and dropped her, then broke the branch.",
+          "Years before, as a child, {WITCH_NAME} had slipped on ice and knocked a baker out of the way of a truck she had not even seen. The baker called her brave and hung her photo in the bakery. Every Sunday the baker gave her a cake and told customers the story, while she watched their faces and left the cake uneaten. One Sunday a customer said {WITCH_NAME} had only slipped, and the baker took down the photo.",
+          "Years later, at lunch in the prison, {WITCH_NAME} was laughing across the table at the girl she ranked last. As she laughed, {WITCH_NAME} slapped the back of the girl with the sketchbook, and out flew a piece of apple that girl had been choking on. The girl with the sketchbook thanked {WITCH_NAME} for noticing, and from then on saved her a seat at every meal. Until then, {WITCH_NAME} had eaten alone or with girls she laughed at. \"You were looking the wrong way,\" the girl ranked last told {WITCH_NAME} with a laugh when no one else could hear.",
+          "The evening before the death, the girl with the sketchbook told her, \"You saved me, and that's my next story. No one ever did that for me. At breakfast I'll ask everyone what they saw.\""
         ],
-        "epitaph": "Every night she lined up the room so she would never fall again; tonight her own line brought her down.",
-        "epithet": "Champion of One Lucky Race",
+        "epitaph": "She flew higher than any bird, sure that no one would go on loving her on the ground.",
+        "epithet": "The Champion Loved by Accident",
         "execution": [
-          "Dining tables rise in the trial court, stacked one on another into a towering podium, each a step higher than the last. She stands alone on the top table. Spilled soup slicks its surface. Her foot slides in the soup, and she goes over the edge. She lies still below the lowest step."
+          "A round racetrack rises with a clockwork hare on its rail, and a chain from the hare is locked to a collar around {WITCH_NAME}'s neck. The hare starts to run, and she runs after it. She tries to overtake the hare, but her Magic does not work, and the hare goes faster with every lap. She falls, and it drags her around and around until her hands let go of the collar."
         ],
         "magic": {
-          "name": "Pecking Order",
-          "text": "She can line up the people and things around her in true order of any quality she names."
+          "name": "Second to None",
+          "text": "She can outdo any living creature at any physical feat."
         }
       },
       "variant": 1

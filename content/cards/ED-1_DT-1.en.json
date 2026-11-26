@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Detacher",
+  "tag": "ED-1_DT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had been in the prison less than a week when she cut her palm on a broken plate. Without a sound she pressed it to the table, and the prisoners watched the cut close as a gash opened in the wood.",
+          "One evening weeks later, her friend ate dinner with everyone, her neck bare and unmarked, and then went to the shower room. A girl who came in to shower found her dead on the wet floor, lying among the pieces of her own glass bottle with her neck cut open. The prisoners believed she had slipped and fallen on the glass.",
+          "At the trial, a prisoner wiped away the blood and saw that the skin along the cut was red and swollen. A cut only swells like that after a few days, but the dead girl's neck had been bare at dinner. So this was an old cut that had been moved into her neck that evening, and every prisoner had seen who had the Magic to move a cut from her own body into whatever she touched.",
+          "After dinner, {WITCH_NAME} had followed her friend into the shower room, put an arm around her friend's neck and passed a deep cut from her own forearm into it. Then she broke the bottle on the floor and laid a shard in the blood.",
+          "Long before the prison, when she was small, she fell on the ice and cried over her arm, and her mother said, \"Stop putting on a show.\" For a week her mother did not look at the arm, until it swelled dark and a doctor said it was broken.",
+          "In {WITCH_NAME}'s first days in the prison, her friend wrapped a scrape on her knee for her, and she kept the scrape rather than pass it into something. One evening her friend said, \"My little sister used to play sick so we'd fuss over her, and the more we fussed, the more she did it.\"",
+          "Some weeks later she slipped on the stairs and got a deep cut on her forearm. She showed her friend the cut and asked her to wrap it, and her friend laughed, said, \"Just put it in a table,\" and went back to her book. She hid the cut under her sleeve, and on the day her friend died she showed it to her again.",
+          "Her friend said, \"You could get rid of it in a second, but you keep it so someone will look after you. For your own good, I'm not wrapping any of your hurts again.\""
+        ],
+        "epitaph": "She gave her hurt away at last, and only then did anyone believe it was real.",
+        "epithet": "The Unbelieved Wound",
+        "execution": [
+          "A small wooden stage rose from the execution stand, with {WITCH_NAME} bound upright to a post at its front edge. Rows of painted wooden figures sat facing her and clapped their wooden hands. A heavy iron curtain hung at the top of the stage frame, straight above her head. She made no sound. The curtain dropped onto her head and shoulders and slammed down onto the stage floor."
+        ],
+        "magic": {
+          "name": "Passed Hurt",
+          "text": "She can pass her own injuries into any person or thing she touches."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

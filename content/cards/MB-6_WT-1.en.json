@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Watcher",
+  "tag": "MB-6_WT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} always sat in a corner of the lounge with her back to the wall, where she could see every girl and every door. Once, with her Magic, she showed everyone a thin line of light running from one girl's eyes to her, and the girl admitted she had been staring.",
+          "Her friend had grown up walking on roofs, and in the evenings she liked to sit on the upper railing with her legs over the courtyard. Then she began wearing a glove and would not take it off.",
+          "One evening a girl found the friend dead on the path below the railing. The others believed that her gloved hand had not been able to grip the iron and that she had slipped.",
+          "At the trial a girl showed a photo she had taken of the unwilting cherry tree in the library that evening, and in it another girl noticed a thin line of light crossing the dark hall beyond a doorway. No lamp or phone light made a line like that, but {WITCH_NAME}'s Magic did. The line started from someone's eyes at the railing, which meant {WITCH_NAME} had used her Magic beside the friend before the friend was found, though she had never said she was there.",
+          "At the railing she had used her Magic, seen that no other girl's line reached the hall, and pushed her friend off.",
+          "Long before the prison, when she was a child, she sat at supper the evening before what her mother called a summer by the sea, and saw her grandmother and aunts glancing at one another over her head. The next morning her mother drove her to a boarding school, left her at the door and drove away, as the whole family had known she would.",
+          "Weeks before the death, the friend had told the other girls that she was afraid she was turning into a witch, and asked them to keep {WITCH_NAME} company in her place. Every evening she had sat beside {WITCH_NAME} in the lounge; after that, she sat with the other girls. Each time {WITCH_NAME} spoke and used her Magic, lines of light passed between the friend and every other girl.",
+          "On the last evening, {WITCH_NAME} climbed up beside her at the railing, and the friend said, \"Go back down. The others will look after you.\""
+        ],
+        "epitaph": "She read every glance for a trick, and never asked what the glove was hiding.",
+        "epithet": "The Watcher of Every Glance",
+        "execution": [
+          "An iron post rose in the trial court, with a heavy curved blade hanging from an arm behind it. She was chained to the front of the post, and an iron collar held her face toward the spectators. Behind her, out of her sight, the blade swung back and down and cut deep into the back of her neck."
+        ],
+        "magic": {
+          "name": "Sightlines",
+          "text": "She can make a thin line of light shine from each person's eyes to whatever they are looking at."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

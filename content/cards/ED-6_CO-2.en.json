@@ -1,0 +1,37 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-6",
+  "style": "Concealer",
+  "tag": "ED-6_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} gave everyone the same calm smile and always said she was fine.",
+          "A girl who had never slept away from home cried in her cell every night, so each evening {WITCH_NAME} sat on the girl's bunk bed and listened until the cells were locked.",
+          "When the girl scraped her knee on a courtyard path, {WITCH_NAME} ran her palm over it in front of the others, and a hard, pale, shiny shell sealed it and stopped the bleeding.",
+          "Soon {WITCH_NAME} was dozing over breakfast, and the girl noticed. Weeks later the girl stopped crying and went up to the library alone each evening instead.",
+          "About a week after that, the girl was found dead one morning on a courtyard path below the upper railing, with blood under her head.",
+          "At the trial, the prisoner who had lifted the dead girl's head said, \"There were little pale, shiny flakes in the blood, with hairs stuck in them.\"",
+          "They were bits of the same shell everyone had seen on the scraped knee, and that shell only ever formed over a wound that was already there.",
+          "The evening before, in the library, {WITCH_NAME} had hit the girl on the back of the head with a heavy old book and knocked her senseless. She sealed the wound so that no blood would drip on the way, carried her along the second-floor hall to the upper railing, lifted the shell off and let her drop into the dark courtyard.",
+          "Years before, in middle school, a classmate whose mother had just died ate lunch beside {WITCH_NAME} every day for a term and cried while {WITCH_NAME} listened. The day {WITCH_NAME} was finally going to tell her about the shouting at home, the classmate smiled, said, \"I'm all right now, you don't have to look after me any more,\" and went back to her old friends.",
+          "That last evening, {WITCH_NAME} came into the library and asked to sit with the homesick girl. Without looking up from her picture book, the girl said, \"I'm fine now, you don't have to look after me any more. Go to bed, you keep falling asleep at breakfast.\""
+        ],
+        "epitaph": "She healed them so well that none of them ever needed to stay.",
+        "epithet": "The Mender No One Stayed For",
+        "execution": [
+          "A tall wooden chair rises from the execution stand with {WITCH_NAME} strapped upright in it. A metal arm swings down holding a white porcelain mask with a painted calm smile and no holes in it, and presses it over her eyes, nose and mouth. Pale, glossy lacquer runs from the mask's rim and hardens where it meets her skin. Her chest heaves against the straps while the smiling mask stays perfectly still."
+        ],
+        "magic": {
+          "name": "Shell Palm",
+          "text": "Whatever she runs her palm over, she can seal whole inside a hard, smooth shell."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

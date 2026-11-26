@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-5",
+  "style": "Detacher",
+  "tag": "ED-5_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} floated heavy things for anyone who asked and laughed whenever someone thanked her. Each night she held her crying roommate's hand until the girl fell asleep. Each afternoon she walked her roommate to the forest, where the other girls saw her blow fallen trees off the path, and each tree dropped beside the path when she stopped blowing.",
+          "One afternoon she said, \"I'm tired,\" and her roommate went to the forest alone. When the girl missed dinner, the others searched the forest and found her body under the heavy trunk of a dead tree. Dead trees often fell there, and the girls believed an old one had come down on her.",
+          "At the trial, one girl said, \"The broken end of the trunk is grey and worn smooth, and there's no stump anywhere near it.\" So the trunk had been lying on the ground somewhere else for a long time, yet the soft earth showed no drag marks. It was too heavy for any girl to lift, so it had come through the air, and only {WITCH_NAME} had ever been seen floating fallen trees in that forest.",
+          "On that last afternoon, she had followed her roommate, floated a long-fallen trunk above her and stopped blowing.",
+          "When {WITCH_NAME} was eleven, she put her little brothers to bed while her mother worked nights. One night she had a high fever and asked, \"Can you stay home, just this once?\" Her mother said, \"You're my big girl, you'll be fine,\" and went to work. For years after that, she put the boys to bed and never asked anyone for anything again.",
+          "The night before her roommate died, she woke from a dream, shaking. Smiling, she asked, \"Will you sit with me till I fall asleep?\" Her roommate laughed and said, \"You're never scared of anything.\" Then the girl held out her hand and waited for {WITCH_NAME} to come and take it, as she did every night. The next morning her roommate said, \"We can never leave here, so you'll look after me forever, won't you?\""
+        ],
+        "epitaph": "She lifted everyone's weight but her own.",
+        "epithet": "The Big Sister No One Tucked In",
+        "execution": [
+          "A stone bed rose with {WITCH_NAME} strapped to it on her back, and iron weights hung on chains above her chest. The first weight came down onto her. She blew on it, and it did not lift. Another came down, then another, and her breaths grew shorter until she could not blow at all."
+        ],
+        "magic": {
+          "name": "Featherbreath",
+          "text": "Whatever she blows on turns weightless and drifts wherever her breath sends it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -10,29 +10,27 @@
     {
       "fields": {
         "crime": [
-          "Every evening until lockup, a girl lay alone on her back in the courtyard, holding her phone above her face. She was the only one who answered {WITCH_NAME}'s messages. Under the stone ceiling of her cell she couldn't sleep; as a child in a crowded house, she had slept alone on the flat roof under the open sky.",
-          "{WITCH_NAME} watched from the upper railing. With her Magic she brought the girl's face up close while the girl read, close enough to see what each message she sent did to it.",
-          "One evening the girl spotted her up there and typed: No more messages. Come down and say it out loud, to my face.",
-          "She went down and stood over the girl, and nothing came out. The girl laughed softly, kindly. At school, a classmate had once laughed when {WITCH_NAME} spoke aloud, then moved their desk away. After that, she wrote notes, and the classmate read them from across the room, smiling.",
-          "She knelt. With her Magic she sent the girl's face off to a speck on the horizon and strangled her until the speck went still.",
-          "Ten minutes before lockup, a prisoner beside {WITCH_NAME} at the railing texted the girl to come in. {WITCH_NAME} peered down and read it out word for word: the girl was reading it now. It was exact. The two went down to wait in the cells; when the girl never came, the prisoner went out and found her dead.",
-          "In the trial court, the prisoners ruled that the killing came after the message, since {WITCH_NAME} had stayed with the sender. Then a prisoner pointed out that her Magic brought things close only from where she stood, and a phone held over an upturned face hides its screen from above.",
-          "The prisoners understood. She could only have read it if the phone lay face up on a chest that had stopped moving. The girl had died before the message, when {WITCH_NAME} went down earlier."
+          "{WITCH_NAME}'s closest friend laughed hardest at her funny stories, retold the best ones at breakfast, and always typed her own phone code under a cupped hand. {WITCH_NAME} laughed along. Once, for a laugh, she used her Magic on a girl and told the table that the girl's food tasted too salty to her; the girl said, \"Stay out of my head,\" and moved seats.",
+          "One evening a girl in the lounge heard a thud from the courtyard and found the friend dead on the stone path. {WITCH_NAME} came up from the basement, looking for her friend, and showed the others a message from the dead girl's phone: \"I'm sorry, I'm tired of laughing.\" Only the friend could unlock that phone, so they believed she had jumped.",
+          "At the trial, the girl who found the body said the phone had been lying on the dead girl's back. A phone that fell with her would have landed under or beside her, and no phone could have stayed on the thin upper railing, so someone up there had thrown it down after she lay still. Whoever did that had also sent the goodbye message, using the code the friend hid under her hand. Only someone seeing through her eyes could have known that code, and {WITCH_NAME} was able to do that.",
+          "On the evening of the death, her friend handed her the phone and leaned over the railing, and {WITCH_NAME} lifted her by the legs and tipped her over. She unlocked the phone with the code she had seen through her friend's eyes, sent herself the message, and dropped the phone over the railing rather than carry it down past the girls in the lounge. In the dark, she did not see where it landed.",
+          "Her family laughed at everything. When she was thirteen, she told her sister, laughing the way she always did when she said something sad, that she ate her lunch alone in a school toilet stall every day. At dinner her sister told it to the whole family for a laugh, everyone laughed, she laughed with them, and her uncles asked her about the toilet stall at every visit.",
+          "Earlier on that last evening, at the railing, she told her friend, laughing, that every night she shared her friend's senses and listened to her hum herself to sleep.",
+          "Her friend laughed and said, \"That's your best one yet, I'm telling everyone at breakfast.\"",
+          "She smiled and said, \"Don't, it isn't funny.\"",
+          "Her friend laughed harder and said, \"That's what makes it funny.\""
         ],
-        "epitaph": "She could bring anyone close enough to touch, and never close enough to speak to.",
-        "epithet": "A Love Kept at Railing's Length",
+        "epitaph": "She heard the world through everyone's ears, and no one ever heard her.",
+        "epithet": "The Clown of Her Own Sorrows",
         "execution": [
-          "An iron railing rose in the trial court, and she was chained upright against it. Facing her stood a second railing.",
-          "The second railing slid toward her, bars first. It reached her and kept pressing.",
-          "She opened her mouth toward it. No words came.",
-          "At last the two railings stood pressed together, bar to bar, and she was still between them."
+          "A small wooden stage with red curtains and a standing microphone rose from the execution stand, and she was strapped upright to a post in front of the microphone. A spotlight came on over her face, and the laughter of a crowd poured from behind the curtains. A long iron hook slid out between them at the height of her neck, caught her around the throat and yanked her sideways toward the curtains."
         ],
         "magic": {
-          "name": "Near and Far",
-          "text": "She can make anything she sees or hears seem as close or as far away as she wants."
+          "name": "Borrowed Senses",
+          "text": "She can share anyone's senses and take in whatever they see, hear or feel right now."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

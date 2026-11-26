@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Avenger",
+  "tag": "MB-6_AG-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} ate every meal with one girl and told only that girl her secrets.",
+          "A prisoner once set a pail on a door for her, and her Magic yanked that prisoner through the air, right under the falling pail.",
+          "While she was away one day, her friend told the others that back home, friends dropped a girl through the ice for luck, pulled her straight out and wrapped her in a blanket. She asked them to help surprise {WITCH_NAME} that way, then broke a hole in the lake ice and hid it under snow.",
+          "On the morning of the surprise, her friend went out alone to get it ready while the others ate breakfast. Afterward they walked {WITCH_NAME} to the lake and found her friend drowned in the hole. They believed she had stepped onto the snow she had hidden the hole under.",
+          "At the trial, the girl who had fetched the blanket from a tree on the shore said the dead girl's footprints ran from the hole to that tree, and none ran back. The court blamed {WITCH_NAME}, because they had all seen her Magic pull a girl through the air into that girl's own trap.",
+          "From her seat at breakfast she had turned her Magic on the hole, and her friend had been pulled through the air into the water, where she could not climb out and no one was there to pull her out.",
+          "Years before, as a child, she followed her older cousin everywhere. The cousin told her to swing out over the deep pond on a rope and said, \"It'll hold you.\" But the cousin and the other children had cut it, and they laughed from the bank as she fell in and climbed out alone.",
+          "The day before her friend drowned, she heard prisoners laughing about how she would go straight through the ice while they watched from the shore. Then her friend took her hands. \"Come out onto the lake after breakfast tomorrow,\" she said. \"Walk straight to me. Trust me.\""
+        ],
+        "epitaph": "No one had ever pulled her out, so she never thought anyone would.",
+        "epithet": "The Little Cousin on the Cut Rope",
+        "execution": [
+          "A giant iron trap rose, its toothed jaws lying open on the floor. Guards made her pull the jaws wide and hook the catch with her own hands, then stood her on the plate between the jaws. The catch slipped, and the jaws snapped shut across her chest."
+        ],
+        "magic": {
+          "name": "Caught in Their Own Trap",
+          "text": "She can make any trap spring back on the very one who set it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

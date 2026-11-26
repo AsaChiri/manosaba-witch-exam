@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Concealer",
+  "tag": "MB-6_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, {WITCH_NAME} pressed her notebook into a stone wall and drew it back out while some of the girls watched. Another prisoner had grown up in a travelling show and put on trick shows, always setting them up alone the evening before. At one show she read a word {WITCH_NAME} had written in secret, and {WITCH_NAME} told everyone the other girl had truly done it with Magic. The girls laughed, because they had all seen that trick on stage. So the girl from the show told them {WITCH_NAME} had been her partner all along, and would be again at her next show, in the courtyard.",
+          "The evening before that show, a girl found her dead in the fountain, under a half-hung sign. Everyone believed she had slipped on the wet rim while hanging it alone, hit her head and fallen in.",
+          "In daylight before the trial, a girl tried to pick up a red hair like hers from the path a few steps from the fountain, and it would not come out of the stone. A hair could not grow out of stone, so something that had touched the dead girl's head had been pushed into the path beyond the spot where she fell, and only {WITCH_NAME} had been seen to make stone close over anything.",
+          "On that dark evening, as the girl from the show stood on the fountain's rim tying her sign to a branch, {WITCH_NAME} struck her head from behind with a stone from the path, and she fell into the water. {WITCH_NAME} pressed the stone into the path, her eyes on the upper railing above, and went back indoors.",
+          "Years before she came to the prison, as a child in a village no stage show ever visited, {WITCH_NAME} sold honey at her uncle's stall. He told her it came from the family's own bees, and she told every customer so; the rest of the family knew it was syrup. When a customer came back angry, her uncle said the child had made up the bees, and her mother nodded.",
+          "After the show where the girls had laughed, the girl from the travelling show whispered to her, \"Now no one will laugh at you.\" {WITCH_NAME} gave her usual calm smile and nodded."
+        ],
+        "epitaph": "All she wanted was for one person to know she had truly believed.",
+        "epithet": "The Smile at the Honey Stall",
+        "execution": [
+          "A tall block of smooth grey stone rose in the trial court, with a hollow in its face the shape of a girl. {WITCH_NAME} was set into the hollow with her back to the stone. A stone slab slid across the front of the block, pressed flat against her face and chest, and closed flush. The block stood smooth and grey, as if nothing were inside it."
+        ],
+        "magic": {
+          "name": "Set in Stone",
+          "text": "She can press anything into something solid, where it stays untouched until she draws it out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

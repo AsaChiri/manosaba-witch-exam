@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Concealer",
+  "tag": "DEF-8_CO-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "An artist among the prisoners drew each girl and hung the portraits on the lounge wall, where everyone stopped to look. {WITCH_NAME} wore a glove on her left hand, and when girls in the recreation room stared at it, she became a mirror, and they saw only their own faces and laughed.",
+          "One evening the artist went into the shower room while her roommate waited outside, and no one else went in or out. When the artist did not come out, the roommate went in, found her dead beside a bar of soap, saw only her own blurred shape in the steamed-up mirror and ran for the others. They believed the artist had been alone, slipped on the soap and hit her head.",
+          "At the trial, a girl looked again at the photo she had taken when they all arrived and saw a clear, girl-shaped patch on the steamed-up mirror. Someone had pressed against the glass, yet the roommate had seen only herself in it and no one had passed her, so whoever it was had stood there as a mirror, just as everyone had seen {WITCH_NAME} become one.",
+          "She had gone in first. Under the hot water she struck the artist's head against the floor and set the soap beside her, then turned into a mirror against the glass and fogged over along with it until the roommate ran out, and then she left.",
+          "Long before that, when she was small, her grandmother had sewn a glove for her six-fingered left hand and told her never to take it off in front of people. It came off in class, and after that her best friend, who used to laugh at her stories, only asked to see the hand and showed it to every girl she knew.",
+          "In the prison she was loud in the recreation room, quiet in the library, easygoing with the artist, and always gloved. The artist had learned from her father, a portrait painter, that what a person hides is what is most worth painting. On the day the artist died, {WITCH_NAME}'s glove slipped off at the fountain, and the artist showed her a drawing of nothing but that hand. \"I could draw it with my eyes shut. Tomorrow I'll hang it as your portrait.\"",
+          "{WITCH_NAME} laughed. \"Hang it, then.\""
+        ],
+        "epitaph": "She gave everyone back their own face, so no one would look for hers.",
+        "epithet": "The Mirror No One Saw Behind",
+        "execution": [
+          "Four tall mirrors with iron backs rose around {WITCH_NAME}, each facing her, and an iron cuff rose with them and held up her bare left hand so every mirror showed it. Then the mirrors slid inward until their edges met, and the glass cracked against her."
+        ],
+        "magic": {
+          "name": "Becoming a Mirror",
+          "text": "She can turn herself into a mirror, clothes and all, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

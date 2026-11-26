@@ -10,20 +10,20 @@
     {
       "fields": {
         "crime": [
-          "A childhood friend came to {WITCH_NAME}'s window every evening, then on Sundays, then on her birthday, then never. She kept it open anyway.",
-          "Every afternoon her roommate read frightened girls to sleep under the library's unwilting cherry tree. {WITCH_NAME} had spent every night in the roommate's dreams, but for weeks the roommate had been giving those nights, one by one, to one frightened girl, until only one was left. At lunch in the dining hall the roommate asked her to give the girl that last night too: \"I sleep fine without you now.\"",
-          "At five past one, on her upper bunk, {WITCH_NAME} stepped into the napping girl's dream and led her by the hand out of a dark wood, promising to stay till she woke. She left her asleep on a sunlit shore, woke, and lay still. The girl stopped trembling and murmured \"{WITCH_NAME}\"; the roommate and the others heard. At quarter past, the roommate fell asleep at once on the lower bunk, below the still figure she thought was dreaming. At twenty-five past, {WITCH_NAME} climbed down, pulled the scarf she was knitting for the girl tight round the roommate's throat till she went still, and climbed back up.",
-          "At twenty to two the girl woke and told the others her dream: a dark wood, a sunlit shore, then snow, and {WITCH_NAME} wrapping her coat round her. She ran in to thank her; {WITCH_NAME} sat up as if just woken: \"We sat on that sunlit shore until you woke.\" Below, the girl found the roommate strangled with the scarf.",
-          "In the trial court the prisoners decided someone had slipped into the open cell while {WITCH_NAME} lay in the girl's dream. But a prisoner had laid her blanket on the shivering girl at half past one. They saw it: in one shared dream, {WITCH_NAME} would have seen that snow. She had left it and lain awake above her sleeping roommate."
+          "One afternoon {WITCH_NAME}'s roommate read a frightened girl to sleep under the library's unwilting cherry tree, as she always did. From her upper bunk, {WITCH_NAME} stepped into the girl's dream and promised to stay till she woke. Everyone heard the girl murmur, \"{WITCH_NAME}.\" The roommate, thinking {WITCH_NAME} was dreaming, went to nap in the bunk below her and fell asleep at once.",
+          "When the girl woke, she told everyone how {WITCH_NAME} had led her from a dark wood to a sunlit shore, then wrapped a coat round her in the snow. She ran to thank {WITCH_NAME}, who sat up blinking: \"We sat on that sunlit shore until you woke.\" Below, the girl found the roommate strangled. Everyone believed someone had slipped in during the dream.",
+          "At the trial a prisoner said she had laid her own blanket over the girl, who had been shivering in her sleep. That was the snow and the coat, yet {WITCH_NAME} knew of no snow.",
+          "She had left the girl still dreaming on the shore, then woken and lain still. Then she climbed down, pulled the scarf she was knitting for the girl tight round her roommate's throat and climbed back up.",
+          "When she was small, a friend came to her window every evening, then only on Sundays, then only on her birthday, then never. She kept it open anyway. In the prison she spent every night in her roommate's dreams, until the roommate began giving that girl more of those nights each week. At lunch that day the roommate asked {WITCH_NAME} for the last of those nights too and said, smiling, \"I sleep fine without you now.\""
         ],
-        "epitaph": "What she heard as goodbye was only a girl telling her she was fine.",
-        "epithet": "The Window She Kept Open",
+        "epitaph": "\"I'm fine now\" was never meant as a goodbye.",
+        "epithet": "The Window Left Open",
         "execution": [
-          "A tall window stands open, with a snowstorm blowing beyond it. She kneels chained on its deep sill, facing out. Snow blows in through the window and drifts against her, past her knees, her waist, her shoulders. It closes over her head, leaving a small hole that steams where she breathes. Above the drift the window stands open, and the snow keeps blowing in. The hole stops steaming and fills in. The drift lies smooth and still on the sill."
+          "A window rises, open on a snowstorm. She kneels chained on its sill, facing out. Snow drifts in and rises past her knees, her waist and her shoulders, then over her head. One small hole steams with her breath until it stops and fills in. The drift lies smooth and still."
         ],
         "magic": {
-          "name": "One Dream for Two",
-          "text": "She can step into anyone's dream as herself, and both remember it on waking."
+          "name": "Dreamwalking",
+          "text": "She can enter anyone's dream as herself, and both remember it on waking."
         }
       },
       "variant": 1

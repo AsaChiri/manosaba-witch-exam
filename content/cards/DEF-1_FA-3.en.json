@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Fantasist",
+  "copingSub": "FA-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Fantasist",
+  "tag": "DEF-1_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The other girls brought {WITCH_NAME} their troubles and called her the one they could rely on. When too many of them crowded around her in the lounge, she vanished, and they found her in the library.",
+          "One evening her roommate sent her to watch a film with the others in the recreation room and went off to shower. She sat alone in the dark in the back row, and she was in her seat when the lights came on. After the film, a girl went to shower and found the roommate dead on the soapy floor, and everyone believed the roommate had slipped and fallen while she was alone in the shower room.",
+          "At the trial, a girl said she had passed the back row on her way out and seen soapy shoe prints under {WITCH_NAME}'s empty seat, and the dried soap could still be seen there. The only soapy water had been on the shower room floor, so whoever left those prints had stood in the shower room. Yet no wet marks led from the door to the seat, so {WITCH_NAME} had reached her seat without walking, the way they had all seen her leave the lounge.",
+          "During the film she had used her Magic to go to the shower room and had pushed her roommate, and the back of the roommate's head had struck the edge of the shower stall. Then her Magic took her back to her seat in shoes wet with soapy water.",
+          "When she was a child, long before the prison, everyone praised her as a perfect daughter, and each night she secretly wrote in notebooks about a girl by the sea and pretended she was that girl. Her mother found the notebooks and threw them away, saying her daughter did not need such things, and then told guests at dinner that her daughter never gave her any trouble. After that, her mother searched her room every night.",
+          "In the prison, she kept a sketchbook under her pillow, and at night in her cell she drew herself in it, living in a seaside town. Her roommate often said that she had let her own brother shut himself in his room until he would no longer come out. The roommate saw {WITCH_NAME} skip meals to draw and told her she was afraid that pushing herself so hard was turning her into a witch. The day before the film, the roommate burned the sketchbook in the lounge fireplace in front of the others and said, \"You're the one we all rely on, so stay here with us.\" That night, when she began a new drawing, her roommate took the pencil from her hand and said, \"I'll never let you be alone again.\""
+        ],
+        "epitaph": "She could go anywhere she pictured, except into the one life that was her own.",
+        "epithet": "The Perfect Daughter Who Lived Elsewhere",
+        "execution": [
+          "A sketchbook taller than a girl rose from the execution stand and stood open on its spine, its pages made of wooden boards. A seaside town was drawn in pencil on the left page; the right page was blank, and straps held her with her back against it. She shut her eyes, and when she opened them she was still on the page. Then the left page swung over and shut on her, pressing her flat against the blank one."
+        ],
+        "magic": {
+          "name": "Teleportation",
+          "text": "She can appear at once in any place she pictures, with everything she wears and carries."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

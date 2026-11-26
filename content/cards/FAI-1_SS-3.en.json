@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Soother",
+  "tag": "FAI-1_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night after lockup, the girl who had studied singing sang through the wall from the cell she had to herself, and {WITCH_NAME} tapped answers back from the next cell. Once, in the lounge, the other girls had watched {WITCH_NAME} tap a cup and make it sing the singer's song in the singer's own voice.",
+          "On the evening before {WITCH_NAME} was to play for all the girls in the lounge, she gave the singer a cup of water, and the singer drank it. That night, {WITCH_NAME}'s roommate heard the singer's faint voice come through the wall as always, between the taps. In the morning, the singer was found dead in her cell, with her bottle of sleeping drug nearly empty beside her. Everyone believed she had sung as usual and then swallowed too many pills alone behind her locked door.",
+          "At the trial, the roommate searched the singer's phone for a farewell message and found recordings of her song from every night but the last. The singer had not sung that night. The voice had come from something {WITCH_NAME} tapped, just as the cup in the lounge had once sung. On the afternoon of that last day, {WITCH_NAME} had taken the pills from the singer's bottle and stirred them into the water.",
+          "Years before she came to the prison, when {WITCH_NAME} was small, she beat on an upturned bucket without thinking, and the leader of the town band told her mother she was a born drummer. At the town festival the band went quiet for her drum part. She lost the beat at once, and the whole square stood silent, looking at her.",
+          "In the prison, she tapped cups and tables during every hour of free time. One evening she tapped a tune on the dining table without thinking, and the singer, who could name any tune from its first notes, told all the girls it was the best new tune she had ever heard. The singer asked {WITCH_NAME} to play a new tune of her own in the lounge at the end of the week, so that everyone would hear what {WITCH_NAME} could do. After that, whenever {WITCH_NAME} tapped a tune alone in her cell, the singer's voice came through the wall and said which old song it was."
+        ],
+        "epitaph": "She could make the whole world sing, and never once believed a song was hers.",
+        "epithet": "The Drummer Who Lost the Beat",
+        "execution": [
+          "A glass bell jar taller than a girl rose from the execution stand and closed over {WITCH_NAME}. A pump on top of the jar began to draw the air out. She tapped the glass, and each note rang fainter than the last, until her taps made no sound at all. The last of the air left the jar, and her chest heaved for a breath that was not there. Her fingers slid down the glass and stopped."
+        ],
+        "magic": {
+          "name": "Ringing Touch",
+          "text": "Anything she taps rings out with whatever musical sound she wants it to make."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

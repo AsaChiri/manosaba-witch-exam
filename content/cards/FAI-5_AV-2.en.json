@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Avoider",
+  "tag": "FAI-5_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl suggested a game or a quiz, {WITCH_NAME} used her Magic to vanish and turned up somewhere else. Her roommate, a younger girl slow with numbers, pinned every puzzle {WITCH_NAME} solved above her own bunk and showed each one to the others. Every evening the roommate broke the ice on the fountain so the birds could drink.",
+          "One evening after the first snow, a prisoner taking photos of the courtyard saw the roommate lying with her head on the fountain's stone rim. The prisoners ran out across the snow, found ice on the stones by her head, and believed she had slipped. In her bunk lay a notebook wrapped as a present for {WITCH_NAME}, with every puzzle from the wall glued inside.",
+          "At the trial, a girl looking at one of the photos, taken before anyone ran out, noticed two boot prints beside the body with no tracks to or from them. Someone had been set down there by Magic, and everyone had watched {WITCH_NAME} use hers to move wherever she chose. She had stepped from the library to the fountain, pushed her roommate onto the rim and stepped back.",
+          "Long before the prison, when {WITCH_NAME} was a child, she won every mental arithmetic contest in her town, and her father pinned up each certificate and showed it to every visitor. Then she came fourth at a regional contest, and the next week he took them down and stopped talking about her.",
+          "The afternoon before the roommate died, she suddenly read out a long sum for {WITCH_NAME} to add in her head, so the others could see how fast {WITCH_NAME} was. Her answer was wrong. The roommate said, \"It's all right,\" and asked nothing more that day.",
+          "That evening, in the cell they would share every night to come, {WITCH_NAME} found the wall above the roommate's bunk bare."
+        ],
+        "epitaph": "She could be anywhere in an instant, yet never stayed long enough to be loved for being ordinary.",
+        "epithet": "The Certificate on the Wall",
+        "execution": [
+          "A tall cork board rose from the execution stand, with {WITCH_NAME} clipped to it by the wrists and ankles. A pushpin as long as a spear slid out, aimed at her chest. She tried to vanish but stayed where she was. The pin drove through her chest and fixed her to the board, which stayed standing."
+        ],
+        "magic": {
+          "name": "Teleportation",
+          "text": "She can move herself, with whatever she wears or carries, anywhere in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

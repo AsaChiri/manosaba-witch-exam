@@ -10,23 +10,26 @@
     {
       "fields": {
         "crime": [
-          "Her mother ate supper beside her with her eyes on her phone, answering everything with \"Mm,\" and left her the heel of the loaf. {WITCH_NAME} tasted a feast in it, and pictured someone asking about her day.",
-          "In the prison, one girl carried supper trays down the cell corridor to the prisoners who skipped supper, because no one should eat alone. She would sit on their bunk until the plate was clean, thumbing through messages and stealing one bite.",
-          "{WITCH_NAME}, alone in her cell, skipped supper three evenings running, until the tray stopped at her bars. She told the girl about her mother's suppers. The girl answered \"Mm\" without looking up from her phone. {WITCH_NAME} turned to her plain bread and filled her senses with her feast: a warm hand in hers, and someone asking about her day.",
-          "The prisoners found the girl dead on the floor of {WITCH_NAME}'s cell, her throat clawed raw. {WITCH_NAME} was still smiling at her feast, her arm bloodied and the dead girl's hand locked on it, and she was holding on to that hand. In the trial court she said only, \"Someone held my hand.\" No one believed her. The prisoners ruled that she had strangled the girl, that the girl had clawed her arm trying to fight her off, and that she had gone to her feast to hide from what she had done.",
-          "In truth, the girl had torn a bite from {WITCH_NAME}'s bread while laughing at a message, one bite, as from every plate. She choked without a sound, clawing at her own throat, then at {WITCH_NAME}'s arm. And at her feast, {WITCH_NAME} felt a warm hand in hers and held it, smiling."
+          "{WITCH_NAME} once used her Magic to bring out a tall woman no prisoner had ever seen, who wore a flowered apron that buttoned at the back with flower-printed buttons. The woman brushed {WITCH_NAME}'s hair while the other prisoners touched the woman's hands.",
+          "One evening a prisoner came to shower and found a girl dead on the wet floor, the back of her head broken on the tiles and a crushed bar of soap under her heel. Everyone believed she had slipped.",
+          "At the trial, that prisoner said a flower-printed button had been lying in the floor drain beside the body. No prisoner's clothes had buttons like that, and the only stranger anyone had seen was the woman in the apron.",
+          "On the evening the girl died, {WITCH_NAME} had brought the woman out in her cell and sent her to the shower room without anyone seeing her. The woman hugged the girl, then threw her down so that her head hit the tiles, and the girl tore a button from the woman's back. The woman crushed a bar of soap under the girl's heel and walked back to the cell door, where {WITCH_NAME} let her vanish.",
+          "Years before {WITCH_NAME} came to the prison, her mother went out every evening, and {WITCH_NAME} talked aloud to made-up people in the empty chairs. When she begged her mother to stay, her mother pointed at the chairs, said, \"You have plenty of company,\" and left.",
+          "The dead girl had been the eldest of seven children at home. She always went to whichever little one was crying, and she was scolded whenever she stayed with one who had stopped.",
+          "In the prison, she began coming to {WITCH_NAME}'s cell every evening to sit with her and mend her clothes. One evening she was late, and {WITCH_NAME} brought out the woman to wait with her. The girl came to the door, saw {WITCH_NAME} laughing with the woman, said, \"You have someone now, you don't need me,\" and went away smiling.",
+          "From then on she spent every evening washing other prisoners' clothes in the shower room. Each time {WITCH_NAME} asked her to come back, she said, \"You're fine, you always manage,\" and went back to the washing."
         ],
-        "epitaph": "The one hand that ever reached for her, she held as a dream.",
-        "epithet": "She Who Feasted on Plain Bread",
+        "epitaph": "She could make anyone stay, but she only wanted someone who chose to.",
+        "epithet": "Fine on Her Own",
         "execution": [
-          "A long supper table rises, and on it lies a single loaf that runs the whole length of the board. She is strapped on her back across the far end, her throat just past the end of the loaf. A bread knife saws down through the loaf, slice after slice, stepping toward her with each cut. The loaf falls away down the table one slice at a time, until only the heel is left, resting against her cheek. The next slice saws down across her throat. She lies still on the board, the knife resting in the last cut."
+          "A tall wooden figure of a woman in a flowered apron rose from the execution stand, its face a blank board and its arms held wide open. {WITCH_NAME} stood bound against its front, inside those arms. The arms folded slowly inward, as if to hug her, closed around her chest and kept tightening until they lay flat against the apron."
         ],
         "magic": {
-          "name": "Waking Dream",
-          "text": "She can fill all five of her senses with anything she imagines, as vivid as waking life."
+          "name": "Imagined Company",
+          "text": "She can bring someone she imagines into the real world, alive, for as long as she likes."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

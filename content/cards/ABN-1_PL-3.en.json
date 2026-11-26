@@ -10,27 +10,47 @@
     {
       "fields": {
         "crime": [
-          "Every evening in the reception room, {WITCH_NAME}'s roommate mended her own things. {WITCH_NAME} could reach into a pocket and pull out new ones, but her roommate always refused: \"Then it wouldn't be mine.\" She darned so finely that no one could find where the hole had been.",
-          "At supper in the dining hall, the roommate pulled {WITCH_NAME}'s sweater off her across the table. Both elbows were worn through from all that reaching into pockets. \"Both elbows. That's my evening. You'll be all set by lockup.\"",
-          "On their last night together, {WITCH_NAME}'s mother had sat up mending every hole in her daughter's clothes. \"Now you're all set.\" In the morning the clothes lay folded at the foot of her bed, and her mother was gone.",
-          "Straight after supper, in the reception room, the roommate threaded her needle for the first elbow. {WITCH_NAME} took the sweater out of her hands, wound the sleeves round her roommate's throat and twisted until she went still.",
-          "Minutes later, {WITCH_NAME} was sitting in the lounge without her sweater, reaching into her pocket and pulling out whatever anyone asked for. The others came and went until lockup; she never once left.",
-          "At lockup, the prisoners found the roommate dead in her chair in the reception room, the sweater folded on her knee, both elbows whole. In the trial court they concluded that she had darned both elbows and been killed late in the evening, while {WITCH_NAME} sat among them in the lounge.",
-          "Then one prisoner turned an elbow inside out to look at her last darn. The knit was unbroken. There was not one strand of darning wool.",
-          "Standing over the body, {WITCH_NAME} had reached elbow-deep into her pocket and drawn the sweater out whole. Her roommate had died before the first darn, with {WITCH_NAME} beside her."
+          "{WITCH_NAME} mended whatever the prisoners brought her, holding each broken thing until it was whole, and she never turned one away. Every morning one girl brought her something broken and sat beside her at the dining table while she fixed it, and every evening that girl practiced pool alone in the recreation room.",
+          "One evening a prisoner went up to the recreation room and found the girl dead beside the pool table, with blood on its edge. Every black-painted cue stood whole in the rack and nothing in the room was broken, so the prisoners believed she had slipped and hit her head on the table.",
+          "At the trial, the prisoner who had washed the blood from the dead girl's hair showed everyone a splinter of black-painted wood she had found in the wound. So a cue had broken against the girl's head, and someone had made it whole before it went back in the rack, and only {WITCH_NAME} could make broken things whole with her hands.",
+          "That evening {WITCH_NAME} had walked into the recreation room while the girl practiced alone and hit her on the head with a cue. The cue snapped, and the girl fell dead against the edge of the table. {WITCH_NAME} held the broken cue until it was whole, put it back in the rack and walked out.",
+          "Years before, when {WITCH_NAME} was a child, she glued her best friend's broken toys back together every day. One afternoon her friend said, \"Thank you for everything,\" and from the next day on brought her nothing and never spoke to her again.",
+          "In the prison, the day before the girl died, a prisoner told the girl that {WITCH_NAME} only mended things so that no one would leave her. The next morning the girl sat down empty-handed, smiled and said gently, \"Thank you for everything, but you don't have to mend my things anymore.\" Then she got up and left the table."
         ],
-        "epitaph": "In the end, it was she who left the sweater folded and whole, and went away.",
-        "epithet": "Never Empty-Handed",
+        "epitaph": "She could mend anything that broke, but never believed that anything whole would stay.",
+        "epithet": "The Mender Who Never Says No",
         "execution": [
-          "She is stretched face-up over a towering wooden darning mushroom, her wrists and ankles stitched to its rim with grey wool. Then a great darning needle threaded with grey wool comes down until the point hangs above her heart.",
-          "The needle darns back and forth through her chest, row after row, in at one side and out at the other, drawing the wool behind it. At last it pulls the final strand tight and lifts away. Over her heart lies a neat grey darn, and she does not move."
+          "A tall funnel rose above {WITCH_NAME}, who knelt with her open hands chained. Broken bowls began to pour from it into her hands, and each one turned whole and slid off onto the floor. The bowls came faster than she could hold them and piled up around her, until the heap of broken bowls closed over her head."
         ],
         "magic": {
-          "name": "Bottomless Pocket",
-          "text": "She can reach into any pocket, bag or box and pull out whatever she names, however big."
+          "name": "Good as New",
+          "text": "She can take any broken thing in her hands and make it whole and working again."
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "In the mansion, {WITCH_NAME} did whatever any prisoner asked, and whatever chair or basket a girl needed floated one step behind her to where it was wanted.",
+          "A girl in red shoes sat on the upper railing with the others every evening. One evening before lockup, the others went down to their cells and left her there, and the next morning a prisoner found her dead on the courtyard path below. Everyone believed she had fallen.",
+          "At the trial, a prisoner pointed to a heel mark, as red as the dead girl's shoes, that ran up the hall wall across from the railing to a point higher than any girl's head. No fall could have put her feet there, and no girl could lift another so high, so she had been carried through the air, the way chairs and baskets floated beside {WITCH_NAME}.",
+          "On the evening of the death, {WITCH_NAME} had raised the girl high in front of her, and the girl's heel scraped up the wall. Then she turned and carried her out over the courtyard, and when the girl said, \"Let me go,\" she let her go.",
+          "Years before, as a child, she walked to school beside a neighbor girl who had a weak leg and leaned on her shoulder. The neighbor girl asked her for help learning to walk alone, so every evening she walked beside her until she could. From the first morning she could walk alone, the neighbor girl went to school with other girls and never walked with her again.",
+          "Weeks before the death, the girl in red shoes was too afraid of heights to walk along the railing, and she asked {WITCH_NAME} to help her. Every evening she walked the girl along it, holding her hand, until the girl was no longer afraid, and after that the girl never took her hand again.",
+          "On that last evening, when {WITCH_NAME} came back up to the hall for her, the girl got down from the railing and said, \"You look tired from everyone's errands, so you don't have to come up for me any more.\""
+        ],
+        "epitaph": "Only once was she asked to let go, and she could not say no.",
+        "epithet": "Everyone's Shoulder to Lean On",
+        "execution": [
+          "A tall iron frame rose with {WITCH_NAME} chained upright inside it. A wide iron tray came down, and chains locked her raised hands to it. Iron baskets dropped onto the tray one after another. Her arms bent, the tray came down onto her head, and the baskets kept dropping until the tray pressed her flat to the floor of the frame."
+        ],
+        "magic": {
+          "name": "At My Side",
+          "text": "She can keep anything she chooses in one spot beside her, wherever either of them goes."
+        }
+      },
+      "variant": 3
     }
   ]
 }

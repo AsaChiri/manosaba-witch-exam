@@ -10,23 +10,21 @@
     {
       "fields": {
         "crime": [
-          "Every evening at dusk, {WITCH_NAME} puts on a show in the courtyard. One girl never joins the crowd. She folds one paper flower a day, watches alone from the upper railing, and drops the flower on the last note. {WITCH_NAME} catches every one and keeps them all.",
-          "One evening before the show, {WITCH_NAME} climbs up to the railing and sings for the girl alone: the song she wrote about being afraid of the dark. The girl smiles, sets that day's flower on the rail and says, \"Sing that one tonight. I'll throw you this.\"",
-          "The first time {WITCH_NAME} sang it, at nine, her mother kissed her, called her \"my little sunshine,\" and turned out the light.",
-          "Now she grips the girl by the shoulders and drives her head against the iron rail until the girl goes still. The halls upstairs are empty; below, the crowd is gathering.",
-          "She sings the dusk show. Brooms and chairs dance around her to her song, and the crowd claps as it does every night. She ends on her last note beneath the railing, and the girl's flower leaps from the rail and flutters down into her hands.",
-          "After the show, a prisoner goes up to the second-floor hall and finds the girl dead at the foot of the railing, while {WITCH_NAME} is still down in the courtyard among the crowd.",
-          "In the trial court, the prisoners conclude that someone went inside and killed the girl after she dropped her flower, while {WITCH_NAME} stayed among them. She hands over the last flower as proof. A prisoner unfolds it. Inside the petals are dried drops of the girl's blood.",
-          "Then the prisoners see it: the flower was bloodied on the rail before it ever fell. No living hand threw it. It leapt to her song."
+          "Every few evenings, {WITCH_NAME} put on a show in the lounge, and the cups, chairs and brooms danced while she sang. The prisoners loved it, and they always told her what a bright smile she had. One girl used to doze in the corner of a sofa before each show, then sway to the songs with her eyes still closed.",
+          "At the last show, everyone saw that girl swaying as usual while {WITCH_NAME} sang in front of them. When the final song ended, a prisoner went over to wake her and found that she wasn't breathing.",
+          "At the trial, that prisoner said, \"When I took her hand, her arm was already stiff.\" A body grows stiff only hours after death, so the girl had died before the show began. What swayed on the sofa was no more alive than the chairs.",
+          "That afternoon, the two of them had drunk tea alone in the lounge, as they did on every show day. When the girl dozed off afterward, {WITCH_NAME} pressed a cushion over her face until she stopped breathing. In the evening she sang, and she made the dead girl sway to her songs.",
+          "When {WITCH_NAME} was a child, she sang for her family's guests, and her mother would hug her and praise her bright smile. One night she told her mother that she felt unhappy and alone. Her mother laughed fondly and said, \"You? You are always smiling.\"",
+          "On the day of her last show in the prison, she told the girl the same thing over their tea. The girl laughed fondly and hugged her. \"You?\" she said. \"You are the brightest girl here. Sing tonight and you will feel better.\" Then she settled into her corner of the sofa and closed her eyes."
         ],
-        "epitaph": "Even her one true song was only ever applauded.",
-        "epithet": "Sunshine Afraid of the Dark",
+        "epitaph": "She sang every song she knew, except the one about herself.",
+        "epithet": "The Songbird Behind the Smile",
         "execution": [
-          "On the execution stand rises a paper flower taller than she is, and she kneels at its heart. One by one, the petals fold in over her, pressing flat against her face, until she is shut inside a tight bud. She hums, and the closed bud sways and spins in time, fold over fold, never opening. It sways slower, and slower, until it stands still."
+          "A glass dome rises from the execution stand with {WITCH_NAME} chained inside, and water starts pouring in. She sings, and the water spins and leaps in time with her song. The spectators watch it dance, but her voice does not come through the glass. Her lips are still moving when the water rises over her head."
         ],
         "magic": {
-          "name": "Everything Dances",
-          "text": "She can make the objects around her dance in time to whatever she sings or hums."
+          "name": "Dance to My Tune",
+          "text": "She can make things that are not alive dance in time to any tune she sings or hums."
         }
       },
       "variant": 1

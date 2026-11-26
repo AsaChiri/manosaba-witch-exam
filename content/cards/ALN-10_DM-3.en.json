@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Doomer",
+  "tag": "ALN-10_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl raised in a mountain village without phones was proud of everything she had learned there, and she never asked anyone how to use her phone. Each time she lost it, {WITCH_NAME} asked aloud where it was and walked straight to it, and the two began spending their days together.",
+          "One morning the village girl threw a pile of papers down the garbage chute, and afterwards she couldn't find her phone. At dinner she asked {WITCH_NAME} to find it, and {WITCH_NAME} said, \"Later.\" After dinner, girls in the second-floor hall watched the village girl search alone under the courtyard trees until dark.",
+          "The next morning a prisoner found her face down in the fountain, her forehead cut and her phone in the water beside her, and everyone believed she had reached for it, slipped and struck the rim.",
+          "At the trial, a prisoner looked into the phone's charging port and found it packed with ash. The phone had gone down the chute into the incinerator with the papers, and its owner had searched for it until dark without finding it, so someone else had taken it out and brought it to the fountain. No girl opens a closed incinerator for a lost phone unless she knows it is there, and the girl who had always found this phone by asking was {WITCH_NAME}.",
+          "After dark she had asked aloud where the phone was, heard that it lay in the incinerator, and pulled it from the ash. In the courtyard she struck the village girl's forehead against the fountain's rim and held her face under the water, then rinsed the phone, wiped it and dropped it in beside the body.",
+          "Years before the prison, at fourteen, she had been the one quiet child in a loud family, and she had asked a group of girls who wrote stories together if she could join them. The oldest of them said they would tell her next week, said the same every week after, and left the school without ever answering.",
+          "Not long before the death, {WITCH_NAME} sent the village girl a friend request, and for a week, each time she asked about it, the village girl smiled and said, \"Tomorrow, I promise.\" Then, alone in her cell, {WITCH_NAME} asked aloud whether the village girl would ever accept, and she heard: \"No.\""
+        ],
+        "epitaph": "She could hear the answer to any question, but she never asked whether she was wanted.",
+        "epithet": "The Question No One Answered",
+        "execution": [
+          "A tall clock rose from the execution stand, and {WITCH_NAME} lay strapped on her back to a board beneath its pendulum, which ended in a curved steel blade. The clock's hands stood at one minute to the hour and never moved. The blade swung back and forth above her and came a little lower with each tick, until its edge reached her chest and cut deeper with every swing."
+        ],
+        "magic": {
+          "name": "Whispered Answer",
+          "text": "When she asks any question out loud, she hears the true answer whispered back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -10,23 +10,23 @@
     {
       "fields": {
         "crime": [
-          "Every evening, a girl played pool alone in the recreation room, talking the whole time to {WITCH_NAME}, who sat faded out of sight on the bench against the wall. {WITCH_NAME} never stayed for a goodbye. Before anyone could say one, she slipped out unseen, and the door swung open by itself. Every time, the girl called goodbye after the door.",
-          "Tonight, the girl reached the bench first. She took {WITCH_NAME}'s hand and said goodbye, slowly. {WITCH_NAME}'s mother had once held that hand and said goodbye just as slowly, every morning for a week. On the eighth morning, her mother was gone.",
-          "{WITCH_NAME} opened the door and let it swing shut, but stayed in the room. \"See you tomorrow!\" the girl called after it. As she bent over the table to take her shot, {WITCH_NAME} slammed her head into the pool table until the girl lay still.",
-          "Out in the second-floor hall, the prisoners heard \"See you tomorrow\" and watched the recreation room door until the lockup call. No one came out. In the trial court, they ruled that the girl had slipped while playing alone and struck her head on the pool table.",
-          "Then the prisoner who had found her remembered sinking onto the bench against the wall. It had still been warm. The prisoners understood at last: {WITCH_NAME} had sat there, faded out of sight, until they walked in."
+          "In the recreation room, a few prisoners once tried to pull a pool cue out of {WITCH_NAME}'s hand, and none of them could. In the evenings her roommate, who always wore gloves, sat on the upper railing and leaned out over the courtyard while {WITCH_NAME} held her gloved hand.",
+          "One Sunday evening, a prisoner by the fountain heard a scream, looked up, and saw the roommate fall to her death on the fountain's rim. Up at the railing, {WITCH_NAME} stood holding an empty glove and crying out, \"Her hand slid right out of it!\" The prisoners believed her Magic had held the glove and the fall was an accident. Among the roommate's things they found her sketchbook, with \"For you\" on the first page and drawings of the two of them on the railing, holding hands.",
+          "At the trial, a prisoner noticed that the glove was inside out. When someone holds a glove and the wearer's hand slips out of it, the glove stays right side out. On that Sunday evening, sitting on the railing, the roommate had peeled off her glove, handed it to {WITCH_NAME}, and put her bare hand in {WITCH_NAME}'s other one. Nothing could have pulled that hand out of hers.",
+          "Years before {WITCH_NAME} came to the prison, when she was small, her older sister held her hand on the way to school every morning. One Saturday she found her sister's bags packed, and she learned from a neighbor that her sister was leaving for a school in another city, and that the whole family had known for a month. She locked herself in her room and never came out to say goodbye.",
+          "In the prison, the week before that Sunday, her roommate took her sketchbook to the library alone every afternoon. \"Don't come,\" she said, smiling. At the end of the week she said, \"Meet me at the railing on Sunday evening. I want to tell you something.\" On the railing, the roommate began, \"There is something I have to tell you,\" and {WITCH_NAME} opened her hand."
         ],
-        "epitaph": "The one time she stayed after a goodbye, it had only meant tomorrow.",
-        "epithet": "Gone before every goodbye",
+        "epitaph": "No one could ever take a hand from hers; she lost the one she loved by opening it.",
+        "epithet": "The Hand That Never Let Go",
         "execution": [
-          "In the trial court, an iron doorway stood on the execution stand. She was chained upright inside it, one wrist fastened to each side of the frame. The iron door swung shut on its own, into her head and chest. It swung open and shut again, and again, and again. When it finally came to rest, it hung ajar against her slumped body. It could not close."
+          "A tall iron frame rose from the execution stand, with iron hands reaching out from every side of it. Two of them caught {WITCH_NAME} by the wrists and pulled her in. More hands closed on her arms, her shoulders and her waist, and held her still. One closed around her throat. Slowly they all tightened, and not one of them let go."
         ],
         "magic": {
-          "name": "Fade Out",
-          "text": "She can turn invisible."
+          "name": "Fast Hold",
+          "text": "Nothing she holds in her hand can be pulled away from her until she lets go."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "cell": "MB|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Wall-of-Anger",
+  "tag": "MB-6_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} snapped at any girl who asked how she felt, and she made her skin too hot to touch whenever anyone came near.",
+          "One evening, before the others gathered in the lounge, her roommate went out to sit on the stone rim of the courtyard fountain, as she did every evening. Soon the girls in the lounge saw it begin to rain, and a while later {WITCH_NAME} came in from the entrance hall with her hair and clothes dry. When her roommate did not come back, one girl went out and found her dead by the fountain, her head cut on the rim and the ground under her as wet as the ground around it. Everyone believed {WITCH_NAME}'s roommate had slipped off the wet rim and struck her head.",
+          "At the trial, the girl who had sat beside {WITCH_NAME} said that before anyone went out, she had seen dry crumbs of mud fall from {WITCH_NAME}'s shoes onto the lounge floor, and the crumbs still lay there. The path only turns to mud once rain has wet it, and wet mud does not dry to crumbs that fast without great heat. {WITCH_NAME} had followed her roommate outside, and when the rain began, she had struck her roommate's head against the rim. Then she made her body hot enough to dry her hair, her clothes and her shoes before she came back in.",
+          "Back when she was a girl at school, her only friend asked her to write a letter saying what she truly felt about the friend, and promised no one else would ever read it. The whole class had known that the friend had bet {WITCH_NAME} would write it, and when the friend read it aloud to them the next morning, they laughed.",
+          "One cold night in the prison, while {WITCH_NAME} warmed their cell with her Magic, she told her roommate, \"You're the first one I've wanted close since school.\" Her roommate, who always said whatever she thought, told the other girls what {WITCH_NAME} had said and asked them to help her throw {WITCH_NAME} a party in the lounge so that they would stop keeping away from {WITCH_NAME}. Then {WITCH_NAME} walked into the library as one girl was repeating her words to the rest, and they all fell silent and smiled at her. That night, her roommate told her to come to the lounge the next evening, when everyone would be there."
+        ],
+        "epitaph": "The one time she let someone in, nobody was laughing.",
+        "epithet": "The Ember Too Hot to Hold",
+        "execution": [
+          "A stone statue of a girl with her arms held open rose in front of {WITCH_NAME}. Its arms swung shut around her and pressed her to its chest. She made her body scorching hot, and steam rose from the stone, but the arms did not open; they closed tighter and tighter around her."
+        ],
+        "magic": {
+          "name": "Burning Skin",
+          "text": "She can make her own body as warm or as hot as she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

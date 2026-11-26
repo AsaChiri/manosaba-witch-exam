@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Caretaker",
+  "copingSub": "CT-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Caretaker",
+  "tag": "ED-9_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners often saw a coat or a cup of hot tea appear in {WITCH_NAME}'s empty hands just before someone asked for one.",
+          "After lunch one day, a girl went out through the courtyard door with her sketchbook, while {WITCH_NAME} read in the library and the others sat in the lounge facing that door. No one else used it until free time ended, when a prisoner went to call the girl in and found her dead by the fountain, her blood on its stone rim and the stones around her wet. Since no one else had gone out there, the prisoners believed she had slipped on the wet stones and struck her head on the rim.",
+          "But when they looked down at the body from the second-floor hall, one of them saw a few rope fibers caught on the upper railing above the fountain. The only rope in the prison was in the warehouse, and no one had broken into it, so someone must have used Magic to make the rope that left those fibers. {WITCH_NAME}'s Magic put whatever she made into her empty hands, so at the trial the prisoners found that she had made the rope and climbed down from the second-floor hall.",
+          "After lunch that day, she had left the library for the empty second-floor hall, made a knotted rope, tied it to the railing and climbed down. She came up behind the girl, slammed the girl's head once against the rim and killed her, then splashed fountain water over the stones. Then she climbed back up, untied the rope and hid it in her cell.",
+          "Weeks before, when the girl was new, she shook with cold at night, and every evening she came to {WITCH_NAME}'s cell for a coat and hot tea made just for her. The girl always paid back a favor with a drawing, and one evening she drew {WITCH_NAME}, gave her the drawing and said, \"Thank you for everything. You've done enough for me. From now on I'll look after myself, and you look after yourself too.\" After that she sketched alone by the fountain and stopped coming.",
+          "Years before, as a child, {WITCH_NAME} had got up before dawn every day to help her mother bake bread. When she was twelve, her mother hired a woman to bake bread in her daughter's place and told her, \"You can sleep in now.\" From then on no one woke her in the mornings, and her mother spoke to her only to say goodnight."
+        ],
+        "epitaph": "She had something ready for every need but her own.",
+        "epithet": "The Ready Hands No One Needed",
+        "execution": [
+          "A brick bread oven rose from the execution stand, its iron door open and a fire burning inside. A baker's peel, a long wooden paddle, slid out of its mouth, {WITCH_NAME} was laid on it, and iron straps closed over her wrists and ankles. The peel slid her into the oven, the iron door shut behind her, and the fire rose over her body."
+        ],
+        "magic": {
+          "name": "Open Palms",
+          "text": "Anything she pictures in her mind appears in her empty hands, solid and real."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

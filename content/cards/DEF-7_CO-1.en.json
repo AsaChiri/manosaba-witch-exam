@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-7",
+  "style": "Concealer",
+  "tag": "DEF-7_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the library, {WITCH_NAME} read a picture book to a girl with a bell in her hair. In the recreation room, the others heard lifelike voices, a lion's roar, and the girl's laugh and bell.",
+          "One evening, one of the others called across to the library, \"Is the lion in the book?\" Over the story, the girl's voice answered, \"Yes, hush!\" and her bell rang. Right after \"The end,\" {WITCH_NAME} came out and stayed with the others until lockup.",
+          "In the morning, the girl's roommate found her dead in the library.",
+          "At the trial, the roommate found that the dead girl's bell was packed with cotton. On the girl's phone, the roommate also found a recording made at dinner on her last evening, in which the girl said, \"Now the bell won't ring during the story.\" So the ring had not come from her bell, and no recording could have answered the call. Only {WITCH_NAME}'s Magic made such sounds.",
+          "After that dinner, {WITCH_NAME} had found the girl asleep in her chair and pressed the chair cushion over the girl's face until she died. Then {WITCH_NAME} played a reading recorded that afternoon, answered the call in the girl's voice and made the sound of the bell ringing.",
+          "As a child, {WITCH_NAME} had sung her mother to sleep every night. One night, tired, she stopped mid-song, and from then on her mother played a recording of her instead. In the prison, {WITCH_NAME} had never stumbled while reading, until one evening she stopped mid-story. The next day, the girl with the bell told her, \"You're tired. I'll record you tonight, and you won't have to read to me anymore.\""
+        ],
+        "epitaph": "She would have read on, had anyone asked.",
+        "epithet": "The Unbroken Lullaby",
+        "execution": [
+          "A giant brass gramophone rises with {WITCH_NAME} gagged and strapped across its turntable. It turns, and the horn reads the lion story in her voice. The tone arm lowers a steel needle as long as a spear, and the horn roars as it pierces her chest."
+        ],
+        "magic": {
+          "name": "Every Voice",
+          "text": "She can make her voice sound exactly like anyone or anything."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

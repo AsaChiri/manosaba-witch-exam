@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-1",
+  "style": "Self-Reliant",
+  "tag": "MB-1_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} did everyone's laundry alone. The girls had seen her fold one towel in the shower room, and the towels in the lounge had folded themselves too. When one girl tried to help, she took the basket back.",
+          "That girl had each of the others press a shoe into a tray of wet earth to make a keepsake. {WITCH_NAME} refused, so after it rained the girl dug up one of {WITCH_NAME}'s footprints. Weeks later she showed the others the trays, the earth now dried hard, and said she would surprise {WITCH_NAME} the next day with the one that held {WITCH_NAME}'s footprint.",
+          "Each winter morning the girl went out alone to break the ice on the courtyard fountain for the birds. It snowed that night, and after the snow stopped the others found her dead at the fountain, her forehead cut and her face in the water. Only her own clean footprints led out to her, and they believed she had slipped.",
+          "At the trial, a girl said that when she took out the trays on the morning of the death, the earth in {WITCH_NAME}'s was level, without a scrape, and the footprints in the rest were whole. No hand could do that to hard earth, the girls said, but {WITCH_NAME}'s Magic could, if she had smoothed away a footprint in the snow.",
+          "{WITCH_NAME} had slammed the dead girl's head against the fountain rim and held her face under the water. Back at the door she smoothed her last footprint, and all the rest were gone.",
+          "{WITCH_NAME}'s mother had been won over by her husband's sweet talk and then beaten by him, and when {WITCH_NAME} was small, her mother left all the housework to {WITCH_NAME} and hardly touched the child. But some nights her mother brought home cake, fed it to {WITCH_NAME} on her lap, called her darling, and then pressed the child's palm to the stove. \"Never be fooled by sweetness as I was.\" Once {WITCH_NAME} refused the cake. Her mother coaxed her until she ate, then burned her for giving in.",
+          "This winter, the night before a trial, the girl who was later killed took dinner to a killer and brushed the killer's hair, and the next day what the girl told the court got the killer executed. \"I wanted her to have one good evening first,\" {WITCH_NAME} heard her say.",
+          "Weeks later the girl saw {WITCH_NAME} had a fever, sat her by the fireplace, brought her dinner and brushed her hair. \"Rest tonight. Tomorrow I have something for you.\" {WITCH_NAME} lay awake, her burned palm closed, and when the cells were unlocked she followed the girl to the courtyard."
+        ],
+        "epitaph": "She smoothed away every footprint she had, even the one someone wanted to keep.",
+        "epithet": "The Darling with the Burned Palm",
+        "execution": [
+          "A chair rises with {WITCH_NAME} strapped in it, ringed by iron arms that each end in a white-gloved hand. All the hands begin to stroke her hair, her cheeks and her shoulders. She jerks her head away from one, and every hand draws back at once. Then they come back, gently, and reach for her neck. One closes around her throat, the others close over it, and they squeeze and do not let go."
+        ],
+        "magic": {
+          "name": "Follow Suit",
+          "text": "Whatever she does to one thing also happens to everything like it around her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

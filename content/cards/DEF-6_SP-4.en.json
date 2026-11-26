@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Punisher",
+  "tag": "DEF-6_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Before breakfast, the prisoners found a girl dead on the courtyard path and, by the upper railing, a slip in her writing: \"I'm sorry. It hurts too much, and I can't hold on.\" Her Magic let her feel a girl's hurt by holding her hand, often until she cried. They believed she had jumped.",
+          "At the trial, her roommate showed the prisoners the notebook the slip came from. The dead girl had always pressed hard when she wrote, as she had to on the copying paper at her father's clinic. The next page of the notebook was dented with the words on the slip and, below them, \"But I'll hold your hand longer each day until I find it, and I'll tell no one.\" The words on the slip matched the first dents stroke for stroke, so someone must have removed the rest. Scraping would have roughened the paper, but the slip was smooth. It was as smooth as skin had been after the dead girl, the clinic girl, found splinters in it and {WITCH_NAME} rubbed them out.",
+          "That morning the clinic girl had leaned over the railing as always, and {WITCH_NAME} tipped her over from behind. The girl had dropped a slip meant for {WITCH_NAME}, who picked it up, read it to the end, rubbed out the last lines and left it there.",
+          "Before the prison, a couple adopted {WITCH_NAME} from a children's home. After a month the wife brought her back and said, \"She's done nothing bad. Something is wrong with her, and I can't say what.\" She asked what, so she could stop it, and the wife shook her head. When another couple sent her a dress, she cut it up.",
+          "In the prison she rubbed out three ribbons the clinic girl gave her, then wore a fourth. When another girl kept fainting and the clinic girl found no cause, everyone feared that the fainting girl was turning into a witch, and they kept away from her.",
+          "On her last evening, the clinic girl held {WITCH_NAME}'s hand and let go in tears. \"Something is wrong in you. I can't tell what.\" {WITCH_NAME} begged her to tell no one. \"I'm scared for you,\" the clinic girl said. \"I'll ask everyone at breakfast. Someone may help.\" That night {WITCH_NAME} rubbed out the ribbon."
+        ],
+        "epitaph": "She would have rubbed it out, if only someone had told her what it was.",
+        "epithet": "The Fault No One Could Find",
+        "execution": [
+          "An upright iron frame rises, ringed with long steel needles that point inward, with a glass sign above it. Iron bands close around {WITCH_NAME}'s wrists, ankles and waist and hold her standing. One needle slides through her hand and draws out again, and the sign lights up: \"Nothing found.\" A needle goes through her arm, and another through her shoulder, and each time the sign lights up with the same words.",
+          "\"What are you looking for?\" she asks. No one answers.",
+          "All the needles drive in together through her chest and throat, and the sign lights up: \"Nothing found.\""
+        ],
+        "magic": {
+          "name": "Rubbing Out",
+          "text": "She can rub out any part of anything she touches and leave the rest whole."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

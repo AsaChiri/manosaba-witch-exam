@@ -1,0 +1,31 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Concealer",
+  "tag": "MB-2_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening in the crowded shower room, a girl fell on the wet floor by the door and hit her head on the tiles. The prisoners saw no one near her and believed she had slipped. One of them took a photo when they found she was dead.",
+          "At the trial, that prisoner's photo showed one clear patch on the fogged tiles by the door, the shape of a standing girl. \"Steam fogs every tile,\" she said. \"Someone stood there until just before the fall.\" No one had seen any girl there, but every evening they had seen the water in the corner shower break over the shape of {WITCH_NAME}, who used her Magic to hide so that no one would look at her.",
+          "She had come to the shower room meaning to kill the girl before breakfast the next morning. Unseen against the tiles by the door, she pushed the girl, who was walking past, and while the others crowded around the body, she went back to her shower.",
+          "When she was nine, she had told her teacher she could not read and asked her to tell no one. The next morning the teacher told the class, and they took turns reading every lesson aloud to her while the rest watched. At an earlier trial here, she had nodded while looking at notes she could not read. Most evenings, the girl she later killed read picture books aloud in the library, as she had read to her little sisters. One evening the girl asked her to read a page. \"I can't read,\" she said. \"Don't tell anyone.\" So every evening the girl taught her her letters. On the last evening, the girl said, \"At breakfast I'll tell the others, so they can read to you if I'm killed.\""
+        ],
+        "epitaph": "The one girl who learned to read her was the one she could not let speak.",
+        "epithet": "The Book No One Could Read",
+        "execution": [
+          "A glass case rises, its back papered with flowers, and brass clasps hold {WITCH_NAME} standing against it. Her Magic covers her in the same flowers. A frame of long pins, one facing each flower, slides in and drives through those on her chest and face."
+        ],
+        "magic": {
+          "name": "Wallflower",
+          "text": "She can make her body and clothes match whatever is behind her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

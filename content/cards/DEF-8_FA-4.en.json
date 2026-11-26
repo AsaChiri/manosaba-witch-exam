@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Fantasist",
+  "copingSub": "FA-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Fantasist",
+  "tag": "DEF-8_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once at the pool table, {WITCH_NAME} missed a hard shot, laughed and said, \"Missing is how I win,\" and sank every shot after it as the others watched. She had a short left leg, so she took the stairs one step at a time.",
+          "One afternoon she fell at dance practice in the lounge and scraped her knee, and her roommate wrapped it in a bandage held by a small metal clip.",
+          "That evening at the dance, the roommate said, \"These shoes slip,\" and went down to their cell to change. {WITCH_NAME} started the next song on her phone, said, \"I'm off to the shower room,\" and was back before it ended. After the dance, the girls heading downstairs found the roommate dead at the foot of the stairs, still in her dance shoes, and believed she had slipped.",
+          "At the trial, one girl noticed a bandage clip between the roommate's fingers, and saw that {WITCH_NAME}'s bandage, which had been held by a clip at the dance, was now tucked in. A girl who took the stairs one step at a time could not have reached those stairs and come back within one song, unless her Magic had made her a master runner, as it had made her a master at the pool table.",
+          "She had fallen once as she broke into a run, then raced to the stairs, called to the roommate from the top, and, as the roommate turned, pushed her. As the roommate fell, she grabbed at {WITCH_NAME}'s bandaged knee.",
+          "When {WITCH_NAME} was twelve, she had practised running every evening for her school race. On the morning of the race, her mother had the teacher take her name off the list, saying, \"You'd only fall in front of everyone.\" She watched the race beside her mother and never tried to run again.",
+          "At the dance practice that afternoon, she had said, \"Falling is how I'll learn the dance.\" The roommate had once looked after her own grandmother, who fell on the stairs and never got out of bed again. \"You'll only fall again,\" the roommate said, and she took {WITCH_NAME} out of the dance, asked her to play the music instead, and laid a hand on the bandaged knee. \"From now on, you tell me before you try anything.\""
+        ],
+        "epitaph": "All she ever asked was to be allowed to fall once.",
+        "epithet": "The Runner Kept Off the Starting Line",
+        "execution": [
+          "A high, narrow iron beam rose over a bed of iron spikes. She was made to stand at one end, and the beam began to shake from side to side. Her short left leg slipped off, and she fell back onto the spikes."
+        ],
+        "magic": {
+          "name": "Failing Forward",
+          "text": "Anything she fails at once, she can do like a master from then on."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

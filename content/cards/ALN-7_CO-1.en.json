@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Concealer",
+  "tag": "ALN-7_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore her hair like three other girls, and every evening they played pool. They needed four, so if she was late, they came for her. Once she made all four look like one of them, and they fooled everyone.",
+          "When she had a fever, they asked a pool hall owner's daughter, who had never seen them play, to take her place. Her palm, blue with chalk, marked whatever she touched. Once {WITCH_NAME} was well again, she found the three playing with the pool hall girl, and from then on {WITCH_NAME} sat on the bench.",
+          "One evening the pool hall girl left for her usual walk to the lake, her palm still blue. Later, from the lounge, the three saw her put that palm on the wall of the entrance hall, pull up the heel of her shoe and go out. Minutes later, too soon for a walk to the lake and back, {WITCH_NAME} joined them until lockup.",
+          "In the morning the girl was found dead in the shallow lake. They thought she had slipped and hit her head on the rocks.",
+          "At the trial, one of the three said, \"This morning her blue chalk was on the recreation room door but not on the entrance hall wall.\" A chalky palm would have marked the wall, so someone had made herself look like the pool hall girl. {WITCH_NAME}'s Magic could do that, and the lounge no longer cleared her.",
+          "She had followed the girl to the lake, struck her with a stone and rolled her into the water. Back inside, she made herself look like the girl, went out past the three and came back in through the medical room.",
+          "The evening before, she had stayed in her cell, and no one came. The next day the pool hall girl asked, \"What did you think of my last shot last night?\" and the three waited. \"It was a good shot,\" {WITCH_NAME} said, and decided to kill the girl, so that the three would be one short and come for {WITCH_NAME}. Back at school, she had taken a train to the sea with four friends. She got off at a stop to buy them drinks, and the train left without her. She waited until evening, and no one called. The next day one asked, \"How did you like the sea?\""
+        ],
+        "epitaph": "She could look like any one of them, and all she wanted was for one of them to look for her.",
+        "epithet": "The Empty Seat No One Noticed",
+        "execution": [
+          "A giant picture book with iron covers rises and stands open. A row of paper girls stands up across the fold between its pages, every one of them with {WITCH_NAME}'s face. There is one gap in the middle of the row, and she is strapped upright in it by the waist and ankles.",
+          "The covers begin to swing toward each other, and the paper girls at the ends of the row fold flat, one after another. She pushes against the pages, and they bend her arms back against her chest. The iron covers press the pages against her head and chest, and they keep going until the book is shut."
+        ],
+        "magic": {
+          "name": "Spitting Image",
+          "text": "She can make people she looks at, herself included, look exactly like one person she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

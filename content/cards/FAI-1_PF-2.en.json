@@ -10,24 +10,24 @@
     {
       "fields": {
         "crime": [
-          "At twelve, {WITCH_NAME} was put at the head of the town parade for one lucky fill on the snare drum. Halfway through, she dropped her stick, and the drum line marched past her.",
-          "One prisoner had led a drum line at the harbor, calling from the back row. She learned every call by ear and let no one hear a call before she gave it. Each night at nine, out of sight in the echoing stone entrance hall, she clapped a new pattern she never repeated, and the prisoners in the lounge clapped it back. Then, alone in the shower room before the others came to wash, she drilled the next night's.",
-          "Each dawn in the dining hall, the drummer taught her only pupil, {WITCH_NAME}, last night's pattern. {WITCH_NAME} practiced in secret in the shower room and missed a hundred times. One dawn she clapped it back clean, just once. The drummer laughed with delight: \"Clap with me tonight. I'll change the new one halfway.\"",
-          "At a quarter to nine, in the shower room where no one could hear, {WITCH_NAME} asked for one more try, then twisted a towel round the drummer's throat until her teacher went still.",
-          "At nine, in the entrance hall, she used her Magic to redo her dawn clap, and the lounge clapped it back. At a minute past nine, the prisoners watched her walk into the lounge and stay until lock-up. At ten to ten, a prisoner found the drummer in the shower room, the towel twisted round her throat.",
-          "In the trial court, the prisoners concluded the drummer had died after the nine o'clock clap, when {WITCH_NAME} was already in the lounge. Then a prisoner played the drummer's last phone recording: that night's new pattern, taped after supper as always, never clapped at nine. The prisoners realized the clap at nine had been a replay of {WITCH_NAME}'s dawn take, and the drummer had died before nine."
+          "The girls had all seen {WITCH_NAME} call coin tosses right, again and again. Every evening one girl sat on the lounge sofa under a heavy metal shield, looking at the pictures in a witch-language volume. On the night {WITCH_NAME} was to read that book aloud, the girl left dinner early to wait there. After dinner the others found her dead, with a wound on her head, the shield beside her and its old rusted nail on the cushion.",
+          "At the trial, one girl said she had found a dent in the wood under the bloodstained rug, shaped like the shield's edge, where the wood had been pounded to powder as if by many blows. A heavy thing dropped by hand does not land on the same spot every time, but {WITCH_NAME}'s coin always landed the way she called it.",
+          "On the morning of the death, before the others came up from their cells, {WITCH_NAME} had dropped the shield onto the rug over and over, and its edge had struck the same spot each time. Then she had pulled its old nail nearly out of the wall, hung the shield back, and decided it would fall edge-first the next time the girl with the book sat under it.",
+          "Back at school, {WITCH_NAME} had once guessed a bird's name on a class walk, and the teacher's bird book showed she was right. \"She knows every bird,\" the teacher told the class. \"Next week she'll name them for you all.\" On the morning of the next week's walk, {WITCH_NAME} told her mother she was sick and stayed in bed.",
+          "One evening in the prison, the girl with the book asked her what a page said. {WITCH_NAME} guessed it was about a girl who drowned, and the next page showed a girl under water. At dinner the girl told everyone, \"She can read the witches' language. You should know how clever she is.\" When {WITCH_NAME} said she couldn't, the girl laughed and called her modest. \"Then read us the whole book after dinner, three days from now.\"",
+          "For the next two nights, {WITCH_NAME} sat up in her cell copying out the book's pages, and could not read one word of them."
         ],
-        "epitaph": "The only beats she ever kept were the ones already over.",
-        "epithet": "The Girl of One Clean Take",
+        "epitaph": "She could make every chance fall her way, and never once believed she had earned it.",
+        "epithet": "The Lucky Guess",
         "execution": [
-          "A giant parade snare drum rose in the trial court, with her laced across the drumhead. Giant drumsticks beat the parade fill on the drumhead around her, each pass exactly like the last. Midway through a fill, one stick slipped loose and fell onto her head. The drum went silent, and she lay still beneath the fallen stick."
+          "The execution stand threw a coin as wide as a table spinning high into the air above {WITCH_NAME}, who lay strapped flat on her back on the floor. As it turned, she called, \"Heads!\" then \"Tails!\" then \"Heads!\" again. The coin came down flat on her chest and face and did not move."
         ],
         "magic": {
-          "name": "Encore",
-          "text": "She can redo any movement or sound she has ever made, identical down to the smallest detail."
+          "name": "Luck of the Draw",
+          "text": "She can decide how anything left to chance turns out, from a coin toss to a fall."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

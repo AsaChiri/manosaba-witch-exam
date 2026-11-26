@@ -10,30 +10,25 @@
     {
       "fields": {
         "crime": [
-          "Every night, one prisoner sits at the lounge fireplace writing a letter to her mother, and at half past nine she burns it so the smoke can carry it home. {WITCH_NAME} is the one girl who stays with her every evening. She turns the lounge into a moonlit shore of her own imagining, with the hush of waves and the smell of salt, and the letter-writer waits for her hour on the hearth rug.",
-          "Just after nine one night, the girl invites her home for when they get out of prison. \"My mother will lay out the spare futon for you.\"",
-          "{WITCH_NAME} was nine when her aunt folded her futon into the cupboard and set the baby's cot in its place. It had only ever been the spare. She has slept nowhere but spare places since.",
-          "At ten past nine, as the girl kneels at the fire, {WITCH_NAME} takes the crossbow from the wall and shoots her in the back.",
-          "At half past nine, walking with the other prisoners to the cells, she lays the smell of burning paper behind the shut lounge door.",
-          "At ten to ten, the girl's roommate finds her dead by the fire with a bolt in her back.",
-          "In the trial court, the prisoners rule that she was shot after burning her letter, while {WITCH_NAME} was with them from the walk to the cells until the body was found.",
-          "Then the roommate finds that day's letter in the dead girl's pocket, unburnt, written before she ever came to the fire: \"Air the spare futon. I'm bringing her home.\"",
-          "The prisoners understand. Nothing burned at half past nine. The smell came from a place {WITCH_NAME} imagined."
+          "{WITCH_NAME} would be sitting in the lounge one minute and gone the next, and whoever went looking found her up in the library.",
+          "One day the girl who had a cell to herself showed the others a drawing. The next morning she didn't come to breakfast, so two girls went down to call her. Her cell had been locked all night. She lay dead on the floor, her bloodied head against the iron frame of her bed, her charcoal still on the blanket.",
+          "At the trial, one of the two said, \"There were bare footprints in the charcoal dust by the bed. But the soles of her feet were clean.\" So another girl had stood there, and no one could have come through that door without Magic. The girls thought of the lounge and turned to {WITCH_NAME}.",
+          "The night before the body was found, she had stepped barefoot out of her own cell and into the girl's dark one. She took the sleeping girl's head, struck it against the bed frame, and stepped back to her bunk.",
+          "The reason went back to when she was little. Back then she would draw a house by the sea and say, \"The people who live here are like me.\" At fourteen she joined a choir and came early to every practice. On the day of the choir photo, the director told her, \"You're the newest, so you take it,\" and handed her the camera. The photo was hung with every singer's name under it but hers.",
+          "Then, in the prison, she described that house, one room each evening, to the girl who had a cell to herself, and the girl drew it in charcoal. What the girl showed everyone, the day before she was found, was the whole house, with the prisoners at its windows. They crowded round. \"There I am!\" one of them shouted. {WITCH_NAME} looked in every window and wasn't there.",
+          "\"I left you out because it's how you see it,\" the girl told her, holding up the drawing. \"You're at the gate.\""
         ],
-        "epitaph": "She was expected all along: someone had already kept her a place, and she stopped the letter that said so.",
-        "epithet": "Guest of Every Spare Futon",
+        "epitaph": "She could go anywhere she pictured, except where a place was kept for her.",
+        "epithet": "The Face Outside the Picture",
         "execution": [
-          "She is laid on her back on a long, iron-weighted futon and strapped down beside an open iron cupboard.",
-          "The futon rolls up from her feet, winding her inside like bedding being put away.",
-          "As the roll climbs past her chest, she lays her moonlit shore over the trial court.",
-          "The iron cupboard shuts on the rolled futon, and the moonlit shore goes out."
+          "A glass house rises with a painted sea around its walls. Guards push {WITCH_NAME} inside and lock the door. Painted girls stand at the windows with their backs to her. She closes her eyes and pictures somewhere else, and when she opens them she is still there. Seawater pours in, past her knees, past her shoulders, until it fills the house and her face is pressed to the roof."
         ],
         "magic": {
-          "name": "Anywhere But Here",
-          "text": "She can make the place around her look, sound and smell like anywhere she imagines."
+          "name": "Anywhere but Here",
+          "text": "She can step straight into any place she pictures in her mind."
         }
       },
-      "variant": 1
+      "variant": 2
     }
   ]
 }

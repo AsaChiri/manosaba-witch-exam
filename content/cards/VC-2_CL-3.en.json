@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Clinger",
+  "copingSub": "CL-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Clinger",
+  "tag": "VC-2_CL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} walked everywhere holding the arm of another prisoner, a girl who had grown up climbing the roofs and trees of her village. On the stairs {WITCH_NAME} joined their hands by her Magic so she wouldn't fall, and when other prisoners tried to pull the two hands apart, they couldn't. Every evening the girl sat on the upper railing in the second-floor hall and looked up at the sky.",
+          "Then a prisoner found her dead on the courtyard path below the railing. On the floor by the railing lay a note in her handwriting: 'I can't stay inside these walls any longer.' 'I'm going tonight, alone.' 'Don't hate me.' Everyone believed she had thrown herself off.",
+          "At the trial, a prisoner found a page in the dead girl's notebook still dented with four lines of her writing, one more than the note had. Where the missing line belonged, the note's fold was really two torn edges holding together with no glue. The prisoners had seen only one Magic hold things like that: {WITCH_NAME}'s.",
+          "On the evening the girl died, {WITCH_NAME} had gone up to the second-floor hall and joined her hand to the hand of the girl, who sat on the railing. The girl said, 'Let go of me.' {WITCH_NAME} let go and pushed her off the railing, head first onto the path. Then she tore the third line out along the note's folds, pressed the two pieces edge to edge, and left the note on the floor.",
+          "Earlier that evening, the girl had handed her the note, folded, and asked her to read it only after lockup. {WITCH_NAME} read it at once. Its third line said, 'I've found a way out, but your legs could not outrun the owls, so I'll come back for you.'",
+          "Long before the prison, {WITCH_NAME}'s legs sometimes gave way without warning, so a school friend walked her home every day, holding her arm. One day on the station stairs, the friend let go to run for a train, calling that she would wait at the top. {WITCH_NAME}'s legs gave way, she fell to the bottom, and when she looked up, the friend and the train were gone."
+        ],
+        "epitaph": "All her life she feared a hand opening, and the only hand that opened was her own.",
+        "epithet": "The First Hand to Let Go",
+        "execution": [
+          "Two giant iron hands rose from the execution stand, open, their palms facing each other. The fingers of one closed around {WITCH_NAME}'s waist and held her against its palm. Her legs gave way beneath her, and the iron hand held her up. The other hand moved slowly toward her across the gap. Its palm pressed against her, and the two hands kept closing until they clasped."
+        ],
+        "magic": {
+          "name": "Fast Hold",
+          "text": "Whatever she presses together stays joined, and no force in the world can pull it apart."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

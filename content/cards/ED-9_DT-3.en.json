@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Detacher",
+  "tag": "ED-9_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who had grown up where no one spoke of feelings, and who could not name her own. Every evening in the lounge, she held her roommate's hand, and her Magic wrote the roommate's feeling in words on her own palm. Her roommate had trouble sleeping and kept a packet of sleeping drug by her bunk.",
+          "One morning, when the cells opened, {WITCH_NAME} told a girl from the next cell that her roommate had a fever and wanted to sleep. Then she took the hand of her roommate, who lay facing the wall, and showed the girl at the door the words \"so tired\" on her palm.",
+          "She stayed with the others in the dining hall until after breakfast, when the girl from the next cell took {WITCH_NAME}'s roommate an apple and found her dead beside the empty packet. The others believed that after {WITCH_NAME} left, the roommate had woken and swallowed the rest of the packet.",
+          "At the trial, the girl from the next cell said the roommate's arm had already been stiff when she shook her. Then a prisoner who had grown up in her family's funeral home said a body stiffens only hours after death, so the roommate had died before the cells opened. The words at the door had shown {WITCH_NAME}'s own feeling, not her roommate's, because her Magic could write her own feeling too, as the others had seen.",
+          "The night before, after lockup, she had stirred the rest of the packet into her roommate's water, and her roommate drank it and never woke.",
+          "A week before that morning, in the lounge, she had read her own feeling, and the word \"lonely\" came up on her palm. That evening her roommate said, \"You are always so calm, you will be fine. Now read mine,\" and held out her hand. No one asked about the word all that week.",
+          "Long before, when she was a child, her mother had praised her only on the nights she sat up listening to her mother's worries. On the night she cried because her only friend had moved away, her mother said, \"You are the strong one, you will be fine,\" and began to talk about her own worries."
+        ],
+        "epitaph": "She read every heart she held, and waited all her life for someone to ask about hers.",
+        "epithet": "The Listener No One Ever Asked",
+        "execution": [
+          "A giant iron hand rises from the execution stand, palm up and open. Guards lay {WITCH_NAME} on her back across the iron palm, and iron bands close over her wrists and ankles. One by one, the iron fingers bend down and press onto her body, until the hand slowly closes into a fist around her."
+        ],
+        "magic": {
+          "name": "Feelings on the Palm",
+          "text": "She can make what anyone she touches is feeling, herself included, appear in words on her palm."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

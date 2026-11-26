@@ -1,0 +1,41 @@
+{
+  "cell": "VC|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-4",
+  "style": "Wall-of-Anger",
+  "tag": "VC-4_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} shouted at everyone. Once, the others saw her shout at a dripping tap and stop it with her Magic, and that tap never dripped again.",
+          "Her roommate was a gentle girl who had nightmares. One night, still asleep, the roommate beat {WITCH_NAME}, who used her Magic to end the beating. The roommate remembered nothing, and she wept as she repeated to the others what she had been told she did.",
+          "Some three weeks later, {WITCH_NAME} came to breakfast with finger marks on her neck and shouted at the roommate in front of everyone, \"I stop one thing and you do another.\"",
+          "\"I'm getting better,\" the roommate told the others in the days after that, and for every night she did not attack {WITCH_NAME}, she drew a flower to cheer her up.",
+          "Then one afternoon, the roommate fell asleep on the lounge sofa, under the heavy metal shield on the wall. {WITCH_NAME} and two other girls were playing cards at the far end of the room when the shield dropped onto the roommate's head. The two girls ran over and found her dead. They had seen no one go near the shield, and they believed that whatever held it up had given way.",
+          "At the trial, one girl turned the shield over and found the loop on its back whole. The upturned hook it had hung from was still firm too, so the shield could have come off only if someone had lifted it. But when the girl hung it on that same hook, it dropped off, and it did so every time she tried. Magic had stopped it for good, just as it had stopped the tap, and {WITCH_NAME} had been in the room with the shield in her sight.",
+          "That afternoon, she had not waited for the night. From the card table, she looked at the shield above her sleeping roommate and used her Magic to make it stop hanging, so that it would kill her.",
+          "Before she came to the prison, {WITCH_NAME} had an older brother who beat her every few weeks. On the days between, she sat listening for his steps on the stairs. Some days she broke something of his so that he would beat her at once, and after the beating she slept.",
+          "In the prison, after the roommate beat her, twenty quiet nights went by. Then the roommate, asleep again, choked her until she used her Magic to stop that too. The nights turned quiet again, and she lay awake, kicked the roommate's bunk and shouted, \"If you're going to do it, do it now!\"",
+          "On the morning of the day she died, the roommate held up her page of drawings to {WITCH_NAME}.",
+          "\"Twenty flowers,\" she said happily. \"That's as many quiet nights as last time.\""
+        ],
+        "epitaph": "She could make anything stop forever, except the waiting for it to begin again.",
+        "epithet": "The Little Sister Who Feared the Quiet",
+        "execution": [
+          "A great stone clock face rises and lies flat, and its only hand is a blade. {WITCH_NAME} is strapped down on it with her neck across the mark for twelve.",
+          "The blade starts from one and goes slowly round toward her, stopping at every mark. At eleven it stops and does not move on.",
+          "\"Come now!\" she shouts at it. \"Come now!\" She shouts until she has no voice left.",
+          "Then the blade swings to twelve and passes through her neck."
+        ],
+        "magic": {
+          "name": "Never Again",
+          "text": "She can make anyone or anything she looks at stop what it's doing and never do it again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

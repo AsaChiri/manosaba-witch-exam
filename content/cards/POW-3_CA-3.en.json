@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Catastrophizer",
+  "tag": "POW-3_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The others had seen {WITCH_NAME} look nervously around the lounge, and had seen lost coins come out from under the sofas.",
+          "Another girl climbed the tall tree by the lake every day after lunch and said she'd be over the wall by summer.",
+          "One autumn Saturday, {WITCH_NAME} and some others walked to the lake and saw only leaves piled under the tree. They sat facing the water with loud music on, and when they got up, the climber was lying under the tree with her head smashed. They believed she had fallen while {WITCH_NAME} sat with them.",
+          "At the trial, {WITCH_NAME}'s roommate said that she and the climber had secretly planted flower bulbs under the tree. The bulbs had been lying on the leaves by the body, their roots covered in wet earth, yet the ground below was smooth. A fall could not have brought up the bulbs, and digging by hand would have left holes, but the Magic seen in the lounge could have brought out the bulbs, or a girl already dead under the leaves.",
+          "After lunch, {WITCH_NAME} had followed the climber, killed her with a stone to the head and covered her with leaves. Later, while the others faced the lake, she looked back, and the body came out on top of the leaves.",
+          "Years before, {WITCH_NAME}'s older sister had given her homework, supper and washing to deal with one at a time, saying, \"This first.\" The day the sister left for a job in another city, the rice burned, the phone rang, and {WITCH_NAME} sat under the table, ears covered, until a neighbor broke in.",
+          "In the prison her roommate told her every morning what came first. Once, when the roommate lay ill, {WITCH_NAME} stood with an empty plate until the meal ended, while girls called her from every side. But that autumn the roommate kept meeting the climber in the evenings. Whenever {WITCH_NAME} asked what they did, the roommate said, \"Nothing.\" Then {WITCH_NAME} heard the climber tell the roommate, \"It has to hold two people, and it will be ready on Sunday,\" and in the climber's cell she brought out a rope made of torn towels. She believed they were going over the wall and that her roommate needed a climber, so she killed the climber first.",
+          "After the verdict, the roommate told her, \"It was a swing, a surprise for Sunday. You and I were going to sit on it together.\""
+        ],
+        "epitaph": "Everything hidden came out when I looked, except what it was for.",
+        "epithet": "The Little Sister Lost Without a First Step",
+        "execution": [
+          "A glass box rises with twelve open taps in its walls, and a lid is locked down over {WITCH_NAME}. Water pours from all twelve at once. She turns two off, one with each hand, but when she lets go to reach for others, they spring open again. With the water at her chest, she takes her hands off the taps, covers her ears and asks, \"Which one comes first?\" The water rises over her mouth and nose and fills the box."
+        ],
+        "magic": {
+          "name": "Out in the Open",
+          "text": "She can bring out whatever is hidden in any place she looks at."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Perfectionist",
+  "tag": "VC-1_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners remembered the day a girl's chair glowed red and {WITCH_NAME} pulled her off it just before its leg broke.",
+          "Every evening, {WITCH_NAME}'s roommate left dinner first and went up to lean on the upper railing in the second-floor hall. That evening {WITCH_NAME} stayed at the table with the other girls. Then they heard a crash, ran out and found her roommate dead on the courtyard path under a fallen piece of railing, its post rusted through. They believed the old rust had simply given way.",
+          "At the trial, a girl who had sat in the dark under the courtyard trees before dinner found a red spot in one of her photos, right where that post stood. That red was {WITCH_NAME}'s Magic. She had seen the post glow and this time had warned no one, so she had meant her roommate to fall. Before dinner, seeing no one in the hall or down in the courtyard, she had rocked the rusted post with a broom handle until it glowed red.",
+          "It began when she was a child. Her parents knew for months that they would lose their house and told her nothing, and one ordinary afternoon she came home to find her things in boxes outside a locked door. In the prison she kept a packed bag under her bunk and checked the cell with her Magic every morning. She told her roommate about the house, and her roommate promised never to keep anything from her.",
+          "One morning {WITCH_NAME} found a packed bag under her roommate's mattress, with a hand-drawn map of the forest out to the wall, and asked her whether anything was wrong. Her roommate, who had grown up hiding trouble from her brothers so they wouldn't worry, smiled and said, \"Nothing's wrong.\"",
+          "That night, lying on her bunk above her own packed bag, {WITCH_NAME} chose the day her roommate would be gone, so that the day would not come without her knowing."
+        ],
+        "epitaph": "She could see every fall coming, except the ones love kept quiet.",
+        "epithet": "The Girl No One Warned",
+        "execution": [
+          "A tall, narrow iron cage rose from the execution stand, with a glass floor near its top and iron spikes at its bottom. She stood on the glass, shut inside. She checked the glass under her feet with her Magic, and it glowed red. Then it broke beneath her, and she fell onto the spikes."
+        ],
+        "magic": {
+          "name": "Red Omen",
+          "text": "She can make anything that is about to go wrong glow red for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

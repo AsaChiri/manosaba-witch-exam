@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Avoider",
+  "tag": "ALN-10_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison {WITCH_NAME} ate alone, and when others talked about her, she swapped herself with an empty chair in another room.",
+          "A girl who kept a flower bed among the fallen logs of the forest moved any failing plant to better soil, and she moved {WITCH_NAME} to the seat beside her own. From then on {WITCH_NAME} stayed through every meal, and she wrote both their names on the bed's label. Later the gardener began to wear her gloves even at meals and moved her chair farther away from {WITCH_NAME}.",
+          "Every evening after dinner the gardener carried a bottle of lake water to the bed, and one evening she did not come back. {WITCH_NAME} and the girls she had sat with in the lounge since dinner went out to look. They found the gardener drowned in the deep water where she always filled her bottle, and the bottle was there with her. She could not swim, and they believed she had slipped in.",
+          "The next morning two girls went to water the bed and found a heavy log on it, with live lake mussels on its underside, green plants beneath and no drag marks. \"It was in the lake until last evening,\" they said at the trial. \"Only Magic could have moved it without leaving a mark.\" The log and the gardener had changed places, just as {WITCH_NAME} and the chair had, and {WITCH_NAME} could have made that happen from the lounge.",
+          "From the bank, she had once seen that log at the bottom of the lake. Sitting with the others, she swapped it with the gardener, who was at the bed.",
+          "As a child, she had been taken in by her aunt's noisy family. She was quiet, but she learned all their songs and wrote their surname on her schoolbooks. Then her aunt packed her bag and said kindly, \"We've found you a quiet family. You'll be happier there.\"",
+          "In the prison, the gardener's nails were turning black under her gloves. Afraid that she would turn into a witch and kill {WITCH_NAME}, she told no one, and asked the two girls who later found the log to take {WITCH_NAME} in at their table. \"Eat with them from tomorrow, and don't come to the bed,\" she told {WITCH_NAME}. \"You will do better with them.\" {WITCH_NAME} decided to kill her that evening, while the seat beside her was still her own."
+        ],
+        "epitaph": "She could trade places with anything, and all she wanted was one place to stay.",
+        "epithet": "A Guest at Every Table",
+        "execution": [
+          "A revolving door rises around {WITCH_NAME}, with an empty chair outside each of the three openings in its wall. The door begins to turn, and the wing behind her pushes her past the first chair, then the second, then the third. It turns faster, and she runs to keep ahead of the wing. At one opening she grips the frame and stretches her head and neck out toward the chair. The steel edge of the wing closes on her neck against the frame, and the door goes on turning."
+        ],
+        "magic": {
+          "name": "Trading Places",
+          "text": "She can make any two things, herself included, change places."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

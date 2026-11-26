@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Perfectionist",
+  "tag": "POW-2_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dining hall one day, a girl knocked over her cup of tea, and while everyone watched, {WITCH_NAME} undid it with her Magic, so the cup stood full again.",
+          "Her roommate hung her washing over the upper railing of the second-floor hall each evening. One evening she fell, and a girl in the courtyard ran to where she lay on the stone path, took a photo of her, and looked up to see only the washing on the railing, with one sheet hanging low over the edge. Everyone believed she had leaned out for it.",
+          "At the trial, the girl who had found the body looked again at the photo she had taken. Beside the stone path where the dead girl lay, the soft earth held an empty, notebook-sized dent, and some of that earth had sprayed onto her sleeve. Something had landed there with her and was gone, yet no footprints marked the earth around the dent, so nobody had walked over and picked it up. Only Magic could have moved it, and {WITCH_NAME}'s Magic could put things back the way they were before someone acted, as the tea had shown. So the thing must have gone back to a girl who had stood with the dead girl at the railing. That pointed to {WITCH_NAME}, since she carried a notebook that size everywhere.",
+          "That evening her roommate had taken the notebook out of {WITCH_NAME}'s hands to write in it, then leaned over the railing to pull up a sheet that had slipped. {WITCH_NAME} pushed her over the railing, and she fell with the notebook in her hand. Then {WITCH_NAME} used her Magic to undo the moment her roommate took the notebook, and it was back in her own hands.",
+          "Years before, as a child, she wrote her plan for the next day each evening, and each morning her mother would write a different one under it. \"It's for your own good,\" her mother would say, and she followed her mother's plan.",
+          "In the prison she wrote the next day's plan each night in that notebook, and she rewrote it until nothing was wrong. One night weeks before the fall, her roommate woke and saw her tearing out pages and writing the plan again with a shaking hand. From then on her roommate wrote an easier plan under hers while she watched. \"I'm afraid all this will turn you into a witch,\" her roommate said. {WITCH_NAME} undid what her roommate wrote the moment it was done. Each time, her roommate wrote it again, then took her hand and walked her to each place the plan named."
+        ],
+        "epitaph": "She could take back anything done to her, except the one thing she did.",
+        "epithet": "The Twice-Written Day",
+        "execution": [
+          "A notebook as tall as a girl rose from the execution stand and fell open, and {WITCH_NAME} was strapped flat onto its right-hand page. A pen as long as a spear wrote line after line around her in a hand that was not hers. Then it wrote its last line across her chest. The heavy cover swung over and slammed shut on her."
+        ],
+        "magic": {
+          "name": "Undo",
+          "text": "She can undo what someone else has just done and put things back the way they were."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

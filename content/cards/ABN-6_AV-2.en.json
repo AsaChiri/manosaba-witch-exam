@@ -10,21 +10,23 @@
     {
       "fields": {
         "crime": [
-          "{WITCH_NAME}'s father came home only some nights. One night he held her at the door for a long time, and he never came back. Since then, whenever anyone reaches to hold her, she steps backward through the nearest wall as if it were mist.",
-          "In the prison, a girl alone in her cell tells the corridor a chapter of a story each night after lockup, the way she used to for her little sisters at home. {WITCH_NAME} walks in through the bars and listens beneath the upper bunk.",
-          "One night the girl finishes the story. \"The end. Now come here.\" She leans down from the upper bunk with her arms open. {WITCH_NAME} steps backward through the barred cell door, out of reach. Crying \"Don't go,\" the girl reaches after her and falls headfirst from the bunk.",
-          "{WITCH_NAME} steps back in through the bars and kneels. A bleeding hand grips her cuff. As the girl whispers \"Stay,\" {WITCH_NAME} pulls her cuff free and steps out through the bars. By morning the girl is dead.",
-          "In the trial court, the prisoners find the dead girl's blood on {WITCH_NAME}'s cuff. She says she left when the story ended. But the corridor heard \"Don't go,\" then the fall, and only she could walk into a locked cell. The prisoners rule that she shoved the girl off the bunk.",
-          "She never touched the girl before the fall. The blood came from going back."
+          "In the library, {WITCH_NAME} once walked out through the closed wooden door. The others kept asking her to fetch things through walls, and to stop them counting on her, she told them her Magic worked only through wood.",
+          "Every evening there, a girl taught her words from picture books.",
+          "One morning, {WITCH_NAME}'s roommate found that girl strangled in the single cell next door. The girl had messaged the roommate after lockup, so the prisoners believed a guard with a key had killed her.",
+          "At the trial, the roommate pointed to a yellow wool thread stuck fast in the solid stone behind the bed. Only Magic could have carried it in from {WITCH_NAME}'s cell, and her yellow cardigan had a pulled thread at the cuff.",
+          "The night the girl died, once the roommate was asleep, {WITCH_NAME} had gone through the wall and strangled the girl with a towel. Going back, she never felt her cuff snag on the bed and leave a loop in the stone.",
+          "Years before, her cousin walked her to school some weeks and forgot about her in others. One morning at the school gate, the cousin put {WITCH_NAME}'s hand in the hand of a classmate's mother, said this woman would walk her from then on, and left.",
+          "Two evenings before the death, the girl came to {WITCH_NAME}'s cell and saw her laugh as the roommate helped her with a word. The next evening in the library, the girl said, \"Your roommate can teach you every night from now on,\" and put the picture book in the roommate's hands.",
+          "That night in their cell, the roommate read her the girl's message: the page to start from the next evening."
         ],
-        "epitaph": "She walked away from every embrace, and was condemned for the one time she came back.",
-        "epithet": "Gone Before the Goodbye",
+        "epitaph": "No wall held her, yet she never stopped waiting for someone to come back.",
+        "epithet": "Gone Before Goodbye",
         "execution": [
-          "A high iron bunk bed rises with an iron girl on its upper tier. She stands chained upright below it. The iron girl leans down from the upper bunk with her arms open. The iron arms close around her chest, tighter and tighter. She hangs still in their hold, and the arms never let go."
+          "A round stone wall rose around {WITCH_NAME} like a well, and water poured in over the top. She pressed her hands to the stone to walk out, but it held. The water rose past her chest and over her face, her hands still on the stone."
         ],
         "magic": {
-          "name": "Mistwalk",
-          "text": "She can pass through walls and any other solid object."
+          "name": "Walking Through Walls",
+          "text": "She can walk through solid things, taking whatever she has on her."
         }
       },
       "variant": 1

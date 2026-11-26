@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Self-Soother",
+  "tag": "ABN-1_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} gave a girl from the next cell an apple, and every evening the girl thanked her. So that she could always find the girl, {WITCH_NAME} had touched her with Magic, and from then on a soft line of light lay along every path the girl walked. Each night before lockup, the girl leaned over the upper railing and looked down at her lines in the dark courtyard, as she had once watched her goats from a hill.",
+          "One morning a prisoner found her dead on a courtyard path below the railing. Her line ran to the railing and dropped straight down to her body, so the prisoners believed she had leaned too far out in the dark and fallen.",
+          "But when they lifted her, a prisoner saw a shining apple underneath, with a second line running from it up to the railing, close against hers. That line began in the air at the height of the railing, so someone had made the apple shine up there and dropped it just before the girl fell onto it. Only {WITCH_NAME}'s Magic made lines.",
+          "The night before, just ahead of lockup, she had stood beside the girl at the railing, made an apple shine and dropped it into the dark. When the girl leaned far out after the falling light, {WITCH_NAME} pushed her over, and from the dark hall the two lines looked like one.",
+          "Years before she came to the prison, when {WITCH_NAME} was a child, she drew a picture for her father every evening, and every morning he took it to work. One morning she found every picture from that year in the bin, still folded, and that spring he moved out without telling her.",
+          "The girl had grown up on a poor mountain farm, walking all day behind her goats and saving any food she was given for hungry days.",
+          "In the week before her death, the girl's lines ran every afternoon through the forest and along the perimeter wall. One afternoon {WITCH_NAME} followed a sour smell in the girl's cell to a bag under the bunk bed. Inside lay every apple she had given the girl, uneaten."
+        ],
+        "epitaph": "She could see every road you took, except the one leading back to her.",
+        "epithet": "The Watcher of Every Path Away",
+        "execution": [
+          "A giant iron lantern with glass sides rose from the execution stand. {WITCH_NAME} was chained upright to an iron post inside it, and its door swung shut. Oil ran down the post from the lantern's roof and soaked her dress, and she closed her eyes. A spark dropped from the roof onto her hem. The flame climbed her dress to her shoulders and her hair, and the lantern filled with light."
+        ],
+        "magic": {
+          "name": "Afterglow Path",
+          "text": "Anyone or anything she touches leaves a line of soft light wherever it goes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

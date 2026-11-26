@@ -10,28 +10,23 @@
     {
       "fields": {
         "crime": [
-          "Every evening, when the hot water came on, her friend sang alone in the shower room, where no one could hear her. {WITCH_NAME} waited outside the closed door, holding the thread her Magic had drawn from her own heart to her friend's.",
-          "One evening she asked through the door, \"Are we still friends?\"",
-          "\"Of course,\" her friend answered, without turning from the water.",
-          "Her father had answered the same way when she sang at the door of his study, never looking up from his desk: \"Of course I'm listening.\"",
-          "The thread in her hand was thinner than she had ever seen it.",
-          "Before dinner, she opened the door, wrapped a towel around her friend's throat, and pulled until the song stopped.",
-          "At dinner in the dining hall, she showed the other prisoners a thread and told them it was her friend's. It ran from her chest down through the floor.",
-          "At the trial, the prisoners ruled her out. Her friend had still been alive somewhere below them at dinner, and she had spent the whole evening with them in the lounge.",
-          "But her roommate had lain in bed in their cell all through dinner with a fever. She told the court she had watched a thread come down through the ceiling and sink into her own chest.",
-          "The prisoners understood. The thread {WITCH_NAME} had shown them at dinner was the one tied to her roommate, and her friend had been dead before the meal began."
+          "When anyone asked where a girl was, {WITCH_NAME} showed them her thread to that girl, and that girl was always found at its far end. When she messaged her best friend to come, her friend came within minutes. Every morning the two shared an apple, and she asked, \"Still friends?\" and her friend laughed and said, \"Yes.\"",
+          "Lately her friend had been sitting every evening in the medical room with a prisoner who had a fever, as she once had with her own little brothers and sisters, and asking the others to keep out so the sick girl could sleep.",
+          "One night soon after nine, a girl in the lounge asked, \"Is your friend still with the sick girl?\" {WITCH_NAME} held up a thin thread running toward the medical room. \"That's my thread to her,\" she said. \"It's gone thin, since she won't come.\"",
+          "Toward ten the sick girl woke alone and came to the lounge looking for {WITCH_NAME}'s friend. The girls searched and found {WITCH_NAME}'s friend dead in the library, a picture book on the floor beside her.",
+          "At the trial a girl brought out a notebook from the sick girl's bedside. The friend had written down the sick girl's temperature in it every hour without fail, and the last entry was from eight. So she had left soon after eight, and at nine the sick girl was alone in the medical room. The thin thread had run to the sick girl, and only someone who knew the friend was gone would have called it hers.",
+          "Soon after eight that night, {WITCH_NAME} had followed her friend's thread up to the library, where her friend was fetching a picture book for the sick girl. \"Stay,\" she said. \"I have to go back,\" her friend said, and {WITCH_NAME} strangled her with her hands.",
+          "Long before the prison, when {WITCH_NAME} was small, her mother always came when she called at night. Then her baby brother was born sickly, and her mother sat up with him every night in the next room. One winter {WITCH_NAME} lay ill with a fever and called through the wall night after night, and every night her mother stayed with the baby.",
+          "A few evenings before her friend's death, {WITCH_NAME} twisted her ankle and messaged her friend to come. Her friend wrote back, \"Sorry, I can't leave her.\" She sat holding the phone, and no one came."
         ],
-        "epitaph": "All those evenings outside the door, and she never heard a single note of her friend's song.",
-        "epithet": "The Girl Outside the Closed Door",
+        "epitaph": "The thread never once grew thin; she only wanted someone to come when she called.",
+        "epithet": "The Unanswered Call",
         "execution": [
-          "She is strapped against a closed door in the trial court. A cord runs out of the keyhole and loops around her throat.",
-          "Slowly the keyhole draws the cord in, and the loop tightens.",
-          "She knocks on the door. No one answers.",
-          "The cord keeps sliding into the keyhole. Her knocking stops. The door never opens."
+          "A tall iron four-poster bed rose from the execution stand, with her strapped to it face up. From its top a huge iron block hung over her on red threads, and a bell cord hung by her hand. One by one the threads snapped. She pulled the cord again and again, and the bell rang, and no one came. The last thread snapped, and the block dropped onto her head and chest."
         ],
         "magic": {
           "name": "Heartstrings",
-          "text": "She can turn the bonds between people into real threads as thick as each bond is strong."
+          "text": "She turns the bonds between people into threads anyone can see and touch, thicker for stronger bonds."
         }
       },
       "variant": 1

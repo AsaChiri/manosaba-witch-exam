@@ -1,0 +1,37 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Detacher",
+  "tag": "ED-1_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the cells opened one afternoon, {WITCH_NAME} met the others in the corridor and walked with them to the lake. There they found a girl drowned among the bandages she came out to wash at that hour every day. She couldn't swim.",
+          "Her roommate said that after lockup the girl had lain down in her shoes and knotted a bandage from her own wrist to the roommate's. The roommate had slept until the door opened, so the others believed the girl had gone out then and fallen in.",
+          "At the trial the roommate took out the bandage. Half asleep, she had untied only her own wrist. The girl's end was still a knotted loop, too small for a hand to pass through. They had all seen {WITCH_NAME} summon another girl who was folding a sheet with a friend, leaving the friend holding it. {WITCH_NAME} could have done the same during lockup.",
+          "That afternoon {WITCH_NAME} had stayed out, unseen. On the lake bank she summoned the girl, who woke and asked, \"Who is with my roommate?\" {WITCH_NAME} pushed her in and held her head under. She threw in the bandages from the girl's bucket and hid in the incinerator room until the cells opened.",
+          "Before the prison, when {WITCH_NAME}'s ear ached, her mother said, \"Wait until your brother is asleep.\" For three nights she waited outside her sickly brother's door while her mother fell asleep at his bedside. On the fourth day her eardrum burst and the pain stopped. \"See,\" said her mother, \"it got better by itself.\"",
+          "In the prison, the girl pulled {WITCH_NAME}'s hand from a fire before {WITCH_NAME} noticed it burning. She bandaged the hand and changed the bandage every evening until the roommate began walking in her sleep. \"Wait until she is settled,\" the girl said, and for three evenings {WITCH_NAME} waited. On the fourth she summoned the girl and held out the open burn. The girl touched it and saw that {WITCH_NAME} didn't wince. \"It isn't hurting you,\" the girl said, \"and she needs me every evening now.\" As the girl walked back to the roommate, {WITCH_NAME} decided that the girl would never again go to anyone else first."
+        ],
+        "epitaph": "Anyone could be at her side in an instant, and still she was waiting for her turn.",
+        "epithet": "The Patient Whose Turn Never Came",
+        "execution": [
+          "A doctor's examination chair rises with {WITCH_NAME} strapped into it. Beside it stands a post, and on the post swings a rubber-headed reflex hammer as tall as a person.",
+          "The hammer taps her knee, and her leg does not move.",
+          "It draws back farther and strikes her ribs. They crack, and she does not cry out.",
+          "It draws all the way back and stops there, and she looks at it.",
+          "Then it swings down with its whole weight into her head."
+        ],
+        "magic": {
+          "name": "Beck and Call",
+          "text": "She can bring any person to her side in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

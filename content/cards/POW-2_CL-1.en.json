@@ -1,0 +1,36 @@
+{
+  "cell": "POW|Clinger",
+  "copingSub": "CL-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Clinger",
+  "tag": "POW-2_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, one girl stood on the lower bar of the second-floor railing and leaned out with bread for the sparrows nesting under the roof, while {WITCH_NAME}, who never went near the railing, stayed in the lounge.",
+          "One evening, the girls sitting with {WITCH_NAME} heard something fall in the courtyard. They found the girl with the bread dead on the stones straight below the nest, her bread lying around her, and believed she had leaned out too far.",
+          "At the trial, a girl who had run straight upstairs said, \"When I looked over the railing below the nest, my face went through an unbroken spider's web.\" No one could have gone over the railing there without breaking it, and no spider could have spun it again so fast. So Magic must have put the girl with the bread in the air outside, and the prisoners had all seen {WITCH_NAME} move girls who overslept from their cells to the dining hall.",
+          "From the lounge, {WITCH_NAME} had heard the girl's steps reach the top of the stairs and had moved her out beside the nest.",
+          "Before the prison, {WITCH_NAME}'s mother chose her clothes, meals and books and kept her from high windows. One year a classmate began to walk home with her and let her choose the way, until one night her mother said, \"I asked her to walk with you, and today I told her she can stop.\" The next day, the classmate walked home with others.",
+          "In the prison, the girl with the bread was the eldest of six, used to looking after whichever child her mother sent her to. When {WITCH_NAME}'s roommate hurt her foot and asked for help, the girl walked her to meals until it healed. Then she came every evening to walk with {WITCH_NAME}, and each time they parted {WITCH_NAME} asked, \"Will you come again tomorrow?\"",
+          "On the last morning, {WITCH_NAME} heard her roommate tell the girl, \"I asked you to walk with her, but she's used to this place now. You can stop.\"",
+          "\"All right,\" the girl said. \"I'll stop after tonight.\"",
+          "{WITCH_NAME} decided to kill her while she still came to walk with her. That evening, the girl came and waited for her to choose the path."
+        ],
+        "epitaph": "I could bring you to me, but I could never make you want to come.",
+        "epithet": "Someone Else's Errand",
+        "execution": [
+          "An iron hand rises, its palm up and its fingers open. Guards lay {WITCH_NAME} on her back in the palm, and the fingers bend over her until she cannot move her arms or legs. She looks from one girl to another among the spectators, and none of them comes forward. The hand squeezes into a fist, and her ribs crack."
+        ],
+        "magic": {
+          "name": "In the Blink of an Eye",
+          "text": "She can move anyone in an instant to any place she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

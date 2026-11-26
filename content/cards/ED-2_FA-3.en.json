@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Fantasist",
+  "tag": "ED-2_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} drew maps of a made-up country and, caring nothing for the real prison grounds, never went outdoors. Each evening on a lounge sofa, she held the hand of the girl from the next cell and took her into that country. Girls passing by would find them sitting with their eyes shut until both opened them again, and afterwards the girl from the next cell described towns from the maps.",
+          "One day it rained all afternoon, and that evening, while the others watched a film, she took a bored girl into her country instead. After the film, a girl ran into the lounge. The girl from the next cell lay dead by the fountain, the back of her head broken on its wet stone rim. \"She held my hand all evening,\" the bored girl said, and the others believed the dead girl had slipped alone.",
+          "Then, as {WITCH_NAME} stood up, the bored girl saw wet mud on the backs of her shoes. At the trial she said, \"No one had gone out to the body yet, and the courtyard was all mud. She never goes outdoors, so that mud means she was out there. All I saw was her country. She could have left me on the sofa and I'd never have known.\"",
+          "That evening, {WITCH_NAME} had let go of the bored girl's hand, left her in the daydream and gone out to the fountain, where the girl from the next cell was waiting because {WITCH_NAME} had asked her to. {WITCH_NAME} pushed her, and the back of her head struck the rim. Then she came back and took the bored girl's hand again before she ended the daydream.",
+          "Long before the prison, on her birthday, she had waited at the window all evening for her mother, who had promised to come home. A parcel came instead, holding a huge box of colored pencils.",
+          "In the prison, the girl from the next cell saw her skip dinner again and again to stay in her country. She gave her a new sketchbook and said, \"From now on I'm going to the films with the others.\" The next evening, on her way to the film, she pressed an apple into {WITCH_NAME}'s hand."
+        ],
+        "epitaph": "She only ever wanted someone to come, not something sent instead.",
+        "epithet": "Queen of a Country No One Came To",
+        "execution": [
+          "On the execution stand, {WITCH_NAME} sat strapped into a chair, and a tall chute rose above it. A small gift box tied with a ribbon dropped from the chute into her lap. More boxes followed, each larger and heavier than the last, striking her head and shoulders, until a pile of bright paper and ribbon covered the chair."
+        ],
+        "magic": {
+          "name": "Shared Daydream",
+          "text": "With a touch, she can bring anyone into the daydream she is having."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

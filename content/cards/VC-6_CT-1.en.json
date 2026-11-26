@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Caretaker",
+  "copingSub": "CT-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-6",
+  "style": "Caretaker",
+  "tag": "VC-6_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had seen a sick girl get full through {WITCH_NAME}'s Magic when {WITCH_NAME} ate dinner for her, and had seen both girls dripping when only one of them stood in the rain.",
+          "Among them was a dancer whose troupe had changed partners with every new dance. When she was about to start a new dance, she told her partner she would dance it with {WITCH_NAME}. \"What did I do?\" asked the girl. \"Nothing,\" said the dancer, and from the next morning {WITCH_NAME} had the seat beside her at meals. She got up early to mend the dancer's shoes before they tore, brought her water unasked, and danced every evening on a swollen ankle without a word.",
+          "After lunch each day the dancer floated in the lake to shake off her tiredness. One day after lunch, {WITCH_NAME} lay asleep on the sofa beside a girl who had just combed and braided {WITCH_NAME}'s hair. Two others saw the dancer lie on her back in the flower field, get up yawning and go into the lake alone. Later they found her drowned, with no wound, and everyone believed she had fallen asleep floating.",
+          "At the trial the girl from the sofa said, \"I had to shake her hard to wake her, and there was pollen in her clean braid.\" {WITCH_NAME} had not left the sofa, so the pollen had come through her Magic from the dancer in the flowers, and what made her sleep had gone into the dancer too. She had linked their bodies, swallowed sleeping drug, and ended the link once she was drowsy, so that she would not drown as well.",
+          "Years earlier, a couple had taken in {WITCH_NAME} and another girl from a children's home. One morning the wife set the other girl's suitcase by the door and said they could keep only one. \"What did I do?\" asked the girl. \"Nothing,\" said the wife, and sent her away. From the next day {WITCH_NAME} got up first to make breakfast and kept her own suitcase packed. In the prison, the dancer noticed {WITCH_NAME}'s swollen ankle. In her troupe, girls who were told to rest had danced even harder on their injuries, so she told only her roommate, \"I'll change partners until it heals.\" The evening before she drowned she told {WITCH_NAME}, \"Tomorrow I dance with another girl.\" \"What did I do?\" \"Nothing.\" That night {WITCH_NAME} decided that the dancer had to die before she could give the seat away, and at lunch {WITCH_NAME} sat in it and poured the dancer's water."
+        ],
+        "epitaph": "She could feel whatever her friend's body felt, but never knew her friend was waiting to dance with her again.",
+        "epithet": "The Daughter Still Paying for Her Place",
+        "execution": [
+          "A ring of chairs rises, with a spear launcher on a turntable at its center and a straw dummy in every chair but one. {WITCH_NAME} is strapped into the empty chair. The launcher spins, slows, stops facing a dummy and shoots a spear through its chest. Then it spins again. She watches the point pass her and come back, slower each time, until it stops in front of her and the spear goes through her chest."
+        ],
+        "magic": {
+          "name": "One Flesh",
+          "text": "She can link two people's bodies so that whatever happens to one happens to the other."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
