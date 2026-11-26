@@ -35,6 +35,7 @@ import {
   type AssetOutcome,
 } from '../../lib/card-fetch'
 import { sanitizeWitchName } from '../../lib/sanitize'
+import { suggestWitchName } from '../../lib/witch-name-generator'
 import { localePath, type Locale } from '../../i18n/config'
 import { t } from '../../i18n'
 import type { Card, WitchCharacter } from '../../lib/content-types'
@@ -250,8 +251,10 @@ function onBack() {
 async function onName(name: string) {
   const s = session.value
   if (!s) return
-  const clean = sanitizeWitchName(name)
-  s.setWitchName(clean || undefined)
+  // The record always carries a name (owner decision 2026-11-05) — the prompt
+  // already submits its suggestion for an emptied field; this is the backstop.
+  const clean = sanitizeWitchName(name) || suggestWitchName(props.locale, caseNo.value)
+  s.setWitchName(clean)
   const r = s.result()
   result.value = r
   if (!r) {
@@ -459,7 +462,12 @@ onMounted(() => {
       @back="onBack"
     />
     <SpoilerGate v-else-if="state === 'spoiler'" :locale="locale" @answer="onSpoilerAnswer" />
-    <NamePrompt v-else-if="state === 'name'" :locale="locale" @submit="onName" />
+    <NamePrompt
+      v-else-if="state === 'name'"
+      :locale="locale"
+      :case-no="caseNo"
+      @submit="onName"
+    />
     <VerdictSequence
       v-else-if="state === 'verdict' && result"
       :locale="locale"

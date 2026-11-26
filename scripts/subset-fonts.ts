@@ -9,8 +9,10 @@
  *   charset per locale = every string in content/cards/*.<loc>.json (all
  *   variants, all fields) + content/characters/<loc>.json + the quiz strings
  *   (+ strings.en.json, the fallback for missing ids) + src/i18n/<loc>.json +
- *   literal CJK in src/**\/*.{astro,vue,ts} + a fixed safety set (ASCII, the
- *   CJK punctuation block, fullwidth forms, general punctuation).
+ *   literal CJK in src/**\/*.{astro,vue,ts} + this locale's spellings in the
+ *   default witch-name pool (src/lib/witch-names.json, serif faces only) + a
+ *   fixed safety set (ASCII, the CJK punctuation block, fullwidth forms,
+ *   general punctuation).
  *
  * Chunking is co-occurrence tiered, NOT codepoint-ordered, so a page only
  * downloads chunks it actually uses (per face):
@@ -352,6 +354,9 @@ interface LocaleTexts {
   /** the landing alone (report) */
   landing: string[]
   ui: string[]
+  /** this locale's default witch-name spellings (→ serif cU only: the name is
+   *  set in the inscription face — 600, so the 700 cut — never the instrument) */
+  names: string[]
   quiz: string[]
   quizBold: string[]
   /** literal CJK inside dev-only modules (the mock bank) */
@@ -407,6 +412,16 @@ function familyOfTag(tag: string): string {
   return tag.split('-')[0] ?? 'X'
 }
 
+/* The generated default witch names (src/lib/witch-name-generator.ts). Kept as
+ * JSON, not .ts literals, precisely so this script can take ONE locale's
+ * spellings — the literal scan would put every locale's into every charset. */
+const NAME_POOL_FILE = join(ROOT, 'src/lib/witch-names.json')
+function namePool(key: string): string[] {
+  if (!existsSync(NAME_POOL_FILE)) return []
+  const pool = readJson<{ surnames?: Record<string, string>[]; given?: Record<string, string>[] }>(NAME_POOL_FILE)
+  return [...(pool.surnames ?? []), ...(pool.given ?? [])].map((e) => e[key] ?? '')
+}
+
 function collectTexts(key: string): LocaleTexts {
   const i18n = readJson<Record<string, unknown>>(join(ROOT, `src/i18n/${key}.json`))
   const landing = walkStrings(LANDING_SECTIONS.map((s) => i18n[s]))
@@ -421,6 +436,7 @@ function collectTexts(key: string): LocaleTexts {
   }
   const chromeBold = walkStrings(BOLD_CHROME_KEYS.map((k) => pick(i18n, k)))
   const ui = walkStrings(i18n).concat(SRC_LITERALS.ui)
+  const names = namePool(key)
 
   const quiz: string[] = []
   const quizBold: string[] = []
@@ -462,7 +478,7 @@ function collectTexts(key: string): LocaleTexts {
       })
     }
   }
-  return { i18n, chrome, banner, chromeBold, landing, ui, quiz, quizBold, modules: SRC_LITERALS.modules, docs }
+  return { i18n, chrome, banner, chromeBold, landing, ui, names, quiz, quizBold, modules: SRC_LITERALS.modules, docs }
 }
 
 // ── Partition ──
@@ -719,20 +735,21 @@ async function main() {
     const chromeR = codepoints(texts.chrome)
     const chromeB = codepoints(texts.chromeBold)
     const bannerR = codepoints(texts.banner)
+    const uiSerif = codepoints([...texts.ui, ...texts.names])
 
     const none = new Set<number>()
     const faces: { face: FaceCfg; weight: Weight; input: FaceInput }[] = [
       {
         face: loc.serif,
         weight: 400,
-        input: { chrome: chromeR, banner: bannerR, ui: codepoints(texts.ui), quiz: codepoints(texts.quiz), modules: codepoints(texts.modules), docs: docsR, core: coreSet, kanaIsCore: loc.key === 'ja', safetyRemainder: true },
+        input: { chrome: chromeR, banner: bannerR, ui: uiSerif, quiz: codepoints(texts.quiz), modules: codepoints(texts.modules), docs: docsR, core: coreSet, kanaIsCore: loc.key === 'ja', safetyRemainder: true },
       },
       {
         face: loc.serif,
         weight: 700,
         // bold kana rides on frequency like everything else: every kana in c0
         // would put ~40 KB on any page with one bold line
-        input: { chrome: chromeB, banner: none, ui: codepoints(texts.ui), quiz: codepoints(texts.quizBold), modules: none, docs: docsB, core: coreSet, kanaIsCore: false, safetyRemainder: false },
+        input: { chrome: chromeB, banner: none, ui: uiSerif, quiz: codepoints(texts.quizBold), modules: none, docs: docsB, core: coreSet, kanaIsCore: false, safetyRemainder: false },
       },
       {
         face: INSTRUMENT,

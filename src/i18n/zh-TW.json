@@ -86,9 +86,8 @@
     "namePrompt": {
       "eyebrow": "登記",
       "title": "留在記錄上的名字",
-      "hint": "可留空，最多二十個字。",
-      "placeholder": "（無名）",
-      "skip": "略過",
+      "hint": "可改成你自己的名字。最多二十個字。",
+      "reroll": "換一個名字",
       "confirm": "完成檢測"
     },
     "chosenAsMost": "已選為最像",

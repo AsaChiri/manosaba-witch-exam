@@ -76,9 +76,8 @@
     "namePrompt": {
       "eyebrow": "RECORD",
       "title": "The name for the record",
-      "hint": "Optional. Up to 20 characters.",
-      "placeholder": "(unnamed)",
-      "skip": "Skip",
+      "hint": "Change it to your own if you like. Up to 20 characters.",
+      "reroll": "Suggest another name",
       "confirm": "Complete the examination"
     },
     "chosenAsMost": "Chosen as most like you",

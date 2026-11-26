@@ -81,9 +81,8 @@
     "namePrompt": {
       "eyebrow": "登録",
       "title": "記録に刻む名",
-      "hint": "空欄でもよい。二十文字まで。",
-      "placeholder": "（名無し）",
-      "skip": "とばす",
+      "hint": "自分の名に書き換えてもよい。二十文字まで。",
+      "reroll": "別の名にする",
       "confirm": "検査を終える"
     },
     "chosenAsMost": "いちばん近いと選んだ",
