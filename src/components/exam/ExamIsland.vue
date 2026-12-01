@@ -166,6 +166,12 @@ function isExactHit(r: ExamResult): boolean {
   return !!r.debug && r.debug.resolvedCell === r.debug.landedCell
 }
 
+/** The variant the engine served (a position in the tag's variants); the dev
+ *  mock carries no debug block and always serves the first. */
+function servedVariant(r: ExamResult): number {
+  return r.debug?.variantIndex ?? 0
+}
+
 /** Fire the card fetch (and the character fetch when the gate is already
  *  affirmed) the moment the quiz completes — the spoiler-gate + name-prompt
  *  dwell hides the latency, and the verdict teaser reads the card reactively. */
@@ -173,7 +179,7 @@ function startPrefetch(s: ExamSession): void {
   const r = peekResult(s)
   if (!r) return
   if (cardFetch.value.phase === 'idle') {
-    track(cardFetch, () => fetchCardAsset(props.locale, r.tag, props.assetsVersion))
+    track(cardFetch, () => fetchCardAsset(props.locale, r.tag, servedVariant(r), props.assetsVersion))
   }
   const hit = props.characterHits[r.tag]
   if (hit && isExactHit(r) && getFinished() === 'yes' && charFetch.value.phase === 'idle') {
@@ -280,7 +286,7 @@ async function onName(name: string) {
 async function settleCard(r: ExamResult): Promise<void> {
   if (cardFetch.value.phase === 'idle' || cardFetch.value.phase === 'error') {
     retrieveFailed.value = false
-    track(cardFetch, () => fetchCardAsset(props.locale, r.tag, props.assetsVersion))
+    track(cardFetch, () => fetchCardAsset(props.locale, r.tag, servedVariant(r), props.assetsVersion))
   }
   const seq = fetchSeq
   if (cardFetch.value.phase === 'pending') {
@@ -290,7 +296,7 @@ async function settleCard(r: ExamResult): Promise<void> {
   }
   const c = cardFetch.value
   if (c.phase === 'hit') {
-    recordCollected(r.tag)
+    recordCollected(r.tag, c.data.variant)
     state.value = verdictPlayed.value ? 'result' : 'verdict'
   } else if (c.phase === 'absent') {
     // No card exists at this tag (character-only cell reached without the

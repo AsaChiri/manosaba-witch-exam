@@ -20,6 +20,8 @@ import {
   writeFileSync,
   existsSync,
   mkdirSync,
+  readdirSync,
+  unlinkSync,
 } from 'node:fs'
 import { dirname, join, resolve, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -683,9 +685,14 @@ function cardLayout(cfg: LocaleCfg, headline: string, desc: string): CardLayout 
   const slack = Math.max(0, budget - name.height)
   return { name, desc: { size: dsz, lines }, nameTop: CD.nameTop + slack * SLACK_SHARE }
 }
-function buildCardSvg(cfg: LocaleCfg, card: any): string {
+/** A compiled card's variants, each with its variant number (the `<n>` of
+ *  /r/<tag>/<n>/ and of its plate /og/<seg>/<tag>/<n>.png). */
+function cardVariants(card: any): { variant: number; fields: any }[] {
+  const variants: any[] = Array.isArray(card.variants) ? card.variants : []
+  return variants.map((v, i) => ({ variant: Number(v.variant ?? i + 1), fields: v.fields }))
+}
+function buildCardSvg(cfg: LocaleCfg, card: any, fields: any): string {
   const s = I18N[cfg.key]
-  const fields = card.variants?.[0]?.fields ?? card
   // The magic pair IS the shareable unit: its NAME as the headline, its effect
   // text immediately under (mirrors the card layout). Name is structural —
   // the compiler guarantees it; fail loudly otherwise.
@@ -824,10 +831,11 @@ function runAudit(): number {
     for (const t of TAGS) {
       const card = loadCard(t, cfg.key)
       if (!card) continue
-      const fields = card.variants?.[0]?.fields ?? card
-      const L = cardLayout(cfg, String(fields.magic.name), String(fields.magic.text ?? ''))
-      problems.push(...auditLines(`${cfg.key} ${t} name`, L.name.lines, cfg.isCjk, NAME_MAX_W, L.name.size, nameFactor))
-      problems.push(...auditLines(`${cfg.key} ${t} desc`, L.desc.lines, cfg.isCjk, 1000, L.desc.size, cfg.isCjk ? 1 : 0.5))
+      for (const { variant, fields } of cardVariants(card)) {
+        const L = cardLayout(cfg, String(fields.magic.name), String(fields.magic.text ?? ''))
+        problems.push(...auditLines(`${cfg.key} ${t}/${variant} name`, L.name.lines, cfg.isCjk, NAME_MAX_W, L.name.size, nameFactor))
+        problems.push(...auditLines(`${cfg.key} ${t}/${variant} desc`, L.desc.lines, cfg.isCjk, 1000, L.desc.size, cfg.isCjk ? 1 : 0.5))
+      }
     }
     for (const ch of loadCharacters(cfg.key)) {
       const L = characterLayout(cfg, String(ch.name), String(ch.epithet ?? ''))
@@ -859,7 +867,14 @@ async function collectJobs(): Promise<Job[]> {
     for (const tag of TAGS) {
       const card = loadCard(tag, cfg.key)
       if (!card) continue
-      jobs.push({ svg: buildCardSvg(cfg, card), outPath: join(ROOT, `public/og/${cfg.seg}/${tag}.png`), room: 'wall' })
+      // one plate per variant: each /r/<tag>/<n>/ page unfurls as its own card
+      for (const { variant, fields } of cardVariants(card)) {
+        jobs.push({
+          svg: buildCardSvg(cfg, card, fields),
+          outPath: join(ROOT, `public/og/${cfg.seg}/${tag}/${variant}.png`),
+          room: 'wall',
+        })
+      }
     }
     for (const ch of loadCharacters(cfg.key)) {
       if (!(ch.id in portraits)) portraits[ch.id] = await preparePortrait(String(ch.id))
@@ -933,7 +948,7 @@ async function main() {
     none: '',
   }
   let allJobs = await collectJobs()
-  // OG_ONLY=zh-cn/root,en/ABN-1_CL-1 … renders a subset (design iteration).
+  // OG_ONLY=zh-cn/root,en/ABN-1_CL-1/1 … renders a subset (design iteration).
   const only = (process.env.OG_ONLY ?? '')
     .split(',')
     .map((x) => x.trim().replace(/\\/g, '/'))
@@ -956,9 +971,28 @@ async function main() {
   console.log(`[gen:og] ${allJobs.length} images — ${pending.length} to render, ${skipped} unchanged`)
 
   await render(pending, fontFiles, rooms)
+  if (!only.length) pruneStale(allJobs, hashes)
   writeFileSync(HASH_FILE, JSON.stringify(hashes, null, 0), 'utf-8')
   writeRobots()
   console.log('[gen:og] done')
+}
+
+/** Delete plates no page points at any more (a tag no longer shipped, or a plate
+ *  path the site no longer uses) so they never reach dist/. Full runs only. */
+function pruneStale(jobs: Job[], hashes: Record<string, string>): void {
+  const OG_DIR = join(ROOT, 'public/og')
+  if (!existsSync(OG_DIR)) return
+  const keep = new Set(jobs.map((j) => resolve(j.outPath)))
+  let removed = 0
+  for (const rel of readdirSync(OG_DIR, { recursive: true }) as string[]) {
+    const path = resolve(OG_DIR, rel)
+    if (!path.endsWith('.png') || keep.has(path)) continue
+    unlinkSync(path)
+    delete hashes[path]
+    delete hashes[join(OG_DIR, rel)]
+    removed++
+  }
+  if (removed) console.log(`[gen:og] removed ${removed} stale image(s)`)
 }
 
 await main()

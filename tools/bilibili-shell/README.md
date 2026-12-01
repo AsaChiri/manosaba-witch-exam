@@ -3,15 +3,18 @@
 `index.html` here is the page uploaded to the trusted zh-CN share path on
 bilibili (e.g. `https://www.bilibili.com/toy/Manosaba_WitchfactorTest/index.html`).
 It is **not** a mirror of the site — it is a self-contained shell that
-immediately redirects to the canonical site, forwarding `?r=<tag>` to the
-per-card page `/r/<tag>/` (invalid or missing tag → the zh-CN exam entry).
+immediately redirects to the canonical site, forwarding `?r=<tag>&v=<variant>`
+to the per-card page `/r/<tag>/<variant>/` and `?c=<id>` to `/c/<id>/`
+(an invalid tag or variant, or a tag without its variant → the zh-CN exam
+entry).
 
 Why it exists: links pasted into WeChat/QQ carry a domain those apps trust
 (bilibili.com), so zh-CN copy-share text and the QR on exported card PNGs
 point here (`PUBLIC_SHARE_URL_ZH_CN` in `.env`). The shell then hands off to
 the always-fresh canonical site — so bilibili **never needs redeploying for
-content releases**. The only event that requires re-uploading this file is a
-change of the canonical domain (`SITE` constant + the `<noscript>` URL).
+content releases**. The only events that require re-uploading this file are a
+change of the canonical domain (`SITE` constant + the `<noscript>` URL) or of
+the card URL shape (2026-11-26: the variant segment, `?v=`).
 
 Why a redirect and not an iframe: inside a cross-origin iframe, clipboard
 writes and the Web Share API — the share row's core — are blocked or

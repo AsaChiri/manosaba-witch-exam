@@ -1,9 +1,9 @@
 ---
 /*
- * Per-card share page (design spec §3.6) — the viral landing surface. The card
- * rendered generic (the Nameless Witch), per-card OG meta, one CTA to /exam/.
- * Zero-JS apart from the CTA link + the feedback copy button. Must look
- * identical to the shared PNG.
+ * Per-card share page (design spec §3.6) — the viral landing surface, one per
+ * card variant at /r/<tag>/<variant>/. The card rendered generic (the Nameless
+ * Witch), per-card OG meta, one CTA to /exam/. Zero-JS apart from the CTA link +
+ * the feedback copy button. Must look identical to the shared PNG.
  */
 import BaseLayout from '../layouts/BaseLayout.astro'
 import CardFrame from '../components/CardFrame.astro'
@@ -26,12 +26,12 @@ interface Props {
 const { card, locale } = Astro.props
 const meta = getContentMeta()
 const seo = {
-  routeKey: `/r/${card.tag}/`,
+  routeKey: `/r/${card.tag}/${card.variant}/`,
   title: `${cardTitle(card)} — ${t(locale, 'meta.siteName')}`,
   // Array.from = surrogate-safe truncation (bare .slice can split a non-BMP
   // kanji and leave a dangling half character in the meta description)
   description: Array.from(`${cardTitle(card)} — ${card.magic.text}`).slice(0, 160).join(''),
-  ogImage: `/og/${ASTRO_SEGMENT[locale]}/${card.tag}.png`,
+  ogImage: `/og/${ASTRO_SEGMENT[locale]}/${card.tag}/${card.variant}.png`,
   ogType: 'article' as const,
   jsonld: ['creativework'] as ('website' | 'quiz' | 'creativework')[],
   workName: cardTitle(card),

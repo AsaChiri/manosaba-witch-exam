@@ -17,6 +17,10 @@ export interface Magic {
 }
 export interface Card {
   tag: string
+  /** The authored variant number (the `<n>` of `/r/<tag>/<n>/`). A tag may hold
+   *  several; the engine's variantIndex is a position in the tag's variants,
+   *  ordered by this number. */
+  variant: number
   locale: Locale
   cell: Cell
   epithet: string

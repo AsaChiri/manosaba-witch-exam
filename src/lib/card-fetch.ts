@@ -60,6 +60,7 @@ function looksLikeCard(data: unknown): boolean {
   return (
     !!c &&
     typeof c.tag === 'string' &&
+    typeof c.variant === 'number' &&
     typeof c.magic?.name === 'string' &&
     typeof c.magic?.text === 'string' &&
     Array.isArray(c.crime) &&
@@ -77,13 +78,17 @@ function looksLikeCharacter(data: unknown): boolean {
   )
 }
 
+/** The variant of a tag's card the engine served (`variantIndex`). */
 export function fetchCardAsset(
   locale: Locale,
   tag: string,
+  variantIndex: number,
   assetsVersion: string,
 ): Promise<AssetOutcome<Card>> {
-  const url = `${cardDataPath(locale, tag)}?v=${encodeURIComponent(assetsVersion)}`
-  return memo(`card:${locale}:${tag}:${assetsVersion}`, () => fetchAsset<Card>(url, looksLikeCard))
+  const url = `${cardDataPath(locale, tag, variantIndex)}?v=${encodeURIComponent(assetsVersion)}`
+  return memo(`card:${locale}:${tag}:${variantIndex}:${assetsVersion}`, () =>
+    fetchAsset<Card>(url, looksLikeCard),
+  )
 }
 
 export function fetchCharacterAsset(

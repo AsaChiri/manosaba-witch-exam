@@ -14,15 +14,17 @@
  *    locale-gated actions;
  *  - QR (gold-on-ink) for the export footer so WeChat long-press works.
  *
- * Share URLs (§D): non-zh-CN → canonical `/{locale}/r/{tag}/` on
+ * Share URLs (§D): non-zh-CN → canonical `/{locale}/r/{tag}/{variant}/` on
  * PUBLIC_SITE_URL (not location.origin, so any secondary deployment still
- * emits fresh canonical links). zh-CN → PUBLIC_SHARE_URL_ZH_CN when set: the
- * trusted bilibili entry page + `?r={tag}`. That page is a deploy-once
- * redirect shell (tools/bilibili-shell/) forwarding `?r` to the canonical
- * card page, so WeChat/QQ pastes and the export QR carry a domain those apps
- * trust while bilibili never needs redeploying for content releases. The
- * entry-URL+query shape also degrades gracefully if a full mirror is ever
- * hosted there instead: `?r` is ignored and the visitor lands on the exam.
+ * emits fresh canonical links). The variant is the one the visitor was served,
+ * so the link and its OG show the card they saw. zh-CN → PUBLIC_SHARE_URL_ZH_CN
+ * when set: the trusted bilibili entry page + `?r={tag}&v={variant}`. That page
+ * is a deploy-once redirect shell (tools/bilibili-shell/) forwarding `?r`+`?v`
+ * to the canonical card page, so WeChat/QQ pastes and the export QR carry a
+ * domain those apps trust while bilibili never needs redeploying for content
+ * releases. The entry-URL+query shape also degrades gracefully if a full mirror
+ * is ever hosted there instead: the query is ignored and the visitor lands on
+ * the exam.
  */
 import type { Locale } from '../i18n/config'
 import { localePath } from '../i18n/config'
@@ -31,6 +33,9 @@ import { t } from '../i18n'
 export interface ShareCard {
   locale: Locale
   tag: string
+  /** The served card's variant number (the `<n>` of `/r/<tag>/<n>/`). Absent only
+   *  for a special character record, whose URL is `/c/<id>/`. */
+  variant?: number
   /** Display witch name (already resolved: user's name or the Nameless Witch). */
   name: string
   /** The magic's name — the card headline and the share hook. */
@@ -97,11 +102,16 @@ export function shareUrl(card: ShareCard): string {
       const sep = trusted.includes('?') ? '&' : '?'
       return card.character
         ? `${trusted}${sep}c=${encodeURIComponent(card.character.id)}`
-        : `${trusted}${sep}r=${encodeURIComponent(card.tag)}`
+        : `${trusted}${sep}r=${encodeURIComponent(card.tag)}&v=${cardVariant(card)}`
     }
   }
-  const path = card.character ? `/c/${card.character.id}/` : `/r/${card.tag}/`
+  const path = card.character ? `/c/${card.character.id}/` : `/r/${card.tag}/${cardVariant(card)}/`
   return `${canonicalOrigin()}${localePath(card.locale, path)}`
+}
+
+/** A normal card's variant number (ResultView always sets it for one). */
+function cardVariant(card: ShareCard): number {
+  return card.variant ?? 1
 }
 
 function summaryText(card: ShareCard): string {
@@ -264,7 +274,7 @@ export async function saveResultImage(
 
     const filename = card.character
       ? `manosaba-char-${card.character.id}.png`
-      : `manosaba-${card.tag}.png`
+      : `manosaba-${card.tag}-${cardVariant(card)}.png`
     const blob: Blob | null = await new Promise((resolve) =>
       canvas.toBlob(resolve, 'image/png'),
     )

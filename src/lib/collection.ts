@@ -6,19 +6,26 @@
  * island and the discreet footer link ship a tiny, content-free bundle, and
  * keeps the near-zero-JS card share surface clean.
  *
- * Unlike exam progress, this store is NOT content-hash gated: a card TAG is a
- * stable identity, so a content release must never wipe someone's collection.
- * Stale TAGs (no longer authored) are tolerated here and skipped at render time.
- * Every access is failure-tolerant (private mode / disabled storage).
+ * Unlike exam progress, this store is NOT content-hash gated: a card — its TAG
+ * and its variant number — is a stable identity, so a content release must never
+ * wipe someone's collection. Stale cards (no longer authored) are tolerated here
+ * and skipped at render time. Every access is failure-tolerant (private mode /
+ * disabled storage).
  */
 
-const COLLECTION_KEY = 'manosaba-exam-collection-v1'
+const COLLECTION_KEY = 'manosaba-exam-collection-v2'
+
+/** A reached card: its tag and the variant number the visitor was served. */
+export interface CollectedCard {
+  tag: string
+  variant: number
+}
 
 interface StoredCollection {
-  version: 1
-  tags: string[]
-  /** Special character records reached (§3.7) — character ids. Optional so
-   *  pre-feature payloads keep loading; ids are stable like tags. */
+  version: 2
+  /** Reached cards as `<TAG>/<variant>`, insertion order. */
+  cards: string[]
+  /** Special character records reached (§3.7) — character ids, stable like cards. */
   chars?: string[]
 }
 
@@ -27,11 +34,19 @@ function loadStore(): StoredCollection | null {
     const raw = localStorage.getItem(COLLECTION_KEY)
     if (!raw) return null
     const parsed = JSON.parse(raw) as StoredCollection
-    if (parsed?.version !== 1 || !Array.isArray(parsed.tags)) return null
+    if (parsed?.version !== 2 || !Array.isArray(parsed.cards)) return null
     return parsed
   } catch {
     return null
   }
+}
+
+function emptyStore(): StoredCollection {
+  return { version: 2, cards: [] }
+}
+
+function cardKey(tag: string, variant: number): string {
+  return `${tag}/${variant}`
 }
 
 function saveStore(store: StoredCollection): void {
@@ -42,9 +57,14 @@ function saveStore(store: StoredCollection): void {
   }
 }
 
-/** The collected TAGs in insertion order (the island reverses for recent-first). */
-export function loadCollected(): string[] {
-  return (loadStore()?.tags ?? []).filter((t): t is string => typeof t === 'string')
+/** The collected cards in insertion order (the island reverses for recent-first). */
+export function loadCollected(): CollectedCard[] {
+  const out: CollectedCard[] = []
+  for (const entry of loadStore()?.cards ?? []) {
+    const m = typeof entry === 'string' ? /^(.+)\/(\d+)$/.exec(entry) : null
+    if (m) out.push({ tag: m[1]!, variant: Number(m[2]) })
+  }
+  return out
 }
 
 /** The special character ids reached (§3.7), insertion order. */
@@ -53,19 +73,21 @@ export function loadCollectedCharacters(): string[] {
   return Array.isArray(chars) ? chars.filter((c): c is string => typeof c === 'string') : []
 }
 
-/** Append a reached card TAG (deduped). Called when an exam resolves to a card. */
-export function recordCollected(tag: string): void {
-  if (!tag) return
-  const store = loadStore() ?? { version: 1 as const, tags: [] }
-  if (store.tags.includes(tag)) return
-  store.tags.push(tag)
+/** Append a reached card — its TAG and the served variant number (deduped).
+ *  Called when an exam resolves to a card. */
+export function recordCollected(tag: string, variant: number): void {
+  if (!tag || !Number.isInteger(variant) || variant < 1) return
+  const store = loadStore() ?? emptyStore()
+  const key = cardKey(tag, variant)
+  if (store.cards.includes(key)) return
+  store.cards.push(key)
   saveStore(store)
 }
 
 /** Append a reached special character id (deduped, §3.7). */
 export function recordCharacter(id: string): void {
   if (!id) return
-  const store = loadStore() ?? { version: 1 as const, tags: [] }
+  const store = loadStore() ?? emptyStore()
   const chars = Array.isArray(store.chars) ? store.chars : []
   if (chars.includes(id)) return
   chars.push(id)

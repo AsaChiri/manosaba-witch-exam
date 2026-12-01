@@ -136,13 +136,19 @@ function splitCell(cell: string): [string, string] {
   return [a ?? cell, b ?? '']
 }
 
-export function normalizeCard(raw: z.infer<typeof rawCardSchema>): Card {
+/** One variant of a raw card — `index` is its position in `variants` (the
+ *  compiler orders them by variant number; the engine's variantIndex indexes the
+ *  same list). */
+export function normalizeCard(raw: z.infer<typeof rawCardSchema>, index: number): Card {
   const [family, style] = splitCell(raw.cell)
   const origin = raw.family ?? family
   const coping = raw.style ?? style
-  const fields = raw.variants[0].fields
+  const entry = raw.variants[index]
+  if (!entry) throw new Error(`card ${raw.tag} (${raw.locale}) has no variant at index ${index}`)
+  const fields = entry.fields
   return {
     tag: raw.tag,
+    variant: entry.variant ?? index + 1,
     locale: raw.locale,
     cell: { origin, coping, label: raw.tag.replace('_', ' · ') },
     epithet: fields.epithet,
@@ -151,6 +157,11 @@ export function normalizeCard(raw: z.infer<typeof rawCardSchema>): Card {
     execution: fields.execution,
     epitaph: fields.epitaph,
   }
+}
+
+/** Every variant of a raw card, in the compiler's (variant-number) order. */
+export function normalizeCardVariants(raw: z.infer<typeof rawCardSchema>): Card[] {
+  return raw.variants.map((_, index) => normalizeCard(raw, index))
 }
 
 export function normalizeManifest(

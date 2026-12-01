@@ -11,7 +11,7 @@ import {
   rawManifestSchema,
   rawMetaSchema,
   rawCharactersFileSchema,
-  normalizeCard,
+  normalizeCardVariants,
   normalizeManifest,
   normalizeMeta,
   normalizeCharacter,
@@ -69,16 +69,16 @@ function isCardFile(path: string): boolean {
   return /\.(?:zh-CN|zh-TW|en|ja)\.json$/.test(path)
 }
 
-function buildCardIndex(): Map<string, Card> {
-  const index = new Map<string, Card>()
+/** tag::locale → every variant of the card, in variant-number order. */
+function buildCardIndex(): Map<string, Card[]> {
+  const index = new Map<string, Card[]>()
   for (const [path, mod] of Object.entries(cardModules)) {
     if (!isCardFile(path)) continue // skip manifest.json etc.
     const parsed = rawCardSchema.safeParse(mod.default)
     if (!parsed.success) {
       throw new Error(`Invalid card at ${path}: ${parsed.error.issues[0]?.message}`)
     }
-    const card = normalizeCard(parsed.data)
-    index.set(`${card.tag}::${card.locale}`, card)
+    index.set(`${parsed.data.tag}::${parsed.data.locale}`, normalizeCardVariants(parsed.data))
   }
   return index
 }
@@ -108,26 +108,37 @@ export function getAssetsVersion(): string {
   return CONTENT_META.assetsVersion ?? CONTENT_META.contentVersion
 }
 
+/** Every variant of a tag's card in one locale, in variant-number order (the
+ *  engine's variantIndex is a position in this list). */
+export function getCardVariants(tag: string, locale: Locale): Card[] {
+  return CARD_INDEX.get(`${tag}::${locale}`) ?? []
+}
+
+/** A tag's variants, best effort: requested locale, else default locale, else any. */
+export function getCardVariantsOrFallback(tag: string, locale: Locale): Card[] {
+  for (const l of [locale, DEFAULT_LOCALE, ...LOCALES]) {
+    const variants = getCardVariants(tag, l)
+    if (variants.length) return variants
+  }
+  return []
+}
+
+/** A tag's first variant in one locale. */
 export function getCard(tag: string, locale: Locale): Card | null {
-  return CARD_INDEX.get(`${tag}::${locale}`) ?? null
+  return getCardVariants(tag, locale)[0] ?? null
 }
 
-/** Best-effort card: requested locale, else default locale, else any. */
+/** A tag's first variant, best effort: requested locale, else default locale, else any. */
 export function getCardOrFallback(tag: string, locale: Locale): Card | null {
-  return (
-    getCard(tag, locale) ??
-    getCard(tag, DEFAULT_LOCALE) ??
-    LOCALES.map((l) => getCard(tag, l)).find(Boolean) ??
-    null
-  )
+  return getCardVariantsOrFallback(tag, locale)[0] ?? null
 }
 
-/** All (tag, locale) pairs that have an authored card — for getStaticPaths. */
-export function listCardParams(): Array<{ tag: string; locale: Locale }> {
-  const out: Array<{ tag: string; locale: Locale }> = []
+/** All (tag, variant, locale) triples that have an authored card. */
+export function listCardParams(): Array<{ tag: string; variant: number; locale: Locale }> {
+  const out: Array<{ tag: string; variant: number; locale: Locale }> = []
   for (const [tag, info] of Object.entries(MANIFEST.tags)) {
     for (const locale of info.locales) {
-      if (getCard(tag, locale)) out.push({ tag, locale })
+      for (const card of getCardVariants(tag, locale)) out.push({ tag, variant: card.variant, locale })
     }
   }
   return out

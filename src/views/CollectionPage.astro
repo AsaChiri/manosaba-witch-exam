@@ -3,8 +3,9 @@
  * The archive route (unadvertised collection page). Mirrors ExamPage: a thin
  * locale-binding shell around a single client:only island. The island needs the
  * authored catalog to render whatever the visitor has collected, but only the
- * fields a tile shows — so we pass a TRIMMED map (title + epithet per tag),
- * never the full card prose. noindex + sitemap exclusion keep it out of search.
+ * fields a tile shows — so we pass a TRIMMED map (title + epithet per card,
+ * keyed `<TAG>/<variant>`), never the full card prose. noindex + sitemap
+ * exclusion keep it out of search.
  */
 import BaseLayout from '../layouts/BaseLayout.astro'
 import CollectionIsland from '../components/collection/CollectionIsland.vue'
@@ -12,7 +13,7 @@ import Footer from '../components/Footer.astro'
 import Seal from '../components/Seal.astro'
 import { t } from '../i18n'
 import { localePath, ASTRO_SEGMENT, type Locale } from '../i18n/config'
-import { listTags, getCardOrFallback, listCharacters } from '../lib/content'
+import { listTags, getCardVariantsOrFallback, listCharacters } from '../lib/content'
 import { cardTitle } from '../lib/content-schema'
 
 interface Props {
@@ -22,8 +23,9 @@ const { locale } = Astro.props
 
 const catalog: Record<string, { title: string; epithet: string }> = {}
 for (const tag of listTags()) {
-  const card = getCardOrFallback(tag, locale)
-  if (card) catalog[tag] = { title: cardTitle(card), epithet: card.epithet }
+  for (const card of getCardVariantsOrFallback(tag, locale)) {
+    catalog[`${tag}/${card.variant}`] = { title: cardTitle(card), epithet: card.epithet }
+  }
 }
 
 // trimmed character catalog for the special-records section (§3.7) — never

@@ -65,6 +65,7 @@ const shareCard = computed<ShareCard>(() => {
   return {
     locale: props.locale,
     tag: props.result.tag,
+    variant: card.variant,
     name: witchName.value,
     magic: resolve(card.magic.name),
     magicText: resolve(card.magic.text),

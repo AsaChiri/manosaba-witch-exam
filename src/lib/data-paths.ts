@@ -8,8 +8,10 @@
  */
 import { ASTRO_SEGMENT, LOCALES, type Locale } from '../i18n/config'
 
-export function cardDataPath(locale: Locale, tag: string): string {
-  return `/data/cards/${ASTRO_SEGMENT[locale]}/${tag}.json`
+/** One variant of a tag's card: `variantIndex` is the engine's served index (a
+ *  position in the tag's variants, ordered by variant number). */
+export function cardDataPath(locale: Locale, tag: string, variantIndex: number): string {
+  return `/data/cards/${ASTRO_SEGMENT[locale]}/${tag}/${variantIndex}.json`
 }
 
 export function characterDataPath(locale: Locale, id: string): string {

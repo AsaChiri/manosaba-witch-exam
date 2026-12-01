@@ -5,12 +5,13 @@
  * Renders the subset of the authored catalog the visitor has reached; the
  * catalog total is never shown (the archive is a keepsake, not a checklist).
  *
- * Content-lean: the trimmed `catalog` (title + epithet per tag) arrives as a
- * prop from the server — the island never imports the content layer. Each tile
- * links to the existing card page with the #collector flag (which suppresses
- * that page's newcomer CTA and shows a return link instead).
+ * Content-lean: the trimmed `catalog` (title + epithet per card, keyed
+ * `<TAG>/<variant>`) arrives as a prop from the server — the island never
+ * imports the content layer. Each tile links to that card's page with the
+ * #collector flag (which suppresses that page's newcomer CTA and shows a return
+ * link instead).
  */
-import { loadCollected, loadCollectedCharacters } from '../../lib/collection'
+import { loadCollected, loadCollectedCharacters, type CollectedCard } from '../../lib/collection'
 import { t } from '../../i18n'
 import { localePath, type Locale } from '../../i18n/config'
 // rose-window is pure geometry (no content import) — the island stays content-lean
@@ -33,9 +34,14 @@ const props = defineProps<{
 }>()
 const T = (k: string, p?: Record<string, string | number>) => t(props.locale, k, p)
 
-// Runs in the browser (client:only). Keep only tags still authored; newest first.
-const tags = loadCollected()
-  .filter((tag) => props.catalog[tag])
+/** A card's catalog key, `<TAG>/<variant>` (the same key CollectionPage builds). */
+function key(c: CollectedCard): string {
+  return `${c.tag}/${c.variant}`
+}
+
+// Runs in the browser (client:only). Keep only cards still authored; newest first.
+const cards = loadCollected()
+  .filter((c) => props.catalog[key(c)])
   .reverse()
 
 /* Special character records (§3.7) — rendered ONLY once at least one is
@@ -48,10 +54,10 @@ const chars = loadCollectedCharacters()
 // Every tile on the shelf counts — special records included, so a
 // special-only collector (character cell with no normal card) isn't shown
 // the empty state.
-const count = tags.length + chars.length
+const count = cards.length + chars.length
 
-function href(tag: string): string {
-  return localePath(props.locale, `/r/${tag}/`) + '#collector'
+function href(c: CollectedCard): string {
+  return localePath(props.locale, `/r/${c.tag}/${c.variant}/`) + '#collector'
 }
 function charHref(id: string): string {
   return localePath(props.locale, `/c/${id}/`) + '#collector'
@@ -79,15 +85,15 @@ function charWindow(id: string): string {
     <template v-if="count > 0">
       <p class="collection__count">{{ T('collection.count', { count }) }}</p>
 
-      <ul v-if="tags.length > 0" class="collection__grid">
-        <li v-for="tag in tags" :key="tag">
-          <a class="collection-tile" :href="href(tag)">
+      <ul v-if="cards.length > 0" class="collection__grid">
+        <li v-for="c in cards" :key="key(c)">
+          <a class="collection-tile" :href="href(c)">
             <span class="collection-tile__crest">
               <Seal :size="40" stained :title="T('meta.siteName')" />
             </span>
             <span class="collection-tile__mark">{{ T('card.magicMark') }}</span>
-            <h2 class="collection-tile__name">{{ catalog[tag].title }}</h2>
-            <p class="collection-tile__epithet">{{ catalog[tag].epithet }}</p>
+            <h2 class="collection-tile__name">{{ catalog[key(c)].title }}</h2>
+            <p class="collection-tile__epithet">{{ catalog[key(c)].epithet }}</p>
           </a>
         </li>
       </ul>
