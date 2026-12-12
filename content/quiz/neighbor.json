@@ -111,16 +111,10 @@
   },
   "ALN|Avoider": {
     "table": {
-      "ALN-10|AV-1": "ALN-10_AV-1",
-      "ALN-10|AV-2": "ALN-10_AV-2",
-      "ALN-5|AV-1": "ALN-5_AV-1",
-      "ALN-5|AV-2": "ALN-5_AV-1"
+      "ALN-10|AV-2": "ALN-10_AV-2"
     },
     "tiers": {
-      "ALN-10|AV-1": 0,
-      "ALN-10|AV-2": 0,
-      "ALN-5|AV-1": 0,
-      "ALN-5|AV-2": 1
+      "ALN-10|AV-2": 0
     }
   },
   "ALN|Concealer": {
@@ -133,52 +127,12 @@
       "ALN-7|CO-1": 0
     }
   },
-  "ALN|Detacher": {
-    "table": {
-      "ALN-1|DT-2": "ALN-1_DT-2"
-    },
-    "tiers": {
-      "ALN-1|DT-2": 0
-    }
-  },
-  "ALN|Doomer": {
-    "table": {
-      "ALN-10|DM-3": "ALN-10_DM-3"
-    },
-    "tiers": {
-      "ALN-10|DM-3": 0
-    }
-  },
-  "ALN|Fantasist": {
-    "table": {
-      "ALN-10|FA-2": "ALN-10_FA-2"
-    },
-    "tiers": {
-      "ALN-10|FA-2": 0
-    }
-  },
-  "ALN|Pleaser": {
-    "table": {
-      "ALN-1|PL-1": "ALN-1_PL-1"
-    },
-    "tiers": {
-      "ALN-1|PL-1": 0
-    }
-  },
   "ALN|Resigned": {
     "table": {
       "ALN-5|RS-1": "ALN-5_RS-1"
     },
     "tiers": {
       "ALN-5|RS-1": 0
-    }
-  },
-  "ALN|Self-Punisher": {
-    "table": {
-      "ALN-5|SP-2": "ALN-5_SP-2"
-    },
-    "tiers": {
-      "ALN-5|SP-2": 0
     }
   },
   "ALN|Self-Reliant": {
@@ -205,30 +159,12 @@
       "ALN-1|WA-1": 0
     }
   },
-  "DEF|Avoider": {
-    "table": {
-      "DEF-3|AV-2": "DEF-3_AV-2",
-      "DEF-6|AV-2": "DEF-6_AV-2"
-    },
-    "tiers": {
-      "DEF-3|AV-2": 0,
-      "DEF-6|AV-2": 0
-    }
-  },
-  "DEF|Clinger": {
-    "table": {
-      "DEF-3|CL-2": "DEF-3_CL-2"
-    },
-    "tiers": {
-      "DEF-3|CL-2": 0
-    }
-  },
   "DEF|Concealer": {
     "table": {
       "DEF-1|CO-1": "DEF-1_CO-2",
       "DEF-1|CO-2": "DEF-1_CO-2",
       "DEF-1|CO-3": "DEF-1_CO-2",
-      "DEF-1|CO-5": "DEF-1_CO-5",
+      "DEF-1|CO-5": "DEF-1_CO-2",
       "DEF-7|CO-1": "DEF-7_CO-1",
       "DEF-7|CO-2": "DEF-7_CO-1",
       "DEF-7|CO-3": "DEF-7_CO-1",
@@ -242,7 +178,7 @@
       "DEF-1|CO-1": 1,
       "DEF-1|CO-2": 0,
       "DEF-1|CO-3": 1,
-      "DEF-1|CO-5": 0,
+      "DEF-1|CO-5": 1,
       "DEF-7|CO-1": 0,
       "DEF-7|CO-2": 1,
       "DEF-7|CO-3": 1,
@@ -261,14 +197,6 @@
       "DEF-4|DP-3": 0
     }
   },
-  "DEF|Doomer": {
-    "table": {
-      "DEF-3|DM-1": "DEF-3_DM-1"
-    },
-    "tiers": {
-      "DEF-3|DM-1": 0
-    }
-  },
   "DEF|Fantasist": {
     "table": {
       "DEF-1|FA-3": "DEF-1_FA-3",
@@ -285,19 +213,9 @@
   },
   "DEF|Perfectionist": {
     "table": {
-      "DEF-1|PF-1": "DEF-1_PF-1",
-      "DEF-1|PF-2": "DEF-1_PF-1",
-      "DEF-6|PF-1": "DEF-6_PF-1",
-      "DEF-6|PF-2": "DEF-6_PF-1",
-      "DEF-8|PF-1": "DEF-8_PF-2",
       "DEF-8|PF-2": "DEF-8_PF-2"
     },
     "tiers": {
-      "DEF-1|PF-1": 0,
-      "DEF-1|PF-2": 1,
-      "DEF-6|PF-1": 0,
-      "DEF-6|PF-2": 1,
-      "DEF-8|PF-1": 1,
       "DEF-8|PF-2": 0
     }
   },
@@ -311,16 +229,10 @@
   },
   "DEF|Self-Punisher": {
     "table": {
-      "DEF-6|SP-2": "DEF-6_SP-4",
-      "DEF-6|SP-4": "DEF-6_SP-4",
-      "DEF-8|SP-2": "DEF-8_SP-2",
-      "DEF-8|SP-4": "DEF-8_SP-2"
+      "DEF-8|SP-2": "DEF-8_SP-2"
     },
     "tiers": {
-      "DEF-6|SP-2": 1,
-      "DEF-6|SP-4": 0,
-      "DEF-8|SP-2": 0,
-      "DEF-8|SP-4": 1
+      "DEF-8|SP-2": 0
     }
   },
   "DEF|Watcher": {
@@ -353,14 +265,6 @@
     },
     "tiers": {
       "ED-9|CT-1": 0
-    }
-  },
-  "ED|Clinger": {
-    "table": {
-      "ED-1|CL-2": "ED-1_CL-2"
-    },
-    "tiers": {
-      "ED-1|CL-2": 0
     }
   },
   "ED|Concealer": {
@@ -455,14 +359,6 @@
       "ED-3|SP-1": 0
     }
   },
-  "ED|Trickster": {
-    "table": {
-      "ED-2|TR-1": "ED-2_TR-1"
-    },
-    "tiers": {
-      "ED-2|TR-1": 0
-    }
-  },
   "FAI|Avoider": {
     "table": {
       "FAI-5|AV-2": "FAI-5_AV-2"
@@ -471,82 +367,28 @@
       "FAI-5|AV-2": 0
     }
   },
-  "FAI|Catastrophizer": {
-    "table": {
-      "FAI-1|CA-1": "FAI-1_CA-1"
-    },
-    "tiers": {
-      "FAI-1|CA-1": 0
-    }
-  },
   "FAI|Concealer": {
     "table": {
-      "FAI-1|CO-1": "FAI-1_CO-1",
-      "FAI-1|CO-2": "FAI-1_CO-1",
-      "FAI-3|CO-1": "FAI-3_CO-2",
       "FAI-3|CO-2": "FAI-3_CO-2"
     },
     "tiers": {
-      "FAI-1|CO-1": 0,
-      "FAI-1|CO-2": 1,
-      "FAI-3|CO-1": 1,
       "FAI-3|CO-2": 0
-    }
-  },
-  "FAI|Depender": {
-    "table": {
-      "FAI-9|DP-2": "FAI-9_DP-2"
-    },
-    "tiers": {
-      "FAI-9|DP-2": 0
-    }
-  },
-  "FAI|Detacher": {
-    "table": {
-      "FAI-1|DT-3": "FAI-1_DT-3"
-    },
-    "tiers": {
-      "FAI-1|DT-3": 0
     }
   },
   "FAI|Perfectionist": {
     "table": {
-      "FAI-1|PF-2": "FAI-1_PF-2",
-      "FAI-1|PF-3": "FAI-1_PF-2",
-      "FAI-5|PF-2": "FAI-5_PF-3",
       "FAI-5|PF-3": "FAI-5_PF-3"
     },
     "tiers": {
-      "FAI-1|PF-2": 0,
-      "FAI-1|PF-3": 1,
-      "FAI-5|PF-2": 1,
       "FAI-5|PF-3": 0
-    }
-  },
-  "FAI|Self-Punisher": {
-    "table": {
-      "FAI-1|SP-1": "FAI-1_SP-1"
-    },
-    "tiers": {
-      "FAI-1|SP-1": 0
     }
   },
   "FAI|Self-Soother": {
     "table": {
-      "FAI-1|SS-3": "FAI-1_SS-3",
       "FAI-3|SS-3": "FAI-3_SS-3"
     },
     "tiers": {
-      "FAI-1|SS-3": 0,
       "FAI-3|SS-3": 0
-    }
-  },
-  "FAI|Sovereign": {
-    "table": {
-      "FAI-1|SV-3": "FAI-1_SV-3"
-    },
-    "tiers": {
-      "FAI-1|SV-3": 0
     }
   },
   "MB|Avenger": {
@@ -627,14 +469,6 @@
       "MB-7|WT-3": 0
     }
   },
-  "POW|Catastrophizer": {
-    "table": {
-      "POW-3|CA-3": "POW-3_CA-3"
-    },
-    "tiers": {
-      "POW-3|CA-3": 0
-    }
-  },
   "POW|Clinger": {
     "table": {
       "POW-2|CL-1": "POW-2_CL-1"
@@ -657,14 +491,6 @@
       "POW-4|DP-2": 0
     }
   },
-  "POW|Doomer": {
-    "table": {
-      "POW-2|DM-3": "POW-2_DM-3"
-    },
-    "tiers": {
-      "POW-2|DM-3": 0
-    }
-  },
   "POW|Perfectionist": {
     "table": {
       "POW-2|PF-1": "POW-2_PF-1"
@@ -673,45 +499,13 @@
       "POW-2|PF-1": 0
     }
   },
-  "POW|Resigned": {
-    "table": {
-      "POW-1|RS-1": "POW-1_RS-3",
-      "POW-1|RS-3": "POW-1_RS-3",
-      "POW-3|RS-1": "POW-3_RS-1",
-      "POW-3|RS-3": "POW-3_RS-1"
-    },
-    "tiers": {
-      "POW-1|RS-1": 1,
-      "POW-1|RS-3": 0,
-      "POW-3|RS-1": 0,
-      "POW-3|RS-3": 1
-    }
-  },
-  "VC|Caretaker": {
-    "table": {
-      "VC-6|CT-1": "VC-6_CT-1"
-    },
-    "tiers": {
-      "VC-6|CT-1": 0
-    }
-  },
-  "VC|Catastrophizer": {
-    "table": {
-      "VC-4|CA-1": "VC-4_CA-1"
-    },
-    "tiers": {
-      "VC-4|CA-1": 0
-    }
-  },
   "VC|Clinger": {
     "table": {
       "VC-1|CL-3": "VC-1_CL-3",
-      "VC-2|CL-3": "VC-2_CL-3",
       "VC-8|CL-3": "VC-8_CL-3"
     },
     "tiers": {
       "VC-1|CL-3": 0,
-      "VC-2|CL-3": 0,
       "VC-8|CL-3": 0
     }
   },
@@ -721,30 +515,6 @@
     },
     "tiers": {
       "VC-1|PF-2": 0
-    }
-  },
-  "VC|Ritualist": {
-    "table": {
-      "VC-2|RI-1": "VC-2_RI-1"
-    },
-    "tiers": {
-      "VC-2|RI-1": 0
-    }
-  },
-  "VC|Wall-of-Anger": {
-    "table": {
-      "VC-4|WA-3": "VC-4_WA-3"
-    },
-    "tiers": {
-      "VC-4|WA-3": 0
-    }
-  },
-  "VC|Watcher": {
-    "table": {
-      "VC-2|WT-2": "VC-2_WT-2"
-    },
-    "tiers": {
-      "VC-2|WT-2": 0
     }
   }
 }
