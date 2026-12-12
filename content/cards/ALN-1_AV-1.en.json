@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, a girl found a prisoner dead on the courtyard path, her head broken open. Beside her hand, shaky marks like letters were scrawled in blood. The dead girl had climbed trees with her siblings and often sat on the upper railing in the evenings, so the prisoners believed she had fallen and scrawled nonsense as she died.",
+          "At the trial, a girl pointed out faint bloody letters among dark ones. A finger wet with blood writes each letter fainter than the last, so the letters must have been moved around after they were written. Everyone remembered the dinner when the dead girl guessed aloud what {WITCH_NAME} felt, and {WITCH_NAME} turned the guess into babble.",
+          "While she was still alive, the dead girl had written {WITCH_NAME}'s name in her own blood, and from the railing {WITCH_NAME} saw only dark marks in the dusk and scrambled them into nonsense.",
+          "Years before, when {WITCH_NAME} was ten, she had asked her new stepmother to teach her to cook, and the woman said, \"I'm sorry, I'll try to make it taste better.\" When she said she liked the food, her stepmother said, \"You don't have to be polite,\" and she could not tell what she had said wrong.",
+          "In the prison, the dead girl, who had looked after her younger siblings, sat beside {WITCH_NAME} at every dinner and talked to her without ever getting an answer. After that dinner, the girl left a note on {WITCH_NAME}'s bunk bed every day, and {WITCH_NAME} kept each one, unanswered, in her sketchbook.",
+          "On the evening of the fall, {WITCH_NAME} held out the bundle of notes to the girl on the railing to show she had kept every one. The girl took it and said, \"I'm sorry. I won't write to you anymore.\"",
+          "\"No, I meant—\" she began, but the girl smiled. \"It's all right. You don't have to be kind about it.\"",
+          "The girl thought her notes were being returned. Still on the railing, she reached out to pat {WITCH_NAME}'s head, and {WITCH_NAME} shoved her backward into the courtyard."
+        ],
+        "epitaph": "She only ever meant to say that she had kept every word.",
+        "epithet": "The Voice That Always Arrived Wrong",
+        "execution": [
+          "A tall glass tube, just wide enough for one girl, rose from the execution stand with {WITCH_NAME} standing inside it. The top closed, and she shouted, but the spectators heard nothing through the glass. Slips of paper covered in writing began to pour in from above. They piled up to her waist, then to her shoulders, pinning her arms. Then they closed over her mouth and nose and packed tight around her head, until the tube held only paper."
+        ],
+        "magic": {
+          "name": "Babble",
+          "text": "She can scramble anyone's words into nonsense that no one can understand."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

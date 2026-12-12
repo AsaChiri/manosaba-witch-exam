@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Ruminator",
+  "copingSub": "RU-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Ruminator",
+  "tag": "POW-2_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening {WITCH_NAME}'s roommate hung the washing for both of them on a cord tied to the hook that held a heavy metal shield on the lounge wall. One evening a girl walked into the lounge and found the roommate dead, with the shield beside her bleeding head and the washing still on its cord. The prisoners believed that a tug on the cord, heavy with washing, had jerked the shield off its hook and down onto her.",
+          "At the trial a girl opened the dead girl's hand and found a button on torn thread. It matched one still on {WITCH_NAME}'s collar, and that button was sewn on with the same old thread as the rest of her dress. Her dress had lost that button and then got it back without the button being sewn on again, which only turning the dress's time back could do, and {WITCH_NAME} was the girl who could turn time back.",
+          "That evening she had found her roommate alone in the lounge with the washing. She took down the shield and struck her roommate on the head with it, and her roommate, as she fell, caught at {WITCH_NAME}'s collar. She laid the shield by her roommate's head, went back out to the entrance hall and turned time back around herself to the moment before she went in, and the blood on her sleeves was gone.",
+          "Before she came to the prison, her twin sister had answered for her whenever anyone asked what she wanted. When their grandmother asked {WITCH_NAME} what she wanted for her birthday, her sister said, \"A doll,\" and that night {WITCH_NAME} lay awake saying over and over the answer she would have given.",
+          "In the prison her roommate answered for her at meals. Two evenings before the killing, a girl with a teapot asked her at dinner whether she wanted tea, and her roommate said, \"Yes, she does.\" She turned time back at the table to the moment of the question, and everyone lived it again. As she opened her mouth, her roommate said, \"No, she doesn't, then,\" and the girl with the teapot passed her by. Her roommate had grown up at her family's inn, guessing what guests wanted before they asked.",
+          "That night she whispered over and over, \"Yes, I want tea.\""
+        ],
+        "epitaph": "All she ever wanted was to answer for herself, just once.",
+        "epithet": "The Girl Who Was Always Answered For",
+        "execution": [
+          "A glass hourglass taller than a girl rose from the execution stand, with {WITCH_NAME} shut inside its lower half. Sand began to pour down on her from the top. When it reached her chest, she turned its time back, and the sand flew back up. It poured down once more, and once more she sent it back. At last the sand poured over her head and filled the glass above her."
+        ],
+        "magic": {
+          "name": "Once Again",
+          "text": "She can rewind time around her, and everyone there lives that moment again, remembering it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

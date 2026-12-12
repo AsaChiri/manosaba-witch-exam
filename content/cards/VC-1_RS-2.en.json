@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Resigned",
+  "copingSub": "RS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Resigned",
+  "tag": "VC-1_RS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever something frightened {WITCH_NAME}, she fell into a trance without breath, pulse or warmth, and woke hours later. Shaking never woke her, and she told the girls the trance held her until it passed.",
+          "One day at lunch she went into her trance, and the girls carried her to a bed in the medical room. That afternoon a girl found {WITCH_NAME}'s roommate drowned at the lake's edge, beside the mint she had been picking for {WITCH_NAME}'s tea, while {WITCH_NAME} lay cold and pulseless. The girls believed that the roommate had slipped in and that {WITCH_NAME} had never woken.",
+          "When she woke that evening, the girls found on her pillow a strand of lake weed, which grows only in the lake.",
+          "She had known that her roommate picked mint there alone each afternoon. She had gone into her trance on purpose, then woken, slipped out of the medical room by its outside door, pushed up her sleeves and held her roommate's head underwater. Afterward she dried her arms, face and hair on a towel, lay down and sank back into her trance.",
+          "Long before, when she was a child, a flood came down the dry riverbed by her village one clear night and broke into her room as she slept. She woke in dark water and survived by lying still on a floating door until her father found her in the morning.",
+          "In the prison she lay awake every night, until one night, after her roommate's mint tea, she slept deeply for the first time and woke in the dark to find her roommate bending over her bunk. The next evening she watched her roommate stir a white powder into her tea. Sure that her roommate meant to harm her in her sleep, and locked in with her each night, she poured the tea away and decided to kill her.",
+          "Her roommate, the daughter of a village healer, tended the other girls' small hurts without being asked. She had seen {WITCH_NAME} lying awake night after night and slipped the sleeping drug into the tea, and in the dark she had only bent over the bunk to make sure the girl she had put to sleep was still breathing."
+        ],
+        "epitaph": "Through all her sleepless nights, the only one who ever kept watch over her was the girl she drowned.",
+        "epithet": "The Sentry Who Never Slept",
+        "execution": [
+          "An open stone coffin rose from the execution stand, under a hopper full of earth. She was laid inside it, with nothing tying her down. Earth began to pour from the hopper onto her feet. She went still, as she always had when frightened, and did not climb out. The earth covered her chest, and then her face, and kept on falling."
+        ],
+        "magic": {
+          "name": "Playing Dead",
+          "text": "She can sink into a deathlike trance and wake from it whenever she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

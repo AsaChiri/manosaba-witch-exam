@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Concealer",
+  "tag": "ED-1_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl with a weak heart, raised in a hospital, spent every free hour in the flower field. When she scraped her palms, {WITCH_NAME} covered them with a handkerchief, and they came out whole.",
+          "One evening at dinner, which {WITCH_NAME} skipped, the girl spilled hot tea down her collar and a blister rose on her neck. The next morning a prisoner found her dead in the field, without a mark. {WITCH_NAME} said she hadn't seen her since the afternoon, and everyone believed the girl's weak heart had stopped while she was alone.",
+          "At the trial, a girl saw that the skin on the dead girl's neck was whole. No blister vanishes overnight, unless {WITCH_NAME} covers it.",
+          "After dinner, {WITCH_NAME} had thrown her shawl over the girl's head and held it there until the girl stopped breathing, and under it every mark of the struggle had healed, along with the blister she had never seen.",
+          "Before the prison, {WITCH_NAME} skinned her knees on gravel, and her father said, \"After closing, I'll clean them.\" Then for three days it was \"In the morning,\" until she picked the gravel out herself and put on long stockings. In the prison, her hurts healed unseen under gloves and long sleeves.",
+          "When she cut a finger, the girl wrapped it the way hospital nurses had wrapped hers and said, \"Bring me every hurt.\" From then on {WITCH_NAME} brought her each one unhealed.",
+          "Then she cut her palm and left that glove off. For three days she showed it, smiling, saying it was nothing, and the girl said, \"Later,\" and went out to the field. On the third afternoon, hours before the tea spilled at dinner, the girl said, \"Tomorrow, I promise,\" and went."
+        ],
+        "epitaph": "She could heal any hurt she covered, but not the one that only needed someone to come.",
+        "epithet": "The Girl Who Waited for Later",
+        "execution": [
+          "A great clock face rises, with her strapped across it and her neck over the three. Its minute hand, sharpened along one edge, ticks forward from the twelve, each tick ringing through the court. At a quarter past, the edge reaches her neck, and the hand ticks on through."
+        ],
+        "magic": {
+          "name": "Healing Cover",
+          "text": "She can heal any wound on anyone, just by covering it up."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
