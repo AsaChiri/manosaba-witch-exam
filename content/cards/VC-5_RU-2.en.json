@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Ruminator",
+  "copingSub": "RU-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-5",
+  "style": "Ruminator",
+  "tag": "VC-5_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a cheerful girl from a quarry village who kept stones beside her bunk. One evening at dinner, a stone the roommate was showing off slipped from her hand and cut {WITCH_NAME}'s hand. A moment later the cut was gone, but the blood stayed on the table.",
+          "Later, {WITCH_NAME} warned the others, \"She walks in her sleep.\" The roommate laughed. \"Not since I was little!\"",
+          "Then one morning {WITCH_NAME} called the others to her cell. Her roommate lay dead on the floor below the upper bunk, with blood under the back of her head. \"A thud woke me,\" {WITCH_NAME} said, \"and she was already dead.\" The others believed the girl had walked in her sleep and fallen from the upper bunk onto her head.",
+          "At the trial, a girl climbed the ladder and found a few drops of blood between the mattress and the frame, by the pillow. The roommate's only wound was at the back of her head, and {WITCH_NAME} had none, so that blood had come from a wound no longer there, just like the blood at dinner.",
+          "On the night of the death, {WITCH_NAME} had pulled her sleeping roommate off the upper bunk, head first onto the floor. As she fell, the roommate clawed {WITCH_NAME}'s face, and the scratches bled onto the edge of the bunk. With her Magic, {WITCH_NAME} made her roommate's nails miss her after all, then wiped away the blood she could see by the light of her phone.",
+          "Long before the prison, as a child, she had woken one night to find that a tree had crashed through the roof onto her bed, a hand's width from her head.",
+          "Then, not long after that dinner, {WITCH_NAME} woke in the cell to find her roommate beside the bunk, asleep on her feet, holding a stone over {WITCH_NAME}'s face. The roommate put the stone down and went back to bed.",
+          "From then on, {WITCH_NAME} lay awake every night, listening in the dark for her roommate to get up."
+        ],
+        "epitaph": "All she ever wanted was one night she didn't need luck to wake up from.",
+        "epithet": "The Sleeper Spared by a Hand's Width",
+        "execution": [
+          "An iron frame rose around her, and chains held her at its center beneath a rack of heavy hanging stones. The stones dropped one at a time, and with her Magic she made each one miss her. The stones that missed her piled up around her, higher and higher, until only her head showed above the heap. The last stone fell straight down onto the top of her head."
+        ],
+        "magic": {
+          "name": "Near Miss",
+          "text": "She can make anything that has already hurt someone have missed them instead."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

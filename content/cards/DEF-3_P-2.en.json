@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Performer",
+  "tag": "DEF-3_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At every meal {WITCH_NAME} made the other girls laugh, tickling them with a look until they doubled over across the table. Her roommate laughed hardest of all, and every afternoon the two of them sat on the rim of the courtyard fountain and ate an apple each.",
+          "Lately the roommate had been eating hers there alone. One afternoon a girl found her lying face down beside the fountain, with a bitten apple and her phone by her hand, and a piece of apple stuck in her throat. Everyone believed she had choked while eating alone.",
+          "At the trial, the girl who had lately spent her evenings in the library with the roommate played a voice message that the roommate had sent her that afternoon: talking, then laughter, then a gasp of \"Stop, please stop,\" then choking. No one laughing at a joke begs for the laughing to stop, so the roommate had been tickled. There was no other voice on the message, so no one had been beside her, and only one girl's Magic could tickle someone without touching them.",
+          "{WITCH_NAME} had stood at the upper railing that afternoon and looked down at her. Her roommate doubled over laughing with her mouth full and breathed in a piece of apple, and {WITCH_NAME} kept looking until her roommate went still.",
+          "Days before, when the roommate first went to the library with that girl, {WITCH_NAME} had said she wished that girl had never been put in the prison. Her roommate said, \"That is a cruel thing to wish about my friend. I didn't think you were like that,\" and turned her face to the wall.",
+          "When {WITCH_NAME} was seven, she had told the grandmother who raised her that she wished her brother had never been born. Her grandmother made her kneel before the whole family and say she was a wicked girl, then did not speak to her for three days. On the fourth day she crowed like a rooster until her grandmother laughed, and then her grandmother spoke to her again.",
+          "At breakfast the morning after the quarrel, she crowed like a rooster. Her roommate did not laugh. \"You can't make this a joke,\" she said."
+        ],
+        "epitaph": "No one ever told her that one unkind wish did not make her wicked.",
+        "epithet": "The Clown Who Was Never Forgiven",
+        "execution": [
+          "A huge iron bell rose on a chain above {WITCH_NAME}, and her ankles were fastened to the floor beneath it. She told the spectators one joke after another. No one laughed, and after each joke the bell sank lower. After her last joke, the bell's rim came down over her head and shoulders and pressed her flat to the floor."
+        ],
+        "magic": {
+          "name": "Laughing Gaze",
+          "text": "She can tickle anyone she looks at into helpless laughter without ever touching them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

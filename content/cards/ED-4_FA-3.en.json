@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Fantasist",
+  "tag": "ED-4_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day the other girls walked into the lounge and found that {WITCH_NAME}'s Magic had turned it into a harbor, with waves slapping against a stone quay; then she turned it back.",
+          "Later, early one morning, a girl crossing the courtyard found {WITCH_NAME}'s roommate face-down in the fountain, dead, with a bruise on her forehead. The girls believed she had slipped on the wet rim, hit her head and drowned.",
+          "At the trial, a girl pried open the roommate's clenched hand and found a starfish inside. A starfish lives only in the sea, and the prison has no sea. The only sea anyone had seen there was {WITCH_NAME}'s harbor.",
+          "At dawn that morning, while the courtyard was empty, she had turned it into her harbor and pushed her roommate off the stone quay. The roommate hit her head on its edge and sank, clutching at the stones under the water until she drowned. Then {WITCH_NAME} turned the sea back into the courtyard and laid her face-down in the fountain, her hands beneath her.",
+          "Long before she came to the prison, when she was a child living far inland, she had spent years building a cardboard harbor town in her grandmother's attic. On her birthday, her grandmother threw the town away, made the attic into a pretty bedroom and hugged her, smiling.",
+          "In the prison, she drew the same town in her sketchbook all day and often sat staring at nothing. Her roommate, who had always looked after her, dropped the sketchbook down the garbage chute the day before she was found dead. The roommate was afraid that a girl who stared at nothing might turn into a witch. Then she hugged {WITCH_NAME} and said, \"No more town. From tomorrow you stay with me all day, every day.\""
+        ],
+        "epitaph": "She could make her town real for anyone, but never make anyone see it.",
+        "epithet": "The Dreamer of a Sea She Never Saw",
+        "execution": [
+          "A small square room rises from the execution stand, its four walls painted with the streets and sea of {WITCH_NAME}'s harbor town. She is shut inside, and the door closes and becomes part of the painted sea. She presses her hands to the painted waves, but they stay a flat, dry wall. Then the four walls begin to slide inward, and the painted town presses against her from every side and keeps closing in."
+        ],
+        "magic": {
+          "name": "Daydream Made Real",
+          "text": "She can turn the place around her into any place she imagines, and it is real."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

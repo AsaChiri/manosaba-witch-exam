@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Performer",
+  "tag": "ED-1_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning when the cells were unlocked, a girl who had grown up on a farm climbed a tree in the forest to watch the sunrise. At meals, {WITCH_NAME} whispered in the other girls' voices into everyone's ears at once, and they laughed and gathered round her.",
+          "One night at lockup, the farm girl's roommate came into their dark cell, and the farm girl's voice whispered to her from the upper bunk, \"I'm asleep. Leave the light off.\" In the morning the roommate found the farm girl dead under her tree with a bloodied stone under her head, and everyone believed she had slept in her cell, climbed the tree at sunrise and fallen.",
+          "At the trial, a girl found that an alarm on the dead girl's phone had gone off before the cells opened and had never been turned off. Had the dead girl been locked in her cell, she or her roommate would have turned it off. So the whisper in the empty cell had been carried to the roommate's ear from somewhere else, as only {WITCH_NAME}'s Magic could carry a voice, in any girl's voice she could copy.",
+          "The evening before, {WITCH_NAME} had used her Magic to call the farm girl to the tree and had hit her on the head with the stone. At lockup, from her own cell door, she had watched the roommate go in and whispered into her ear in the farm girl's voice.",
+          "Long before the prison, as an innkeeper's daughter, she fell down the cellar stairs, broke her leg and called up through the floor for help. The crowded taproom heard her, and no one came down until closing, when her father said, \"We all heard you; each of us thought someone nearer had gone.\"",
+          "In the prison, when she lay sick in her cell, the farm girl brought her water and sat with her all day. One morning she twisted her ankle in the flower field, where she went alone to practice her jokes, and called only the farm girl: \"I've hurt my ankle in the flower field. Please come.\" No one came, and she crawled back alone.",
+          "Later the farm girl told her, \"I heard you, but I thought you had called everyone as usual, and someone closer would go.\""
+        ],
+        "epitaph": "They all heard me; I only ever needed one of them to come.",
+        "epithet": "The Cry Beneath the Taproom",
+        "execution": [
+          "A steep cellar ramp rises from the execution stand, and {WITCH_NAME} lies strapped on her back across its foot. At the top stands a great barrel of ale. She calls for help into every spectator's ear, and every one of them hears her clearly. No one moves. The barrel tips over the edge, rumbles down the ramp and stops on her chest with a crack."
+        ],
+        "magic": {
+          "name": "Far Whisper",
+          "text": "She can whisper straight into the ear of anyone she chooses, however far away they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

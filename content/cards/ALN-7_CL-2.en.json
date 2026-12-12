@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Clinger",
+  "copingSub": "CL-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Clinger",
+  "tag": "ALN-7_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never chatted on her phone, but many times a day she asked her friend by telepathy if they were still friends. Her friend had grown up calling out to shoppers at a market stall, and she often shouted \"Yes!\" out loud.",
+          "One evening a girl came to the shower room to shower and found {WITCH_NAME}'s friend dead on the floor, fully dressed, under running water. The friend's head was cut on a tiled edge, and a towel lay on a bench.",
+          "At the trial, a girl brought in the dead friend's phone, which she had found still recording on a table in the library. It held a message the friend had recorded, then her voice saying, \"Now? All right, I'll come down.\" There was no other voice and no call. Only {WITCH_NAME} could call a girl without a sound, using her Magic.",
+          "That evening {WITCH_NAME} had seen her friend alone in the library and called her down to the shower room. There she slammed her friend's head against the tiled edge, turned on the water and laid out a towel.",
+          "Her reason went back to when she was a child. She met two neighbor girls every afternoon in an old shed, until they got phones her family couldn't afford and started making their plans in a chat. Day after day she found the shed empty, and the two said they'd thought she knew.",
+          "A few days before the death, her friend asked her to stop talking to her by telepathy for a while and didn't say why. Then she found her friend and three girls in the library with their phones out, and they all fell silent. She decided to kill her friend so that her friend could never leave her for them.",
+          "The four had been planning to surprise her with a group chat, each recording a welcome for her. Her friend was recording hers when the call came."
+        ],
+        "epitaph": "She asked a hundred times if they were still friends, and never once believed the answer.",
+        "epithet": "One Question, Over and Over",
+        "execution": [
+          "A giant phone rose and lay flat, and she was strapped on her back across its glass screen. Iron speech bubbles engraved with \"We're still friends\" dropped onto her chest one by one, as fast as messages coming in. They piled up until she couldn't breathe."
+        ],
+        "magic": {
+          "name": "Whisper Line",
+          "text": "She can talk by telepathy with anyone she thinks of, wherever they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
