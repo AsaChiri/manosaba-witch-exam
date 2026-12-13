@@ -408,6 +408,19 @@
       "family": "DEF",
       "style": "Performer"
     },
+    "DEF|Pleaser": {
+      "authoredTags": [
+        "DEF-3_PL-2"
+      ],
+      "coveredCoping": [
+        "PL-2"
+      ],
+      "coveredOrigin": [
+        "DEF-3"
+      ],
+      "family": "DEF",
+      "style": "Pleaser"
+    },
     "DEF|Self-Punisher": {
       "authoredTags": [
         "DEF-8_SP-1",
@@ -1315,6 +1328,19 @@
       ],
       "originSub": "DEF-3",
       "tag": "DEF-3_P-2",
+      "variants": 1
+    },
+    "DEF-3_PL-2": {
+      "cell": "DEF|Pleaser",
+      "copingSub": "PL-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-3",
+      "tag": "DEF-3_PL-2",
       "variants": 1
     },
     "DEF-7_CO-1": {

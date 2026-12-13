@@ -291,6 +291,14 @@
       "DEF-7|P-2": 1
     }
   },
+  "DEF|Pleaser": {
+    "table": {
+      "DEF-3|PL-2": "DEF-3_PL-2"
+    },
+    "tiers": {
+      "DEF-3|PL-2": 0
+    }
+  },
   "DEF|Self-Punisher": {
     "table": {
       "DEF-8|SP-1": "DEF-8_SP-1",

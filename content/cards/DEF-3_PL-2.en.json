@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Pleaser",
+  "copingSub": "PL-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Pleaser",
+  "tag": "DEF-3_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever two girls came to blows, she stepped between them, and every fist that struck her landed as a soft pat. Every evening before lockup, a fencing master's daughter took the sword down from above the lounge fireplace and practised lunges there alone.",
+          "One morning the prisoners found her dead on the hearth with the sword through her chest. Nobody had seen anyone with her, so they believed she had slipped and fallen onto her own blade.",
+          "But when the girls wrapped her in a white sheet, five tiny spots of soot came off onto the sheet from her dark dress, just beside the wound. At the trial, the blade near the hilt, where no blood had reached, left the same soot on paper. The point had met her chest five times without cutting the cloth, which a thrust can do only when it lands as a gentle touch, and only {WITCH_NAME}'s Magic could make a thrust land that way.",
+          "On the evening before the body was found, {WITCH_NAME} had asked the fencer's daughter for a lesson with the real sword, since every thrust would only touch. In the lounge, after the others had gone down to the cells, she touched the other girl's chest with the point five times, then thrust once without her Magic, straight through. She left her on the hearth with the sword still in her and went down to her cell before lockup.",
+          "It began when she was nine. Her best friend won the singing prize, and she said she hoped the friend's voice would crack next time. Her mother made her carry her own money box to the friend's house and hand it over.",
+          "In the prison, the fencer's daughter once told her that in the fencer's family, whoever said something cruel gave the girl she hurt something of her own, and that ended the quarrel. One evening, left behind while the fencer's daughter went to practise, she said, \"Go, then. I don't care if you never come back.\" At breakfast the next morning, the fencer's daughter asked for something in payment for those words. To end the quarrel at once, {WITCH_NAME} untied the ribbon she always wore and handed it over."
+        ],
+        "epitaph": "She made every blow land softly, except the one she had owed since she was nine.",
+        "epithet": "A Money Box for Every Cruel Word",
+        "execution": [
+          "A tall iron arm rose from the execution stand, with an iron fist as big as a girl at its end. {WITCH_NAME} was chained upright to a post in front of it. The arm drew the fist slowly back as far as it would go. Then it swung, and the fist struck her full on, and it did not land as a pat."
+        ],
+        "magic": {
+          "name": "Soft Landing",
+          "text": "She can make any blow or strike land as a gentle touch that does no harm."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
