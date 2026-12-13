@@ -283,6 +283,14 @@
         ]
       }
     },
+    "DEF|Pleaser": {
+      "coping": {
+        "auto": "PL-2"
+      },
+      "origin": {
+        "auto": "DEF-3"
+      }
+    },
     "DEF|Self-Punisher": {
       "coping": {
         "options": [
@@ -695,18 +703,17 @@
     "ALN|Watcher": "ALN|Performer",
     "DEF|Avenger": "DEF|Performer",
     "DEF|Avoider": "DEF|Concealer",
-    "DEF|Caretaker": "DEF|Doomer",
+    "DEF|Caretaker": "DEF|Pleaser",
     "DEF|Catastrophizer": "DEF|Perfectionist",
-    "DEF|Clinger": "DEF|Doomer",
+    "DEF|Clinger": "DEF|Pleaser",
     "DEF|Detacher": "DEF|Concealer",
-    "DEF|Pleaser": "DEF|Doomer",
     "DEF|Resigned": "DEF|Self-Punisher",
     "DEF|Ritualist": "DEF|Perfectionist",
     "DEF|Ruminator": "DEF|Doomer",
     "DEF|Self-Reliant": "DEF|Concealer",
     "DEF|Self-Soother": "DEF|Concealer",
     "DEF|Sovereign": "DEF|Performer",
-    "DEF|Striker": "DEF|Doomer",
+    "DEF|Striker": "DEF|Pleaser",
     "DEF|Thrill-Seeker": "DEF|Concealer",
     "DEF|Trickster": "DEF|Performer",
     "DEF|Wall-of-Anger": "DEF|Performer",
