@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Striker",
+  "copingSub": "ST-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Striker",
+  "tag": "FAI-2_ST-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening after dinner, a tall, strong girl stayed alone in the dining hall to eat an apple. One evening a prisoner came back for her own teacup and found the tall girl dead in her chair, slumped over the table with a bite of apple in her mouth. The prisoners believed she had choked on it while eating alone.",
+          "At the trial, a girl held up a black button found in the tall girl's lap. It matched the buttons on {WITCH_NAME}'s sleeve, which was missing one. So she had leaned over the tall girl at the table, yet a girl that strong had choked without even rising from her chair. And the only touch ever seen to take a girl's strength away was hers.",
+          "That evening she had come up behind the tall girl, who was biting into her apple, and drained all her strength with a touch. The tall girl slumped onto the table, too weak to cough up the bite, and a loose button dropped from {WITCH_NAME}'s sleeve into her lap unnoticed.",
+          "Long before she came to the prison, on the day {WITCH_NAME} first cleared the whole table in her father's pool hall, her father only said, \"Your cousin did that a year younger,\" and turned back to her cousin's game.",
+          "In the prison, weeks before the death, girls came to the recreation room every evening to watch her play pool, and she looked up at them after each good shot. One evening the tall girl lifted her off the floor in a hug, and with one touch {WITCH_NAME} drained her strength, so the tall girl sank to the floor laughing. Then the tall girl asked to learn pool, and {WITCH_NAME} taught her every evening. Within weeks the tall girl played better than her teacher, and the watching girls began cheering the tall girl's games instead.",
+          "On the evening of the death, {WITCH_NAME} cleared the whole table in one turn. A watching girl only said, \"She did that in her first week,\" and the girls all turned to the tall girl."
+        ],
+        "epitaph": "All she wanted was one game that no one would hold up against someone else's.",
+        "epithet": "The Runner-Up of the Pool Hall",
+        "execution": [
+          "A frame rises from the execution stand, holding a giant black pool ball above a bench. {WITCH_NAME} lies on her back, strapped to the bench, the ball hanging over her chest. Her bare hands are strapped together palm to palm and raised beneath it, and the frame lowers the ball onto them. She holds it up while her own touch drains the strength from her arms. Her arms fold, and the black ball settles onto her chest."
+        ],
+        "magic": {
+          "name": "Limp Hand",
+          "text": "She can drain all the strength out of anyone she touches, leaving them limp."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

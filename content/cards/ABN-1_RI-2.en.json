@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ritualist",
+  "copingSub": "RI-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ritualist",
+  "tag": "ABN-1_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, {WITCH_NAME} warded the spot where she always set her cup on the dining table, and when a prisoner reached for it, the prisoner's hand pressed flat against a hard, shimmering wall.",
+          "Later, another girl began to eat very little and turned pale, and every morning she walked past {WITCH_NAME}'s cell door to the lake alone. One morning after a short rain, a prisoner found her clothes folded on the grass by the lake and her body in the water beside them. Everyone believed that, weak from hunger, she had drowned swimming alone in the cold lake.",
+          "At the trial, that prisoner showed a photo on her own phone: the clothes and the grass around them were dry, and the bank beyond was wet. Laid down before the rain, the clothes would have been wet on top; laid down after it, they would have been wet underneath from the grass. So while the rain fell, nothing had reached that patch of grass, just as nothing could reach that cup.",
+          "{WITCH_NAME} had followed the girl to the lake that morning and, as soon as the girl dived, warded the bank and the air above the water. The girl pressed her hands flat against the ward from below and could not come up. Under the thick trees, with her eyes shut and her hands over her ears, {WITCH_NAME} counted far past sixty, not knowing that it rained for a short while on the lake. Then she let the ward go.",
+          "When {WITCH_NAME} was a child, her older brother waited at the school gate every afternoon to walk her home. One day he wasn't there, and from then on he walked home with his friends and never told her why. She kept waiting at the gate every afternoon until it was locked.",
+          "Before the girl began eating so little, she had come to {WITCH_NAME}'s cell door every morning when the doors opened. At the lake, {WITCH_NAME} would count aloud on the bank while the girl swam underwater, and the girl always came up before sixty. Then one morning the girl didn't come, and when {WITCH_NAME} went to find her at the lake, the girl only said, \"Don't come to the lake anymore.\"",
+          "The night before, the girl had written in her notebook that a dark mark was spreading on her arm, and that she must keep away from {WITCH_NAME} so as not to hurt her."
+        ],
+        "epitaph": "Her ward could keep anything out, but it could never make anyone stay.",
+        "epithet": "The Girl Who Kept Count",
+        "execution": [
+          "A wide, flat iron clock face rose from the execution stand, with sixty marks around its rim. She knelt in chains beside it, her neck laid on the rim at the sixtieth mark. A long iron hand with a sharpened edge began to sweep around the face, reaching out past the rim one mark at a time, and a loud tick sounded at every mark. At the sixtieth mark, its edge swept across her neck."
+        ],
+        "magic": {
+          "name": "Sanctum",
+          "text": "She can put a ward on any place, and nothing at all can get inside it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Performer",
+  "tag": "ALN-1_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At meals, {WITCH_NAME} would tell a girl not to think of something, and a picture of that very thing always floated above the girl's head while the others laughed and took photos.",
+          "One evening, hearing a crash, girls ran into the library and found {WITCH_NAME}'s roommate dead under a fallen bookshelf, with {WITCH_NAME} standing at the door. She said the roommate had climbed the shelf for a book, and so that they would believe her, she made her own thought appear: the roommate climbing it alone. A girl photographed it, and they all believed her.",
+          "At the trial, that girl enlarged her photo and saw, at its edge, two hands pushing the back of the shelf. Like the girls at meals, {WITCH_NAME} had pictured what she was trying not to think of. That evening, rather than live on beside her roommate in silence, she had gone behind the shelf while the roommate sat reading at its foot, and pushed it over onto her.",
+          "Long before the prison, when she was nine, she cleaned the flat while her mother slept, and her mother woke and said, \"So now I can't even keep my own home?\" Neither ever knew what the other wanted, and every conversation became a quarrel, until her mother said, \"Then let's not talk about anything that matters,\" and for years talked to her only about meals and school. She learned to smile and hide her thoughts.",
+          "In the prison, her roommate rarely spoke or smiled, but every night she sat on the lower bunk to listen to {WITCH_NAME}'s stories. The evening before the crash, at dinner, {WITCH_NAME} told the roommate not to think of her, and a picture floated above the roommate's head: {WITCH_NAME} with her mouth shut, moving her hands. The girls laughed and said the roommate wanted her quiet, and {WITCH_NAME} laughed with them. The roommate went red and left, and that night the lower bunk stayed empty.",
+          "The next morning, the roommate made a sign at her, and when asked what it meant, she only made it again. Asked once more, she shook her head, lowered her hands and went out.",
+          "She had never told {WITCH_NAME} that she grew up talking in sign language with her deaf parents, and the sign she made that morning was their sign for \"sorry\"."
+        ],
+        "epitaph": "She only ever needed to learn one sign.",
+        "epithet": "The Joker No One Could Read",
+        "execution": [
+          "Two giant wooden hands rose from the execution stand, palms open toward each other, with {WITCH_NAME} standing between them. They began to clap slowly, coming a little closer to her with each clap, until the two palms clapped shut on her."
+        ],
+        "magic": {
+          "name": "Thought Bubbles",
+          "text": "She can make anyone's thoughts appear as pictures floating above their head for all to see."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

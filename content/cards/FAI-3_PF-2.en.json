@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Perfectionist",
+  "tag": "FAI-3_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon in the lounge, {WITCH_NAME} showed the others her drawstring pouch, its mouth as wide as a pillowcase. She made it bottomless and pushed all her spare clothes inside, and it stayed as flat and light as before.",
+          "A girl who had attacks that stopped her breathing lived alone in a cell of her own, and {WITCH_NAME} carried the girl's medicine in that pouch every day. At dinner one night the girl had an attack and could neither speak nor lift her hands, and {WITCH_NAME} dug through the pouch a long time before she found the medicine.",
+          "One morning a prisoner found the girl dead on her bunk, her medicine in her pocket, and everyone believed she had died alone of an attack in the night, behind her locked door.",
+          "At the trial, a prisoner found one of {WITCH_NAME}'s stockings inside the dead girl's sleeve. {WITCH_NAME} kept her spare clothes only in her pouch, so the girl must have been carried to her cell in the pouch.",
+          "The evening before, in the medical room, {WITCH_NAME} had pressed a pillow from the bed there over the girl's face until she stopped breathing. Then she pulled the mouth of the pouch over the girl's body, starting at the feet, carried the pouch down to the girl's cell before the cells were locked, and drew the girl out onto the bunk.",
+          "Years before, in {WITCH_NAME}'s mountain village, her father used to lead walkers over a pass. When she was twelve, he let her lead them for the first time, and in a mist she took the wrong path, which cost them an hour. \"It was the mist, not you,\" he said, and from then on her younger brother led while she walked at the back carrying the packs, which held a spare of everything.",
+          "In the prison, the girl had once told her, \"I never have to worry with you beside me.\" After that dinner, though, the girl kept her own medicine, and on her last evening, when {WITCH_NAME} asked in the medical room if she could carry it again, the girl said, \"No. I'll carry it.\"",
+          "The girl had first said so at the dinner table, looking at {WITCH_NAME}'s hands, which were still shaking: \"From now on I'll carry my own medicine, so you don't have to be afraid for me.\""
+        ],
+        "epitaph": "Everything anyone could ever need fit in her pouch, except one more chance.",
+        "epithet": "The Pack at the Back of the Line",
+        "execution": [
+          "A rucksack taller than a person rose from the execution stand, its straps hanging open. The straps closed over {WITCH_NAME}'s shoulders and pulled the rucksack tight against her back. Stones poured into it from above until it bulged, and its weight forced her to her knees, then flat on the floor beneath it."
+        ],
+        "magic": {
+          "name": "Bottomless Bag",
+          "text": "She can make any bag, box or other container bottomless, so it holds anything and never fills."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

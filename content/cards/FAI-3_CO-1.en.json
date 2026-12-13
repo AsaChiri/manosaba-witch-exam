@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Concealer",
+  "copingSub": "CO-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Concealer",
+  "tag": "FAI-3_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A puppeteer's daughter saw {WITCH_NAME} make a rag look like a doll and asked her to do puppet shows together. {WITCH_NAME} agreed, but only if she could stay hidden behind the curtain, and for weeks the two of them made puppets.",
+          "At their first show, {WITCH_NAME} turned a plain cloth puppet into a queen, and the prisoners clapped. Then the curtain fell, and with every prisoner looking at her, she froze. No other puppet changed until the prisoners had left.",
+          "Not long after, a prisoner walked into the recreation room one evening and found the puppeteer's daughter dead by the pool table. A chair lay on its side beside her, the curtain hung half up, and there was blood in her hair and on a corner of the table. The prisoners believed she had fallen off the chair and hit her head.",
+          "At the trial the next morning, a prisoner noticed that the blood on the corner still looked red and wet, but the blood in her hair had dried dark. All the blood from one fall would have dried the same way, so the red on the corner was not blood but {WITCH_NAME}'s Magic.",
+          "The evening before, {WITCH_NAME} had found the girl on the chair, hanging the curtain, and asked, \"Let me try once more.\" The girl said, \"No.\" As she stepped down, {WITCH_NAME} hit her on the back of the head with a billiard ball and knocked the chair over. She saw no blood on the body, so she touched the corner of the table to make it look bloody. Then she dropped the ball down the garbage chute.",
+          "Years before she came to the prison, a couple had taken her out of the orphanage for one weekend to decide whether to adopt her. She caught a fever and was sick in front of them. The woman said, \"She needs rest,\" and drove her back, and they never came again.",
+          "After the first show, the puppeteer's daughter told her, \"You don't have to do this anymore. Rest. I'll do the shows alone.\" She had seen {WITCH_NAME} standing there shaking, with the fallen curtain at her feet."
+        ],
+        "epitaph": "She could make anything look like something else, but not the night they had already seen her.",
+        "epithet": "The One-Weekend Daughter",
+        "execution": [
+          "A wooden stage rose from the execution stand, with a heavy iron curtain hanging high above its front edge. {WITCH_NAME} was tied upright at the front of the stage, facing the watching prisoners. A bright light came on and shone straight into her face. Then the iron curtain dropped onto her head and shoulders and pressed her down against the boards until it lay flat on the stage floor."
+        ],
+        "magic": {
+          "name": "Make-Believe",
+          "text": "With a touch, she can make any object look like whatever she has in mind."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
