@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Wall-of-Anger",
+  "tag": "MB-2_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On film night in the recreation room, a girl unhooked the catch on the blanket chest and found {WITCH_NAME}'s roommate dead inside. The girls believed she had hidden there to jump out at them, and the falling lid had snapped the catch shut on her.",
+          "At the trial, a girl pointed to deep scratches inside the lid, above the small catch, which was not bent at all. Pushing hard enough to leave them would have bent it, so something else had held the lid shut. Everyone remembered the day a girl opened {WITCH_NAME}'s sketchbook and asked about her family, and {WITCH_NAME} snapped at her. She shut the sketchbook with her Magic, and no one could pull it open.",
+          "On the afternoon of film night, her roommate had left her phone in their cell and told her she would hide in the chest to jump out at the girls. As everyone went down to the cells for the afternoon lockup, the roommate climbed in unseen, and {WITCH_NAME} shut the lid and sealed it. When the cells opened, she heard nothing from inside the chest. She unhooked the catch, lifted the lid a finger's width without looking, and let it drop so the catch snapped shut.",
+          "At thirteen, she had written to her older sister that she loved the miller's son, and begged her not to show the letter to anyone. Her sister passed the letter round the supper table, and soon the whole village knew.",
+          "In the prison, her roommate, who had grown up chatting with guests at her family's inn, told the girls everything about herself. {WITCH_NAME} slept with her phone light on, and when her roommate asked why, she admitted she was afraid of the dark and asked her to tell no one. The evening before film night, a girl told her they would leave a light on for her. She said nothing.",
+          "While she was away, her roommate had told the girls, \"She's scared of the dark. Don't make her come.\""
+        ],
+        "epitaph": "Of the two of them, she was the one who kept a secret.",
+        "epithet": "The Shut Heart",
+        "execution": [
+          "A great brass letter seal on an iron arm rises over a tray of hot red wax. She lies strapped face up in the wax. The seal swings down onto her chest and face, and presses on until its brass rim meets the bottom of the tray."
+        ],
+        "magic": {
+          "name": "Sealed Shut",
+          "text": "Anything she shuts stays sealed, and no one but she can ever open it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

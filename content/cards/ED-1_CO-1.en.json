@@ -10,6 +10,30 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME} drew in charcoal and gave her drawings to a lighthouse keeper's daughter, and after each one she scrubbed her hands until they looked clean. When the girl asked to see her Magic, {WITCH_NAME} made her unnoticed in the dining hall, and the others looked right past her as she took their cups, until it wore off and she stood there holding them.",
+          "One evening, as a film ended, the girl ran out of the recreation room first, and the girls behind her saw her fall the length of the empty stair, hit her head on the entrance hall floor and die. They believed she had tripped running down alone.",
+          "At the trial, one girl pointed out two faint grey handprints side by side on the back of the dead girl's white cardigan; they showed that someone had pushed her at the top of the stair. The grey was charcoal, which only {WITCH_NAME} drew with. No one had seen anyone on the stair, so whoever pushed her had gone unnoticed, the way {WITCH_NAME}'s Magic can make a girl go unnoticed.",
+          "As the girl started down, {WITCH_NAME}, unnoticed, had pushed her in the back with both hands, and there was still charcoal in the skin she had scrubbed.",
+          "Before {WITCH_NAME} came to the prison, her mother copied documents at night behind a closed door and told her never to knock while she worked. All one winter {WITCH_NAME} slid notes under that door saying her chest hurt, and each morning she found them in her mother's wastebasket among the spoiled pages, still folded.",
+          "In the prison she kept her clothes plain and her face calm and asked no one for anything, and the girls seldom looked at her twice. But the lighthouse keeper's daughter, who had grown up watching the sea for boats in trouble, saw she was hiding a cold, brought her tea and said, \"Message me whenever you need me, and I will come.\"",
+          "On the evening of the film, after scrubbing her hands, she found a dark mark on her arm and feared it meant she was turning into a witch. She sent the girl three messages: \"Please come. I am scared.\" At the recreation room door she sent one more and saw it light up the phone in the girl's lap, and the girl, watching the film, pushed the phone into her pocket without looking.",
+          "She did not go in, but made herself unnoticed at the top of the stair to see if the girl would read them."
+        ],
+        "epitaph": "She asked one last time to be read, and could not bear to wait.",
+        "epithet": "The Unopened Note",
+        "execution": [
+          "A wire wastebasket taller than a person rises from the execution stand, with {WITCH_NAME} tied upright at the bottom of it. Folded notes pour into it from above, not one of them opened, and pile over her knees, her chest, her face. A round iron lid comes down on the basket and presses the notes tight over her."
+        ],
+        "magic": {
+          "name": "Unnoticed",
+          "text": "She can make anyone pass unnoticed, so that everyone else looks straight past them."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "A girl with a weak heart, raised in a hospital, spent every free hour in the flower field. When she scraped her palms, {WITCH_NAME} covered them with a handkerchief, and they came out whole.",
           "One evening at dinner, which {WITCH_NAME} skipped, the girl spilled hot tea down her collar and a blister rose on her neck. The next morning a prisoner found her dead in the field, without a mark. {WITCH_NAME} said she hadn't seen her since the afternoon, and everyone believed the girl's weak heart had stopped while she was alone.",
           "At the trial, a girl saw that the skin on the dead girl's neck was whole. No blister vanishes overnight, unless {WITCH_NAME} covers it.",

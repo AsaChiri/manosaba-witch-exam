@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Avenger",
+  "tag": "MB-2_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dining hall one day, {WITCH_NAME} used her Magic on the girl who had torn pages from her sketchbook, and the girl blurted out that she had done it, then clapped both hands over her mouth.",
+          "Every afternoon her roommate dived from a rock in the lake, and she set her phone on the rock to film herself so she could time how long she stayed under. One afternoon {WITCH_NAME} sat on the low shore across from the rock while her roommate dived, and saw only sunlight on the water. Then she ran to the mansion calling for help, and the girls found her roommate dead under the water. The phone, still filming, showed the dive with no one near and {WITCH_NAME} on the shore until she ran for help. Everyone believed her roommate had got a cramp in the cold water and drowned alone.",
+          "At the trial, a prisoner watched the video, shot from high on the rock, and saw through the clear water that {WITCH_NAME}'s roommate clapped both hands over her mouth just after diving, as her air burst out. A girl who timed every day how long she could hold her breath would not lose all her air a moment after going under, and a cramp makes a girl grab her leg, not her mouth. The girl in the dining hall had covered her mouth just like that.",
+          "Just after her roommate went under, {WITCH_NAME} had used her Magic to make her blurt out a secret, and her roommate breathed in water and never came up.",
+          "It had all begun when {WITCH_NAME} was twelve and sewing in a dressmaker's shop. She told only one of the seamstresses, who had been kind to her, that she had been left on a church step, and asked her to tell no one. The next morning she heard the seamstress telling the other girls.",
+          "In the prison, when her roommate asked her to dive too, {WITCH_NAME} told only her roommate that she couldn't swim and asked her to tell no one. Then, a week before the death, the girl who had torn pages from her sketchbook said to her in front of the others, \"I know you can't swim.\"",
+          "The day before that, while {WITCH_NAME} was away, the girls had planned a swim, and her roommate had told them all that she couldn't swim, so that no one would ask her along."
+        ],
+        "epitaph": "She could pull any secret out of anyone, but never take back the one she gave away.",
+        "epithet": "The Church-Step Foundling Who Repays Every Betrayal",
+        "execution": [
+          "A giant sewing machine rises from the execution stand, its needle as long as a spear. She lies strapped face up on its plate under a sheet of white cloth, her head beneath the needle. The needle drives down through the cloth and stitches her lips shut. Then the cloth feeds forward, and the needle keeps sewing down through her throat and chest, leaving a red seam along the white cloth."
+        ],
+        "magic": {
+          "name": "Spill",
+          "text": "She can make anyone blurt out a secret they are keeping, whether they want to or not."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

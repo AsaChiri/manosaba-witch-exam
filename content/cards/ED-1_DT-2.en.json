@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Detacher",
+  "tag": "ED-1_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a pool ball hit a hairdresser's daughter in the cheek and the girl who shot it laughed and turned away, {WITCH_NAME} sent the bruise onto the shooter's cheek while the prisoners watched. After that, every morning the hairdresser's daughter braided {WITCH_NAME}'s long silver hair, the only silver hair in the prison, and pulled it as tight as she pulled her own.",
+          "Every evening the hairdresser's daughter stood on a chair in the library to reach a book of hairstyles on the top shelf. One evening a prisoner found her dead on the floor beside the fallen chair and the book. The back of her head was broken, and there was blood on the corner of the reading table. Everyone believed she had fallen while reaching for the book.",
+          "Then a prisoner found a small tuft of silver hair inside the dead girl's collar, torn out with skin still on its roots. The prisoners parted {WITCH_NAME}'s hair and found no bare or sore spot anywhere, though torn-out hair always leaves one. So the sore spot had been taken off her head, and the prisoners had only ever seen one Magic take a hurt off a girl and send it onto the girl who caused it: hers.",
+          "On the evening the hairdresser's daughter died, {WITCH_NAME} had pushed her backward off the chair. As she fell, the girl caught the braid and tore a tuft from the back of {WITCH_NAME}'s neck, and then the back of the girl's head hit the corner of the table. {WITCH_NAME} sent the torn spot onto the dead girl, pulled the hairs from her fist and dropped them down the garbage chute.",
+          "Long before she came to the prison, she had walked the length of her father's long rope shed, feeding hemp to his wheel. Each time the running rope burned her palms she held them up to him, and he said, \"Keep walking,\" until she stopped holding them up.",
+          "In the prison, each morning she said, \"That hurts,\" and the hairdresser's daughter said, \"Hold still, nearly done,\" and kept pulling. On the morning of the day the hairdresser's daughter died, {WITCH_NAME} turned her head and said, \"It really hurts today.\" The hairdresser's daughter had heard every girl in her mother's salon say that. She turned {WITCH_NAME}'s head back with both hands and said, \"Hold still, nearly done.\""
+        ],
+        "epitaph": "She could send any hurt back, but she only ever wanted someone to stop and look at hers.",
+        "epithet": "Palms Held Up to the Wheel",
+        "execution": [
+          "A tall wooden rope-maker's wheel rose from the execution stand, and {WITCH_NAME} stood before it with her hands bound in front of her. Her long silver braid was looped once around her neck, and its end was hooked onto the wheel. The wheel began to turn, twisting the braid and winding it in, until the loop drew tight around her neck. She held her bound hands up toward the wheel, and it kept turning."
+        ],
+        "magic": {
+          "name": "Send-Back",
+          "text": "She can take anyone's injury off them and put it on whoever caused it."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

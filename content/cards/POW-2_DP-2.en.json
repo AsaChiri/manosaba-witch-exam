@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Depender",
+  "tag": "POW-2_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} spent every morning lying alone under a chestnut tree in the forest. Once a girl told her to get up and fetch the girl's shawl, and the girl went and fetched it herself.",
+          "She answered every question with \"Whatever you decide,\" so each day her roommate wrote out a plan for {WITCH_NAME}'s free hours in a notebook, telling her what to do in each one. The roommate left only the morning hour empty, the hour {WITCH_NAME} spent under the tree, and {WITCH_NAME} always did as the notebook said.",
+          "One morning a girl in the entrance hall saw her come in alone, take a bucket and go back out. Soon she ran back with it and said her roommate had sent her for it and had fallen from the chestnut tree while she was gone. The girls found the roommate dead under the tree, beside its biggest branch, which had snapped off high up, its broken end pale and splintered. They believed she had climbed up alone to shake down chestnuts and the branch had given way.",
+          "At the trial, a girl found a pale splinter of wood in the hood of {WITCH_NAME}'s coat. A splinter of fresh wood could only have fallen in there from above as the branch broke, so {WITCH_NAME} had been standing under the tree. With {WITCH_NAME} right there, the roommate would have told her to climb, as she told her to do everything.",
+          "And she had. Under the tree, the roommate told {WITCH_NAME} to climb up and shake the biggest branch, which {WITCH_NAME} knew was cracked. Instead the roommate climbed up and shook it herself, and the branch broke under her.",
+          "Long before the prison, her father, a stationmaster, wrote every hour of her day on a board. One afternoon her lesson was cancelled, and she spent that hour lying in the grass beside the railway. That evening her father filled every empty space on the board with a task, and none was ever left empty again.",
+          "The evening before the roommate died, {WITCH_NAME} opened the notebook and saw the morning hour filled in: \"Gather chestnuts with me.\"",
+          "The roommate had once told the girls, \"In the convent where I grew up, a bell rang for every hour, and no one was ever lonely.\""
+        ],
+        "epitaph": "All she ever wanted was one hour that no one had written down.",
+        "epithet": "The Daughter of the Hour Board",
+        "execution": [
+          "A circular railway track is laid on the execution stand, with {WITCH_NAME} tied down across its rails. An iron locomotive stands on the track, a station clock fixed to its front. When the clock's hand reaches the hour, the locomotive blows its whistle and starts round the track, and its iron wheels roll over her."
+        ],
+        "magic": {
+          "name": "Do It Yourself",
+          "text": "Anyone who tells her to do something ends up doing it themselves instead."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

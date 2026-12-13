@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Doomer",
+  "copingSub": "DM-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Doomer",
+  "tag": "DEF-3_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In those days, one prisoner took her tea to the guest house each afternoon to sit alone. She had grown up with her sister in a crowded orphanage. She always turned away to type her phone code, and she had told it to no one.",
+          "One evening a girl found her dead there, beside empty packets of sleeping drug, with a farewell note to her sister open on her phone. No one else could have opened that phone, so the prisoners believed she had drugged herself.",
+          "At the trial, a girl paged through the dead girl's sketchbook, which the dead girl had never shown anyone, and saw the sister's name under many of the drawings, spelled differently than in the note. Someone else had written that note, and only {WITCH_NAME} was known to be able to hear answers to questions no one asked aloud.",
+          "She had silently asked the dead girl for her phone code. At noon that day she slipped sleeping drug into the girl's tea in the dining hall. Afterwards she opened the phone with the code, set it never to lock, wrote the note and left the packets.",
+          "Back when {WITCH_NAME} was eight, her brother broke her clay bird, and when she stamped her foot, her parents made her eat alone in the kitchen for being angry. After that she never showed anger, but drew it on the back pages of the sketchbook she carried.",
+          "In the prison, {WITCH_NAME} once told the girl who later died that her Magic had let her hear that the girl would share her table, and the girl laughed and said yes, that was her answer. But when that girl went to a film night without her, {WITCH_NAME} drew her on a back page and blacked out her face. At dinner the sketchbook slid off her lap and fell open at that page; the other girl saw it, and from then on sat at another table.",
+          "She silently asked if the other girl would ever sit with her again, and heard the other girl's own voice answer, \"Not after what she drew.\"",
+          "Then she went to the medical room and took some sleeping drug."
+        ],
+        "epitaph": "She heard that night's answer, and never asked if tomorrow's would be the same.",
+        "epithet": "Anger on the Back Pages",
+        "execution": [
+          "A sketchbook taller than a girl rose from the execution stand and lay open. She was strapped flat across its blank right-hand page. The heavy left cover swung up and over and slammed down onto her, and the covers pressed together until the book lay flat and shut."
+        ],
+        "magic": {
+          "name": "Silent Question",
+          "text": "She can silently ask anyone a question and hear the answer in their own voice."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

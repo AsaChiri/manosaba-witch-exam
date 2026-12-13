@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Avoider",
+  "tag": "VC-2_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never took the stairs. The other prisoners were used to seeing her swap places with something at the top.",
+          "Every evening, one of the other girls crossed the courtyard grass to the fountain, left her shoes on the path and walked round its stone rim.",
+          "One evening after it had rained, the prisoners watched a film in the dark recreation room, and {WITCH_NAME} sat among them. When it ended, a girl went down to the courtyard and found the girl who walked the rim dead beside the fountain, her head cracked on the wet stone and her shoes still on the path. Everyone believed she had slipped off the wet rim.",
+          "Then a girl found two muddy footprints on the floor of the second-floor hall, by the upper railing. They were shaped like the dead girl's soles, and no footprints led to them or away from them. Nobody had walked there in those shoes or carried them up, and only {WITCH_NAME}'s Magic could leave something standing where she herself had stood.",
+          "During the film, she had slipped out to the railing and swapped places with the shoes on the path below. Down in the courtyard, she pushed the girl off the rim. Then she looked up at the toes of the shoes sticking out over the edge of the hall floor and swapped back.",
+          "Before she came to the prison, she had carried tiles up ladders for her father and was proud of her steady hands, until one day on a roof they went numb and let go, and she fell and broke both legs.",
+          "Weeks before the death, the girl at the fountain offered to teach her to walk the rim, and she agreed, since if she slipped she could swap places with something. In time she walked the whole rim alone while the girl clapped.",
+          "The evening before the death, the girl had her walk it with her eyes shut. Her legs gave way without warning, just as her hands had failed her on the roof, and she fell onto the path. The girl helped her up and said, \"Again tomorrow with your eyes shut, and every day after.\" The girl's own mother, an acrobat, had trained her daughter the same way, blindfolded, until she stopped falling."
+        ],
+        "epitaph": "Anything in sight was hers to reach; the ground in between she never trusted again.",
+        "epithet": "The Tile Carrier Who Never Takes the Stairs",
+        "execution": [
+          "From the execution stand, a narrow beam rose high into the air over a bed of iron spikes. She stood at one end, and the end behind her dropped away. She walked forward with her arms held out. Halfway across, her legs gave way, and she fell toward the waiting spikes."
+        ],
+        "magic": {
+          "name": "Changing Places",
+          "text": "She can swap places in an instant with anything she can see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

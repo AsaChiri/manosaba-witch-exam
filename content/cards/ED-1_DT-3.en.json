@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Detacher",
+  "tag": "ED-1_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On a horror film night, the girls heading upstairs saw {WITCH_NAME}'s roommate reading on a lounge sofa, under a heavy metal shield hanging on the wall. In the dark recreation room, {WITCH_NAME} took a chair in the back row by the door, and all through the film her Magic kept every girl from feeling afraid.",
+          "When the lights came on, a girl went down and found the roommate dead on the sofa under the fallen shield. Its hook had been torn out of the wall above, and plaster grit lay below. Everyone believed the old hook had given way while {WITCH_NAME} sat upstairs with them.",
+          "At the trial, a girl found plaster grit on the back-row chair. Nothing in the recreation room had broken, so the grit had come from under the torn hook, carried up by whoever had sat in that chair during the film.",
+          "Once the film started, {WITCH_NAME} had slipped down to the lounge, struck her roommate on the head with the shield and torn the shield's hook out of the wall, numbing the girls' fear from there so they would think she was still with them. She brushed the grit off her shoulders and was back in her chair before the lights came on.",
+          "Long before the prison, whenever she woke from a bad dream and went to her mother's door, her mother explained why dreams cannot hurt anyone and sent her back to bed. After a while she stopped going to the door and lay in bed working out the reasons for herself.",
+          "In the prison, when a girl sobbed or panicked, {WITCH_NAME} sat beside her and numbed the feeling until the girl's face went calm and blank. Her roommate told her, \"If you ever wake frightened, don't numb it. Wake me.\"",
+          "Then one night she found a dark mark on her arm, feared it meant she was turning into a witch, and climbed up to her roommate's bunk, crying. Half asleep, the roommate looked at the arm and said, \"It's a bruise. Think it through, you're the clever one. Go back to bed.\"",
+          "She lay awake in the lower bunk until morning, and by then she had decided to kill her."
+        ],
+        "epitaph": "She only ever wanted someone to hold her and explain nothing.",
+        "epithet": "The Child Who Was Answered with Reasons",
+        "execution": [
+          "An iron bedroom door, set in its frame and standing wide open, rises from the execution stand. She is strapped in the doorway, against the side of the frame where the door shuts. The door swings shut against her chest, then swings open again. Each time it slams harder, until at last it closes flat into its frame."
+        ],
+        "magic": {
+          "name": "Still Heart",
+          "text": "She can numb anyone's feelings, so whatever they feel simply goes quiet."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
