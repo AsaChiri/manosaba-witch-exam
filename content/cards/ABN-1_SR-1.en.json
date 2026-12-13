@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Self-Reliant",
+  "tag": "ABN-1_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} used six arms to wring out her sheets in the shower room without help from any of the other girls, while they watched.",
+          "Late one evening, a prisoner who had wrung out a sheet in the shower room earlier came back and found a girl face down in the washtub, alone and drowned; the girl had been raised in her mother's laundry. The floor was slick with soapy water and the girl had a bump on her forehead, so the prisoners believed she had slipped and hit her head on the tub.",
+          "At the trial, a prisoner saw that the laundry girl's dark dress had dried with pale soap marks on it in the shape of six hands. Six hands had held her at once, so she had not just fallen, and the only girl anyone had seen with six arms was {WITCH_NAME}.",
+          "After the prisoner who had wrung a sheet there earlier had left, {WITCH_NAME} had come back, grown six arms, struck the girl's forehead against the rim of the tub and held the girl's head under the soapy water until she stopped moving. Then she splashed soapy water across the floor and poured clean water over the girl's back until the lather from her own hands was gone.",
+          "When she was a child, she had held one handle of her father's two-man saw every morning. One morning she found a boy at her handle, and her father sawed on without a word to her, and she never asked why.",
+          "In the prison, the laundry girl had once asked her to hold the other end of a sheet, and after that {WITCH_NAME} held the other end every evening. Then one evening the girl came late and found her wringing both their sheets alone with six arms. The next evening, the evening the girl died, {WITCH_NAME} found the prisoner who had wrung out a sheet in the shower room earlier holding {WITCH_NAME}'s end of the girl's sheet, and the girl looked up and said nothing to her about it.",
+          "The night before, out of {WITCH_NAME}'s hearing, the girl had told that prisoner, \"She's faster without me, so I'll stop getting in her way.\""
+        ],
+        "epitaph": "She had arms enough for every task, and never one to ask anyone to stay.",
+        "epithet": "Both Ends in Her Own Hands",
+        "execution": [
+          "A tall iron frame rose, with one iron crank at its top and another at its foot. She stood inside it, wound in a wet sheet from her shoulders to her ankles, its two ends fastened to the two cranks. She grew arms, and the wet sheet pressed every one of them flat against her body. The two cranks turned opposite ways, and the sheet twisted tighter and tighter around her chest until no more water dripped from it."
+        ],
+        "magic": {
+          "name": "Many Hands",
+          "text": "She can grow as many extra arms as she wants and take them back in."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

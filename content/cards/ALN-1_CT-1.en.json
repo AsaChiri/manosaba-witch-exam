@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Caretaker",
+  "copingSub": "CT-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Caretaker",
+  "tag": "ALN-1_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When her roommate cut her own hand, {WITCH_NAME} handed the girl a pebble, and it turned into a bandage. \"You always know what I need,\" her roommate said. Every evening after that, her roommate sat on the upper railing.",
+          "One evening after the rain, a girl found her roommate dead in the courtyard below the railing. The prisoners believed she had slipped, or let go.",
+          "At the trial, a girl pointed to rope fibres caught under the railing, right above the body. The dead girl had slid down a rope that someone was holding at the railing, yet no rope lay in the courtyard, and no prisoner could have got one. But whatever {WITCH_NAME} handed a girl turned into what that girl most needed, and a girl hanging from a railing needs a rope.",
+          "That evening, she had gone to talk to her roommate at the railing. Her roommate turned away, slipped, and hung over the courtyard by one hand. She pressed a pebble into the free hand, and it became a rope whose other end she held. When her roommate's hand slipped off the wet railing and left her hanging from the rope, {WITCH_NAME} jerked the rope up until the girl fell. Then she dropped the rope down the garbage chute.",
+          "When {WITCH_NAME} was eleven, her older sister came home and wouldn't say what had happened. Every night she left her own best things at her sister's door, until her sister threw them out and shouted, \"Stop treating me like a sick child!\"",
+          "Her roommate had never gone to school and hid the fact that she couldn't read. On the day she died, a girl asked her roommate to read a page aloud. Her roommate stood silent, and {WITCH_NAME} handed her a pebble that became an alphabet book. Another girl laughed. Her roommate threw the book down and said, \"You knew all along.\"",
+          "That evening, clinging to the wet railing with one hand and to the rope with the other, her roommate looked up and said, \"I don't want anything from you.\""
+        ],
+        "epitaph": "Every gift she gave was just what was needed, and none of them ever said what she meant.",
+        "epithet": "The Giver No One Understood",
+        "execution": [
+          "A tall stack of wrapped gift boxes rose from the execution stand. She sat tied to a small chair at its foot. Each box was as heavy as iron. Slowly the stack leaned over her, and the boxes fell on her one after another until she was buried."
+        ],
+        "magic": {
+          "name": "The Right Gift",
+          "text": "Anything she hands to someone turns into exactly what that person needs most right now."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

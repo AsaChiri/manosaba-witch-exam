@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Trickster",
+  "copingSub": "TR-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Trickster",
+  "tag": "FAI-1_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning before sunrise, one prisoner went out alone to slide across the frozen lake, using her phone as a light. She was the only girl {WITCH_NAME} let look through her sketchbook. One evening, as they sat over it in the dining hall, the girl bumped a teacup and it fell toward the open pages. The other prisoners watched {WITCH_NAME} swing the falling cup aside with her Magic.",
+          "One morning, two prisoners walking by the lake found the girl dead at the foot of a tree on the shore, her head cracked open. Everyone believed she had slid off the ice and into the tree by accident.",
+          "At the trial, one of the girls who found her said her track in the frost ran straight toward the open shore and then hooked into the tree. Nobody steers herself into a tree, so something had turned her, and every prisoner had seen {WITCH_NAME} turn a moving cup. Before sunrise that morning, {WITCH_NAME} had stood among the trees by the lake and watched the phone light move across the ice. Then she used her Magic to send the sliding girl straight into a tree.",
+          "Long before the prison, when she was a child, she spent a month drawing a picture for her town's art prize. The picture won, and her mother told the neighbours it was a lucky scribble.",
+          "A few weeks before the death, the girl from the ice asked her for a portrait, and she drew it in pencil every evening for a week. The girl showed it to everyone, saying it was better than anything in the sketchbook, so Magic must have steered the pencil. When {WITCH_NAME} said she had drawn it by hand, the girl laughed and told her not to be so modest."
+        ],
+        "epitaph": "Every line was her own, and she never once believed it.",
+        "epithet": "The Lucky Scribble",
+        "execution": [
+          "A huge iron coin rose on its edge from the execution stand. Guards strapped her flat on her back beneath it. A spring flipped the coin high into the air above her, and it spun as it fell. She lifted her hand toward it, and it did not turn. The coin came down flat on top of her with a single dull ring."
+        ],
+        "magic": {
+          "name": "Bent Course",
+          "text": "She can steer anything that is already moving and send it wherever she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

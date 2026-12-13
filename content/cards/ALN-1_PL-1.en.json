@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Pleaser",
+  "copingSub": "PL-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Pleaser",
+  "tag": "ALN-1_PL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At supper, {WITCH_NAME} used her Magic on every bowl so that each girl tasted her own favorite food. One girl said hers tasted of her mother's barley soup, and she cried over it at every supper.",
+          "One night another girl went up to the library and found that girl dead at a table, with an empty bottle of the sleeping drug in her hand. On her phone was a note typed after supper: \"Mother is dead. I can't bear it any more.\" The prisoners believed she had drunk the drug herself out of grief.",
+          "At the trial, one girl asked how the dead girl had swallowed so much of the bitter drug. Then she tasted a dried drop of stew on the dead girl's book, and it tasted of her own favorite food. Only {WITCH_NAME}'s Magic made food do that, and with that taste no one could have noticed the drug.",
+          "That night {WITCH_NAME} had stirred the whole bottle of the sleeping drug into a plate of stew from supper, used her Magic on it and left it beside the girl in the library. Alone, where no one could see her cry, the girl ate it all, every spoonful tasting of her dead mother's soup, and typed the note. Once she was asleep, {WITCH_NAME} came back, took the plate away and put the empty bottle in her hand.",
+          "Years before, when {WITCH_NAME} was ten, she was sent to a foster family in a country whose language she did not speak. She learned her foster sister's favorite songs so she could sing them to her. But when she sang one, the sister shouted words she could not understand and slammed the door, and {WITCH_NAME} never found out what she had done wrong.",
+          "In the prison, after hearing about the mother's soup, she began sitting beside the girl and filling the girl's bowl first. A week before her death, the girl pushed her bowl away, turned to {WITCH_NAME} and said, \"Why do you keep doing this to me?\" {WITCH_NAME} asked what she would like instead, but the girl only shook her head. From then on she ate plain food and no longer cried at the table.",
+          "The girl had told no one her mother was dead, and until she pushed that bowl away, she had lifted her spoon at every supper and tasted the soup her mother would never make again."
+        ],
+        "epitaph": "Someone finally told her why, in a note read out at her own trial.",
+        "epithet": "The Hostess Who Never Understood Her Guests",
+        "execution": [
+          "A huge iron cooking pot full of water rose from the execution stand, with a fire burning under it. She stood tied in the bowl of a giant iron ladle beside it. When the water came to the boil, the ladle swung up over the pot and tipped her in, and the water closed over her head."
+        ],
+        "magic": {
+          "name": "Everyone's Favorite",
+          "text": "She can make any food taste, to whoever eats it, like their own favorite dish."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

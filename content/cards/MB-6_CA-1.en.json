@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Catastrophizer",
+  "tag": "MB-6_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had learned to write from her closest friend, and she still spelled \"library\" wrong in every message she sent. With her Magic she could tell which fingers the others held up behind her back, but she told them it saw only as far as an arm's length.",
+          "One evening after dinner, every girl but her friend was in the lounge, and {WITCH_NAME} stood by the wall with her hands behind her back. A message came from her friend's phone saying she was up the unwilting cherry tree in the library, and it stopped in the middle of a word. The girls ran upstairs and found her dead under the tree, and {WITCH_NAME} was the first to kneel by her.",
+          "At the trial, one girl saw that the message misspelled \"library\" just the way {WITCH_NAME} always did.",
+          "Earlier that evening, {WITCH_NAME} had pulled her friend down from the cherry tree by the ankle, and the fall broke her friend's neck. Then, in the lounge, in front of them all, she typed the message on her friend's phone behind her own back, watching it with her Magic, which saw far past an arm's length. As she knelt by the body, she slid the phone under her friend's hand.",
+          "It all went back to when she was a small girl who could not read. Her uncle had her press her inked thumb on a paper he called a letter to her grandmother while her aunts watched in silence, and that paper gave him the field her father had left her.",
+          "In the prison, she hid how far her Magic saw so she could watch what the others did behind her back. On the day of the death, she saw her friend, a few steps behind her, type her phone's code and write to the others: \"After dinner I'll take her notebook. She'll never guess.\" She asked her what they were all hiding, and her friend said, \"Nothing. Trust me.\" So she wrote in her notebook every way they might take it from her, just as her uncle had taken her field.",
+          "Before that, while she was in the shower room, her friend had told the others she would take the notebook and press a cherry blossom in it as a gift."
+        ],
+        "epitaph": "She watched every side for the trick, and never thought to look for a gift.",
+        "epithet": "The Inked Thumb Never Fooled Twice",
+        "execution": [
+          "A tall wooden post rises from the execution stand inside a ring of long iron spears, every point turned in toward it. She stands bound to the post, and her Magic shows her every point at once, behind her as clearly as in front. Then the whole ring slides inward, closing evenly from all sides, until every point reaches her at the same moment."
+        ],
+        "magic": {
+          "name": "Eyes in the Back of Her Head",
+          "text": "She sees all the way around her at once, so nothing behind her is ever hidden."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

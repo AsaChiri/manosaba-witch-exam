@@ -1,0 +1,36 @@
+{
+  "cell": "VC|Thrill-Seeker",
+  "copingSub": "TS-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Thrill-Seeker",
+  "tag": "VC-1_TS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl dropped a cup, {WITCH_NAME} held it in midair until the girl caught it.",
+          "One Monday afternoon, her roommate said, \"My phone fell down the garbage chute,\" and went down to find it before the incinerator ran at three. Before three, another girl threw a torn sketchbook down the chute.",
+          "When the roommate missed supper, the girls found her dead in the incinerator ashes by her burned phone. They believed she had been searching in the dark without her phone, her only clock, when the fire came on at three as scheduled.",
+          "At the trial, the sketchbook's owner saw that it lay unburned on top of the ashes, which meant the fire had come early. Only {WITCH_NAME} was known to make things happen when she chose.",
+          "That afternoon she had followed her roommate unseen, watched her climb into the incinerator to search, and made the three o'clock fire come at once.",
+          "When she was a child, she was walking home one ordinary afternoon, holding her mother's hand, when she saw a tile fall from a roof and kill her mother.",
+          "Her roommate, an older girl with many little sisters, held her hand on the way to meals. One day the roommate told her, \"I have my mother's weak heart. Hers stopped one morning without warning; mine will too.\"",
+          "Unable to bear the thought that any ordinary day might be that day, she decided to kill her roommate on a day of her own choosing.",
+          "The older girl had told her only so that it would not take her by surprise, and that evening she took her hand on the way to supper as always."
+        ],
+        "epitaph": "What she braced for was only watching over her.",
+        "epithet": "Sentry Under the Falling Tile",
+        "execution": [
+          "A wooden gallows rose, its rope over a trapdoor. Guards stood her on the trapdoor, with the rope around her neck. She braced, watching the boards, and nothing happened. Then, without a sound, they fell away."
+        ],
+        "magic": {
+          "name": "The Chosen Moment",
+          "text": "She picks the moment when anything about to happen happens."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

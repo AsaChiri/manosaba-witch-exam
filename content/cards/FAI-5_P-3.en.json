@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Performer",
+  "copingSub": "P-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Performer",
+  "tag": "FAI-5_P-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening she walked down the stairs from the second floor juggling five apples, and her roommate came to watch and clapped the loudest. Whenever another girl tried to juggle beside her, she said \"Drop it,\" and each apple slid out of that girl's closed hand.",
+          "Then, in the lounge, where {WITCH_NAME} never went, her roommate started practising until she could juggle five apples down the stairs too, and girls gathered to watch. Soon the roommate was teaching the others in the lounge, filming herself with a phone in her shirt pocket, its lens turned toward her hands.",
+          "One evening {WITCH_NAME} stood silent among the girls at the foot of the stairs while her roommate juggled her way down them. Halfway down, an apple fell, and the roommate reached after it, pitched headfirst down the stairs and died at the bottom. Everyone thought she had simply slipped.",
+          "At the trial, the girls took the phone from the roommate's shirt pocket and played the recording of her fall. It showed an apple slide out of her closed hand, and then, as she tipped forward, her hand catch the handrail and slide off. {WITCH_NAME} had not said a word that evening. She had only watched from the foot of the stairs, and her Magic had loosened her roommate's grip twice.",
+          "Long before the prison, when she was a child, she could juggle five stones, and every evening the other children gathered to watch her and let her choose their games. Then three of them learned to juggle five stones too, and when she asked them to watch her, one said there was nothing to watch anymore.",
+          "The evening before the fall, she began to juggle on the stairs, and her roommate walked past without stopping. \"I promised to teach the others,\" the roommate said, and went on down to the lounge, leaving her on the stairs with five apples in the air and no one looking up."
+        ],
+        "epitaph": "The only fall she ever feared was becoming one of many.",
+        "epithet": "The Juggler Who Could Not Be One of Many",
+        "execution": [
+          "A wooden knife-throwing machine rises in front of her, and iron cuffs lock her ankles to the floor. The machine throws a knife, and she catches it and tosses it up. Another comes, and another, each one faster, until she is keeping five knives spinning above her hands. Then a sixth flies straight at her chest while both her hands are full, and it goes in, and the five come clattering down around her feet."
+        ],
+        "magic": {
+          "name": "Butterfingers",
+          "text": "She can jinx whatever someone is trying to do, so that it goes wrong."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

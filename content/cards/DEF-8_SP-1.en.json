@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Self-Punisher",
+  "tag": "DEF-8_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} sat with her sleeves down in the one cell she ever visited, where a toymaker's daughter lived alone and drew. The girl couldn't sleep alone, so every night she took two sleeping pills from her own bottle.",
+          "One morning a prisoner found her dead, her right hand closed and the bottle nearly empty beside her, and everyone believed she had taken too many.",
+          "At the trial a prisoner opened that hand and found short, dark, coarse hairs in it, like arm hair, not the hair on a girl's head. Every cell had been locked all night, so an arm must have come off its owner and crawled in through the bars, the way {WITCH_NAME}'s hand had once crawled across the dinner table to fetch an apple. The court had her roll up her sleeves, and her arms were covered in the same dark hair.",
+          "The evening before, once the girl had fallen asleep, {WITCH_NAME} slipped most of the pills into her pocket and went back to her own cell at lockup. In the night she took off her arm and sent it crawling through the bars into the other cell, where it held the girl's mouth and nose shut, and the girl gripped it with her right hand before she went still.",
+          "Years before, when {WITCH_NAME} was eleven, she was kneading dough in her mother's bakery with her sleeves rolled up when a customer's son pointed at the dark hair on her arms and called her a monkey, and her mother laughed along with the customer. She never rolled her sleeves up again, and she called herself a monkey before anyone else could.",
+          "On the girl's last day, {WITCH_NAME} passed behind her in the library and saw the girl showing another prisoner a page with a monkey in a long-sleeved dress, and both of them laughed. She walked away without a word.",
+          "The page came from a picture book the toymaker's daughter had been secretly making for {WITCH_NAME}, because {WITCH_NAME} always called herself a monkey."
+        ],
+        "epitaph": "She always laughed at herself first, so she never learned someone was laughing with her.",
+        "epithet": "The Monkey Who Laughed First",
+        "execution": [
+          "A huge iron wind-up monkey rose grinning from the execution stand, holding a heavy cymbal in each hand. She was chained upright between its open arms, her head level with the cymbals. The key in its back began to turn, and the arms swung in until the cymbals clashed together on either side of her head."
+        ],
+        "magic": {
+          "name": "Undone",
+          "text": "She can take off any part of her body, keep it moving, and put it back on."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

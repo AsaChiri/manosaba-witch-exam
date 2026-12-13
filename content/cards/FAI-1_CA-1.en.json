@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Catastrophizer",
+  "tag": "FAI-1_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening the girls tossed a coin for the pool table, and for ten evenings straight it fell as {WITCH_NAME} called it with her Magic. A nurse's daughter tidied the medical room every evening, standing on a chair to reach the top shelf.",
+          "One evening, while everyone sat in the lounge, glass broke in the medical room. They found the nurse's daughter dead beside a fallen chair, with blood on the corner of a table and the pieces of a broken bottle around her. They believed she had fallen with the bottle in her hand.",
+          "At the trial, a girl pointed out that the glass lay on blood that was already dry. So the bottle had fallen long after she did, in an empty room, just when everyone was sitting in the lounge, the way the coins always fell for {WITCH_NAME}.",
+          "Before the others came to the lounge, she had pulled the chair out from under the nurse's daughter, who hit her head on the table and never moved again. She set a bottle half over the edge of the top shelf, went to the lounge, and called it down with her Magic.",
+          "Long before she came to the prison, her uncle had raised her in his billiard hall, where she practised every night. When she won the town tournament, he told his customers the balls had just rolled her way.",
+          "In the prison, when the girls said she won by Magic, the nurse's daughter said it was skill, and from then on {WITCH_NAME} looked at her after every shot. A few evenings before the glass broke, she sank a ball off three cushions, a shot she had practised alone for weeks. The watching girls called it Magic, and the nurse's daughter, who had never seen her practise it, laughed and said it was only luck."
+        ],
+        "epitaph": "At her trial, for the first time, no one called it luck.",
+        "epithet": "The Billiard Hall's Lucky Shot",
+        "execution": [
+          "A pool table twice the usual size rose, with her strapped upright in its far corner pocket, her chest above the rim. At the other end, a long cue drew back behind a cue ball as wide as her shoulders. She called aloud for it to miss. The cue struck, and the ball rolled straight down the table, slammed into her chest and drove her into the pocket."
+        ],
+        "magic": {
+          "name": "Calling the Odds",
+          "text": "Anything left to chance, like a coin toss, lands the way she calls it."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
