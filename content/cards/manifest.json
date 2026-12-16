@@ -314,6 +314,19 @@
       "family": "ALN",
       "style": "Wall-of-Anger"
     },
+    "DEF|Avenger": {
+      "authoredTags": [
+        "DEF-6_AG-1"
+      ],
+      "coveredCoping": [
+        "AG-1"
+      ],
+      "coveredOrigin": [
+        "DEF-6"
+      ],
+      "family": "DEF",
+      "style": "Avenger"
+    },
     "DEF|Concealer": {
       "authoredTags": [
         "DEF-1_CO-2",
@@ -597,6 +610,19 @@
       "family": "ED",
       "style": "Self-Punisher"
     },
+    "ED|Self-Soother": {
+      "authoredTags": [
+        "ED-4_SS-1"
+      ],
+      "coveredCoping": [
+        "SS-1"
+      ],
+      "coveredOrigin": [
+        "ED-4"
+      ],
+      "family": "ED",
+      "style": "Self-Soother"
+    },
     "FAI|Avoider": {
       "authoredTags": [
         "FAI-5_AV-2"
@@ -637,6 +663,19 @@
       ],
       "family": "FAI",
       "style": "Concealer"
+    },
+    "FAI|Fantasist": {
+      "authoredTags": [
+        "FAI-3_FA-1"
+      ],
+      "coveredCoping": [
+        "FA-1"
+      ],
+      "coveredOrigin": [
+        "FAI-3"
+      ],
+      "family": "FAI",
+      "style": "Fantasist"
     },
     "FAI|Perfectionist": {
       "authoredTags": [
@@ -896,6 +935,19 @@
       ],
       "family": "VC",
       "style": "Avoider"
+    },
+    "VC|Catastrophizer": {
+      "authoredTags": [
+        "VC-1_CA-1"
+      ],
+      "coveredCoping": [
+        "CA-1"
+      ],
+      "coveredOrigin": [
+        "VC-1"
+      ],
+      "family": "VC",
+      "style": "Catastrophizer"
     },
     "VC|Clinger": {
       "authoredTags": [
@@ -1343,6 +1395,19 @@
       "tag": "DEF-3_PL-2",
       "variants": 1
     },
+    "DEF-6_AG-1": {
+      "cell": "DEF|Avenger",
+      "copingSub": "AG-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-6",
+      "tag": "DEF-6_AG-1",
+      "variants": 1
+    },
     "DEF-7_CO-1": {
       "cell": "DEF|Concealer",
       "copingSub": "CO-1",
@@ -1629,6 +1694,19 @@
       "tag": "ED-4_P-1",
       "variants": 1
     },
+    "ED-4_SS-1": {
+      "cell": "ED|Self-Soother",
+      "copingSub": "SS-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-4",
+      "tag": "ED-4_SS-1",
+      "variants": 1
+    },
     "ED-5_DT-2": {
       "cell": "ED|Detacher",
       "copingSub": "DT-2",
@@ -1770,6 +1848,19 @@
       ],
       "originSub": "FAI-3",
       "tag": "FAI-3_CO-2",
+      "variants": 1
+    },
+    "FAI-3_FA-1": {
+      "cell": "FAI|Fantasist",
+      "copingSub": "FA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_FA-1",
       "variants": 1
     },
     "FAI-3_PF-2": {
@@ -2043,7 +2134,7 @@
       ],
       "originSub": "POW-2",
       "tag": "POW-2_DP-2",
-      "variants": 1
+      "variants": 2
     },
     "POW-2_PF-1": {
       "cell": "POW|Perfectionist",
@@ -2082,6 +2173,19 @@
       ],
       "originSub": "POW-4",
       "tag": "POW-4_DP-2",
+      "variants": 1
+    },
+    "VC-1_CA-1": {
+      "cell": "VC|Catastrophizer",
+      "copingSub": "CA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-1",
+      "tag": "VC-1_CA-1",
       "variants": 1
     },
     "VC-1_CL-3": {
