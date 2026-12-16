@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a conversation began to go wrong, {WITCH_NAME} opened a door onto the library with her Magic and walked off through it. Every evening, her roommate went to shower alone.",
+          "One evening, the day after her roommate's birthday, a girl who had been reading beside the library door since free time began saw only {WITCH_NAME} pass through it, out and back a moment later. Soon after, the girl stepped on a small chip and put it in her pocket.",
+          "Later, a girl who came to shower found the roommate dead on the wet floor where the back of her head had struck the tiles, her red clay pendant broken beside her and a bar of soap under her foot. Everyone believed she had slipped.",
+          "At the trial, the girl from the library took out the chip, and it filled the one gap in the pendant. The pendant had broken in the fall, so whoever carried that chip upstairs had been with the roommate after she fell, and only {WITCH_NAME} had gone through the library door before the chip was found, but for too short a time to have walked to the shower room and back.",
+          "She had opened that door onto the shower room, shoved her roommate back onto the tiles, put the soap under the roommate's foot and stepped back, never feeling the chip of clay that had caught in her trouser cuff.",
+          "Years before, when she was ten, her grandmother told her, \"Take whatever you like from the shelf,\" and she took a cake baked for a customer's wedding. Her grandmother called her greedy. \"You told me I could,\" she said, and her grandmother said, \"Now you mock me too.\" She never could tell what her grandmother had meant.",
+          "In the prison, her roommate promised, \"I'm bad at hints, so I'll always say just what I mean,\" and from then on she stayed when her roommate talked. Before her own birthday, the roommate said, \"Don't make a fuss over my birthday,\" so {WITCH_NAME} did nothing. On the night of the roommate's birthday, locked in their cell, the roommate said, \"So you don't care about me.\" {WITCH_NAME} said, \"You told me not to.\" \"You know I didn't mean that,\" her roommate said, and turned to the wall."
+        ],
+        "epitaph": "She could open a door onto anywhere, but never once onto what someone meant.",
+        "epithet": "The Listener Who Heard Only the Words",
+        "execution": [
+          "A tall, narrow wooden tower rose from the execution stand, with {WITCH_NAME} shut inside at its foot and a single door at its top. Through its walls came the voices of the spectators on every side, all talking at once, and she climbed the stair toward the door. At the top she pulled it open to escape into the library, as she always did, and stepped through without looking. Beyond it was only empty air, high above the stone floor of the trial court, and she fell headfirst."
+        ],
+        "magic": {
+          "name": "Elsewhere Door",
+          "text": "She can open any door and step out in any place she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
