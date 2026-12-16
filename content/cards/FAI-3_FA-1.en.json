@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Fantasist",
+  "copingSub": "FA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Fantasist",
+  "tag": "FAI-3_FA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At a games evening in the recreation room, {WITCH_NAME} made herself a grown woman to reach across the pool table, and her short red hair grew down to her waist. But she missed every shot as the other prisoners watched.",
+          "Two mornings later, a prisoner found a tall older girl, who had a cell to herself, dead on the floor below her upper bunk, her head bleeding. Everyone believed she had fallen in her sleep.",
+          "At the trial, a prisoner noticed a long red hair caught between the dead girl's fingers. The only red hair that long anyone had seen was {WITCH_NAME}'s, when she made herself a grown woman.",
+          "On the night before the body was found, {WITCH_NAME} had made herself a small child, squeezed out between the bars of her cell door and crept unseen to the tall girl's door, meaning to kill her. Inside, she became a grown woman and dragged the sleeping girl head first off the bunk onto the floor. As she fell, the tall girl caught at {WITCH_NAME}'s hair, and in the dark {WITCH_NAME} pulled it free, made herself a small child again and crawled back out between the bars.",
+          "When {WITCH_NAME} was seven, the pupils at her school were seated by their marks on an essay, and the teacher she loved wrote \"Careless\" on hers, so she sat at the back with the slowest pupils until she left the school, though all her later essays were neat.",
+          "In the prison she told the others her real life would begin when she was grown. The tall girl taught her pool every evening and told her she was getting better. The day after the games evening, the tall girl crossed {WITCH_NAME}'s name off the list for the next one and told her, \"You don't have to play in front of them again.\" {WITCH_NAME} asked to play just once more, and the tall girl said no.",
+          "She never saw the tall girl stop at her door the night of the games, see her crying through the bars, and walk away without a word."
+        ],
+        "epitaph": "She could be any age she liked, and at none of them would anyone let her try again.",
+        "epithet": "The Girl in the Back Row",
+        "execution": [
+          "An hourglass taller than a person rose from the execution stand, its upper bulb full of sand. She stood shut inside the lower bulb, under the narrow neck. Sand poured down onto her head and shoulders, then rose over her chest, then over her face."
+        ],
+        "magic": {
+          "name": "Any Age at Will",
+          "text": "She can make her own body younger or older, to any age she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Self-Soother",
+  "tag": "ED-4_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever something upset {WITCH_NAME}, she ate apple after apple. On her first evening in the prison, she drew her fear out as an amber sweet and stopped shaking. A girl who had looked after small children before the prison found the sweet, took it for candy and ate it, and then she shook with fear while {WITCH_NAME} held her hand. The two became friends, and the girl gave an apple to any girl she saw crying.",
+          "One evening at dinner, {WITCH_NAME}'s friend drank her tea, burst into tears, shouted, \"Don't follow me,\" and ran out of the dining hall. Later that evening, a girl who came to shower found her hanging in the shower room, and the prisoners believed she had hanged herself out of grief.",
+          "Before the trial, a girl found a half-melted amber sweet at the bottom of the dead girl's cup. She tasted it to learn what it held and burst into tears at once. So the tears at dinner had come from the sweet, and only {WITCH_NAME}'s Magic had ever made amber sweets.",
+          "{WITCH_NAME} had drawn her loneliness out as a sweet and dropped it into her friend's tea while her friend looked away. When her friend ran out, {WITCH_NAME} followed her into the shower room, strangled her with a towel and tied it to the shower pipe to hang her there.",
+          "Years before the prison, when {WITCH_NAME} was seven, she cried over her dead cat, and her father put candy in her mouth and said, \"Eat, and it won't hurt.\"",
+          "The day before that dinner, in the afternoon, by the courtyard fountain, she drew her loneliness out as a sweet and held it out to her friend. \"This is mine,\" she said. Her friend dropped the sweet into the fountain, said, \"There, now it can't hurt you,\" and put an apple in her hand."
+        ],
+        "epitaph": "She never wanted the hurt taken away, only someone to hold it with her.",
+        "epithet": "Candy for Every Tear",
+        "execution": [
+          "A giant high chair rose from the execution stand, with a large funnel hanging above its seat. Guards strapped her into the chair, and the funnel came down until its spout sat in her mouth. Hard sweets poured through it without stopping, packing her mouth and throat, until they no longer went down and only piled up in the funnel."
+        ],
+        "magic": {
+          "name": "Candied Feelings",
+          "text": "She can turn anyone's feeling into a sweet, and whoever eats it feels that feeling."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

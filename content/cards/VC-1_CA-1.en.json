@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Catastrophizer",
+  "tag": "VC-1_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often told the other prisoners, in full detail, how a chair, a stair or a cup could hurt them. Once she looked at her own cup and said it would crack, and it cracked. When the others drew back, she told them that a harm she brought about herself could never take her by surprise.",
+          "Only a cheerful girl who had grown up juggling became her friend. Every afternoon, the juggler sat on a bench under a big bare tree in the courtyard.",
+          "One windless afternoon, {WITCH_NAME} was watching a film with others in the dark recreation room, which had no view of the courtyard. A prisoner crossing the courtyard found the juggler dead on the bench under a fallen branch, and everyone believed the branch was dead and had snapped off by itself.",
+          "At the trial, a girl raised on a farm showed that the wood at the broken end was pale and wet, with no rot in it. A sound branch does not snap on a still day with no one on it, so something had made it break, just as something had made the cup crack. {WITCH_NAME} had gone to the film so that others would see she was far away, and there in the dark she pictured the branch falling on the juggler, and it fell.",
+          "Years before, as a small child, she had been laughing with her sister at breakfast when the earth shook and their house fell down, killing her sister.",
+          "She had grown up in a place where the streets had no trees, so in the prison she took the bare winter tree for dead and warned the juggler that one of its branches would fall on her one day. The juggler laughed.",
+          "Two days before the death, at breakfast, the juggler juggled apples and kept dropping them until {WITCH_NAME} laughed so hard she cried. That evening she realized that, for the first time since her house fell down, she had not pictured a single accident all day. The next day she begged the juggler to stop sitting under the tree, but the juggler laughed and said, \"Something drops on everyone one day. No one can catch them all.\" That night she decided to bring about the juggler's death herself.",
+          "At that breakfast, the juggler had dropped every apple on purpose, just to see her laugh."
+        ],
+        "epitaph": "All she wanted was to know, just once, the day before it came.",
+        "epithet": "The Girl Who Waited for the Worst",
+        "execution": [
+          "A stone bench rose from the execution stand, with a heavy stone slab hanging above it from four chains. She was strapped to the bench face up, under the slab. The chains let it down a little at a time, so she watched it come down the whole way until it came to rest on her chest and face."
+        ],
+        "magic": {
+          "name": "Foreseen Accident",
+          "text": "She can picture any accident in her mind and make it really happen."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

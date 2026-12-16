@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Avenger",
+  "copingSub": "AG-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Avenger",
+  "tag": "DEF-6_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, two girls stopped by the solo cell and found the girl who lived there dead on her bunk bed, with an empty packet of sleeping drug beside her cup. Her notebook lay open beside her, wet from rain that had come in through the high window during the night. Under that day's lines, in her own handwriting, was a note: \"I want to sleep and never wake up.\" The prisoners believed she had drunk the sleeping drug in her tea to end her life.",
+          "At the trial, a girl saw that the rain had blurred the day's lines on the page, while the note below them, in the same black ink, was sharp. Rain that blurred the ink above would have blurred it below too. So the note was a mark water could not wash off, like the black star on {WITCH_NAME}'s cup. She had pressed her fingertip to that cup after another girl drank from it, and no scrubbing had taken the star off since.",
+          "The evening before the death, {WITCH_NAME} had taken her friend in the solo cell a cup of tea with a packet of sleeping drug stirred into it. When her friend had fallen asleep, {WITCH_NAME} set the empty packet by the cup, used her Magic to put the note, in her friend's handwriting, into the open notebook, and left.",
+          "Long before she came to the prison, back at home, her mother kissed her sisters goodnight every night but only told her to put out the lamp. When she asked what was wrong with her, her mother said, \"Nothing,\" and turned back to her sisters.",
+          "In the prison, her friend was the first girl to sit with her, and the two ate every meal together. Her friend braided the hair of every girl who asked, but to {WITCH_NAME} she always said, \"Not yours.\" On that last evening, before the tea, {WITCH_NAME} asked her why. Her friend said, \"It's nothing,\" and went to braid another girl's hair.",
+          "Once, while {WITCH_NAME} was away, other girls had seen her friend crying over a drawing of someone with braids just like {WITCH_NAME}'s. Her friend told them the drawing was of her sister, who had died."
+        ],
+        "epitaph": "All she ever wanted was for someone to show her the mark on her, so she could take it off.",
+        "epithet": "The Least-Loved Daughter",
+        "execution": [
+          "An iron press rose from the execution stand, with a bed below and a heavy stamp hanging above it. She was strapped to the bed on her back. A roller spread black ink across the stamp's face, where the word \"Nothing\" was cut. The stamp dropped onto her with all its weight. When it lifted, \"Nothing\" was printed across her."
+        ],
+        "magic": {
+          "name": "Brand",
+          "text": "She can put any mark she likes on anything she touches, and it stays until she lifts it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -10,6 +10,30 @@
     {
       "fields": {
         "crime": [
+          "One leg of the pool table in the recreation room had long been cracked.",
+          "One evening a girl came up to watch the film playing there and found {WITCH_NAME}'s roommate dead under the table, its cracked leg snapped and a pool ball beside her hand. The prisoners believed she had reached under for the ball and the cracked leg had given way.",
+          "At the trial, a girl pointed to a dent in the floor beside each of the three whole legs, where that leg had once stood; the dents showed that the whole table had been lifted and set down again, not just tipped onto its broken leg. No girl could lift that table, and the only one the others had ever seen lift such a weight was {WITCH_NAME}, who had once used her Magic in the lounge to raise a sofa over her head, with three girls sitting on it, just because a girl told her to.",
+          "Earlier that evening, while the film played in the dark, a pool ball had rolled under the table, and her roommate told her to lift the table. She used her Magic to raise the table over her head, and when her roommate bent under it for the ball, she let it fall on the girl.",
+          "Before the prison, she had been raised by her grandmother, who decided everything she did. Once she knitted a scarf from yellow wool she had picked out herself, and her grandmother made her unravel it and knit it again in grey.",
+          "On her first day in the prison, she asked her roommate, the eldest of six sisters, to tell her what to do, and her roommate did, every day.",
+          "One morning, with no one telling her to, she dug up wildflowers and planted them outside their cell window, where she could see them from her bed. Then one evening her roommate told her to pull up every flower by the window, and she pulled them all up with her own hands.",
+          "That afternoon, while she was out, bees from the flowers had flown in at the window and her roommate had run from the cell."
+        ],
+        "epitaph": "She chose only once for herself, and no one could tell her to undo it.",
+        "epithet": "Knitted Again in Grey",
+        "execution": [
+          "A spinning wheel taller than a girl rises from the execution stand. Grey yarn runs from its spindle once around her neck. A tag hangs from the wheel: \"Turn me.\" She turns the wheel, and keeps turning as the yarn pulls tight around her throat, until the wheel spins on without her hand."
+        ],
+        "magic": {
+          "name": "As Told",
+          "text": "Whatever someone tells her to do, she can do, even what no person ever could."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "In the prison, {WITCH_NAME} spent every morning lying alone under a chestnut tree in the forest. Once a girl told her to get up and fetch the girl's shawl, and the girl went and fetched it herself.",
           "She answered every question with \"Whatever you decide,\" so each day her roommate wrote out a plan for {WITCH_NAME}'s free hours in a notebook, telling her what to do in each one. The roommate left only the morning hour empty, the hour {WITCH_NAME} spent under the tree, and {WITCH_NAME} always did as the notebook said.",
           "One morning a girl in the entrance hall saw her come in alone, take a bucket and go back out. Soon she ran back with it and said her roommate had sent her for it and had fallen from the chestnut tree while she was gone. The girls found the roommate dead under the tree, beside its biggest branch, which had snapped off high up, its broken end pale and splintered. They believed she had climbed up alone to shake down chestnuts and the branch had given way.",

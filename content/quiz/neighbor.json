@@ -207,6 +207,14 @@
       "ALN-1|WA-1": 0
     }
   },
+  "DEF|Avenger": {
+    "table": {
+      "DEF-6|AG-1": "DEF-6_AG-1"
+    },
+    "tiers": {
+      "DEF-6|AG-1": 0
+    }
+  },
   "DEF|Concealer": {
     "table": {
       "DEF-1|CO-1": "DEF-1_CO-2",
@@ -451,6 +459,14 @@
       "ED-3|SP-1": 0
     }
   },
+  "ED|Self-Soother": {
+    "table": {
+      "ED-4|SS-1": "ED-4_SS-1"
+    },
+    "tiers": {
+      "ED-4|SS-1": 0
+    }
+  },
   "FAI|Avoider": {
     "table": {
       "FAI-5|AV-2": "FAI-5_AV-2"
@@ -475,6 +491,14 @@
     "tiers": {
       "FAI-3|CO-1": 0,
       "FAI-3|CO-2": 0
+    }
+  },
+  "FAI|Fantasist": {
+    "table": {
+      "FAI-3|FA-1": "FAI-3_FA-1"
+    },
+    "tiers": {
+      "FAI-3|FA-1": 0
     }
   },
   "FAI|Perfectionist": {
@@ -665,6 +689,14 @@
     },
     "tiers": {
       "VC-2|AV-2": 0
+    }
+  },
+  "VC|Catastrophizer": {
+    "table": {
+      "VC-1|CA-1": "VC-1_CA-1"
+    },
+    "tiers": {
+      "VC-1|CA-1": 0
     }
   },
   "VC|Clinger": {
