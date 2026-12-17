@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Self-Reliant",
+  "tag": "ED-4_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl walked into the medical room and found {WITCH_NAME}'s roommate, a country doctor's daughter, dead on the floor under the top shelf, with a stool on its side and a broken bottle by her hand. The back of her head was swollen, but the skin wasn't broken, and the prisoners believed she had fallen off the stool and hit her head on the bed frame.",
+          "Then a girl looking under the bed found a drop of fresh blood. The roommate had no cut, so someone else had bled there, yet when every girl showed her arms and legs in the trial court, none had a cut either. So whoever bled had already healed, and only {WITCH_NAME}'s wounds were known to close that fast: once, when she cut her arm, she healed it before her roommate could even bandage it.",
+          "On the afternoon of the death, she had walked in and found her roommate on the stool, putting a bottle up on the top shelf. She pulled the stool away. Her roommate fell and hit her head on the bed frame, and the bottle broke, and a shard of it cut {WITCH_NAME}'s ankle. She slammed her roommate's head against the frame once more, healed her ankle, wiped up her own blood and left.",
+          "When she was nine, she ran home crying that her best friend had stopped speaking to her. Her mother saw that her knee was scraped, washed and bandaged it, kissed it, and sent her to bed early.",
+          "Years later, in the prison, the only girl she ever talked to was her roommate, and she told her roommate that she felt so alone she feared she was turning into a witch. Her roommate checked her arms and back for signs, hugged her and said, \"You heal from anything. You're the healthiest girl here.\" Every night after that, her roommate checked her arms. When she asked her roommate to stop, the doctor's daughter said, \"I'll never stop looking after you.\""
+        ],
+        "epitaph": "Every wound I had healed on its own; I only wanted someone to hear the one that never bled.",
+        "epithet": "The Patient No One Heard",
+        "execution": [
+          "An iron hospital bed rises from the execution stand with her strapped to it, and a huge roll of white bandage hangs above her. The bandage unrolls and winds around her from her feet upward, layer on layer, until it covers her mouth and nose and pulls tight. Her voice comes muffled through the layers, and no one can make out a word, until there is nothing left to hear."
+        ],
+        "magic": {
+          "name": "Mending",
+          "text": "She can heal any injury to her own body, closing it up within moments."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

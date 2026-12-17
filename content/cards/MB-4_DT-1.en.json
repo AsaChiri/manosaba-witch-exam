@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Detacher",
+  "copingSub": "DT-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-4",
+  "style": "Detacher",
+  "tag": "MB-4_DT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, on her way down to shower, a girl stopped at the upper railing to talk to her roommate, {WITCH_NAME}, who turned to stone. Girls crossing the second-floor hall saw the statue standing there.",
+          "Later that evening, another girl came in from the courtyard to shower and found the first girl on the shower room floor, strangled with a towel. The statue was still at the railing, and when it turned back into a girl, she said she had stood there as stone all evening. No one thought she could have done it.",
+          "At the trial, the girl who found the body looked at a photo she had taken from the courtyard that evening. It showed the upper railing empty, though she had walked past the statue on her way out. Once the hall was empty, {WITCH_NAME} had turned back into a girl, slipped down to the shower room unseen and strangled her roommate, then gone back up and turned to stone where she had stood.",
+          "Long before the prison, her father was a cardsharp. Every evening he played cards with her, and she always won, and he told her she had a lucky hand. Then one evening she found a second deck sewn into his sleeve, and he smiled and told her she had won every game herself.",
+          "In the prison, she checked everything any girl told her, and her roommate's words always proved true. The two played pool every evening, and she always won, until one afternoon she walked into the recreation room and saw her roommate sinking ball after ball alone. \"You beat me fair every time,\" her roommate said, smiling. After that, she turned to stone whenever her roommate spoke to her, and her roommate simply came back later and tried again. No girl ever changed cells, so she decided the smiling lies would end only when her roommate died.",
+          "Her roommate had lost on purpose, because the only time she ever saw {WITCH_NAME} smile was when the last ball dropped."
+        ],
+        "epitaph": "The one smile she could never believe was the only one that never meant her harm.",
+        "epithet": "The Cardsharp's Daughter",
+        "execution": [
+          "A hollow mould shaped like a standing girl rises from the execution stand and opens down its front. The guards stand {WITCH_NAME} inside and close it, leaving only her face uncovered. She tries to turn to stone, and nothing happens. Wet plaster pours in and climbs her body to her chin, then over her mouth and nose, until it covers her face. The mould opens, and a white plaster statue of her stands inside."
+        ],
+        "magic": {
+          "name": "Turn to Stone",
+          "text": "She can turn her whole body to stone and back again whenever she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

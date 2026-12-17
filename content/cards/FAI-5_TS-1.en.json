@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Thrill-Seeker",
+  "copingSub": "TS-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Thrill-Seeker",
+  "tag": "FAI-5_TS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} used her Magic to stand on the thinnest twig at the top of a courtyard tree, and the prisoners watched her from below.",
+          "One afternoon a girl from a family of rope walkers took off her shoes and walked out along a branch that reached over the rocks at the lake's edge, and the prisoners went to watch her.",
+          "Then one day it rained until evening. The next morning a prisoner found the rope walker dead on the rocks under that branch, with her shoes at the foot of the tree, and the prisoners believed she had slipped on the wet branch and fallen.",
+          "At the trial, the girl who found her said a strand of red wool had hung from the thinnest twig at the end of the branch. The wool came from {WITCH_NAME}'s shawl. No one could reach that twig without standing on it, and it was too thin to hold anyone, so only her Magic could have held her there, as everyone had seen on the courtyard tree.",
+          "On that rainy evening, when it was nearly dark, she had walked out along the branch in her red wool shawl, stood on its thin end, and waited there, facing the trunk. Behind her, a strand of the shawl caught on the twig and pulled loose. When the rope walker came out toward her, she pushed the girl off onto the rocks.",
+          "Long before {WITCH_NAME} came to the prison, when she was a little girl, she beat the grown men who played chess in her father's café, and the regulars stood behind her chair to watch every game. At fourteen she began to lose as often as anyone, and the regulars moved behind her opponents and said she had only been clever for a child.",
+          "In the prison, after that first walk, the rope walker told her that using Magic to stand on the top of a tree was nothing special, and that in her own family a walk counted only if the walker could fall. From then on the prisoners went to the lake every evening, and when she climbed to her twig in the courtyard, no one stood below."
+        ],
+        "epitaph": "Everything she stepped on held her up, except the people who used to watch.",
+        "epithet": "The Wonder Who Could Not Fall",
+        "execution": [
+          "Two tall iron posts rose from the execution stand, with a single thread tied between their tops and a bed of iron spikes beneath it. An iron hand set her on the middle of the thread, and her Magic held it firm under her feet while the spectators looked up. Then two iron blades cut the thread at the posts, and she fell with it onto the spikes, which went through her."
+        ],
+        "magic": {
+          "name": "Sure Footing",
+          "text": "Anything she steps onto holds her weight, however thin or weak it is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

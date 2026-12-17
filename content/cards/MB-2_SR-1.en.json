@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Reliant",
+  "tag": "MB-2_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME}'s roommate read aloud to a few girls in the library, and {WITCH_NAME}, who loved stories, sat beside her, following along on the page. Everyone knew about {WITCH_NAME}'s Magic: once, when a girl kept asking about her past, {WITCH_NAME} had pulled the memory of asking out of the girl's head as a glass bead.",
+          "One evening the roommate went down to their cell for more books, and one of the listeners read in her place. Before lockup, a girl found the roommate dead at the foot of the stairs among scattered books. The listener said {WITCH_NAME} had never left her side, and the others believed the roommate had fallen with her arms full of books.",
+          "At the trial, a girl found a message on the roommate's phone that the listener had sent that evening: \"She is coming to fetch you.\" The listener did not remember writing it. Only a memory taken out of her head could explain that, and taking memories was {WITCH_NAME}'s Magic.",
+          "On the evening of the death, she had told the listeners she would go and fetch the roommate. She met the roommate coming up the stairs with her arms full of books and pushed her down them. Back in the library, she pulled the memory of her leaving out of every listener's head.",
+          "It all went back to when she was fourteen: she was a ferryman's daughter, and a fever left her deaf. She told only her older brother and asked him to tell no one. That night he told the ferrymen, and from then on they all spoke to her slowly, opening their mouths wide.",
+          "One night in the prison, the roommate spoke to {WITCH_NAME} from behind and got no answer, so {WITCH_NAME} told her she was deaf and asked her to tell no one. The roommate said she would tell the listeners, so they would face {WITCH_NAME} when they spoke to her. That night {WITCH_NAME} pulled the memory out of the roommate's head. Days later the roommate found out again and said she would tell them that evening."
+        ],
+        "epitaph": "All she ever wanted was to be the only one who knew.",
+        "epithet": "The Deaf Girl Who Kept Secrets in Glass",
+        "execution": [
+          "A tall glass funnel full of glass beads rises above a deep glass basin. She sits bound in the basin, right under the funnel's mouth. The funnel opens, and the beads pour down onto her head and shoulders, clicking and piling up, past her mouth and then over her head, until the basin is full and still."
+        ],
+        "magic": {
+          "name": "Memory Bead",
+          "text": "She can pull any memory out of someone's head as a glass bead, and it's gone."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
