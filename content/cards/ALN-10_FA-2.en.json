@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Fantasist",
+  "tag": "ALN-10_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At breakfast, {WITCH_NAME}'s roommate, who teased everyone, asked {WITCH_NAME} to make her a stranger as a joke on the others, and {WITCH_NAME} did.",
+          "After lunch the others saw {WITCH_NAME} walk toward the lake with a girl none of them knew and come back alone. Soon it began to rain, and girls in the library took a stranger in the roommate's clothes for the roommate.",
+          "After the rain, girls found the roommate by the lake, no longer a stranger, dead on the grass with her head against a wet stone. Everyone believed she had gone back and slipped on the wet stones.",
+          "At the trial, one of the girls showed that the rain had soaked the back of the roommate's dress, but the front, which had lain on the grass, was dry. The roommate had lain there since before the rain, so the stranger in the library was a girl {WITCH_NAME} had made a stranger.",
+          "By the lake, {WITCH_NAME} had struck the roommate's head against the stone and left her so it looked as if she had slipped. Then in their cell she put on the roommate's spare clothes, made herself a stranger and went to the library.",
+          "Years before, her mother, a woman from the hills, had died, and in her stepmother's lowland house she was never one of \"my three daughters,\" only \"my husband's girl from the hills.\"",
+          "In the prison she sang her mother's hill song each night and said the hill people would know her as one of their own. The roommate, a hill girl, knew the song and sang along, and {WITCH_NAME} told her, \"I've found my people at last.\"",
+          "The night before that breakfast, the roommate laughed and said, \"You sing it like a lowlander. Anyone in the hills would know you're no hill girl.\""
+        ],
+        "epitaph": "She could make anyone a stranger, but no one ever made her one of their own.",
+        "epithet": "The Uncounted Daughter",
+        "execution": [
+          "Tall wooden dancers with blank faces rise around her, iron hands joined in a ring. They turn in a round dance, the ring growing smaller with each turn, until their arms close on her chest and throat, and still they turn."
+        ],
+        "magic": {
+          "name": "Stranger",
+          "text": "She can make anyone a stranger, so no one who knows them recognizes them."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

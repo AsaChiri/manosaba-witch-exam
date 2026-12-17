@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Watcher",
+  "tag": "VC-1_WT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One cold winter afternoon, {WITCH_NAME} drank tea with her roommate on a courtyard bench, then went in alone to the dining hall. From the second-floor hall, a girl saw the roommate below looking up at her with open eyes; as the girl turned away, snow began to fall. At dinner a girl found the roommate dead on the bench, eyes closed, an empty packet of sleeping drug in her hand, and the prisoners believed she had taken it herself.",
+          "At the trial, the girl who found her said snow had lain as thick on the roommate's cheeks and hands as on the bench. Living skin melts snow, so the roommate was already dead when the girl above saw her eyes open. And only {WITCH_NAME} could open eyes in things.",
+          "She had drugged the tea and sat there until her roommate went cold. Then she opened an eye on each closed eyelid and, from the dining hall, made the eyes look up at the girl above before she shut them.",
+          "As a child, {WITCH_NAME} bent down for a shell on a calm beach, and when she looked up, a wave had taken her little brother.",
+          "In the prison she opened eyes on every wall and door. Each morning her roommate waved at the eye in their cell, but covered it with a cloth when she changed. Then, through another eye, {WITCH_NAME} saw a dark mark on her roommate's arm, like the marks on a girl turning into a witch. She asked if her roommate was turning, and her roommate laughed. \"I only slipped in the shower.\"",
+          "She had. In the shower room, where the girls had asked for no eyes, she had fallen and bruised her arm, and each morning she pulled her sleeve down over it so {WITCH_NAME} would not worry."
+        ],
+        "epitaph": "She kept an eye on every wall, and only a kindness was hidden from her.",
+        "epithet": "The Watcher Who Never Looked Away",
+        "execution": [
+          "A round iron cage rises, with a post at its center and mirrors set along its bars. The guards chain her to the post, facing the mirrors. Spears slide slowly in through the bars from every side at once, and in the mirrors she watches each one coming until their points meet."
+        ],
+        "magic": {
+          "name": "Watching Eye",
+          "text": "She opens a living eye in anything she touches and sees through it from anywhere."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

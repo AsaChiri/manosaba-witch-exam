@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Performer",
+  "copingSub": "P-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Performer",
+  "tag": "MB-6_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} made the girls laugh with her Magic, showing them a teapot that danced and then vanished. One girl, who had looked after her little sisters back home, laughed hardest of all, and {WITCH_NAME} spent every day with her.",
+          "One evening {WITCH_NAME} sat on a sofa among the girls, with the open doorway behind her. Soon after, they saw her friend walk past it toward the shower room and called goodnight to her. Later, a girl who went to shower found the friend dead on the wet floor with her head cut open. The girls believed she had slipped and hit her head after she went by, while {WITCH_NAME} sat with them.",
+          "At the trial, a girl showed a video she had secretly taken of {WITCH_NAME} that evening. In it, the girls called goodnight while the doorway behind her stayed empty. No one had walked past, so someone had made them see the friend go by, using the same Magic they had watched every evening.",
+          "Earlier that evening, {WITCH_NAME} had followed her friend into the shower room and beaten her friend's head against the floor until she was dead. Then she went back to the lounge, sat down with the doorway behind her, and made the girls see her friend walk by.",
+          "Years before, when she was small, she played a shell game a man was running, and the girl she loved best whispered to her which cup hid the pea, so she bet all her coins on that cup. The pea was under another one, and that girl walked off with the man; every other child watching had known she was his helper.",
+          "In the prison, the girls had lately gone quiet whenever she walked in. On the day of the death, she asked her friend why, and her friend said it was nothing. Then, through a closed door, she heard her friend tell the others, \"Don't worry, she believes anything I tell her.\"",
+          "The girls had been filming her for a surprise, a video of her funniest moments, and her friend had planned to sit beside her on the sofa and play it, so that for once she would be the one laughing."
+        ],
+        "epitaph": "The only trick she was never let in on was meant to make her laugh.",
+        "epithet": "The Last to Know",
+        "execution": [
+          "A long wooden table rises from the execution stand, with three upside-down iron cups on it, each as tall as a girl. Iron straps hold {WITCH_NAME} bent over the middle of the table, her head lying where a pea would be. The cups slide round one another, faster and faster, until the one above her stops and slams down."
+        ],
+        "magic": {
+          "name": "Illusion",
+          "text": "She can make anyone see whatever she imagines, as if it were really there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

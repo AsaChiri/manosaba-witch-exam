@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-11",
+  "style": "Concealer",
+  "tag": "ALN-11_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, she sat with a different group of girls each day, and the other girls watched as her Magic made her look just like the girls in whichever group she joined. On hot afternoons she swam in the lake with the girl who had first invited her, and with that girl's two friends.",
+          "One hot afternoon, many girls were swimming while one of the friends sat on the bank. From the bank, the friend saw the girl, far out, splash and go under. The other friend dragged her back to the bank, but she was dead, and everyone believed she had drowned by accident.",
+          "At the trial, a girl looked at a photo the friend on the bank had taken just before the girl went under, and found three heads in the water, two of them far out, all with braided cords in their hair. Only three cords had ever been made, and the friend on the bank had been wearing hers, so one of those heads belonged to someone made to look like the other two. That someone was {WITCH_NAME}.",
+          "Using her Magic to look just like the other two, she had swum out beside the girl, pulled her under by the ankle and held her down until she went still, then swum away underwater.",
+          "Long before the prison, she had been the cook's daughter in a big house, and had grown up playing with the family's children. When the daughter of the house married, every child of the house walked behind the bride, and the lady of the house kindly sent her to sit with the guests.",
+          "Not long before the drowning, the girl braided three cords and, in front of {WITCH_NAME}, tied one into each friend's hair and the last into her own, saying, \"One for each of us.\" That night, {WITCH_NAME} decided to drown the girl at the next swim.",
+          "Before tying the cords, the girl had said to one friend, where {WITCH_NAME} could not hear, \"She's everyone's friend. She wouldn't want a cord tying her to just one group.\""
+        ],
+        "epitaph": "She looked like one of them everywhere, and was one of them nowhere.",
+        "epithet": "Everyone's Guest",
+        "execution": [
+          "A ring of wooden dolls rose from the execution stand, each dressed and made up just like {WITCH_NAME}, with one empty place in the ring. Guards strapped her upright into the empty place. Above the ring, a heavy iron weight hung from a round rail and slid to a stop over the first doll. It dropped and smashed the doll, then rose and slid on to the next, smashing each one in turn around the ring. Then it stopped over her head, and dropped."
+        ],
+        "magic": {
+          "name": "Among Them",
+          "text": "She can make anyone look just like the people around them, so no one picks them out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
