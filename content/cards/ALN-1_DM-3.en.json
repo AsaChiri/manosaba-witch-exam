@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Doomer",
+  "tag": "ALN-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Before every horror film in the recreation room, {WITCH_NAME} told the girls how it would end. It always ended that way, though she said her Magic showed her only how stories end.",
+          "One evening, while one girl stayed down in her cell, {WITCH_NAME} sat at the back as the film began. Partway through, the projector's bulb burst and glass fell across the back of the room, and in the dark she came forward to the girls, saying some of it had fallen in her lap.",
+          "After the film, the girl's roommate found her dead on the floor of their cell, with blood on the corner of the bunk bed beside her head. The girls believed she had slipped alone and hit her head on it while {WITCH_NAME} sat with them.",
+          "At the trial, one girl looked again at a photo she had taken of the glass with her phone, using the flash, just after the bulb burst. In it, {WITCH_NAME}'s chair at the back was empty.",
+          "She had foreseen the burst. Soon after the film began, she slipped down to the cell, struck the girl's head against the corner of the bunk, and waited outside the recreation room until the bulb went.",
+          "Years earlier, at twelve, she had tested the ropes of her village's bridge and warned the other children they were fraying, and the next week it broke under a boy. The children who had seen her at the ropes said she had cut them, called everything she said a lie, and never spoke to her again.",
+          "In the prison, it was the girl who died who had first asked for the endings, because horror films scared her. On the day of that film, she asked how her own story would end. {WITCH_NAME} saw her death and told her, so she would take care, and admitted the Magic showed real endings. The girl believed her and, too scared to watch, said she would wait in her cell and tell the girls about her ending once the film was over. {WITCH_NAME} begged her to tell no one, but the girl could not see why and would not promise. {WITCH_NAME}, sure the girls would blame her for the death as the village had, decided to kill the girl during the film.",
+          "That evening the girl went down to her cell to wait, meaning to ask the girls, once it ended, to watch over her."
+        ],
+        "epitaph": "She saw every ending coming, and never once what anyone meant.",
+        "epithet": "The Prophet Blamed for the Fall",
+        "execution": [
+          "A tall iron frame rose from the execution stand, a long curved blade hanging from its top above a narrow table. {WITCH_NAME} lay strapped to the table, a black cloth tied over her eyes. The blade swung back and forth above her, dropping a little lower with each swing. On its last swing, it cut deep across her chest."
+        ],
+        "magic": {
+          "name": "Last Page",
+          "text": "She can foresee how anything will end, from a film to a person's life."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Thrill-Seeker",
+  "tag": "ED-1_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} played cards for stakes in the lounge, always against a girl in a fringed grey shawl. A lost stake jumped from the loser's hand to the winner's, but she told everyone, \"It only goes if you open your hand.\"",
+          "One evening the girl bet the shawl against {WITCH_NAME}'s ribbon and lost. Later, as the winner sat with the others, the shawl appeared in her hands. Before lockup, a prisoner found the girl dead, face down on the wet shower floor, her forehead split. Everyone believed she had let the shawl go, then slipped.",
+          "At the trial, the prisoner who had turned the body over showed torn grey wool threads from the dead girl's closed right hand. She had died gripping the fringe.",
+          "That evening {WITCH_NAME} had followed the girl to the showers, dragged her down by the shawl and beaten her head against the floor until she was dead. Then, among the others in the lounge, she used her Magic to take the shawl from the girl's dead hand, so that it would look as if the girl had still been alive to let it go.",
+          "Back when she was little, whenever she was sick, she would ask her mother to stay home, and her mother, who gambled at night, would say, \"Beat me at cards first.\" Each time she won, her mother laughed, put the cards away and went out.",
+          "Before the bet, hiding a fever, she had asked the girl for the shawl. The girl laughed and said, \"Win it,\" sure it would stay hers. She lost, kept her hand closed on it, smiled and said, \"Not this one. My mother knitted it,\" and went to shower in it. {WITCH_NAME} sat shivering and did not use her Magic."
+        ],
+        "epitaph": "Anything she won came to her hands, but no one ever stayed.",
+        "epithet": "The Winner Left in the Cold",
+        "execution": [
+          "A card table rises from the execution stand, with two huge wooden hands held above it. She lies bound across the open left palm. The left hand tips, and she slides across the table into the open right hand. It closes into a fist around her and squeezes tight."
+        ],
+        "magic": {
+          "name": "Winner Takes All",
+          "text": "She can make anything staked on a bet vanish and appear in the winner's hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

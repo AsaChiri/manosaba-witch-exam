@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-9",
+  "style": "Perfectionist",
+  "tag": "ABN-9_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Most evenings a girl sang river songs on a stone in the flower field, and {WITCH_NAME} wrote them down. Once at dinner, she used her Magic to bring the singer along to see a finished page, and the girl's feet landed wherever hers had.",
+          "One morning after fresh snow, some girls found the singer dead beside her stone, where a single line of footprints from the mansion ended. Everyone believed she had walked out alone, slipped, and hit her head.",
+          "At the trial, a girl pointed out splinters of wood under the dead girl's torn nails and fresh scratches on the frame of the front door. No wood lay between the door and the stone, so the singer must have clung to the doorframe while something pulled her outside. Since there was no second line of prints, nobody could have pulled her. Only {WITCH_NAME}'s Magic could make one girl walk in another's prints.",
+          "On the evening before the body was found, the singer had refused to go out to the stone, so {WITCH_NAME} used her Magic and made her follow across the snow. She never looked back while the girl clawed at the doorframe and cried, \"Let me go, or I'll never come near you again.\" At the stone, {WITCH_NAME} stood in her own last footprint, pushed the singer down onto the stone and beat her head against it until she lay still. Then she walked backward to the mansion in the same prints.",
+          "When {WITCH_NAME} was small, she was raised by her grandfather, a sign painter. Whenever she painted a letter differently from the way he had told her to, he packed her clothes in a bag, set it by the door, and told her to go live with someone else. She learned to check every letter again and again before he saw it.",
+          "The songs were all the singer had left of her father, so she told {WITCH_NAME}, \"Write one word wrong, and I stop coming to you.\" {WITCH_NAME} checked every word over and over, but the singer found one that was wrong, and after that she walked past her at dinner without a word."
+        ],
+        "epitaph": "She could make anyone follow her, but she could never make one of them stay.",
+        "epithet": "The Copyist Who Feared One Wrong Word",
+        "execution": [
+          "A tall closed door rose from the execution stand, and in front of it lay an open leather travelling bag as long as a girl. Guards folded {WITCH_NAME} into the bag on top of her own folded clothes. They drew the mouth of the bag shut over her head and buckled it tight. Each time she breathed in, the leather sank against her mouth and nose. The guards set the bag beside the door, and the door did not open."
+        ],
+        "magic": {
+          "name": "Follow My Footsteps",
+          "text": "She can make anyone walk behind her, stepping exactly where she steps, wherever she goes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

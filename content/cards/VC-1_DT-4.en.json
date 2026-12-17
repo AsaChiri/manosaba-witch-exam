@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Detacher",
+  "copingSub": "DT-4",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Detacher",
+  "tag": "VC-1_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening {WITCH_NAME} sat as a cloth doll by the lounge fireplace, and her sleeve caught fire without her feeling it. A girl beat out the flame, and white stuffing showed through the burned cloth.",
+          "Later she showed a burn on her arm to a girl who had a solo cell, and that girl let her sleep there for one night. When the cells were unlocked in the morning, a girl found {WITCH_NAME}'s roommate dead on the stone floor below the upper bunk, her head cracked open. The girl in the solo cell said, \"She was locked in here with me when I fell asleep and when I woke.\" Everyone believed the roommate had fallen from her bunk in her sleep.",
+          "At the trial, a girl brought out a wisp of white stuffing she had found caught on the bars of the dead girl's cell door, and only {WITCH_NAME}'s doll body was filled with that kind of stuffing.",
+          "On the night of the death, she had turned into a doll in the solo cell, squeezed her soft body flat through the bars and crept unseen down the cell corridor. She squeezed into her own cell, turned back into a girl, pulled her sleeping roommate headfirst off the upper bunk onto the floor, and went back to the solo cell as a doll.",
+          "Years before, when she was a small child, lightning struck the tree she was sitting under and burned her arm and side. In the prison she spent her days as a cloth doll and slept as one.",
+          "Her roommate, a lamplighter's daughter, could not fall asleep without a flame, and each night she used her Magic to keep one burning on her fingertip over the edge of the upper bunk until she slept. After the lounge fire, {WITCH_NAME} slept as a girl beneath that flame. One night, as she slept, a spark fell onto her arm and burned it, and the roommate said, \"I'm sorry.\" {WITCH_NAME} could not leave the cell at night, and the flame would burn above her every night, so she decided to kill her roommate.",
+          "The night after the spark, the roommate held out a smaller flame."
+        ],
+        "epitaph": "When nothing could hurt her anymore, nothing could warn her either.",
+        "epithet": "The Doll Who Feared a Clear Sky",
+        "execution": [
+          "A tall wooden chair rose from the execution stand, a lit oil lamp hanging from a hook above its seat. Leather straps held her to the chair at the wrists and waist. The lamp tipped, and burning oil poured into her lap. She turned into a cloth doll and felt nothing, while the flames crept over the cloth from her lap up to her stitched face."
+        ],
+        "magic": {
+          "name": "Rag Doll",
+          "text": "She can turn herself into a living cloth doll that feels no pain, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

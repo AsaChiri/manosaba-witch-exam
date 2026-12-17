@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Ruminator",
+  "copingSub": "RU-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Ruminator",
+  "tag": "DEF-3_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was close to no one but a friend who read to her each afternoon under a tree in the courtyard. Everyone had seen her glare turn a wasp grey and shrivel it as it circled her friend.",
+          "One afternoon, girls in the second-floor hall saw her glare at her friend under the tree and then go inside on her own. After a windy afternoon, a prisoner found her friend dead there with a broken branch across her head, and everyone believed the wind had snapped it.",
+          "At the trial, a prisoner pointed out that the branch was grey and shrivelled while the rest of the tree was green. The court had seen her glare shrivel a wasp just that way, and seen her glare toward that tree, so they decided she had withered the branch with her Magic.",
+          "But the branch had been dead for weeks. Her phone held a photo of her friend reading there weeks earlier, the branch already bare and grey above her, and she never showed it.",
+          "One afternoon before the death, her friend told her how their book ended, and {WITCH_NAME} glared at her, though not with her Magic. That night her friend fell ill with a fever, and when they were alone, she told {WITCH_NAME} she was afraid that glare had made her sick.",
+          "When {WITCH_NAME} was ten, she said she hoped it would rain on her cousin's wedding because she was jealous of the dress. It rained, and in front of the guests the aunt who raised her blamed it on her spite and sent her out to stand in it. That night she begged her cousin to forgive her for the rain."
+        ],
+        "epitaph": "No one had to prove her guilty; she had learned long ago that one angry look was enough.",
+        "epithet": "The Spite That Made It Rain",
+        "execution": [
+          "A grey iron cloud on a tall pole rose from the execution stand, and guards chained her wrists to the pole beneath it. Holes opened all over the cloud's underside, and heavy iron spikes poured down on her head and shoulders until only the chains held her up."
+        ],
+        "magic": {
+          "name": "Withering Glare",
+          "text": "Anything she glares at, plant or creature, withers and shrivels up."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

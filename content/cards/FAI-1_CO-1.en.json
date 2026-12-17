@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Concealer",
+  "copingSub": "CO-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Concealer",
+  "tag": "FAI-1_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening the girl in the solo cell took a picture book from the library back to her cell, copied one page exactly in pencil, and took the sleeping drug.",
+          "One morning a girl passing her cell found her dead in bed, face down in her pillow. The prisoners believed the drug had put her so deep asleep that she had suffocated in her own pillow.",
+          "At the trial, a girl laid the last copy beside the book's open page. Where the page had a lamp-post, the copy had only the rubbed-out outline of a small girl. The dead girl had always copied exactly, so on her last night a girl must have stood in that picture, in front of the lamp-post. Every girl remembered the game of hide-and-seek in the library in which no one could find {WITCH_NAME} until she stepped out of a page of a picture book.",
+          "On that last evening, while the book lay open in the library, {WITCH_NAME} had stepped into its page. Down in the solo cell the girl copied the page, with {WITCH_NAME} in it as a small painted child far off in a crowd. Once the girl fell asleep, {WITCH_NAME} stepped out and pressed the girl's face down into the pillow until she stopped breathing. In the dark {WITCH_NAME} rubbed her own figure out of the copy and slipped back unseen to her own cell before the cells were locked.",
+          "Long before the prison, each time she came first at the town school after weeks of study, her mother said her lucky ribbon had done it, and in time she believed her. In the prison she kept quiet in the girls' games, so no one would look closely and find out she was only lucky. The girl from the solo cell sat beside her at every meal and often told her she was cleverer than she let anyone see.",
+          "At supper on that last evening, the girl from the solo cell asked a riddle no one could answer. {WITCH_NAME} whispered the answer to her, and the girl told it to the whole table. Every girl stared at {WITCH_NAME}, and the girl from the solo cell laughed and said it was only a lucky guess. She had seen {WITCH_NAME} shrink back and only wanted them to look away."
+        ],
+        "epitaph": "She was clever enough for everything except believing it.",
+        "epithet": "The Lucky Ribbon",
+        "execution": [
+          "An open picture book, more than twice as tall as a girl, rose from the execution stand in the trial court. Its red ribbon bookmark wound around {WITCH_NAME} and tied her flat against the left page. Every printed figure on the page turned its face to look at her. Then the right half of the book swung over and shut on her."
+        ],
+        "magic": {
+          "name": "Into the Picture",
+          "text": "She can step into any picture as one more figure in it, and step back out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

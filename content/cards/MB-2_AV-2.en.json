@@ -1,0 +1,36 @@
+{
+  "cell": "MB|Avoider",
+  "copingSub": "AV-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Avoider",
+  "tag": "MB-2_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} spoke to no one. When a girl asked her something, she sealed her own lips with her Magic; once a girl tried to pull them apart, and they would not open.",
+          "One girl, whom the others avoided for talking too much, sat beside her in the library every day and talked until {WITCH_NAME} began to answer her, though she answered no one else.",
+          "Then the talkative girl caught a cold. Her nose was blocked, and her cough kept her up even after a dose of the sleeping drug. One day she told the girls she had taken three doses, and lay down in the medical room. Before free time ended, her roommate came to wake her and found her dead. The girls believed the doses had killed her because the cold had left her weak.",
+          "At the trial, a girl noticed scratches at the corners of the dead girl's lips and dried blood under her nails. The girls reasoned that her lips had been held shut and she had clawed at them, and that with her nose blocked she had been unable to breathe. The only Magic they had ever seen hold lips shut was {WITCH_NAME}'s, so they turned to her.",
+          "While the talkative girl slept, {WITCH_NAME} had come in by the medical room's outside door and sealed her mouth shut. She waited outside with her back to the door, then went back in, felt the girl's chest and found it no longer moving, and opened the girl's lips again without looking at her face.",
+          "At twelve, she had told only her best friend that she still wet the bed, and had begged her to tell no one; days later she heard her friend telling other girls, and soon her whole street knew.",
+          "Years later, when she and the talkative girl were alone in the library, she told her about wetting the bed and about that friend, along with things she had never told anyone, and asked her to tell no one.",
+          "At supper on the evening before the death, the girls called {WITCH_NAME} proud for never speaking, and the talkative girl answered that {WITCH_NAME} had wet the bed and that her best friend had told her whole street. At the dining hall door, {WITCH_NAME} heard it and slipped away unseen.",
+          "After she had gone, the talkative girl asked the girls never to tease her about it."
+        ],
+        "epitaph": "She sealed the only mouth that ever spoke up for her.",
+        "epithet": "A Secret for One Ear",
+        "execution": [
+          "A stone well rises from the execution stand, a wooden bucket hanging over it on a rope. She sits tied inside the bucket. The rope runs out, and the bucket drops into the dark water at the bottom of the well. The water fills the bucket and closes over her head. The rope hangs still, and no one draws it up."
+        ],
+        "magic": {
+          "name": "Sealed Lips",
+          "text": "She can seal anyone's mouth shut, so they cannot open it or say a word."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Soother",
+  "tag": "DEF-3_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners first asked to see her Magic, {WITCH_NAME} picked up her iron fork and ate it while they watched.",
+          "One afternoon a prisoner walked into the lounge and found {WITCH_NAME}'s roommate dead on the sofa where she napped each afternoon. A heavy metal shield lay on her head, and the hook it had hung from was gone from the wall. The prisoners believed the old hook had simply given way.",
+          "At the trial, one prisoner said she had found crumbs of iron behind that sofa, each with a curved edge like the edge of a bitten biscuit. Iron doesn't crumble like that, so someone had bitten the hook off the wall and eaten it, and the only girl the others had ever seen eat iron was {WITCH_NAME}.",
+          "On the afternoon her roommate died, {WITCH_NAME} waited until she was asleep on the sofa under the shield, then stood on the sofa's arm and ate the iron hook the shield's strap hung from. The shield fell onto her roommate's head.",
+          "It had started long before, when she was nine. She was a pastor's daughter, and one day she laughed when a village girl slipped. Her father made her kneel at that girl's door and say she was sorry her laugh had hurt the girl, and that night she ate a whole loaf of bread alone in the pantry.",
+          "In the prison, her roommate told the other prisoners that {WITCH_NAME} was the kindest girl among them. Every night the roommate played a reed flute she had made, and {WITCH_NAME} lay awake and never complained.",
+          "Then one evening the flute was gone from her roommate's bunk. {WITCH_NAME} hadn't touched it, but while her roommate searched the cell, {WITCH_NAME} smiled before she could stop herself, and her roommate saw it. Her roommate told the others that {WITCH_NAME} had eaten the flute out of spite. When {WITCH_NAME} said she hadn't, her roommate looked straight at her and said, \"A kind girl wouldn't have smiled.\""
+        ],
+        "epitaph": "She could swallow anything in the world except the one smile that slipped out.",
+        "epithet": "The Pastor's Daughter Who Swallowed Every Unkind Feeling",
+        "execution": [
+          "A huge white iron plate rose from the execution stand with {WITCH_NAME} strapped flat across it by iron bands. She bit at the band across her chest, but her teeth would not go through. A giant iron fork on a tall iron arm swung down over her, its four tines pointed at her chest, and drove into her, pinning her to the plate."
+        ],
+        "magic": {
+          "name": "Bottomless Mouth",
+          "text": "She can eat anything at all, even iron, and whatever she eats is gone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
