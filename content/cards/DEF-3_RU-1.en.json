@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Ruminator",
+  "copingSub": "RU-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Ruminator",
+  "tag": "DEF-3_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} called up the ghost of her late father, and the other girls watched him talk with her. One evening there, they heard her say in front of everyone that she wished her roommate were dead.",
+          "That night, she screamed on the stairs down to the cells. The girls ran out of their cells and found her roommate dead at the foot of the stairs, holding a button from {WITCH_NAME}'s sleeve. They believed {WITCH_NAME} had pushed her.",
+          "At the trial, a girl held up the button and said the dead girl had torn it from {WITCH_NAME}'s sleeve while {WITCH_NAME} pushed her. The girls asked {WITCH_NAME} to call up her roommate's ghost so it could tell them what had happened, but she would not, and said only that her wish had killed her roommate.",
+          "No one had pushed anyone. On the stairs that night, her roommate had turned on a step to say something to {WITCH_NAME}, who was behind her, then missed her footing and fallen, catching at {WITCH_NAME}'s sleeve and tearing off the button.",
+          "It had all begun when {WITCH_NAME} was eight. A girl laughed at her patched dress, and she said she hoped the girl's new dress would tear. Her mother told her that a girl who wishes harm has already bitten like a dog, and tied a bell to her wrist so everyone would hear her coming. After that, she hid every unkind wish.",
+          "In the prison, she told them only to her roommate, a cheerful girl who teased everyone. That evening in the lounge, before she wished her roommate dead, she had whispered to her that she wished a loud girl would choke. Her roommate laughed out loud and told the others the loud girl was as good as dead, grinning at {WITCH_NAME} as if it were just one more tease."
+        ],
+        "epitaph": "She could call back any of the dead, but never the girl who had turned on the stair to tell her something.",
+        "epithet": "The Girl Whose Wishes Bite",
+        "execution": [
+          "A great iron dog rose from the execution stand. An iron cuff with a little bell held {WITCH_NAME}'s wrist to the floor in front of it. The dog opened its jaws, lowered its head over her and closed them on her chest and neck, and the bell rang once and was still."
+        ],
+        "magic": {
+          "name": "Ghost Calling",
+          "text": "She calls up the ghost of anyone dead, and everyone there can see and talk with it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

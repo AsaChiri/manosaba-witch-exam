@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Ritualist",
+  "copingSub": "RI-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Ritualist",
+  "tag": "POW-2_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter day snow fell until evening, and after dinner {WITCH_NAME}'s roommate went out to slide on the frozen lake, as she had with her siblings after every snow. When she didn't come back, the girls went out after her and found only her footprints running to the lake, none coming back. At the lake's edge they found her body, her head against a rock and blood spattered on the snow beyond it. They believed she had slipped stepping off the ice and hit her head.",
+          "The next morning a girl found a clean, straight-edged patch the size of a sketchbook among the blood. Something flat had hung over it as the blood fell. Girls who visited {WITCH_NAME}'s cell had seen her leave her teacup in midair. Only the roommate's footprints had led to the lake, so whoever stood beside her had stood on that thing.",
+          "That evening {WITCH_NAME} had followed her roommate by walking on two sketchbooks, setting each one in the air in front of her and stepping onto it. She pushed her roommate just as the girl stepped off the ice, and the girl fell and struck her head on the rock. Then {WITCH_NAME} went back the same way.",
+          "Long before the prison, she had grown up in an orphanage where the matron chose her clothes, meals and hours, and left her only the windowsill to arrange as she liked. One evening the matron cleared away her row of pebbles and set her own geraniums there. \"It looks tidier,\" she said.",
+          "In the prison she laid out her things on her side of the cell in the same order every evening and fixed each in place. Her roommate, the only girl she talked with, began tucking drawings and ribbons among them. {WITCH_NAME} took them away and asked her to keep to her own side, but each day the roommate put them back. \"We share this cell for good,\" she said, \"so nothing in it has to be only yours.\" She had grown up as one of eight children sharing one room and everything in it, and she only wanted the other girl's side not to look so bare."
+        ],
+        "epitaph": "All she ever wanted was one small place in the world that stayed the way she left it.",
+        "epithet": "The Keeper of the Windowsill",
+        "execution": [
+          "A tall glass case rises from the execution stand. On the cork board at its back, butterflies are pinned in neat rows around one empty space at the center. A giant iron hand lifts her and sets her against the board in that space. A silver pin as long as a spear is driven through her chest into the board."
+        ],
+        "magic": {
+          "name": "Fixed in Place",
+          "text": "Anything she sets in place stays there, even in midair, and only she can move it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
