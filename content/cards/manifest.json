@@ -344,6 +344,7 @@
     "DEF|Concealer": {
       "authoredTags": [
         "DEF-1_CO-2",
+        "DEF-3_CO-2",
         "DEF-7_CO-1",
         "DEF-7_CO-5",
         "DEF-8_CO-3"
@@ -356,6 +357,7 @@
       ],
       "coveredOrigin": [
         "DEF-1",
+        "DEF-3",
         "DEF-7",
         "DEF-8"
       ],
@@ -1394,6 +1396,19 @@
       ],
       "originSub": "DEF-1",
       "tag": "DEF-1_FA-3",
+      "variants": 1
+    },
+    "DEF-3_CO-2": {
+      "cell": "DEF|Concealer",
+      "copingSub": "CO-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-3",
+      "tag": "DEF-3_CO-2",
       "variants": 1
     },
     "DEF-3_DM-1": {
