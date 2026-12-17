@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Self-Punisher",
+  "tag": "FAI-3_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at dinner, a girl who wrote plays quietly asked {WITCH_NAME} something, and a 1 appeared above the playwright's head where the whole table could see it.",
+          "The next morning a girl found the playwright dead, her head on her open notebook and an empty bottle of sleeping drug in her pocket. {WITCH_NAME} told the others that the playwright had asked to see what she thought of herself and that the score had been a 1, so they believed the playwright had judged herself a 1 and swallowed the drug.",
+          "At the trial, a girl read the top line of the notebook's last page: \"My new scene got a 1 at dinner. Start again.\" The 1 had been the playwright's score for her scene, not for herself, and only {WITCH_NAME} could have known that. After dinner that evening, while the playwright stepped out, she had poured a bottle of sleeping drug into the playwright's tea and slipped the empty bottle into the coat on the playwright's chair.",
+          "It all went back to when she was nine. Her grandfather, a beekeeper who raised her, let her open a hive alone; she dropped a frame, the bees poured out, and that evening he wrote in the book where he kept notes on his hives, \"The girl is not made for bees.\" He never took her to the hives again, though she asked every spring.",
+          "In the prison, after every shot she took at pool, she made the other girls' scores for the shot appear above their heads and called it bad before anyone spoke. The playwright never knew what she thought of her own scenes, so every evening she privately asked {WITCH_NAME} to show her that score. Weeks before that dinner, she gave {WITCH_NAME} the second part in a play for two. At the first run-through {WITCH_NAME} forgot her lines halfway through, made a 3 out of 10 appear above the playwright's head, and said, \"I am no good at this.\" The next day the playwright, believing her, moved every line of that part into her own and never asked {WITCH_NAME} to act again."
+        ],
+        "epitaph": "No score can change for a girl who never lets herself be seen a second time.",
+        "epithet": "Her Own First Judge",
+        "execution": [
+          "A wooden hive frame taller than a person rose from the execution stand, its six-sided wax cells each wide enough to hold a girl. She was pressed back into one of the cells, which held her tight up to her shoulders, and melted wax poured over its open end and hardened over her face."
+        ],
+        "magic": {
+          "name": "Open Marks",
+          "text": "She can make what anyone thinks of anything appear as a score above their head."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Depender",
+  "copingSub": "DP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Depender",
+  "tag": "FAI-5_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the lounge, a cobbler's daughter mended the prisoners' shoes. When {WITCH_NAME}'s boot split at the sole, she made it younger right there, and it was whole and new. The cobbler's daughter told the prisoners no hands could do as well and began copying the new stitching. From then on she handed {WITCH_NAME} the worn shoes the girls brought her, and {WITCH_NAME} made each one new. Every evening, in the courtyard fountain, the cobbler's daughter washed the shoes she was mending.",
+          "One afternoon, with prisoners watching in the lounge, she sewed a patch over a hole worn through the lining inside the heel of her left boot. The next morning a prisoner found her face down in the fountain with a bruise on her forehead, and wet shoes lay on the fountain's edge. The prisoners believed she had slipped on the wet stone in the dark, struck her head and drowned.",
+          "At the trial, the prisoner who had pulled off the dead girl's boots showed everyone a bare hole in the lining of the left heel, with no patch and no stitch holes around it. A torn-out patch leaves stitch holes, so someone had made the boot younger after that afternoon. Only {WITCH_NAME} had been seen making shoes younger, and the cobbler's daughter no longer gave her any, so no one had asked her to.",
+          "On the evening the girl sewed the patch, {WITCH_NAME} had found her alone at the fountain in the dark, struck the girl's head against its edge and held her face under the water. The girl's kicking scraped the heels of her boots, so {WITCH_NAME} made both boots a day younger, and the marks were gone.",
+          "Years before, as a child, she had carved wooden birds so well that her grandfather, a woodcarver, sold them under her name. When she was fourteen, her birds were no better than his apprentices'. He put them in the apprentices' basket and told a buyer who asked for hers, \"It makes no difference now.\"",
+          "In the lounge, weeks after her boot was mended, a prisoner asked her to make a shoe new, and the cobbler's daughter said, \"My stitching looks as good as new now, so it makes no difference.\" {WITCH_NAME} never came back to the lounge."
+        ],
+        "epitaph": "She could make anything young again, except the years when someone had been proud of her.",
+        "epithet": "The Prodigy in the Common Basket",
+        "execution": [
+          "A woodcarver's bench rose from the execution stand, with a huge iron vise fixed to its front and a row of wooden birds, all alike, along its back. A guard pointed to the space between the open jaws of the vise, and {WITCH_NAME} stepped into it. The guard turned the handle, and the iron jaws closed on her ribs until the handle would not turn any further."
+        ],
+        "magic": {
+          "name": "Spring Again",
+          "text": "With a touch, she can make anything younger, back to how it was before."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

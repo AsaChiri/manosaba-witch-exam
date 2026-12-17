@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Self-Soother",
+  "tag": "ALN-5_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At every meal, {WITCH_NAME} made the cups talk. Every evening she sang hymns in the cell of a girl who had it to herself, and the girl drew her as she sang. Each night the girl sat on her upper bunk and drew the night sky through the window.",
+          "One night, as on every night, the girl in the next cell heard the things in {WITCH_NAME}'s cell talking until morning.",
+          "In the morning, a girl passing by saw the girl who drew lying dead under her upper bunk, next to a broken stick of charcoal. {WITCH_NAME} stood with the others and did not go in. Everyone believed the girl had fallen in the night, alone in her locked cell.",
+          "At the trial, a girl noticed that the back of {WITCH_NAME}'s skirt was black with charcoal dust. The dust beside the body was pressed flat, as if someone had sat in it. The charcoal had broken in the fall, and {WITCH_NAME} had not gone in that morning.",
+          "The evening before the body was found, she had left the things in her own cell talking. Then, with the girl's permission, she stayed in the girl's cell at lockup. While the girl drew at the window, {WITCH_NAME} pulled her off the upper bunk by the ankle, and the girl's head struck the floor. She sat beside the body until the guards unlocked the cells, then slipped back to her own before anyone came out.",
+          "Long before the prison, she had been the only one in her family who could hear, and she loved the church organ most of all. One evening at supper she sang them a hymn she had heard there. They watched her lips, smiled, and went back to signing to one another.",
+          "The evening before she stayed behind, she sang that same hymn to the girl and asked her to sing it back. The girl laughed. \"Every tune sounds the same to me. I just like watching you sing.\""
+        ],
+        "epitaph": "She gave a voice to every thing in the world, and not one of them could hear her sing.",
+        "epithet": "The Singer in a Silent House",
+        "execution": [
+          "A gramophone with a great brass horn and a black record rose from the execution stand. {WITCH_NAME} lay bound across the record, and it began to turn. The tone arm swung over her, holding a steel needle as long as her arm. As she turned beneath it, the needle came down into her chest. No sound came from the horn."
+        ],
+        "magic": {
+          "name": "Giving Things a Voice",
+          "text": "She can make any object talk, from a teacup to a chair."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

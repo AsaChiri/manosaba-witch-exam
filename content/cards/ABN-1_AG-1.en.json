@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Avenger",
+  "tag": "ABN-1_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dining hall one day, a girl pulled the ribbon from {WITCH_NAME}'s braid and walked off with it, and {WITCH_NAME} stepped on her shadow and held her in place until she gave it back.",
+          "Some weeks later, after dinner, a girl walked into the lounge and found the girl who used to braid {WITCH_NAME}'s hair lying dead on her back in front of the fireplace, with a shield beside her head and the nail it had hung from on the hearth. The prisoners believed the shield had fallen from the wall while she warmed herself.",
+          "At the trial, the girl who had laid out the body said sparks had burnt many small blisters into the backs of the dead girl's legs. The dead girl had been lying on her back, so the sparks must have struck her while she was standing, and any girl would have stepped away from them. Only a Magic like the one that had held the girl in the dining hall could have kept her there.",
+          "On the evening of the death, while the others were at dinner, {WITCH_NAME} had taken the handle off a broom and gone into the lounge, where the girl stood with her back to the fire. She stepped on the girl's shadow and held her there for a long time, then knocked the shield off the wall with the handle so that it fell on the girl's head, and carried the handle away.",
+          "Years before she came to the prison, when she was a child in a rich house, {WITCH_NAME} had had one playmate, the housekeeper's daughter, who called her by her name. Once the housekeeper's daughter was old enough to work in the house, she began calling {WITCH_NAME} \"Miss\" and walking behind her, and she never said why.",
+          "{WITCH_NAME} had never learned to braid her hair, so in the prison the girl who died had braided it for her at the lounge fire every evening. But the girl had seen what happened in the dining hall and pulled away from {WITCH_NAME}, and after that she came to the fire only while {WITCH_NAME} was at dinner, and never said why.",
+          "So that evening, with her heel on the girl's shadow, {WITCH_NAME} asked her again and again why she had stopped coming, and the girl only cried and begged to be let go."
+        ],
+        "epitaph": "She could keep anyone from walking away, but she could never make anyone say why.",
+        "epithet": "The Miss No One Walks Away From",
+        "execution": [
+          "A tall iron lamp rose from the execution stand, with a giant iron shoe hanging from an iron arm beside it. {WITCH_NAME} stood with her back to the lamp, and iron shackles held her ankles to the floor. The lamp lit up, and her shadow stretched long across the iron floor. The giant shoe stepped down at the far end of her shadow and came toward her along it, step by step, until its last step came down on her."
+        ],
+        "magic": {
+          "name": "Shadow Bind",
+          "text": "When she steps on someone's shadow, they are pinned in place and cannot walk away."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
