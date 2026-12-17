@@ -195,6 +195,14 @@
         "auto": "ALN-1"
       }
     },
+    "ALN|Self-Soother": {
+      "coping": {
+        "auto": "SS-3"
+      },
+      "origin": {
+        "auto": "ALN-1"
+      }
+    },
     "ALN|Sovereign": {
       "coping": {
         "auto": "SV-3"
@@ -721,16 +729,15 @@
     "ALN|Avenger": "ALN|Wall-of-Anger",
     "ALN|Catastrophizer": "ALN|Performer",
     "ALN|Depender": "ALN|Clinger",
-    "ALN|Detacher": "ALN|Avoider",
+    "ALN|Detacher": "ALN|Self-Soother",
     "ALN|Doomer": "ALN|Resigned",
     "ALN|Fantasist": "ALN|Performer",
     "ALN|Perfectionist": "ALN|Performer",
     "ALN|Ritualist": "ALN|Performer",
     "ALN|Ruminator": "ALN|Resigned",
     "ALN|Self-Punisher": "ALN|Resigned",
-    "ALN|Self-Soother": "ALN|Avoider",
     "ALN|Striker": "ALN|Wall-of-Anger",
-    "ALN|Thrill-Seeker": "ALN|Avoider",
+    "ALN|Thrill-Seeker": "ALN|Self-Soother",
     "ALN|Trickster": "ALN|Wall-of-Anger",
     "ALN|Watcher": "ALN|Performer",
     "DEF|Avoider": "DEF|Concealer",
