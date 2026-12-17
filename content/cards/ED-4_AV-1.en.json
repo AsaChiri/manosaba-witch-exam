@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Avoider",
+  "tag": "ED-4_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever another girl came close, {WITCH_NAME} turned into a small pale blue bird and flew to the top of a tree in the courtyard. Only a pigeon keeper's daughter, who could calm any frightened thing by stroking it and talking softly, could sit beside her without her flying off. That girl had the prison's only single cell, and she often stood on the end of her bed to watch the owls through her cell window; she said she watched them at night too.",
+          "One morning, when the guards unlocked the cells, the prisoners found the pigeon keeper's daughter dead on the floor under the window of her locked cell. They believed she had fallen off the end of her bed while watching the owls during the night.",
+          "At the trial, one girl pointed out a tiny pale blue feather caught on one of the bars of the single cell's door. That door had been locked all night, so a small bird must have slipped between its bars in the dark, and the only pale blue bird anyone had seen in the prison was {WITCH_NAME}.",
+          "The night before, she had turned into a bird, slipped between the bars of her own cell door and flown unseen down the corridor to the single cell. There she slipped between the bars of its door, changed back into a girl and pulled the pigeon keeper's daughter off the end of the bed by her ankles. The pigeon keeper's daughter hit her head on the stone floor, and {WITCH_NAME} flew out between the bars as a bird.",
+          "Earlier that afternoon, she had told the pigeon keeper's daughter that being among people felt like being shut in a cage. The pigeon keeper's daughter laughed fondly and stroked her hair.",
+          "When {WITCH_NAME} was ten, she had drawn herself as a small bird locked in a cage and given the drawing to her parents. They laughed fondly, called her their little songbird and pinned the drawing above her bed.",
+          "That afternoon, still stroking her hair, the pigeon keeper's daughter said, \"Then you will be my little bird, and I will look after you.\""
+        ],
+        "epitaph": "All she ever wanted was for someone to ask why the bird was in the cage.",
+        "epithet": "The Bird No Hand Could Hold",
+        "execution": [
+          "A pair of giant white porcelain hands rises from the execution stand, cupped open, with {WITCH_NAME} standing between the palms. She turns into a small bird and flies upward. The hands close together around the bird in midair and press slowly tighter, until a single pale blue feather drifts down from between the porcelain fingers."
+        ],
+        "magic": {
+          "name": "Little Wings",
+          "text": "She can turn herself into a small bird and change back into a girl."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

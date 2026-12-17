@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Doomer",
+  "tag": "ABN-1_DM-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} walked to the flower field with her roommate. One evening her roommate asked to see her Magic, so {WITCH_NAME} made her vanish in front of the other girls and then brought her back.",
+          "Some evenings later, she spent the time before dinner in the shower room with some of the other girls, while girls elsewhere watched it rain and then stop. After dinner she left the dining hall to fetch her roommate, and the girl who had showered beside her went with her. They found her roommate dead on the wet grass, her head on a bloody stone and her clothes dry. Everyone believed her roommate had slipped on the wet grass and hit her head while {WITCH_NAME} was in the shower room with the other girls.",
+          "At the trial, the girl who had found the body with her said her own shoes had got soaked crossing the grass, but the dead girl's shoes were dry. So her roommate had reached that spot before the rain, and her dry clothes showed she had not lain there while it fell. Someone had taken her away during the rain and put her back afterward, just as everyone had watched {WITCH_NAME} do.",
+          "That evening, before dinner, she had hit her roommate on the head with a stone in the flower field, laid her head on it, and made the body and the stone vanish. After dinner, as she walked out of the dining hall, she brought them back.",
+          "As a child, she had lived alone with her mother, who braided her hair every night and said, \"Same again tomorrow.\" One morning she woke to find her mother had left in the night, and her mother never came back.",
+          "The night before the killing, she saw a drawing of the perimeter wall in her roommate's notebook, with a list of the times the owls flew past it. She asked her roommate if she would ever leave her, and her roommate laughed and said, \"Never.\" She decided to kill her first, before she could wake one morning to find her gone.",
+          "She never turned the page. On the next one, her roommate had written, \"Take her with me. Tell her once I know it works.\""
+        ],
+        "epitaph": "She had a goodbye ready for everyone, and no one was leaving.",
+        "epithet": "The First to Say Goodbye",
+        "execution": [
+          "An iron bed with a heavy iron canopy rises from the execution stand. She lies chained on one side of it, and the other side is empty. The canopy comes down onto her face and chest, and keeps coming until it lies flat on the bed."
+        ],
+        "magic": {
+          "name": "Disappearing Act",
+          "text": "She can make anything vanish and bring it back whenever she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

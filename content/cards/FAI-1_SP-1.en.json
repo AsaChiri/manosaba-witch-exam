@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Punisher",
+  "tag": "FAI-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day after lunch, a prisoner who loved picture books napped on the lounge sofa under a heavy metal shield that hung on the wall. One afternoon another girl came in and found her dead under the fallen shield, with her favourite picture book still in her lap. The snapped hook that had held the shield was still in the wall, and most of the break was dark with old rust, so the prisoners believed the cracked old hook had given way by itself.",
+          "Before the trial, one prisoner looked closely at that break and found red in the rust. The red came from {WITCH_NAME}'s Magic, yet no red ring showed around the rusty crack, because she had wiped her marks off to hide that she knew the hook was cracked.",
+          "The evening before the death, she had turned her Magic on the hook, and red circled and filled a crack that ran almost all the way through it. The red was like wet paint, so she wiped the hook with a wet cloth until she saw no red. The next day after lunch, while the girl slept, she pulled on the shield until the hook snapped and the shield fell on the girl's head.",
+          "Years before, in her father's bookbinding shop, she had sat up every night for a week and rebound a priest's torn prayer book by herself. When the priest praised it, her father told him she had been lucky with the glue.",
+          "In the prison she marked every mistake in her drawings in red with her Magic, so no one else could find them first. The girl who loved picture books looked past the red and praised every drawing she was shown.",
+          "When the spine of the girl's favourite picture book broke, {WITCH_NAME} rebound it over many evenings, until her Magic marked no flaw. On the day before the death, the others asked how the book had come out so perfect, and the girl held it up and proudly told them that {WITCH_NAME} had fixed every mistake her Magic had shown her."
+        ],
+        "epitaph": "She found every flaw but never the skill in her own hands.",
+        "epithet": "The Binder Who Marked Her Own Mistakes",
+        "execution": [
+          "A bookbinder's paper cutter twice as tall as a girl rose from the execution stand, its long blade raised over an iron bed. Guards laid {WITCH_NAME} across the bed and clamped her down under the cutter's pressing bar, with a red guide line running under her neck. The blade dropped along the red line and cut clean through."
+        ],
+        "magic": {
+          "name": "Red Ring",
+          "text": "She can mark every flaw in anything in bright red for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
