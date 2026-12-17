@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Ruminator",
+  "copingSub": "RU-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Ruminator",
+  "tag": "DEF-3_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One girl in the prison wrote plays, and the prisoners put them on together. In one play, {WITCH_NAME} raised a real thunderstorm with her Magic for the storm scene, and it broke right over the spot where she stood.",
+          "Every morning the playwright climbed onto a high branch of a tree in the forest and read her lines aloud. Then, on a day when no girl had felt a breath of wind, a girl found her dead under that tree with her script beside her. The prisoners believed she had fallen while reading, with both hands on her script and none on the tree.",
+          "At the trial, a girl found that the playwright's phone had been recording her lines, and on the recording there was a roaring wind, then a cry, then silence. No one else had felt that wind, so it had to be a storm raised by Magic, and everyone had seen where {WITCH_NAME}'s storms broke: right over her.",
+          "That morning she had stood unseen among the trees below the branch and whipped up a storm of wind, and it shook the branch until the playwright fell to her death.",
+          "Years before, when she was five, the uncle who raised her led a troupe, and she played the little sister in all their plays. When she was eight, he gave the part to a new girl, and she said she hoped the new girl would fall off the stage. Her uncle told the troupe that a girl who wishes another girl would fall has as good as pushed her, and he kept {WITCH_NAME} off any stage the new girl stood on. After that, every night, she said her old part through to herself, line by line.",
+          "In the prison, the playwright wanted every line said exactly, and {WITCH_NAME} acted for the first time since she was eight. In one play she forgot a line, and another girl laughed. She never let anyone see her angry, but after the play she whispered to the playwright that she hoped the girl who had laughed would choke on her laugh. The next morning, a day before she fell, the playwright gave {WITCH_NAME}'s part to the girl who had laughed.",
+          "Where {WITCH_NAME} could not hear, the playwright told that girl the part was hers because she never forgot a line."
+        ],
+        "epitaph": "All her life she kept one unkind wish to herself, and in the end she let a whole storm say it.",
+        "epithet": "A Storm Behind a Still Face",
+        "execution": [
+          "A wooden cross like a puppeteer's, as wide as a girl is tall, rose on a pole high above her. Long strings ran down from it and were tied to her wrists, her ankles and her neck. The cross tipped back and forth, and her arms and legs jerked as if she were a puppet playing a part. Then the cross rose higher, and the string around her neck lifted her off the floor."
+        ],
+        "magic": {
+          "name": "Tempest",
+          "text": "She can whip the calm air around her into a howling storm of wind and thunder."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

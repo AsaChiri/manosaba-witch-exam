@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} made tea for her roommate every evening. Once, when the roommate's sketchbook fell into the lounge fireplace, {WITCH_NAME} pulled it out with her bare hand and was not burned, so the prisoners believed fire could not hurt her.",
+          "One evening the others saw the two of them share a pot of tea in the lounge, and {WITCH_NAME} drank the last of it. Later that evening the roommate fell asleep on the sofa. A girl who came to wake her before lockup found her dead, with an empty packet of sleeping drug in her pocket.",
+          "At the trial, a prisoner shook the teapot, and white grit fell out. She crushed a sleeping-drug tablet beside it, and the grit matched. {WITCH_NAME} had drunk as much of that tea as her roommate without even growing sleepy, so fire was not the only thing that could not hurt her.",
+          "She had crushed a whole packet of the drug into the pot, and while her roommate slept, she slipped the empty packet into her roommate's pocket.",
+          "Years before, when she was small, her little brother went missing in the woods, and she searched for two days until she found him. Her mother told the neighbours she had stumbled on him by luck.",
+          "In the prison she turned down every game the others offered, saying her luck would run out, and her roommate praised everything she did. When the roommate lost her locket, {WITCH_NAME} searched the courtyard for it every evening for a week, until she lifted it out of the fountain. The roommate told the others she had been lucky at last. The day before the tea, {WITCH_NAME} asked the warden for another cell and was refused.",
+          "The roommate had only been teasing her for turning down all those games. She had said it beaming, with the locket back around her own neck."
+        ],
+        "epitaph": "She found everything she ever looked for, and believed none of it was hers.",
+        "epithet": "The Girl Who Was Only Lucky",
+        "execution": [
+          "A stone fireplace taller than two girls rose from the execution stand, with logs piled beneath its iron grate. The guards chained {WITCH_NAME} to the grate and set the logs alight. The flames rose around her, and this time they burned."
+        ],
+        "magic": {
+          "name": "Unscathed",
+          "text": "She can make her body invulnerable, so that nothing at all can hurt her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

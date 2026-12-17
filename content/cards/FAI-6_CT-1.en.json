@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Caretaker",
+  "copingSub": "CT-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-6",
+  "style": "Caretaker",
+  "tag": "FAI-6_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One prisoner loved to draw. She kept climbing the upper railing in the second-floor hall to sketch the courtyard below, but she wobbled off every time. One time {WITCH_NAME} held her ankle, and while the others watched, the girl stood up there as steady as a tightrope walker. Then {WITCH_NAME}'s hand slipped off, and the girl wobbled and dropped straight back down onto the floor.",
+          "Weeks later, a girl found her dead on the courtyard path under the railing, with her sketchbook beside her. Everyone thought she had climbed up alone again and fallen.",
+          "At the trial, a girl rubbed a pencil over the blank page beneath one that had been torn out, and a drawing of the courtyard from above showed up, surer than anything else in the book. The dead girl had never drawn that well, and she had never stayed on the railing long enough to draw anything. So some Magic had given her a master's skill up there, and the only Magic anyone had seen do that, on that same railing, was {WITCH_NAME}'s.",
+          "On the afternoon she died, the hall was empty, and {WITCH_NAME} offered to hold her ankle again. The girl drew the courtyard, tore out the page and handed it to her. When the girl leaned out, {WITCH_NAME} let go, and the girl fell to the path below.",
+          "Long before the prison, {WITCH_NAME} grew up in a tailor's house, where her younger sister learned every stitch faster than she did. One day her mother took the hem {WITCH_NAME} was sewing out of her hands and gave it to her sister, then told {WITCH_NAME} to go and sit down. After that she never sewed again, and only handed her mother and sister whatever they reached for.",
+          "In the prison, after the day at the railing, the girl who drew taught her to draw every afternoon and never hurried her. For weeks {WITCH_NAME} worked on a portrait of her and kept rubbing out its eyes. When she rubbed them out yet again, the girl took the pencil and drew the eyes herself.",
+          "{WITCH_NAME} closed the sketchbook, and from then on she only handed the girl her pencils. The girl had only taken the pencil to show her how."
+        ],
+        "epitaph": "She made every girl she touched a master, and never got to finish one thing of her own.",
+        "epithet": "The Hand That Steadied Everyone Else",
+        "execution": [
+          "A sewing machine as tall as a house rises in the trial court. Guards strap {WITCH_NAME} face up on its plate, under the needle. The great wheel at its side begins to turn by itself. The needle drives down through her chest and pulls back up. Faster and faster, it stitches along her body from head to foot, like a hem."
+        ],
+        "magic": {
+          "name": "Master's Touch",
+          "text": "Anyone she touches can do whatever they're trying to do with a master's skill."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

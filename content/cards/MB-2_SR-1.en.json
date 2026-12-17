@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Reliant",
+  "tag": "MB-2_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, an innkeeper's daughter, washed the other girls' clothes, while {WITCH_NAME} washed her own and showered alone in cold water each morning. When the prisoners asked to see her Magic, she had one girl say a word aloud, and a moment later none of them, not even that girl, could recall it.",
+          "One afternoon she watched a film with other prisoners in the dark recreation room. That evening a girl who came to shower found the roommate face down in the washtub, her forehead bruised and the floor slick with soap. The prisoners all believed the roommate had slipped, hit her head and drowned alone, and that {WITCH_NAME} had sat through the whole film with them.",
+          "At the trial, a girl who had watched the film read through her messages to the roommate and found one she had sent during the film but didn't remember sending: \"Is {WITCH_NAME} with you? No one there remembered {WITCH_NAME} leaving, yet someone had known she left, so the same Magic she had once shown them had wiped it from all their minds.",
+          "Partway through the film, she had gone down to the shower room, found the roommate washing clothes, slammed the roommate's forehead against the rim of the tub and held her under the water until she drowned. Back in the dark, she made the whole room forget she had left.",
+          "When she was thirteen, a dyer's daughter still living at home, she showed only her best friend the burn scar a dye vat had left across her back and asked her to tell no one. The friend told the girls at the river where they all bathed, and from then on every one of them knew.",
+          "In the prison, one night in their cell, the roommate saw the scar and promised to keep it secret. At dinner she told the other prisoners about it and asked them to leave the shower room to {WITCH_NAME} in the evenings, so she could have hot water. At once {WITCH_NAME} made everyone in the dining hall, the roommate included, forget the scar.",
+          "The next morning, the day of the film, the roommate saw the scar as if for the first time and said, \"I'll ask the others at dinner to leave you the hot water.\""
+        ],
+        "epitaph": "Everyone forgot her scar; she was the only one who never could.",
+        "epithet": "The Secret No One Remembers",
+        "execution": [
+          "A huge iron dye vat rises from the execution stand, full of boiling blue dye, with a wooden hoist above it. The hoist's hook catches the back of her dress and lifts her over the vat. It lowers her back first into the dye, up to her shoulders, then further, until the blue closes over her head."
+        ],
+        "magic": {
+          "name": "Make Them Forget",
+          "text": "She can make everyone who knows one thing forget it, all at the same moment."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

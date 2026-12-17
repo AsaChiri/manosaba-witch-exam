@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avoider",
+  "tag": "ALN-5_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} grew a courtyard bench up under a tree until she sat hidden in its leaves, drawing the sky page after page. The bench's legs stood far taller than any girl could climb down, and the others only ever saw her come down by letting it sink, her pages in hand.",
+          "One evening the bench stayed tall the whole time while girls passed through the courtyard, and for a short while a rainbow hung over the forest. Later a girl went into the library and found {WITCH_NAME}'s roommate dead, with her own scarf pulled tight around her neck. After that, {WITCH_NAME} brought the bench down. Everyone believed she had been up there all evening, so they thought some other girl had strangled her roommate.",
+          "At the trial, a girl asked to see that evening's pages. Not one showed the rainbow.",
+          "The bench had stood empty, its top a stride from the upper railing. While the rainbow was in the sky, {WITCH_NAME} stepped across into the second-floor hall, walked into the library, strangled her roommate and went back onto the top of the bench.",
+          "Years before, as a little girl, she drew clouds every day while her mother, a washerwoman, worked. One evening she held up a page of clouds she had drawn all afternoon, and her mother looked past it at the sky and told her to bring in the sheets before the rain.",
+          "Her roommate, a carter's daughter always talking about her little brothers, was the only girl she talked with, and kept asking to go up. The evening before the killing, she let the girl sit beside her and grew the bench with both of them on top. She held out her drawing of the cloud she loved best, and the girl looked past it at the perimeter wall and asked her to go higher so that she could look toward home.",
+          "She brought the bench down at once and told her, \"That's all you ever came up for.\""
+        ],
+        "epitaph": "She waited all her life for someone to look up at her sky, and the one evening everyone did, she wasn't there to draw it.",
+        "epithet": "The Cloud Drawer No One Could Reach",
+        "execution": [
+          "A tall iron frame rises, with a heavy iron plate hanging at its top and clouds painted on the plate's underside. She is strapped to a wooden stool at its foot. The stool's leg turns on a screw and grows, lifting her until her head touches the painted clouds. The stool keeps rising, pressing her into the iron."
+        ],
+        "magic": {
+          "name": "Rising Seat",
+          "text": "Whatever she sits or stands on grows tall, lifting her high into the air."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

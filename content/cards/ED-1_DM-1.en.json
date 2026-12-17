@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl wouldn't give back {WITCH_NAME}'s ribbon, so {WITCH_NAME} said, \"Give it back,\" and the girl handed it over, saying she hadn't meant to.",
+          "Later that winter, {WITCH_NAME}'s roommate caught a fever and fainted at breakfast. That evening, after a day of snow, the roommate said at dinner that she was going out to cool her face at the fountain. When she didn't come back, a girl went out and found her face down in the water, with only her own footprints in the snow leading there. Everyone believed the fever had made her faint again and fall face down into the water.",
+          "At the trial, a girl looked at the roommate's hands and found every nail broken and the fingertips scraped raw. A girl in a faint doesn't tear her nails on stone, and a girl awake enough to do it can lift her face out, so something had kept it under. There were no other footprints, so no hands had held her: she had been made to stay, the way the girl had been made to hand back the ribbon. Only {WITCH_NAME}'s Magic had ever been seen to do that, and it needed no one to walk through the snow.",
+          "{WITCH_NAME} had stood in the second-floor hall above the courtyard, told her roommate to put her face in the water and keep it there, and walked away at once.",
+          "Long before the prison, {WITCH_NAME}'s mother taught her class and never called on her when she raised her hand, so that no one could say her mother favoured her own child. One morning, sick with fever, {WITCH_NAME} raised her hand again and again, and her mother called on every other hand until her daughter fainted at her desk.",
+          "In the prison, {WITCH_NAME} never asked anyone for help, and she didn't have to: her roommate, who had raised younger brothers, brought her a blanket or tea before she could ask. Three nights before the roommate fainted at breakfast, {WITCH_NAME} woke with a fever, saw the light of a phone in the upper bunk, and, without using her Magic, called up three times, \"Please sit with me.\" No one answered.",
+          "Above her, the roommate was watching a film, her earphones hidden under her hair."
+        ],
+        "epitaph": "She could have made anyone come to her, and only wanted someone who would come without being asked.",
+        "epithet": "The Hand No One Called On",
+        "execution": [
+          "A school desk taller than a girl rises from the execution stand, its heavy lid standing open. {WITCH_NAME} sits strapped inside it, with one hand tied high above her head. The lid begins to fall, and she keeps her hand raised. It slams down onto her hand and her head, and the desk shuts."
+        ],
+        "magic": {
+          "name": "A Request No One Can Refuse",
+          "text": "Anyone she asks for something can't say no, and has to do it."
+        }
+      },
+      "variant": 2
     }
   ]
 }
