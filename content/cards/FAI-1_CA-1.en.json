@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "One evening after dinner, {WITCH_NAME}'s friend carried a cup of tea up to the library alone. Later a girl found her dead on the floor beside a fallen chair, with blood on the edge of the table and a book from the top shelf by her hand. Her cup stood whole on the table, and no other cup was there. The prisoners believed she had been alone and had fallen from the chair against the table while reaching for the book.",
+          "At the trial, a girl who had helped lift the body held up a sharp piece of a cup. \"It was under her,\" she said, \"and it didn't cut me when I closed my hand on it.\" The friend's cup was whole, so a second cup had broken there before she fell, and someone had taken the other pieces away. And only {WITCH_NAME}'s touch left an edge that could not cut.",
+          "That evening, she had carried her own tea up unseen and set it on the table. When her friend stood on a chair to reach the top shelf, {WITCH_NAME} pulled the chair away, and her friend's head struck the edge of the table. She had touched her own cup with her Magic, picturing it breaking in her shaking hands. The fall knocked it to the floor, and she took away the pieces she saw.",
+          "Long before the prison, as a girl, she had sewn her sister's wedding dress over a whole winter, and when the guests praised it, the grandmother who raised her said, \"You were only lucky with it.\"",
+          "In the prison, her friend was the first to call her clever, and every evening after dinner the two read together in the library over tea. When some girls began fencing with the sword, {WITCH_NAME} touched it with her Magic. It struck a girl across the face and left no mark, and {WITCH_NAME} drew it across her own arm to show the frightened girl why. After that, girls kept bringing her sharp things to touch, and her hands shook as she took them.",
+          "On that last evening, she was coming in at the dining hall door when she heard her friend tell the girls, \"She was only lucky her Magic held.\" She heard only that, and went out again. Her friend had said it so they would stop putting blades in {WITCH_NAME}'s hands."
+        ],
+        "epitaph": "She could make every blade harmless, but not one kind word.",
+        "epithet": "The Seamstress Who Was Only Lucky",
+        "execution": [
+          "A sewing machine taller than two girls rises from the execution stand, a long white cloth spread under its needle. She is laid on the cloth and tied down with white thread. The needle starts to stitch along the cloth toward her. She grips it with both hands and touches it with her Magic, and it does not stop. It stitches down through her chest and into the cloth, one neat stitch after another."
+        ],
+        "magic": {
+          "name": "Harmless Touch",
+          "text": "Anything she touches can no longer hurt anyone, not even the sharpest blade."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "Each evening the girls tossed a coin for the pool table, and for ten evenings straight it fell as {WITCH_NAME} called it with her Magic. A nurse's daughter tidied the medical room every evening, standing on a chair to reach the top shelf.",
           "One evening, while everyone sat in the lounge, glass broke in the medical room. They found the nurse's daughter dead beside a fallen chair, with blood on the corner of a table and the pieces of a broken bottle around her. They believed she had fallen with the bottle in her hand.",
           "At the trial, a girl pointed out that the glass lay on blood that was already dry. So the bottle had fallen long after she did, in an empty room, just when everyone was sitting in the lounge, the way the coins always fell for {WITCH_NAME}.",

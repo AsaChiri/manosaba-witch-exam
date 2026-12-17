@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Fantasist",
+  "copingSub": "FA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Fantasist",
+  "tag": "FAI-5_FA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One summer morning, with the flower field in bloom, {WITCH_NAME}'s roommate came to breakfast wearing a flower from the field, then went down to their cell. {WITCH_NAME} stayed in the lounge with the others until free time was nearly over, then went down with a flower she had opened. She ran back up and told them her roommate was dead. The girl lay beside the bunk bed, and the blood from her head had dried dark on the floor and the bunk's edge. They believed she had slipped and hit her head soon after going down, while {WITCH_NAME} sat with them.",
+          "At the trial, one girl showed her cuff. When she had knelt by the body, her cuff brushed a thin streak of blood under the edge of the bunk that was still wet, and it came away red. A thin smear dries sooner than a pool, so the roommate had been hurt just before she was found, and only {WITCH_NAME} had gone down then. Someone had made that blood dry early, and they had all watched her hurry buds into bloom.",
+          "In the cell, she had slammed her roommate's head against the bunk's edge, then laid her hands on the girl and the blood and aged them until the blood dried dark.",
+          "Back when she was a little girl, she had taught herself to read, and she was the only one in her village who could, so the neighbors brought her their letters and praised her. When she was thirteen, the other children learned too, and a neighbor she went to read for said any child could do that now.",
+          "All that spring in the prison, she opened a bud in her palm at each breakfast, and her roommate wore it in her hair and praised her. That summer morning in the cell, she held out her flower, and her roommate told her to keep it, since the field was full of them now."
+        ],
+        "epitaph": "She opened every bud early, and never believed a flower that bloomed in its own time was enough.",
+        "epithet": "The Bud That Bloomed Too Soon",
+        "execution": [
+          "A tall glass hourglass rose in the middle of the trial court, with {WITCH_NAME} standing in its empty lower half. Sand poured from the top onto her head and shoulders. She beat on the glass with her palms, but the sand kept falling at its own pace, past her waist, past her chest, until it closed over her face."
+        ],
+        "magic": {
+          "name": "Hastening Hand",
+          "text": "She can age anything she touches, pushing it forward in time to how it will be."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

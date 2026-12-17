@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Avoider",
+  "copingSub": "AV-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Avoider",
+  "tag": "DEF-3_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME} felt cross, she turned into a sparrow and flew off.",
+          "One evening, before the cells were locked, she asked a girl who had a cell to herself if she could sleep in the spare bunk, and the girl let her.",
+          "In the morning she went back to her own cell and found her roommate dead on the floor below the upper bunk, in a pool of blood. Everyone believed the roommate had fallen in her sleep, alone in the locked cell, while {WITCH_NAME} was locked in another.",
+          "At the trial, a girl pointed to a small brown feather stuck on top of the dried blood: it had fallen from a small bird inside the locked cell after the roommate had bled. No wild bird came down to the cells at night, but {WITCH_NAME} could turn into a sparrow small enough to fly between the bars.",
+          "During the night, while the other girl slept, she had turned into a sparrow and flown between the bars to her own cell. There she turned back into a girl, pulled her sleeping roommate off the upper bunk head first onto the floor, and flew back as a sparrow.",
+          "When she was eight, she told a girl on her father's ferry that the girl's new shoes were ugly. Her father rowed back to the bank and made her walk home alone in the rain, saying he would not carry a spiteful girl.",
+          "In the prison, her roommate braided her hair every morning, as her father once had, and said sorry for her own nightmares. On the evening before the death, {WITCH_NAME} was woken from a nap by her roommate's nightmare, and, half asleep, she said she wished her roommate were gone. The roommate said sorry again and told her to sleep somewhere else from then on. She begged to stay, saying she hadn't meant it, and the roommate turned to the wall, wanting only to let her sleep in peace."
+        ],
+        "epitaph": "Nobody ever told her that a cross moment passes and leaves a good girl behind.",
+        "epithet": "The Sparrow Who Flew From Her Own Spite",
+        "execution": [
+          "A tall iron birdcage rose up and hung above a round glass tank full of water. She was shut inside and tried to turn into a sparrow, but stayed a girl. The cage sank into the tank until the water closed over her head."
+        ],
+        "magic": {
+          "name": "Shapeshifting",
+          "text": "She can shapeshift into any animal she chooses and change back into herself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
