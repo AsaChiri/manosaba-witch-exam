@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Detacher",
+  "copingSub": "DT-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Detacher",
+  "tag": "FAI-1_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon at the lake, {WITCH_NAME} crossed the mud along the shore to a flat rock, kept her eyes on the far bank, and skipped a stone across the lake on her first throw. Then she used her Magic to make the same throw again and again, and every stone stopped on the same rock on the far shore. A girl who arrived in time for the last throws said she would come back to the flat rock at dusk to see whether anyone could make that throw without Magic.",
+          "The next morning, a girl walking by the lake found the girl who had come for the last throws dead beside the flat rock, her head broken on the stones below it. On the mud there were only two sets of prints: hers going out to the rock, and {WITCH_NAME}'s going out and back, which the girls had watched her make. They believed the girl had slipped off the wet rock at dusk and hit her head.",
+          "At the trial, a girl said that near the rock one of {WITCH_NAME}'s footprints was pressed into the edge of one of the dead girl's. {WITCH_NAME} had stepped there after the other girl, yet she had left no second set of prints.",
+          "At dusk on the day of the throws, while the other girl threw stones from the far end of the rock, {WITCH_NAME} used her Magic to walk across the mud again, eyes on the far bank as before, setting each foot exactly in her old prints. She pushed the girl off the rock onto the stones, then walked back the same way.",
+          "Long before the prison, as a small girl, she had thrown stones at the crows in her father's fields every day until she never missed. When she won the stone-throwing prize at the town fair, her father told the crowd it was a lucky throw.",
+          "At the lake, the other girl had heard that {WITCH_NAME} made the first throw herself, without Magic, and she told the girls it was a lucky throw. That afternoon, {WITCH_NAME} wrote down in her notebook every day of practice that had gone into that throw.",
+          "Yet every evening that season, the same girl had sat down to cards with her, lost nearly every game, and told the others that {WITCH_NAME} was the cleverest girl there."
+        ],
+        "epitaph": "She could do anything twice, and never once believed the first time was her own.",
+        "epithet": "The Sure Hand Called Lucky",
+        "execution": [
+          "A tall iron balance scale, like the ones at a town fair, rose from the execution stand. She was strapped flat on one of its pans, and above her an iron weight as big as a barrel hung on a chain. The weight dropped onto her chest. The chain lifted it, and it dropped again on exactly the same spot, again and again."
+        ],
+        "magic": {
+          "name": "Encore",
+          "text": "Anything she has already done, she can do once more, exactly the same way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

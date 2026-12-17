@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Fantasist",
+  "tag": "ALN-10_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate laughed easily, called her \"sister\" and went everywhere with her. One day, on a dare from her roommate, {WITCH_NAME} touched her roommate in front of the others and made her look exactly like {WITCH_NAME}, dress and all. For days after that, the two went about as twins.",
+          "One evening at dusk, a girl walking by the lake saw one of the twins standing alone at the water's edge. The next morning {WITCH_NAME} told the others, \"My roommate didn't come back. We split up, and she went on to the lake.\" The girls searched and found her roommate drowned in the lake, still looking just like {WITCH_NAME}. They believed her roommate had gone to the lake alone and slipped into the water.",
+          "At the trial, a girl opened the dead girl's hand and found a button in it. Her dress still looked like {WITCH_NAME}'s, so the girls felt along it by hand, and every button was there. The button had come off someone else's dress. A girl went through {WITCH_NAME}'s dresses and found one with a button missing at the sleeve. So {WITCH_NAME} had been there when her roommate fell, and the twin seen alone by the water had been her.",
+          "That evening at the edge of the lake, she had pushed her roommate, who couldn't swim, into the water, so that her roommate would stay her twin for good. As her roommate fell, she grabbed {WITCH_NAME}'s sleeve, and {WITCH_NAME} pulled free without noticing the button left in her roommate's hand.",
+          "Long before the prison, she had been born a triplet, along with two identical sisters. Once she asked for a dress like theirs, and her mother laughed, \"You're not a twin.\"",
+          "The day before the lake, her roommate got tired of the game. She asked to look like herself again and laughed, \"You're not really my twin, you know.\" {WITCH_NAME} smiled, the way she smiled at every setback, and asked for one last day as twins. Her roommate said yes."
+        ],
+        "epitaph": "She wanted a sister with her face, and never saw the one who already shared her days.",
+        "epithet": "The Third Twin",
+        "execution": [
+          "A tall winners' podium rises from the execution stand, with an iron arm reaching out above its top step. She is placed alone on the highest step. A gold medal hangs from the arm on a long red ribbon, and the arm lowers the ribbon over her head. The ribbon pulls tight around her neck. Then the top step sinks away under her feet, and she hangs by the ribbon, the medal turning slowly against her chest."
+        ],
+        "magic": {
+          "name": "Lend My Face",
+          "text": "Anyone she touches looks exactly like her, dress and all, for as long as she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

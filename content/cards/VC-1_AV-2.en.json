@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Avoider",
+  "tag": "VC-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Early in {WITCH_NAME}'s time in the prison, the court had a girl executed for a killing behind a locked door, because someone had once seen that girl's Magic open locks. Later, {WITCH_NAME} shrank to a small child's size in front of the others and told them she could go no smaller.",
+          "One girl had a cell to herself. She had grown up sleeping outdoors with traveling performers, and every night she stood on her bed to see the stars through her window. One morning she was found dead on the floor below it, and the others believed she had fallen while stargazing, alone behind her locked door.",
+          "At the trial, a girl held up a star-shaped button no bigger than a lentil, which had been found just inside the door of the solo cell. It matched the buttons down the back of {WITCH_NAME}'s dress, where one was missing. Her Magic could only grow her own body back, so the button had stayed as small as she had been when it fell.",
+          "The evening before, she had shrunk, crept into the solo cell and hidden under the bed until the door was locked. When the girl climbed onto her bed to look at the stars, {WITCH_NAME} grew back to full size and pulled her down, and the girl's head struck the stone floor. Then {WITCH_NAME} shrank to a doll's size, squeezed out between the bars and went back to her own cell unseen.",
+          "Earlier that day, the girl in the solo cell had found {WITCH_NAME} no bigger than a thimble and shut her in a jar as a game. As a child, {WITCH_NAME} had been hanging out washing when a hillside slid down and buried her up to her neck in mud, and she was stuck there until nightfall. The lid stayed on all afternoon, and when it came off at last, she ran. The girl had been sure all along that {WITCH_NAME} could grow back whenever she liked, and with a laugh the girl called after her, \"I'll catch you again!\""
+        ],
+        "epitaph": "She spent her whole life hiding from the worst, and one quiet night she became it.",
+        "epithet": "The Thimble Hiding From the Landslide",
+        "execution": [
+          "A giant hourglass rose from the execution stand, with {WITCH_NAME} standing on the sand in its upper half. The sand began to run out through the narrow neck, and she sank into it up to her waist. She shrank and dropped through the neck before the sand closed over her, and she landed on the glass floor below, no bigger than a thimble. Then the sand poured down onto her and covered her."
+        ],
+        "magic": {
+          "name": "Shrinking",
+          "text": "She can shrink her own body down to any size, as small as she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

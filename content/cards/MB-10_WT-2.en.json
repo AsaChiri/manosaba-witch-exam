@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Watcher",
+  "tag": "MB-10_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At dinner one night, {WITCH_NAME}'s roommate knocked a teapot off the table, and as it fell toward {WITCH_NAME}'s lap, she stopped it in midair with her Magic while the prisoners watched.",
+          "One evening, a prisoner pushed the shower room door open against the roommate, who lay dead behind it with a wound on the back of her head. No one else was inside, and the prisoners believed she had slipped on the wet floor and hit her head on the door.",
+          "At the trial, that prisoner played a recording she had found still running on the roommate's phone in the shower room. In it the door opened, the roommate's feet skidded as she cried out, ten seconds of silence followed, the door opened and shut, and her body thudded against it. Her fall had taken ten seconds, so she had hung still in midair until someone went out and shut the door, and only {WITCH_NAME} had ever been seen holding a falling thing still.",
+          "She had walked in past her roommate, shoved her backward and held her still in midair, with the roommate's head just clear of where the door swung. Then she went out and shut it, and once the door came between them, the roommate fell the rest of the way and struck her head on it.",
+          "Before the prison, {WITCH_NAME} wrote her thoughts in a notebook she kept locked in a box, until her mother repeated a line from it word for word and said she had been reading it all along to look after her. After that, {WITCH_NAME} wrote nothing down and watched every face for signs of what the person behind it knew.",
+          "In the prison, she spoke only to her roommate, until one morning the roommate gently told her she no longer had to fear her mother, and repeated the words {WITCH_NAME} cried out in her sleep every night. {WITCH_NAME} asked the warden for another cell without success and stopped speaking to the roommate.",
+          "The roommate had grown up sitting up nights beside her mother, a nurse, holding the hands of sick people who talked in their sleep until they quieted."
+        ],
+        "epitaph": "She watched every face for the one that knew her, and missed the one that was only watching over her.",
+        "epithet": "The Watcher Who Was Read",
+        "execution": [
+          "An iron ring hung with pendulum blades rose from the execution stand around her as she stood chained at its center, and the blades began to swing in toward her from every side. She stared at the blade in front of her, and it stopped in midair. Each time she turned her eyes to another, the one she had stopped swung on, until a blade she was not watching came in behind her and cut deep into her back."
+        ],
+        "magic": {
+          "name": "Still Gaze",
+          "text": "She can stop anyone or anything she looks at, holding it perfectly still in place."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

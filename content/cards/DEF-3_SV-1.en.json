@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Sovereign",
+  "tag": "DEF-3_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every prisoner kept clear of {WITCH_NAME}. Once, when a girl stood in her way on the stairs, {WITCH_NAME} only looked at her, and the girl sank to her knees under a sudden weight until {WITCH_NAME} had passed. Only one girl, who said whatever she thought, still played pool with her every evening.",
+          "One evening that girl's knees buckled on the stair down to the cells. She fell, sprained her ankle and limped from then on. The next day, just before supper, a girl going down to the cells found her dead at the foot of that stair. Everyone believed her bad ankle had given way again.",
+          "At the trial, a girl who had helped lift the body said a fresh crack ran across the stone floor where it had lain. A falling girl cannot crack stone, so whatever hit it was far heavier, and everyone had seen {WITCH_NAME} make a girl heavy with one look.",
+          "She had stood at the top of the stair as the girl went down, looked at her, and made her so heavy that she pitched forward down the stone steps.",
+          "Long before prison, she had grown up as a judge's daughter, and the servants stepped aside for her. When she was nine, she said at supper that she wished the maid would go away. Her father questioned her the way he questioned the accused in his court, then pronounced her guilty of cruelty in front of the servants. After that she said unkind things only under her breath.",
+          "In the prison, on the evening of that first fall, the girl would not let her retake a bad shot. {WITCH_NAME} muttered that she wished the girl would fall down the stairs, and the girl heard. {WITCH_NAME} stayed alone in the recreation room for the rest of the evening.",
+          "The next day the girl told {WITCH_NAME} that right after that wish, her knees had buckled just as other girls' knees did under {WITCH_NAME}'s Magic. {WITCH_NAME} said she hadn't used it. The girl didn't believe her. \"At supper I'm telling everyone,\" she said, \"so they keep clear of you.\""
+        ],
+        "epitaph": "She could make anything light except the one unkind word she let fall.",
+        "epithet": "The Judge's Spotless Daughter",
+        "execution": [
+          "A tall post with an iron yoke rose from the execution stand, beside a rack of brass scale weights, each bigger than the last. The yoke came down onto {WITCH_NAME}'s shoulders and locked there. She looked at the first weight, and it did not get any lighter. The weights were hung from both ends of the yoke, one after another, and she sank to her knees. Then the largest went on, and the yoke pressed her flat to the floor."
+        ],
+        "magic": {
+          "name": "Weight Shifting",
+          "text": "She can make anyone or anything she looks at heavier or lighter."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

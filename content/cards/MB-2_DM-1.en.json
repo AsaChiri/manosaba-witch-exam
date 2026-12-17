@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Doomer",
+  "copingSub": "DM-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Doomer",
+  "tag": "MB-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At dinner, {WITCH_NAME} never asked anyone to pass her anything. Once she made the teapot at the far end of the table fly into her hands. Her roommate, who napped on the lounge sofa after lunch, took the heavy metal shield down from the wall above the sofa, polished it and hung it back on its nail.",
+          "One afternoon a girl coming in from the entrance hall found the roommate dead on that sofa under the shield, below an empty nail hole. Everyone believed the nail had given way under the shield that the roommate had hung back up herself.",
+          "At the trial, a girl searching for the nail found crumbs of plaster in the doorway to the back corridor, across the room from the wall where the shield had hung. There were none on the floor in between, and the nail was nowhere in the lounge. The crumbs had crossed the room through the air, so the nail had flown into the hands of someone standing in that doorway. Everyone had watched the teapot fly the same way to {WITCH_NAME}.",
+          "That day after lunch, while her roommate slept, she had stood in that doorway and made the nail fly out of the wall into her hands. The shield fell edge first onto the sleeping girl's head, and {WITCH_NAME} dropped the nail down the garbage chute.",
+          "At twelve, she was a shoemaker's daughter whose shoes hid a sixth toe. She told only her best friend about it and asked her to tell no one. The friend told the other girls, and soon every girl in the village knew.",
+          "Two nights before the shield fell, she told her roommate, the only girl she talked with, that she wanted to play cards with the others, and asked her to tell no one. At dinner the next evening, one of the girls who played cards said to her in front of everyone, \"Your roommate told us you want to play cards with us.\"",
+          "That morning her roommate had gone to the card players and said, \"She wants to join you, but she'll never ask. Please invite her.\""
+        ],
+        "epitaph": "The only thing she ever asked of anyone was to tell no one.",
+        "epithet": "The Shoemaker's Daughter Who Never Asked",
+        "execution": [
+          "An iron barrel full of shoemaker's nails rises from the execution stand, its open mouth turned toward {WITCH_NAME}. Iron cuffs hold her hands open in front of her. The nails fly out point first into her open palms, then into her arms, her chest and her throat, until the barrel is empty."
+        ],
+        "magic": {
+          "name": "Beckoning",
+          "text": "She can call anything she wants, and it flies through the air into her hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
