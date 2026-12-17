@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Catastrophizer",
+  "tag": "MB-2_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One night a film on the projector was blurry, and {WITCH_NAME} couldn't bear it, so she made it sharp for everyone in the room.",
+          "Weeks later, one evening, a prisoner found a girl dead at the dining hall table, beside her teacup and an empty bottle of sleeping drug. The girl drew everything she saw in a sketchbook she always carried, and it lay open at a line in her handwriting: \"I don't want to wake up here again.\" Everyone believed she had taken the drug herself.",
+          "At the trial, a girl turned the page over and found sketches drawn one over another, every line as dark as if it had just been drawn. No one draws over a sketch without rubbing it out, and rubbed-out pencil doesn't come back on its own. The words on the front could have been brought back the same way {WITCH_NAME} had made the film sharp.",
+          "That evening, alone with the girl, she had slipped the sleeping drug into her tea. Once the girl was asleep, she opened the sketchbook at a line she had once seen her write and rub out, brought the words back with her Magic, and set the empty bottle by the cup.",
+          "Years before, at twelve, she had told only her closest friend in the choir that she couldn't sing in tune and only mouthed the words, and asked her to tell no one. At the next practice the friend told the choir, and from then on {WITCH_NAME} took every whisper to be about her.",
+          "Two days before the death, alone with the girl who carried the sketchbook, {WITCH_NAME} showed her a mark on her own back that she feared was a witch's sign, asked her to tell no one, and let her draw it so that {WITCH_NAME} herself could see it. The next day she saw the girl showing the drawing to the others, and the others whispering over it.",
+          "The girl had only asked them whether a mark like that meant a girl would turn into a witch, hoping to hear it was harmless, and had never said whose it was."
+        ],
+        "epitaph": "She could make anything plain, except what her friend had meant.",
+        "epithet": "The Secret in Every Whisper",
+        "execution": [
+          "A huge glass lens stands in an iron ring, with a blazing lamp behind it. Iron bands hold her upright in front of it. The lens gathers the lamp's light into one small white point on her chest, and the point stays sharp as it burns into her."
+        ],
+        "magic": {
+          "name": "Clarity",
+          "text": "She can take anything that is blurry, faint or hard to make out and make it clear for anyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

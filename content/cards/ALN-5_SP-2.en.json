@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Self-Punisher",
+  "tag": "ALN-5_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} gave away her apples and her blanket and asked no one for anything. When a girl who trusted only what she found out for herself asked about {WITCH_NAME}'s Magic, {WITCH_NAME} touched the girl's hand and went up to the library; sitting in the dining hall, the girl named every girl reading in the library, and she was right.",
+          "After that, each night the girl lay in her own cell while {WITCH_NAME} looked up at the stars from her window so the girl could see them too.",
+          "One evening, just before the cells were locked, girls coming down to the basement found the girl dead at the foot of the stair, with a picture book of the stars beside her. They believed she had missed a step while carrying the book in both arms, with no hand on the rail.",
+          "At the trial, a girl who had helped lift the body said the dead girl's phone had been lying under her with its light on. The stair was lit, so the dead girl must have turned on her phone's light because she suddenly could not see. Only {WITCH_NAME}'s Magic, which let a girl see nothing but what {WITCH_NAME} saw, could have done that.",
+          "In her cell by the stair, {WITCH_NAME} had heard the girl's clogs on the steps, lent the girl her eyes, and then shut them. The girl stopped, turned on her light, still saw nothing, felt for the next step and fell.",
+          "Long before the prison, {WITCH_NAME} was raised by her grandmother, and each night she told her grandmother about the stars she had watched, until one night her grandmother, whose eyes were failing, told her to stop. She never spoke of the stars again.",
+          "Back in the prison, on the evening she died, the girl had written to {WITCH_NAME}: \"Don't use your Magic on me any more.\" {WITCH_NAME} read it and went down to wait.",
+          "The girl had taken the picture book to learn the stars, so that she could name them to {WITCH_NAME} herself. She had it in her arms when she started down the stair that night."
+        ],
+        "epitaph": "She only ever wanted someone to look up with her.",
+        "epithet": "The Stargazer with No One to Tell",
+        "execution": [
+          "A tall iron frame rose from the execution stand, with hundreds of heavy iron stars hanging from its top on threads. She lay on her back beneath it, strapped to a board, looking up at them. One by one the threads snapped, and the stars fell onto her chest and face until nothing of her showed."
+        ],
+        "magic": {
+          "name": "Shared Sight",
+          "text": "Anyone she has touched can see through her eyes, wherever she happens to be."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

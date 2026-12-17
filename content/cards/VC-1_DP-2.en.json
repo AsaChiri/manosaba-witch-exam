@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Depender",
+  "copingSub": "DP-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Depender",
+  "tag": "VC-1_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At her roommate's asking, {WITCH_NAME} sometimes let the roommate possess her body, and the other prisoners had seen it run about laughing the roommate's laugh while the roommate's own body sat still.",
+          "One day the two of them missed the evening meal, so a few girls went searching the forest and found the roommate dead under a heavy branch, with {WITCH_NAME} kneeling beside her. Everyone believed the branch had fallen on her.",
+          "At the trial, one girl said she had looked up and seen no broken place on the tree above the body. That meant someone had brought the branch there and struck the roommate with it, and since only {WITCH_NAME} had been with her, the court decided she was the one who had struck her. She kept her phone to herself and said only that the day had been hers to choose. But the branch had broken off high in that tree, where the leaves hid the break.",
+          "Years before, when she was small, her mother left her to watch her baby brother, and he died in his sleep with no sign of illness. After that she never took charge of anything again and did whatever she was told, so in the prison she asked her roommate what to do each day; the roommate was the daughter of a cattle driver and used to giving orders.",
+          "The evening before the death, the roommate found her standing out in the rain, because no one had told her to come in. The roommate told her, \"Tomorrow you decide everything for both of us, and I'll obey.\" She begged the roommate to choose instead, but the roommate refused.",
+          "The next day she chose to sit with the roommate under a tree in the forest, and the roommate asked {WITCH_NAME} to film them with her phone so they would have a recording of the first day {WITCH_NAME} had done the choosing. She was still filming when the branch came down."
+        ],
+        "epitaph": "No one ever told her it was not her fault.",
+        "epithet": "The Girl Who Waited to Be Told",
+        "execution": [
+          "A tall wooden frame rises from the execution stand above a deep glass tank of water. Strings hanging from its top bar are tied to her wrists and ankles, and they lift her arms and legs and walk her up a ladder onto the rim of the tank. Then the strings lower her into the water until it closes over her face, and hold her under."
+        ],
+        "magic": {
+          "name": "Lending the Body",
+          "text": "She can let anyone she chooses possess her body and move it as their own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

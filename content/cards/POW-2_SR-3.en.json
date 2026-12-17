@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Self-Reliant",
+  "copingSub": "SR-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Self-Reliant",
+  "tag": "POW-2_SR-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who would bandage anyone's cuts. Once, when this roommate reached for the other end of {WITCH_NAME}'s mattress, {WITCH_NAME} made her shadow stand up and lift it instead. Later she hid a fever until she fainted, and the roommate carried her and sat up three nights by her bunk.",
+          "After that she would not fall asleep with the roommate there, so in the evenings the roommate dozed on a lounge sofa under a heavy metal shield. One evening the roommate asked a girl from the next cell to sit by the bunk in the dark, and the girl sat there until {WITCH_NAME} fell asleep, then took a photo with the flash on and sent it to the roommate.",
+          "Minutes later, a girl heard a crash from the lounge, ran in and found the shield lying across the roommate's head and its hook empty above her. Everyone believed it had slipped off by accident.",
+          "At the trial, a girl looking at the photo saw the pillow's shadow on the wall behind the sleeping {WITCH_NAME}, but no shadow of {WITCH_NAME} herself. Under a flash everyone casts a shadow, so hers had left her minutes before the shield fell, and hers was the only shadow anyone had seen stand up and lift things.",
+          "That evening, before the girl from the next cell came, {WITCH_NAME} had sent her standing shadow to the lounge, meaning to kill the roommate. Once the roommate fell asleep, the shadow brought the shield down onto her head and was back with {WITCH_NAME} before anyone ran in.",
+          "It all went back to when she was nine. She broke her leg, and her older sister washed, fed and dressed her for two months, then kept choosing her clothes, her meals and her friends, saying, \"You could not even stand up without me.\"",
+          "In the prison, once {WITCH_NAME}'s fever broke, the roommate took {WITCH_NAME}'s shoes and said, \"You hid your fever until you fell, so you will get up when I say you are well.\" {WITCH_NAME} asked the warden to move her to another cell."
+        ],
+        "epitaph": "The only helper she ever let near her was her shadow, which never chose anything for her.",
+        "epithet": "The Little Sister Who Would Not Be Carried",
+        "execution": [
+          "A sickbed rises from the execution stand, with her lying in it under a canopy piled high with blankets. A thick blanket drops from the canopy and tucks itself tight around her. She throws it off, and two heavier ones drop onto her. Blanket after blanket follows until the pile pins her arms to the bed. Then the heap settles over her face and presses down."
+        ],
+        "magic": {
+          "name": "Standing Shadow",
+          "text": "She can make her own shadow stand up off the ground and do whatever she tells it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
