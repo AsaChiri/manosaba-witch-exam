@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Catastrophizer",
+  "tag": "FAI-5_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME}'s friend climbed the tree in the courtyard and told everyone that nothing could happen to her while {WITCH_NAME} stood beneath it. Near the end of afternoon free time, the others saw the two of them go out to the courtyard, her friend carrying a cup of hot tea. During the lockup that followed, rain fell and wet the whole courtyard except the ground under the tree's branches.",
+          "Soon after the cells opened, while {WITCH_NAME} sat with the others in the lounge, a girl stepped out into the courtyard and found {WITCH_NAME}'s friend dead beneath the tree, with the cup still hot on the fountain rim. The others believed {WITCH_NAME}'s friend had come back out with fresh tea, climbed alone and fallen.",
+          "At the trial, a girl pointed out that the cup was filled to the brim with pale tea. Rain had fallen into it, so it must have stood there the whole time the cells were locked, and tea left out that long would have gone cold before anyone found it. Something had stopped it cooling, and stopping things was {WITCH_NAME}'s Magic.",
+          "Before the lockup, as her friend climbed down, {WITCH_NAME} had pictured her friend's hand catching the next branch, so the hand never caught it, and her friend fell. Then {WITCH_NAME} pictured the tea going cold before anyone found her, so it stayed hot.",
+          "Years before the prison, {WITCH_NAME} won a running race every year, and each time her father carried her home on his shoulders, until the year she finished in the middle of the pack and he told the neighbors she had never really been fast, only early.",
+          "A few weeks before the death, her friend slipped in the tree, and when {WITCH_NAME} pictured her falling, the others saw that her friend did not fall. Then one afternoon {WITCH_NAME} looked away, and her friend fell from a branch and scraped her knees. {WITCH_NAME} cried and said again and again that it was her fault, so her friend laughed and told the others that {WITCH_NAME} had never really kept her safe, only stood there.",
+          "Her friend said it laughing, as she sat in the grass with blood on both knees, so that {WITCH_NAME} would stop blaming herself."
+        ],
+        "epitaph": "She could stop any fall she pictured, except the one that began the year she stopped winning.",
+        "epithet": "The Girl Who Was Only Early",
+        "execution": [
+          "An iron treadmill rose from the execution stand, with a row of iron spikes at its back end. The belt began rolling toward the spikes, and {WITCH_NAME} ran against it to stay on. Each time she kept pace, it rolled faster. Her legs slowed, and she pictured herself falling, but nothing stopped the fall. The belt carried her backward off its end, back first onto the spikes."
+        ],
+        "magic": {
+          "name": "Forestall",
+          "text": "She can stop anything she pictures happening, so that it never happens at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

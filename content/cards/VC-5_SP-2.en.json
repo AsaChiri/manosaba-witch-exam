@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-5",
+  "style": "Self-Punisher",
+  "tag": "VC-5_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had all seen {WITCH_NAME} fall down the stairs, break her neck and come back to life.",
+          "One evening just before lockup, her roommate carried a teapot down to their cell. In the morning, a girl passing their barred cell door found both of them dead, and while the others gathered, {WITCH_NAME} began to breathe again. The prisoners believed the roommate's drugged tea had killed them both.",
+          "At the trial, one girl unfolded a paper packet of sleeping drug taken from the roommate's pocket, and it was still full. No one but {WITCH_NAME} had been locked in with that teapot, and only a girl who comes back to life would drink deadly tea that she herself had drugged.",
+          "That evening, while the roommate made her bunk, {WITCH_NAME} had stirred a bottle of sleeping drug into the pot. The two girls drank the tea together, and both died in the night.",
+          "Years before, when she was a child, she had been crossing a frozen river, testing the ice with a stick at every step. It broke under her anyway, and the current pulled her beneath it. She came up only through a hole a fisherman had happened to cut.",
+          "In the mansion she slept on the floor and sat up every night watching her roommate. She told the roommate that any girl might turn into a witch, and that a witch would kill her again every time she came back to life.",
+          "Then one night the roommate put sleeping drug in their teapot, and both girls slept. A week before the last pot of tea, {WITCH_NAME} said to her, \"Anything could have come in the night, and I would not have woken.\"",
+          "The roommate had already told the others why she did it: so that the two of them could finally sleep."
+        ],
+        "epitaph": "Death kept giving her back, and still she never believed she would come through.",
+        "epithet": "The Sentry Who Would Not Sleep",
+        "execution": [
+          "A glass tank of river water rises from the execution stand, its top frozen over. Chains hold {WITCH_NAME} to the bottom, under the ice. A stick comes down and taps the ice above her, step by step, from one side to the other. The ice holds at every tap, and no hole opens. The cold water fills her mouth and nose."
+        ],
+        "magic": {
+          "name": "Second Breath",
+          "text": "Whenever she dies, she comes back to life and starts breathing again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

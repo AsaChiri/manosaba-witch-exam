@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Sovereign",
+  "copingSub": "SV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Sovereign",
+  "tag": "FAI-3_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day {WITCH_NAME} challenged the other girls to races and games, and every day her Magic made her rival stumble or fumble just before the end.",
+          "One afternoon, girls in the courtyard heard the girl who judged their races challenge {WITCH_NAME} to a race to the top of the entrance hall stair, and they watched the two of them run off. Soon after, they heard someone fall. They found the judge dead at the foot of the stair, and {WITCH_NAME} told them the judge had fallen from the top step. The others believed the judge had slipped at the end of the race.",
+          "At the trial, one girl pointed out that the top step was the finish, and that every girl who raced {WITCH_NAME} stumbled just before the finish. So the court decided that her Magic had made the judge fall.",
+          "In fact, the judge reached the top first. She pulled off the ribbon tied to the post there, turned round to wave it, missed the top step and fell headfirst to the foot of the stair. {WITCH_NAME} took the ribbon from her hand and put it in her pocket. All through the trial she kept it there and never said who had won.",
+          "Years before, when she was a small child with no Magic yet, she fell in the village children's race and came in last while her mother, once the fastest runner in the village, watched. After that her mother called her \"my slow one\" in front of visitors and never came to watch her race again.",
+          "In the prison, the judge came to watch every race she ran, and she looked for the judge at every finish. Then one day the judge challenged her to a race with no Magic, and she lost. After that the judge stopped coming. \"I've seen how you really run,\" the judge said.",
+          "After weeks of running alone, she asked the judge for one more race with no Magic. The judge tied her ribbon to the post at the top of the entrance hall stair and said, \"Whoever pulls it off first wins.\""
+        ],
+        "epitaph": "Every win belonged to her Magic; only her losses were ever really hers.",
+        "epithet": "The Slow One Who Never Lost",
+        "execution": [
+          "A tall winners' podium rose from the execution stand, with a gold medal hanging on a long ribbon from a bar above its top step. Guards stood her on the top step and pulled the medal's ribbon tight round her neck. Then the top step dropped away under her feet, and she hung by the ribbon beneath the gold medal."
+        ],
+        "magic": {
+          "name": "Sure Win",
+          "text": "Whatever race, game or contest she takes part in, she always comes out the winner."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
