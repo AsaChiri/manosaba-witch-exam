@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Resigned",
+  "copingSub": "RS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Resigned",
+  "tag": "ED-4_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl in the prison painted pictures for the other girls. {WITCH_NAME} never went looking for her. Many times a day she sat where she was and called the painter with her Magic, and the painter walked straight to her and said she had felt drawn to come. One afternoon the call came in the middle of a brushstroke, so the painter dragged her brush across her picture and walked into the lounge with the brush still dripping while the other girls watched.",
+          "Later, one afternoon, a girl found the painter dead on the dining hall floor. There was blood on the edge of the table above her head, spilled tea under her feet, and one full cup of tea on the table. The others believed she had sat down to tea alone, slipped on the spilled tea and hit her head on the edge of the table.",
+          "At the trial, a girl pointed out a line of paint drops that ran from the painter's easel in the recreation room, where her picture was still wet, toward the dining hall. No brush was found on her or anywhere in the dining hall. She had walked off holding a dripping brush, just as she had when {WITCH_NAME} called her.",
+          "That afternoon, {WITCH_NAME} had sat alone in the dining hall and called her. The painter walked in with her brush, no longer dripping, and {WITCH_NAME} pushed her backward so that her head struck the edge of the table. Then she poured tea into one cup, spilled tea under the painter's feet and carried the brush away in her sleeve.",
+          "Long before the prison, when she was eight, she told her parents, who worked in their bakery from before dawn until night, that she was lonely without them. They hugged her, bought her a puppy to keep her company, and went back down to the bakery.",
+          "Two days before the painter died, she told the painter she was lonely whenever they were apart. The painter gave her a self-portrait, said, \"Look at this instead of calling me,\" and went back to her painting."
+        ],
+        "epitaph": "Everyone she called came, and no one came for her.",
+        "epithet": "The Baker's Daughter, Kept Company by Things",
+        "execution": [
+          "A long baking board, dusted with flour, rose from the execution stand with {WITCH_NAME} strapped flat along it. Beyond her feet, a huge wooden rolling pin began to roll down the board toward her. She called for someone with her Magic, and no one came. The rolling pin rolled over her legs and onto her chest, and there it stopped and pressed down."
+        ],
+        "magic": {
+          "name": "Summoning",
+          "text": "She can summon anyone, wherever they are, and they walk straight to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

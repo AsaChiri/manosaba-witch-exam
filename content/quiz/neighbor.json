@@ -19,9 +19,15 @@
   },
   "ABN|Clinger": {
     "table": {
+      "ABN-6|CL-1": "ABN-6_CL-1",
+      "ABN-6|CL-2": "ABN-6_CL-1",
+      "ABN-7|CL-1": "ABN-7_CL-2",
       "ABN-7|CL-2": "ABN-7_CL-2"
     },
     "tiers": {
+      "ABN-6|CL-1": 0,
+      "ABN-6|CL-2": 1,
+      "ABN-7|CL-1": 1,
       "ABN-7|CL-2": 0
     }
   },
@@ -35,10 +41,16 @@
   },
   "ABN|Fantasist": {
     "table": {
-      "ABN-3|FA-1": "ABN-3_FA-1"
+      "ABN-1|FA-1": "ABN-1_FA-3",
+      "ABN-1|FA-3": "ABN-1_FA-3",
+      "ABN-3|FA-1": "ABN-3_FA-1",
+      "ABN-3|FA-3": "ABN-3_FA-1"
     },
     "tiers": {
-      "ABN-3|FA-1": 0
+      "ABN-1|FA-1": 1,
+      "ABN-1|FA-3": 0,
+      "ABN-3|FA-1": 0,
+      "ABN-3|FA-3": 1
     }
   },
   "ABN|Pleaser": {
@@ -201,10 +213,24 @@
   },
   "ALN|Sovereign": {
     "table": {
-      "ALN-1|SV-3": "ALN-1_SV-3"
+      "ALN-1|SV-1": "ALN-1_SV-3",
+      "ALN-1|SV-3": "ALN-1_SV-3",
+      "ALN-5|SV-1": "ALN-5_SV-1",
+      "ALN-5|SV-3": "ALN-5_SV-1"
     },
     "tiers": {
-      "ALN-1|SV-3": 0
+      "ALN-1|SV-1": 1,
+      "ALN-1|SV-3": 0,
+      "ALN-5|SV-1": 0,
+      "ALN-5|SV-3": 1
+    }
+  },
+  "ALN|Thrill-Seeker": {
+    "table": {
+      "ALN-1|TS-1": "ALN-1_TS-1"
+    },
+    "tiers": {
+      "ALN-1|TS-1": 0
     }
   },
   "ALN|Wall-of-Anger": {
@@ -221,6 +247,14 @@
     },
     "tiers": {
       "DEF-6|AG-1": 0
+    }
+  },
+  "DEF|Avoider": {
+    "table": {
+      "DEF-3|AV-2": "DEF-3_AV-2"
+    },
+    "tiers": {
+      "DEF-3|AV-2": 0
     }
   },
   "DEF|Concealer": {
@@ -323,6 +357,16 @@
       "DEF-3|PL-2": 0
     }
   },
+  "DEF|Ruminator": {
+    "table": {
+      "DEF-3|RU-1": "DEF-3_RU-1",
+      "DEF-3|RU-2": "DEF-3_RU-2"
+    },
+    "tiers": {
+      "DEF-3|RU-1": 0,
+      "DEF-3|RU-2": 0
+    }
+  },
   "DEF|Self-Punisher": {
     "table": {
       "DEF-8|SP-1": "DEF-8_SP-1",
@@ -422,13 +466,19 @@
   "ED|Doomer": {
     "table": {
       "ED-1|DM-1": "ED-1_DM-1",
+      "ED-1|DM-3": "ED-1_DM-3",
       "ED-4|DM-1": "ED-4_DM-1",
-      "ED-6|DM-1": "ED-6_DM-1"
+      "ED-4|DM-3": "ED-4_DM-1",
+      "ED-6|DM-1": "ED-6_DM-1",
+      "ED-6|DM-3": "ED-6_DM-1"
     },
     "tiers": {
       "ED-1|DM-1": 0,
+      "ED-1|DM-3": 0,
       "ED-4|DM-1": 0,
-      "ED-6|DM-1": 0
+      "ED-4|DM-3": 1,
+      "ED-6|DM-1": 0,
+      "ED-6|DM-3": 1
     }
   },
   "ED|Fantasist": {
@@ -467,6 +517,14 @@
       "ED-4|P-2": 1
     }
   },
+  "ED|Resigned": {
+    "table": {
+      "ED-4|RS-1": "ED-4_RS-1"
+    },
+    "tiers": {
+      "ED-4|RS-1": 0
+    }
+  },
   "ED|Self-Punisher": {
     "table": {
       "ED-3|SP-1": "ED-3_SP-1"
@@ -477,9 +535,11 @@
   },
   "ED|Self-Soother": {
     "table": {
+      "ED-1|SS-1": "ED-1_SS-1",
       "ED-4|SS-1": "ED-4_SS-1"
     },
     "tiers": {
+      "ED-1|SS-1": 0,
       "ED-4|SS-1": 0
     }
   },
@@ -507,6 +567,14 @@
     "tiers": {
       "FAI-3|CO-1": 0,
       "FAI-3|CO-2": 0
+    }
+  },
+  "FAI|Doomer": {
+    "table": {
+      "FAI-3|DM-1": "FAI-3_DM-1"
+    },
+    "tiers": {
+      "FAI-3|DM-1": 0
     }
   },
   "FAI|Fantasist": {
@@ -537,6 +605,14 @@
     },
     "tiers": {
       "FAI-5|P-3": 0
+    }
+  },
+  "FAI|Self-Reliant": {
+    "table": {
+      "FAI-1|SR-1": "FAI-1_SR-1"
+    },
+    "tiers": {
+      "FAI-1|SR-1": 0
     }
   },
   "FAI|Self-Soother": {
@@ -605,10 +681,12 @@
   },
   "MB|Self-Reliant": {
     "table": {
-      "MB-1|SR-1": "MB-1_SR-1"
+      "MB-1|SR-1": "MB-1_SR-1",
+      "MB-2|SR-1": "MB-2_SR-1"
     },
     "tiers": {
-      "MB-1|SR-1": 0
+      "MB-1|SR-1": 0,
+      "MB-2|SR-1": 0
     }
   },
   "MB|Striker": {
@@ -691,6 +769,14 @@
       "POW-2|PF-1": 0
     }
   },
+  "POW|Ritualist": {
+    "table": {
+      "POW-2|RI-2": "POW-2_RI-2"
+    },
+    "tiers": {
+      "POW-2|RI-2": 0
+    }
+  },
   "POW|Ruminator": {
     "table": {
       "POW-2|RU-2": "POW-2_RU-2"
@@ -749,12 +835,28 @@
       "VC-5|RU-2": 0
     }
   },
+  "VC|Self-Reliant": {
+    "table": {
+      "VC-1|SR-2": "VC-1_SR-2"
+    },
+    "tiers": {
+      "VC-1|SR-2": 0
+    }
+  },
   "VC|Thrill-Seeker": {
     "table": {
       "VC-1|TS-3": "VC-1_TS-3"
     },
     "tiers": {
       "VC-1|TS-3": 0
+    }
+  },
+  "VC|Wall-of-Anger": {
+    "table": {
+      "VC-4|WA-3": "VC-4_WA-3"
+    },
+    "tiers": {
+      "VC-4|WA-3": 0
     }
   }
 }

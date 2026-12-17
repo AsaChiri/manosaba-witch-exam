@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Soother",
+  "tag": "ED-1_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} dried apple rings on her window ledge and ate them whenever something hurt her. A midwife's daughter tended the girls' cuts in the medical room, scolding them, and each evening rinsed the bloody cloths in the fountain.",
+          "One night {WITCH_NAME} gave her roommate an apple ring and said, \"Sit with me until my stomach stops hurting.\" The roommate told the girls, \"I sat up till dawn against my will,\" and the girls believed {WITCH_NAME}'s Magic worked through her spoken orders.",
+          "One winter evening before lockup, girls found the midwife's daughter dead at the fountain, kneeling with her face through the thin ice on the water, her basket of cloths on the rim. They believed she had fainted from the cold while washing and drowned.",
+          "At the trial, a girl held up the cloths from the basket, still folded and dry. The midwife's daughter had never started washing, and no girl can hold her own face under water until she drowns; only an order from {WITCH_NAME} could have kept it there.",
+          "Before dinner on the day the midwife's daughter died, {WITCH_NAME} had given her the last apple ring, saying, \"I will eat less; this is my last.\" Once the midwife's daughter had eaten it, {WITCH_NAME} told her, \"After dinner, go to the fountain, put your face in the water and keep it there.\"",
+          "As a child, {WITCH_NAME} had lived with her aunt and five cousins. Whenever she told her aunt something hurt, her aunt said, \"Always wanting more than the others,\" and turned back to the stove; the winter her chest hurt, she heard it every night for a week.",
+          "Every evening in the prison she came to the medical room with a stomach ache, and the midwife's daughter laid a warm cloth on her stomach and sat with her until the ache passed. Then at meals the midwife's daughter began taking apples off {WITCH_NAME}'s plate, saying, \"Your aches come from eating too much.\"",
+          "The evening before the midwife's daughter died at the fountain, {WITCH_NAME} came holding her stomach, and the midwife's daughter said, \"No. You always want more,\" and shut the door."
+        ],
+        "epitaph": "All she ever wanted more of was someone to stay until the hurt passed.",
+        "epithet": "The Sixth Child Who Always Wanted More",
+        "execution": [
+          "A child's wooden high chair, taller than a girl, rises in the trial court with {WITCH_NAME} strapped into its seat. Beside it stands a great iron pot of stewed apple, and a wooden spoon as long as a girl dips into it. The spoon pushes stewed apple into her mouth and comes back again and again, faster than she can swallow. Then it pushes in one more spoonful and stays in her mouth."
+        ],
+        "magic": {
+          "name": "Fed to Obey",
+          "text": "Anyone who eats food she gives them will do whatever she tells them."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
