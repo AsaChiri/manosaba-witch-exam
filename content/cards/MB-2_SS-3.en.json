@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Soother",
+  "tag": "MB-2_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "By day, {WITCH_NAME} filled every quiet room with music, often songs sung by voices that were not there. Every night after the cells were locked, her roommate sang one song to herself, and the girls in the nearby cells heard it. Every morning when the cells opened, the roommate went out alone to climb a tall tree in the forest and watch the sun rise.",
+          "One night the song came from their cell as always. The next morning the roommate missed breakfast, and the girls found her dead at the foot of her tree, her head on a bloody rock. They believed she had climbed at dawn, fallen, and struck her head.",
+          "At the trial, a girl said that when they lifted the roommate, the moss under her had been dry, though all the moss around her was wet with dew. Dew falls at night, so the roommate had lain there since before dark, and the song from her cell at lockup had not been hers. The only other girl locked in that cell was {WITCH_NAME}.",
+          "The evening before the body was found, {WITCH_NAME} had walked with her roommate to the tree and struck the girl's head against the rock at its foot. Then at lockup, alone in their cell, she filled the air with the roommate's song, in the roommate's voice.",
+          "Years before she came to the prison, when she was twelve, she had told only her father that she still talked aloud to her dead mother each night, and asked him to tell no one. The next Sunday in chapel, he asked the whole congregation to pray for his daughter, who talked each night to her dead mother, and from then on her whole street knew.",
+          "In the prison, one night after the song, the roommate heard her whispering and asked who she was talking to. The roommate sang to herself too, so {WITCH_NAME} told her the truth and begged her to keep it secret.",
+          "On the roommate's last day, {WITCH_NAME} heard two girls saying that she talked to her dead mother every night.",
+          "The day before, in the library, the roommate had told the other girls what she had heard and asked them to keep {WITCH_NAME} company."
+        ],
+        "epitaph": "She could fill any silence with music, except the one her mother left.",
+        "epithet": "The Daughter Who Whispered in the Dark",
+        "execution": [
+          "A giant music box rose from the execution stand at the center of the trial court, its lid open on a brass cylinder studded with long pins. {WITCH_NAME} lay fastened on her back beneath the cylinder, where the steel comb should have been. The cylinder began to turn, and its pins struck down into her chest one after another, each strike ringing out a note of her roommate's song. The song played to its end, and the lid closed over her."
+        ],
+        "magic": {
+          "name": "Music from Thin Air",
+          "text": "She can fill the air with any music she imagines, and everyone nearby hears it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

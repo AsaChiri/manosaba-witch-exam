@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Soother",
+  "tag": "ED-1_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, a prisoner sat under a tree in the courtyard and drew, eating bread without looking at it. One evening, a girl crossing the courtyard found her dead under the tree, with her mouth full of bread and her lips clean. The prisoners believed she had choked on her bread while drawing alone.",
+          "At the trial, a girl pulled the bread out of the dead girl's throat and found the inside of it red with blood, though the dead girl's mouth had no wound. Every girl showed her hands, and none of them had a bite mark. So the dead girl had bitten someone's hand, that hand had bled into the bread, and Magic had healed the bite. {WITCH_NAME} could heal anything that hurt her just by eating, so the hand was hers.",
+          "On the evening the girl died, {WITCH_NAME} had come up behind her, pushed a bread roll deep into her throat and held her mouth shut while the girl bit her fingers, until the girl stopped moving. Then she wiped the blood from the girl's lips, ate bread until her fingers healed, and walked away.",
+          "Back when she was a small girl, she ran to her mother at every nosebleed, and her mother held her until it stopped. In time her mother only handed her a rag without looking up, and once, when she fell and came to her with her head bleeding, her mother handed her a rag and said, \"Your nose again.\" After that, she ate alone whenever she was hurt.",
+          "In the prison, she cut her hand one day, and the girl who drew held a napkin to it until she ate a bread roll and the cut closed. After that, she went to the girl with every small hurt, many times a day, and the girl held the hurt spot while she ate.",
+          "On the evening before the girl died, {WITCH_NAME} broke her arm and went to the girl under the tree with the broken arm. The girl went on drawing and said, without looking up, \"Eat something, you'll be fine.\""
+        ],
+        "epitaph": "Every bite healed her, but none of them was someone coming to hold her.",
+        "epithet": "The Girl Who Called Too Often",
+        "execution": [
+          "A huge brick oven for baking bread rises from the execution stand, and a red fire burns behind its open iron door. She lies tied to a baker's long wooden paddle in front of the door, with a bread roll hanging just out of reach of her mouth. The paddle slides her deep into the fire, and the iron door swings shut."
+        ],
+        "magic": {
+          "name": "Healing Bites",
+          "text": "Each bite of food she eats heals any wound or pain in her body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

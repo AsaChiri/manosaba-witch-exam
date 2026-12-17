@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Trickster",
+  "tag": "MB-2_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} showed the girls in the lounge a message her roommate had just sent her: \"I'm sorry. I'm tired of pretending I'm fine.\" The girls ran up to the second-floor hall and found the roommate hanging by her scarf from the upper railing, with her phone lying by the railing. That phone opened only with her own code, so they believed she had sent the message and then hanged herself.",
+          "At the trial, a girl who had left her phone by the fountain taking photos found the roommate hanging at the edge of one the phone had taken five minutes before the message was sent. Someone else had sent it, someone who knew the code the roommate kept to herself, and the only girl known to find what others hid was {WITCH_NAME}.",
+          "She had given her roommate tea with the sleeping drug in it, and the roommate fell asleep by the railing. She tied the sleeping girl's scarf to the railing and around her neck, and pushed her over. Then, sitting against the wall, she opened the phone with the code her Magic had found for her, sent herself the message and left the phone by the railing.",
+          "At thirteen, she was an apprentice in a railway telegraph office, and she told only the clerk teaching her, \"I was born in a workhouse. Please tell no one.\" That night the clerk tapped it over the wire to the other stations, and from then on every clerk on the line knew.",
+          "In her first week in the prison, {WITCH_NAME} found a girl crying over her sketchbook, which another girl had hidden; she used her Magic to find where it was, told the girl, and said, \"My Magic finds hidden things.\" From then on, every girl brought her troubles to {WITCH_NAME}.",
+          "When she began to like the same books as her roommate, the roommate, who had grown up among travelling actors, laughed: \"You don't have to pretend with me.\" That night she told only her roommate, \"My Magic learns every secret a girl keeps. Please tell no one.\"",
+          "Weeks later, by the upper railing, her roommate said, \"At breakfast I'll tell the others what your Magic really does, so you can stop pretending with them too.\" {WITCH_NAME} begged her not to. \"It's kinder,\" her roommate said, \"than letting them find out.\""
+        ],
+        "epitaph": "Every girl's secret was safe with her; hers was safe with no one.",
+        "epithet": "Everyone's Confidante",
+        "execution": [
+          "A giant brass telegraph key rises from the execution stand, with {WITCH_NAME} strapped to its base under the lever. Wires run out from it over the heads of the spectators. The brass lever taps down on her chest, short and long, as if sending a message. The taps come faster and harder, until the lever is striking her head again and again."
+        ],
+        "magic": {
+          "name": "Open Secret",
+          "text": "She can find out any secret that anyone around her is keeping from others."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

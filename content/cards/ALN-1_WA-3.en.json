@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-1_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shouted at any girl who came near, and when one laughed at her voice, she shouted at that girl's cup and shattered it.",
+          "Only her roommate, a bell-ringer's daughter from the snowy north, laughed and shouted back. Every evening that winter, the roommate walked out onto the frozen lake, and the two shouted to each other across the ice.",
+          "One evening {WITCH_NAME} came back alone and said the ice had broken under her roommate. The girls found the roommate's body under a round hole far out on the ice, and they believed the ice, thin at winter's end, had given way while {WITCH_NAME} stood on the shore.",
+          "At the trial, a girl who had crawled out to the hole said its edge was clean, with no crack running out into the ice. Ice that gives way under a girl cracks in long lines running out from the hole, so this ice had shattered all at once in one place, as the cup had at {WITCH_NAME}'s shout. Only she was known to shatter things by shouting, and she had stood shouting by the lake that evening.",
+          "She had shouted at the ice right under the light of her roommate's phone, and the light dropped and went out.",
+          "Long before the prison, {WITCH_NAME} grew up in rooms above a forge, where everyone shouted to be heard over the hammers. Then her mother married a quiet clockmaker, and each time {WITCH_NAME} spoke, he said, \"Stop shouting at me.\" When she spoke softly instead, he said, \"Now you are sulking,\" and she never understood what he wanted from her.",
+          "That last evening, her roommate stood far out on the ice and did not shout back but sent her a message: \"Let's not shout anymore. Talk to me quietly.\" {WITCH_NAME} shouted, \"Why?\" Her roommate only sent, \"Please.\"",
+          "Days before, her roommate had heard girls say that {WITCH_NAME} screamed at her every night and would shatter her one day."
+        ],
+        "epitaph": "Everyone heard her wrong; only the ice heard exactly what she meant.",
+        "epithet": "The Misheard Shout",
+        "execution": [
+          "A giant blacksmith's anvil rose from the execution stand, with a huge iron hammer raised high above it. She lay chained on her back across the face of the anvil. She shouted at the hammer as loud as she could, and it did not break. The hammer swung down onto her chest with a loud, ringing clang."
+        ],
+        "magic": {
+          "name": "Shattering Shout",
+          "text": "She can shout at anything, and whatever she shouts at shatters into pieces."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cell": "ED|Depender",
+  "copingSub": "DP-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Depender",
+  "tag": "ED-1_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl lost a hairpin, {WITCH_NAME} asked the air where it was, and a voice answered, \"Under the lounge sofa.\" The pin was there. After that she told the others, \"My voice can only find lost things.\"",
+          "Later a theatre prompter's daughter lost her silver pencil. She thought she had dropped it in the shower room, so for days she searched there and in the flower field, saying, \"I'll find it myself.\"",
+          "One evening she didn't come to dinner. The others found her leaning into the incinerator with its lid shut down on the back of her head, and the pencil lay in the garbage under her hand.",
+          "At the trial, a girl found earth packed hard deep inside the pencil's clip. Earth packs that hard only when something is trodden into the ground, so the pencil had been buried, and someone who knew where it was had dug it up. Finding lost things was what {WITCH_NAME}'s voice did.",
+          "She had asked the air where the pencil was. Then she dug it out of the flower field, where its owner had trodden it in, wiped it clean and dropped it into the incinerator. Later, with the prompter's daughter beside her, she asked the air where the pencil was, and the voice answered, \"In the incinerator.\" When the girl leaned in to reach it, {WITCH_NAME} slammed the lid down on her head.",
+          "Before she came to the prison, when she was sick in bed, her father hung a bell beside her and said, \"Ring whenever you need me.\" On the third night he muffled the bell so he could sleep. After that she rang it every night without a sound, and no one came.",
+          "In the prison, the prompter's daughter told her each day what to wear, what to say and what to do, and said, \"Call me whenever you need me.\" She was also the one who told her to say the voice only found lost things, so the others would stop coming to her with questions. Then one day she said, \"A prompter goes quiet once the actor knows her part.\" She told {WITCH_NAME} to decide for herself, and from then on the prompter's daughter left her phone in her own cell during the day.",
+          "Days later {WITCH_NAME} lay in her cell with a fever and called that phone again and again. She asked the air where the prompter's daughter was, and the voice answered, \"In the library.\" No one came.",
+          "That evening the prompter's daughter smiled and asked her whether she had decided anything for herself that day. That night {WITCH_NAME} decided to kill her."
+        ],
+        "epitaph": "Every question she asked was answered, and still no one came.",
+        "epithet": "The Muffled Bell",
+        "execution": [
+          "A wooden frame rose, and from it hung a great bronze bell with no clapper. {WITCH_NAME} hung inside it from a rope tied around her waist, where the clapper should be. The bell began to swing, and her body struck the bronze, and the bell rang. It swung harder and harder, and she struck its side again and again as it rang out. The bell rang on, and no one came."
+        ],
+        "magic": {
+          "name": "The Answering Air",
+          "text": "She asks any question out loud, and a voice from the empty air answers it truthfully."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
