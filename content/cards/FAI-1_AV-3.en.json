@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners often watched {WITCH_NAME}'s washing scrub and fold itself while she sat by.",
+          "The girl who ran the projector had never seen snow before the prison, and since the first snowfall she had walked in the new snow in the courtyard every morning before it got light. One morning after a night of snow, a girl at the upper railing saw her lying dead by the fountain, her head bloody on its stone rim, and took a photo of the snow before anyone went out. Only the dead girl's footprints led there from the courtyard door, so the prisoners believed she had slipped.",
+          "At the trial, the photo showed that one of her footprints by the fountain had lost its heel under smooth snow, though all the others were sharp. Something had smoothed that snow after she stepped there, yet no other footprints showed anyone doing it, so the court named {WITCH_NAME}.",
+          "That morning, she had followed the other girl out in the dark and pushed her head against the rim. Then, from the courtyard door, she had made her own footprints smooth themselves away, and one of them had covered the heel of the other girl's footprint.",
+          "Long before the prison, when she was a child, she sat at her father's clockmaking bench every night for two years, and when she passed the clockmakers' guild test at twelve, he told the guild master that the test must have been easy that year.",
+          "In the prison, before the snow, the girl who ran the projector always kept the seat beside her free. When the projector broke, {WITCH_NAME} fixed it with her own hands over three afternoons, so that she would be thanked for her own work. The other girl found it running and told the prisoners that {WITCH_NAME}'s Magic had fixed it. When {WITCH_NAME} said she had fixed it herself, the other girl laughed and said, \"You never lift a hand.\""
+        ],
+        "epitaph": "At last, everyone believed something was her own doing.",
+        "epithet": "The Hands No One Believed",
+        "execution": [
+          "A clock face taller than two girls rises from the execution stand, its iron minute hand as sharp as a blade. Iron bands hold her flat against its lower half. With no one's hand on it, the minute hand begins to turn by itself, and its edge sweeps down across her waist."
+        ],
+        "magic": {
+          "name": "Done by Itself",
+          "text": "Any task she chooses gets done on its own, with no one's hands touching it."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

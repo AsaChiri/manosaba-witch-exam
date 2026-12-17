@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Doomer",
+  "tag": "ALN-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone had seen {WITCH_NAME}'s Magic once, when two girls were fighting and she pushed them apart, and they slid away from each other across the floor.",
+          "In the days before {WITCH_NAME}'s roommate died, the other girls saw the roommate yawning and stumbling, because she no longer slept at night.",
+          "Then one evening, just before the cells were locked, girls going down to the cells found the roommate dead at the foot of the stairs, her head broken, and everyone believed the sleepless girl had tripped and fallen.",
+          "At the trial, the girls found no scrape or bruise on her arms or legs. A girl who falls down stone stairs hits the steps, so something that never touched the roommate had thrown her clear over them, farther than any girl could jump, the way {WITCH_NAME} pushed girls apart. The court named {WITCH_NAME}.",
+          "She had stood in the corridor behind the roommate, and as the roommate stepped onto the top step, she pushed herself and the roommate apart.",
+          "Years before, when she was ten, her father, a coffin maker, came home from measuring the dead and reached for her, and she stepped back and pointed to the wash basin, because her mother always made him wash first. \"So you're ashamed of me too,\" he said, and after that he walked out whenever she tried to explain.",
+          "In the prison, she told her roommate, the only girl who talked with her, that her father measured the dead with a string. The roommate came from a warm port town and shivered every night in their cell, so {WITCH_NAME} began sewing her a warm nightgown in secret. One night the roommate woke to find {WITCH_NAME} measuring her from head to foot with a string, and pulled away and said, \"Don't come near me.\" After that, the roommate turned to the wall whenever {WITCH_NAME} tried to explain.",
+          "Then {WITCH_NAME} lifted the roommate's pillow and found a blade from the punishment room underneath, and she decided to kill the roommate before the roommate used that blade on her some night."
+        ],
+        "epitaph": "No one ever heard what she meant, so she never thought to ask what anyone else meant.",
+        "epithet": "The Daughter Who Stepped Back",
+        "execution": [
+          "A giant sewing machine rose from the execution stand, with {WITCH_NAME} strapped flat on its table under the needle. A long string stretched itself along her body from head to foot, measuring her. Then the table fed her forward, stitch by stitch, from the hem of her dress upward, until the needle came down through her chest."
+        ],
+        "magic": {
+          "name": "Parting",
+          "text": "She can push any two people apart, and then they can't come near each other."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

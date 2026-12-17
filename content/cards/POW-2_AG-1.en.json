@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Avenger",
+  "copingSub": "AG-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Avenger",
+  "tag": "POW-2_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once a prisoner tripped {WITCH_NAME} as a joke, and the next day {WITCH_NAME} yanked the girl off a chair with a leash no one could see.",
+          "Her roommate had been an apothecary's apprentice before the prison, and every morning she washed and waxed the floor of the medical room. One morning a prisoner came in for a bandage and found the roommate dead on the wet, freshly waxed floor, with a wound on the back of her head and blood on the frame of the bed beside her. The only footprints in the wax around her were her own, so the prisoners believed she had slipped on the wax and hit her head on the bed.",
+          "Only after the wax dried did a prisoner notice a thin line in it, running from where the roommate had lain to the door to the outside. No foot or mop had made that line, so something thin must have lain across the wet wax and been gone before she was found. And only one girl was known to hold someone by a leash no one could see.",
+          "That morning {WITCH_NAME} had stood outside that door, off the wet floor, and yanked her roommate backward against the bed by an invisible leash. Then she looked over the shining wet wax and saw no mark.",
+          "Before the prison, she had lived with her uncle, who made her ask his permission before she ate, washed, went out or went to bed. One night she went to bed without asking, and he got her up and made her sit on a chair until he said she could sleep.",
+          "In the prison she took one sleeping drug every night, until her roommate hid the box and told her to come and ask for one each evening before the cells were locked. Then one evening her roommate said, \"Not tonight. You must learn to sleep without it.\" She lay awake in the locked cell until morning and decided to make her roommate pay.",
+          "Her roommate had hidden that box one morning when she could not shake {WITCH_NAME} awake and found two sleeping drugs gone from it."
+        ],
+        "epitaph": "All she ever wanted was to fall asleep without asking anyone.",
+        "epithet": "The Niece Who Had to Ask",
+        "execution": [
+          "A tall iron post rose from the execution stand, with a short chain hanging from its top to an open iron collar. The collar was locked around her neck, and the chain was too short for her to sit or lie down. She stood for a long time without sleeping, until at last her eyes closed, her knees bent, and the collar pulled tight under her chin."
+        ],
+        "magic": {
+          "name": "Invisible Leash",
+          "text": "She can put an invisible leash on anyone and pull them by it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

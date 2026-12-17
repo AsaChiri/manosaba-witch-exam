@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Ritualist",
+  "tag": "VC-8_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} followed the same routine every day, so that nothing could catch her unprepared. A mountain guide's daughter walked to the flower field each evening to check the sky for bad weather, and soon {WITCH_NAME} was walking there with her at the same hour. Whenever clouds hung over the mansion, {WITCH_NAME} went outside, raised both hands to the sky and brought the rain down at once, saying she couldn't stand waiting for it.",
+          "One evening she didn't go to the flower field. She was watching a film with some other girls in the recreation room, curtains drawn, when they all heard thunder. The guide's daughter never came in, so at dusk the girls went out and found her dead in the wet flower field, her clothes burned by lightning. Everyone believed a sudden thunderstorm had passed over the field.",
+          "The next morning, a girl saw that the flowers across the field lay flattened outward in every direction from one point. A passing storm would have laid them all one way, but this one had been made by Magic, right above that spot. {WITCH_NAME} had made it from her seat in the recreation room, and raising her hands outside had only ever been habit. She had brought the storm down on the field at the hour the guide's daughter was always there, so she would not have to wait for the day she lost her.",
+          "Long before the prison, {WITCH_NAME}'s mother had kept a packed bag ready for each person in the family, in case a disaster meant they had to run. {WITCH_NAME} unpacked her own bag and told her mother they were safe where they were. Her mother packed it again and said, \"The one who feels safe is the first to be lost.\" From then on, she slept beside the bag.",
+          "In the prison, on the evening before the storm, she told the guide's daughter in the flower field that she felt safe for the first time. The guide's daughter told her not to get used to it. \"On the mountain, people fall when they stop being careful,\" she said. \"Here any of us could be dead tomorrow. Me too.\""
+        ],
+        "epitaph": "She couldn't bear to wait for the storm, so she became it.",
+        "epithet": "The Rainmaker Who Would Not Wait",
+        "execution": [
+          "A black cloud made of iron rises on a tall iron arm in the trial court. {WITCH_NAME} is chained by the ankle to the floor beneath it. Small iron balls start falling from the cloud like hail. She raises both hands to it, and the hail keeps falling. Each iron hailstone comes down larger and heavier than the last, until one as big as a fist strikes her head."
+        ],
+        "magic": {
+          "name": "Weather Control",
+          "text": "She can turn the weather into whatever she wants, from clear skies to thunderstorms."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

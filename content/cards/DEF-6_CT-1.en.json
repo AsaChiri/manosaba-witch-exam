@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Caretaker",
+  "copingSub": "CT-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Caretaker",
+  "tag": "DEF-6_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl fell or got hurt out of sight, {WITCH_NAME} appeared beside her before she could call out. One day a quiet shepherd's daughter fell sick with a fever so high she couldn't lift her head, and another girl nursed her in her single cell until lockup. Soon after the cells were unlocked the next morning, that girl came back and found her dead and cold. Everyone believed the fever had taken her in the night, alone behind her locked door.",
+          "At the trial, the girl who had nursed her held up a blue glass button she had found in the dead girl's closed hand. {WITCH_NAME}'s nightgown was the only one with blue glass buttons, and it was missing one. The dead girl had been too weak to reach the door, so she could only have grabbed that button in the night, inside her locked cell, and only {WITCH_NAME}'s Magic could take anyone in there.",
+          "Long after lockup, that Magic had carried {WITCH_NAME} from her own locked cell to the sick girl's bedside. The sick girl woke, saw her there, said, \"I told you not to come to me,\" and turned her face to the wall. {WITCH_NAME} pressed the pillow over the girl's face and held it there while the girl clutched at her nightgown, until she stopped moving. Locked in, {WITCH_NAME} sat by the bed until the cells were unlocked, then went back to her own cell before anyone came out.",
+          "Long before, when she was a child, she had a carpenter for a father; her mother had died giving birth to her. He laughed with all the other children and carved each of them a wooden animal, but he never laughed with her or carved one for her. When she asked him why, he went on carving and didn't answer.",
+          "In the prison, the shepherd's daughter sat with her every afternoon and taught her a herding song. Then the shepherd's daughter began letting other girls help her, but she kept telling {WITCH_NAME} to stop doing things for her. Weeks later, on the evening the fever came, {WITCH_NAME} stood at the door of the shepherd's daughter's single cell and asked, \"What did I do?\" In front of the girl nursing her, the shepherd's daughter said, \"Nothing. Don't come to me.\"",
+          "Once {WITCH_NAME} had gone, the shepherd's daughter turned to that girl and said, \"I want her as my friend, not my nurse.\""
+        ],
+        "epitaph": "This time she was sent away because someone loved her.",
+        "epithet": "The Help Nobody Called For",
+        "execution": [
+          "A tall wooden scaffold rose from the execution stand, with one narrow plank laid across its top. She was made to stand alone on the plank. A carpenter's saw began cutting through the wood beside her feet and kept cutting until the plank snapped, and she fell headfirst toward the stone floor far below."
+        ],
+        "magic": {
+          "name": "Already There",
+          "text": "She can appear in an instant beside anyone who needs help."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
