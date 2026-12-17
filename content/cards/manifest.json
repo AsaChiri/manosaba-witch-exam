@@ -182,7 +182,8 @@
     "ALN|Avoider": {
       "authoredTags": [
         "ALN-10_AV-2",
-        "ALN-1_AV-1"
+        "ALN-1_AV-1",
+        "ALN-1_AV-2"
       ],
       "coveredCoping": [
         "AV-1",
@@ -1211,6 +1212,19 @@
       ],
       "originSub": "ALN-1",
       "tag": "ALN-1_AV-1",
+      "variants": 1
+    },
+    "ALN-1_AV-2": {
+      "cell": "ALN|Avoider",
+      "copingSub": "AV-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-1",
+      "tag": "ALN-1_AV-2",
       "variants": 1
     },
     "ALN-1_CT-1": {
