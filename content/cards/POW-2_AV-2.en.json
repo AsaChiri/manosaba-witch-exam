@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Avoider",
+  "copingSub": "AV-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Avoider",
+  "tag": "POW-2_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl tried to lead {WITCH_NAME} somewhere, {WITCH_NAME} slipped into the nearest wall or book, and the others watched her step out again, sometimes through a wall into the next room. She pinned her hair with brass hairpins that no other girl wore. Her cell stood beside the cell of a girl who had raised her sisters on a farm, and each of them slept alone. Every evening before lockup the farm girl swept her cell floor, and one week she kept sweeping it even though she had a fever.",
+          "One morning the prisoners found the farm girl dead in her bed without a wound, and {WITCH_NAME} never came to look. They believed the fever had killed her in her locked cell.",
+          "At the trial, a prisoner showed a brass hairpin she had found under the farm girl's bunk bed. The farm girl had swept that floor before lockup, and {WITCH_NAME} had not been inside since, so the pin had fallen there while the cell was locked. The two cells shared a wall.",
+          "On the night before the farm girl was found, after lockup, {WITCH_NAME} had gone through that wall, pressed a pillow over the sleeping farm girl's face until she stopped breathing, and gone back through.",
+          "Before she came to the prison, her mother had taken her by the wrist every day and led her wherever her mother chose to go. One morning she hid in the wardrobe to stay home, and her mother opened it and led her out by the wrist.",
+          "In the prison, girls kept leading her to meals, so she hid until each meal was over, and the farm girl left bread beside her hiding place. {WITCH_NAME} grew thin on that bread alone, and on the day before she was found, the farm girl carried the book {WITCH_NAME} was hiding in to the dining hall. {WITCH_NAME} stepped out and asked to be left where she hid, and the farm girl said, \"Wherever you hide, I will carry you to the table, every day.\""
+        ],
+        "epitaph": "Only once did she choose where to go, and it was to the girl who fed her.",
+        "epithet": "The Girl Carried Out of Every Hiding Place",
+        "execution": [
+          "A wooden wardrobe rises from the execution stand, its doors open, iron spikes lining the inside of both doors. A guard leads {WITCH_NAME} to it by the wrist and puts her inside. She presses her palm against the back of the wardrobe, but the wood will not take her in. The doors swing shut, and the spikes drive home."
+        ],
+        "magic": {
+          "name": "Hideaway",
+          "text": "She can slip inside anything she touches and stay hidden there until she steps out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

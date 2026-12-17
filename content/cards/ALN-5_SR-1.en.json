@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Self-Reliant",
+  "tag": "ALN-5_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone had seen {WITCH_NAME} carry a sofa on one palm and send away the girls who came to help. Her roommate spent every evening under a tree on the lake shore, listening to the waves.",
+          "One day it rained from morning until dusk. After dark, {WITCH_NAME} told the others her roommate had not come back from the lake, and they found her roommate dead under a thick tree limb. Three girls together could not lift it, so {WITCH_NAME} lifted it off alone and laid it beside her roommate. There was a fresh break in the tree above the seat where her roommate always sat, and the girls believed the limb had snapped and fallen on her.",
+          "The next morning, a girl noticed a dry patch of ground in the shape of the limb a few steps from the seat, and no drag marks in the wet mud between the patch and the seat. The limb had lain there through the rain, so it had fallen before the rain and been put on {WITCH_NAME}'s roommate afterward. No one had dragged it, so someone had carried it, and only {WITCH_NAME} could have carried such a thing alone.",
+          "On the evening of the rain, after dark, she had found the limb lying near the seat, lifted it over her roommate's head as if it weighed nothing, and let go.",
+          "When she was a little girl, she read aloud from her notebook of birdsongs every evening while her father kneaded dough. He nodded along without looking up, and one evening, when she stopped in the middle of a page, he went on nodding.",
+          "In the prison, her roommate, a fisherman's daughter, was the only girl who would listen to her talk about birds. Each night, from the upper bunk, she told her roommate below about the birds she had watched that day, and her roommate answered \"mm.\"",
+          "One night she climbed down to show her roommate a feather and found an earphone in her roommate's ear, playing the sound of waves to help her fall asleep.",
+          "On the morning the rain began, she asked her roommate which bird she had described the night before, and her roommate could not say."
+        ],
+        "epitaph": "Nothing she lifted was ever heavy, except the words no one heard.",
+        "epithet": "The Birdwatcher No One Heard",
+        "execution": [
+          "A glass dome taller than she was rose from the execution stand, with a pump at its base. It came down over her and closed tight against the floor. She beat on the glass and called out to the spectators; they saw her mouth move and heard nothing. The pump drew the air out from under the dome. At last she pressed her open mouth to the glass and drew in nothing."
+        ],
+        "magic": {
+          "name": "Featherhand",
+          "text": "Anything she picks up, however heavy, weighs nothing at all while it is in her hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

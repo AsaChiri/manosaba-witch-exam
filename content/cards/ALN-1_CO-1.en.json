@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Concealer",
+  "tag": "ALN-1_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "During a horror film, the girls beside {WITCH_NAME} once watched her wipe the fear off her own face with her Magic. An artist who had drawn strangers for coins in the street drew every prisoner and snapped at anyone who spoke while she drew.",
+          "One evening, while {WITCH_NAME} sat in the lounge, the artist's roommate looked into the library, saw the artist bent over her sketchbook in an armchair, her face calm, and left her alone. Near lockup the roommate touched her shoulder, and the artist slid from the chair, blood on the back of her head. Everyone believed someone had struck her after the roommate had walked past.",
+          "At the trial, a prisoner rubbed a pencil over the page under one that had been torn from the sketchbook, and the words pressed into it showed up: 'What did you do to my face? Undo it!' Only {WITCH_NAME}'s Magic had been seen to still a face, and a stilled face stays calm whether its owner is alive or dead.",
+          "Earlier that evening in the library, {WITCH_NAME} had wiped the artist's face blank. The artist wrote those words on a page, pressing hard, and when nothing changed, she got up and turned to the door. {WITCH_NAME} struck her on the back of the head with a heavy book, caught her, and sat her in the armchair so that she was bent over the sketchbook. She took the page and the book and went down to the lounge, holding the dead face still until the body was found.",
+          "Years before, when {WITCH_NAME} was eleven, the teacher who had taught her to read was leaving, and on the teacher's last day {WITCH_NAME} read a thank-you letter aloud to her. The teacher began to cry, {WITCH_NAME} laughed in fright, and the teacher said, 'So you didn't mean it,' and turned away. She never learned why. Since then she had kept a plain, polite face no one could read wrong.",
+          "For weeks she had sat for the artist. That evening the artist gave her the finished portrait, and she thanked her, meaning every word. The artist studied her face, laughed, said, 'You don't have to pretend,' and went back to her drawing."
+        ],
+        "epitaph": "All she wanted was to read one face, and to have her own read once in return.",
+        "epithet": "The Face No One Could Read",
+        "execution": [
+          "A long stone table, like a sculptor's, rose from the execution stand, with a huge bucket of wet white plaster hanging over one end. Iron bands held her on her back, her face turned up beneath the bucket. It tipped, and the plaster poured over her face, filled her mouth and nose, and set hard into a smooth white mask."
+        ],
+        "magic": {
+          "name": "Still Face",
+          "text": "She can wipe every expression off anyone's face, leaving it blank and still."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

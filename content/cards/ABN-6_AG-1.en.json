@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Avenger",
+  "tag": "ABN-6_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, whenever a girl did {WITCH_NAME} a wrong, {WITCH_NAME} named it aloud and her Magic turned that girl's hands blood red, as it did once when a girl ate her apple. A friend sat beside her at every meal and walked with her in the courtyard each afternoon, but some days the friend missed both and said she had been ill in her cell.",
+          "At dinner one evening, {WITCH_NAME} named that lie, and her friend's hands turned blood red. Her friend only laughed and went on eating.",
+          "The next morning, a girl found the friend dead in the library, with an open bottle of sleeping drug by her teacup. In front of the others, {WITCH_NAME} called out, \"Whoever drugged her!\" and no one's hands turned red. The dead girl's were still red from dinner. The others believed she had taken the drug herself.",
+          "At the trial, another girl showed her hands, which had turned red in the shower room when that call went out. She said she had hidden them out of fear. Her only wrong to {WITCH_NAME}, she said, was telling her she hadn't seen the dead girl, who had asked her to keep the library a secret. Like the dead girl, she had lied about those missed days, so the call had marked whoever lied to {WITCH_NAME}, not the poisoner. Only {WITCH_NAME} chose which wrong her Magic marked. She let no wrong go unpaid, so the one she spared was herself.",
+          "After that dinner, she put sleeping drug in the tea she carried up to her friend. Once her friend fell asleep, she set the bottle by the cup and went back to her cell.",
+          "When she was a child, her clever grandfather let her sit at his workbench on evenings he was cheerful, and sent her away without a word when he was not. One evening, just after sending her off, he called her back, laughing. When she asked why he had sent her away, he said he didn't remember doing it.",
+          "In the prison, before that dinner, she went to her friend's cell on a day her friend had said she was ill, and found it empty.",
+          "All those days, her friend had been in the library, drawing a picture of {WITCH_NAME} to give her as a present."
+        ],
+        "epitaph": "She never asked her Magic whether being left alone was really a wrong.",
+        "epithet": "Keeper of Every Wrong",
+        "execution": [
+          "A giant clock face rose upright from the floor. She was strapped flat against it, with her head at the twelve. Its long hand was a blade of red steel, and it swept round just above the face. Each time it neared her neck, it stopped and swung back the way it had come. Then it came round once more and did not stop, and its edge passed across her throat."
+        ],
+        "magic": {
+          "name": "Red-Handed",
+          "text": "She can turn the hands of anyone who has done a wrong blood red."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

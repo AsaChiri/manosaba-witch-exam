@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Avoider",
+  "copingSub": "AV-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Avoider",
+  "tag": "DEF-6_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon {WITCH_NAME} read alone in the library, sealing its doorway into solid wall. The only girl she ever opened it for was her roommate, who would knock. The roommate drew every prisoner in her sketchbook and gave each girl her own portrait.",
+          "One afternoon the others watched her seal herself into the library while her roommate went down to their cell to draw. Later a prisoner found the roommate dead on the floor below the upper bunk, charcoal in her hand, the last line in her sketchbook running off the page. The prisoners knocked on the library wall, and {WITCH_NAME} opened it from inside. They believed the roommate had fallen while drawing and that {WITCH_NAME} had sat sealed away upstairs the whole time.",
+          "At the trial, a prisoner saw the last charcoal line from the sketchbook running on down {WITCH_NAME}'s back. Only the roommate drew in charcoal, so {WITCH_NAME} had been at the bunk when the roommate fell. Soon after sealing herself in, she had opened the wall, slipped out unseen and sealed it behind her. Then she had pulled her roommate off the upper bunk over her own shoulder, head first onto the stone floor, and gone back and walled herself in again.",
+          "Every summer for the six years before she came to the prison, the four girls she grew up with took turns having each other over for the night, and they never once invited her. When she asked the eldest why, the girl looked away and said, \"No reason.\"",
+          "The day before the death, she was leafing through her roommate's sketchbook and found every prisoner in it except herself. When she asked why, her roommate only smiled and said, \"Don't worry about it.\" The next morning she asked the warden to move her to another cell, and the warden answered that no one changes cells.",
+          "All along, her roommate had been drawing her portrait separately from the sketchbook, as a surprise. The roommate kept it hidden under her mattress on the upper bunk, just above where {WITCH_NAME} slept."
+        ],
+        "epitaph": "Someone had been drawing her all along, an arm's reach above her pillow.",
+        "epithet": "The Uninvited Friend",
+        "execution": [
+          "A stone doorway with no door rises from the execution stand. Guards stand her inside it and chain her wrists to its two sides. Stone creeps inward from every edge, over her hands, her shoulders and her face, until the doorway is plain, unbroken wall."
+        ],
+        "magic": {
+          "name": "Unbroken Wall",
+          "text": "She can seal any doorway or opening she touches into solid wall, then open it again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

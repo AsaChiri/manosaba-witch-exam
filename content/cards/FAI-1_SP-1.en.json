@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Punisher",
+  "tag": "FAI-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whatever {WITCH_NAME} did well, she called it luck or a borrowed skill before anyone else could. Once she took a girl's skill to win at pool, and the girl missed every shot.",
+          "Her friend hung a hammock in the unwilting cherry tree in the library, on a rope twisted from old sheets and tied to a branch with her own sailor's knot; her friend never tied a granny knot. Most afternoons she lay in it talking while {WITCH_NAME} read below.",
+          "One morning, after {WITCH_NAME} left breakfast, her friend's bootlace snapped, and her friend knotted the ends. That afternoon a girl found her dead under the tree, the rope broken inside the knot on the branch. The girls believed the sheets had worn through and dropped her as she climbed in.",
+          "At the trial, a girl noticed that the bootlace had been joined with a granny knot: someone had taken the dead girl's skill with knots, and only {WITCH_NAME}'s Magic could do that. She had taken it at breakfast, untied the knot on the branch, rubbed the rope thin at the spot the knot would hide, tied the knot again the way her friend would, and later given the skill back.",
+          "As a little girl, she fixed the broken pump on her village's well after the grown men had given up, and her father told them she'd been lucky.",
+          "The day before her friend died, she fixed the projector without Magic and told her friend she'd done it herself. Her friend laughed and asked whose skill she'd taken this time."
+        ],
+        "epitaph": "No one believed the one thing she made herself.",
+        "epithet": "The Girl Who Was Only Ever Lucky",
+        "execution": [
+          "A narrow stone well rose up, with an iron hand pump over its mouth. The guards lowered {WITCH_NAME} to the bottom and chained her ankles there. The handle began to rise and fall on its own, and water gushed onto her until the well filled over her head."
+        ],
+        "magic": {
+          "name": "Borrowed Hands",
+          "text": "She takes anyone's skill for her own until she gives it back."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

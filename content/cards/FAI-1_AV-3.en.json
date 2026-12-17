@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl from a travelling juggling troupe taught {WITCH_NAME} to juggle apples and called her the quickest pupil she'd ever had. Each time, a double of {WITCH_NAME} juggled first, dropped them and faded, and the apples were back in the bowl.",
+          "When the juggler missed tea, the girls pushed open the reception room door, knocking over a chair wedged under its handle, and found her dead by the table, with blood on its corner and the floor, another chair on its side and apples all around. They believed she had barred herself in to practise, fallen off the chair while juggling and hit her head.",
+          "At the trial, a girl turned the chair from the door upside down and showed everyone the blood on the bottom of one of its legs. It had been moved and had come back, like the apples.",
+          "That day the juggler had taken {WITCH_NAME} into the reception room and wedged the chair under the handle, as her troupe did before practising blindfolded. While the juggler stood on a second chair and juggled, {WITCH_NAME}'s double moved the door chair aside and set it next to the table. {WITCH_NAME} kicked the second chair away, and the juggler's head struck the table's corner. Then {WITCH_NAME} went out, shut the door and let the double fade, and the door chair went back under the handle.",
+          "Years before, when she was twelve, her father had fallen sick on the road, and she drove their cart home through a snowstorm. At the door, her mother told him, \"We were lucky the horse knew the way.\"",
+          "The afternoon before the death, {WITCH_NAME} juggled five apples in front of the girls without dropping one, and the juggler laughed and told them, \"Beginner's luck!\" In her troupe, every newcomer heard those words after a first good show, so they wouldn't fear the next one."
+        ],
+        "epitaph": "All she wanted was for one person to say it had been her own hands.",
+        "epithet": "The Understudy",
+        "execution": [
+          "A tall wooden tower rose from the execution stand, with a narrow plank reaching from its top over a bed of iron spikes. The guards made her climb up. Her double walked to the end of the plank first, and the plank held until the double faded. Then a guard pushed {WITCH_NAME} out, and the plank snapped beneath her."
+        ],
+        "magic": {
+          "name": "Rehearsal",
+          "text": "Before she acts, a double of her does it first, then vanishes, and all it changed goes back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
