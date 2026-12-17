@@ -289,6 +289,19 @@
       "family": "ALN",
       "style": "Self-Reliant"
     },
+    "ALN|Self-Soother": {
+      "authoredTags": [
+        "ALN-1_SS-3"
+      ],
+      "coveredCoping": [
+        "SS-3"
+      ],
+      "coveredOrigin": [
+        "ALN-1"
+      ],
+      "family": "ALN",
+      "style": "Self-Soother"
+    },
     "ALN|Sovereign": {
       "authoredTags": [
         "ALN-1_SV-3"
@@ -1277,6 +1290,19 @@
       ],
       "originSub": "ALN-1",
       "tag": "ALN-1_SR-1",
+      "variants": 1
+    },
+    "ALN-1_SS-3": {
+      "cell": "ALN|Self-Soother",
+      "copingSub": "SS-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-1",
+      "tag": "ALN-1_SS-3",
       "variants": 1
     },
     "ALN-1_SV-3": {

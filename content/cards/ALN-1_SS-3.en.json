@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Self-Soother",
+  "tag": "ALN-1_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, whenever talk died down, {WITCH_NAME} set off fireworks in the air, and the other prisoners watched. Her roommate drew in her sketchbook even while she walked.",
+          "One evening the roommate left the dining hall to go down to the cells, drawing as she went. Then the others heard fireworks banging outside, as on many evenings. Minutes later, a prisoner found the roommate dead at the foot of the stairs, her sketchbook beside her. Everyone believed she had missed a step while drawing and fallen.",
+          "At the trial, a prisoner found a few singed hairs at the back of the dead girl's head. Only a firework bursting behind her head could have singed them there, and {WITCH_NAME}'s fireworks had banged outside the dining hall just as the roommate went down. {WITCH_NAME} had followed the roommate onto the stairs, set off fireworks so the bangs would cover any sound, and pushed her down.",
+          "Years before, when she was eleven, her father lost his hearing. Every evening she wrote him notes about her day, and every time he read them, he said, \"Stop telling me what I'm missing.\" When he tried to talk with his hands, she couldn't follow, and the house was silent every evening.",
+          "In the prison, she set off fireworks over her roommate's bunk each night, and the roommate drew them but shut her sketchbook whenever {WITCH_NAME} looked. One night the roommate said, \"You don't have to keep cheering me up; at home everyone said I was dull company.\" {WITCH_NAME} said, \"That's not true,\" and the roommate only answered, \"You're kind.\" After that the roommate drew alone in her free time, and each night the two of them lay locked in their cell without a word.",
+          "The roommate had only stepped back so that {WITCH_NAME}, a kind girl, would stop wasting her own nights on her, and page after page of the sketchbook on the stairs showed {WITCH_NAME}'s fireworks."
+        ],
+        "epitaph": "If only one of us had asked what the other meant.",
+        "epithet": "The Noisy Girl No One Could Hear",
+        "execution": [
+          "A firework rocket as thick as a tree trunk stood on the execution stand, with {WITCH_NAME} strapped to its side. A guard lit the fuse, and the rocket shot up toward the high ceiling of the trial court. There it burst into fireworks all around her, and not a sound came down."
+        ],
+        "magic": {
+          "name": "Fireworks",
+          "text": "She can fill the air around her with bright fireworks that burst and bang."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
