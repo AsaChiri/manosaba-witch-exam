@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Watcher",
+  "tag": "MB-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls first showed one another their Magic, one girl whispered a word to three others, and {WITCH_NAME} named all three.",
+          "Weeks later, she stopped speaking to her roommate, and everyone saw it. When the cells were unlocked one morning, the girls found the roommate dead on the floor of her cell with a wound on the back of her head, and {WITCH_NAME} sitting beside her. She said only that her roommate had fallen in the night, and the others believed the roommate had fallen and struck her head.",
+          "At the trial, a girl spotted fresh fingernail scratches on {WITCH_NAME}'s wrist, under her sleeve, the kind left when someone tears free of a hand holding her. {WITCH_NAME} had been locked in with only her roommate that night, so she must have held the roommate by force. The court decided that the roommate had told everyone about {WITCH_NAME}'s fits, that {WITCH_NAME} had been angry ever since, and that she had fought the roommate and thrown her down.",
+          "In truth, that night the roommate had walked in her sleep to the door, and when {WITCH_NAME} took her wrist to lead her back to bed, the roommate tore free, fell and struck her head. When the court asked why they had fought, she saw by her Magic that no one else in the court knew about the sleepwalking, and she said nothing.",
+          "Long before the prison, at a glassworks, she had told only the girl at the next bench about her fits and asked her to tell no one. Soon every worker knew, and from then on she watched each face for the moment it changed toward her.",
+          "In the prison, she told only her roommate, in case a fit came at night, and the roommate told her that she herself walked in her sleep and should be led back to bed. Each asked the other to tell no one.",
+          "Then one morning she came to breakfast, saw the girls' faces change toward her, and by her Magic saw that every one of them knew about her fits. Her roommate had told them. A lifeguard's daughter, she had been raised to make sure everyone near someone who might fall knew what to do, and she had asked the girls, if {WITCH_NAME} ever fell, to hold her head."
+        ],
+        "epitaph": "No one ever kept her secret, but she kept her roommate's to her last breath.",
+        "epithet": "The Secret-Keeper Whose Own Secret Got Out",
+        "execution": [
+          "A tall iron post rises from the execution stand, holding up a clear glass bell with an air pump on top. The bell comes down over her head, and its iron collar closes tight around her neck. The pump starts working, drawing the air out of the bell. Inside the glass, her eyes move from one spectator to the next, and her lips stay shut. The fog of her breath on the glass grows fainter, and then does not come again."
+        ],
+        "magic": {
+          "name": "Who Knows",
+          "text": "With one look, she can see which of the people around her know a certain thing."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

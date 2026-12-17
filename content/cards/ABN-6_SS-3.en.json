@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Self-Soother",
+  "tag": "ABN-6_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} always had a game going, and the others often saw her play catch with no one, the ball coming back to her out of empty air. The girl next door began inviting her over for cards every evening until lockup, and after lockup the two rolled a ball back and forth under their doors along the corridor floor.",
+          "One night the others heard the ball roll between the two doors until late. In the morning the others found the girl next door dead on the floor by her own door, with blood on the bunk post. Everyone believed she had fallen against it in the night, alone in her locked cell.",
+          "At the trial, a girl pointed to a line of small spots of dried blood running from under that door toward {WITCH_NAME}'s. The ball had rolled out through blood that was already there, and only {WITCH_NAME}'s ball came back from empty air.",
+          "The girl had died before lockup, during their evening game. {WITCH_NAME} hung the blanket from the empty upper bunk over the inside of the barred door, as the girl had done every night lately, and went back to her own cell. After lockup she rolled the ball toward the girl's door, and a player no one could see rolled it back, again and again.",
+          "Back when she was a child on her father's barge, her only friend was the lock-keeper's daughter, who some days ran out to play cards while the barge waited and some days would not come out. Once the friend played until dark and gave her a queen from her own deck; the next time through, the friend saw her waving and drew the curtain without a word.",
+          "In the prison, the girl next door began keeping her out some mornings and not rolling the ball back those nights. Then one evening the girl looked at her arm, put down her cards and told {WITCH_NAME} never to come again. {WITCH_NAME} shoved her, and the girl's head struck the bunk post; the girl died there by her own door, next to the empty single cell at the end of the corridor, where no other girl ever walked.",
+          "The girl had found a dark mark on her arm that looked like a sign of turning into a witch, and as it grew she stayed away, afraid she would hurt {WITCH_NAME} if she turned. The mark was still under her sleeve when she fell."
+        ],
+        "epitaph": "All she ever asked was for someone to stay until the game was over.",
+        "epithet": "The Dealer of One More Hand",
+        "execution": [
+          "A tall tower of heavy wooden blocks rises beside a table, where {WITCH_NAME} sits chained to a chair facing an empty chair. She pulls a block from the tower, and on the empty chair's side another block slides out by itself. Turn after turn, the tower grows thinner and leans out over her head, until it gives way and its blocks come down on her."
+        ],
+        "magic": {
+          "name": "Empty Seat",
+          "text": "She can bring an invisible player into any game, and it takes its turns like anyone else."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

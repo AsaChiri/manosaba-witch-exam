@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Doomer",
+  "tag": "ALN-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s only friend in the prison was a girl who said everything loudly, and the two spent all their free time together. Once, when another girl was shouting at {WITCH_NAME}'s friend and her friend was crying, {WITCH_NAME} made the two unable to hear each other, and while the two kept shouting, she told the girls watching what she had done.",
+          "One afternoon, the girl who had shouted sat on the lounge sofa by the open doorway, humming into the recorder on her phone, and heard nothing. Then she went up to the library, where {WITCH_NAME} was already reading among other girls, and stayed there. Before free time ended, a girl stopping by the medical room found the loud girl dead, stabbed with scissors. The prisoners believed it had happened after the girl on the sofa left the lounge, since a scream would have reached the sofa through the open doorway; by then, {WITCH_NAME} was in the library.",
+          "At the trial, the girl from the sofa played her recording to prove where she had been. Under her humming was the loud girl's scream, and the humming went right on through it. Someone had made the two girls deaf to each other, and only {WITCH_NAME} had ever used that Magic, on these same two girls.",
+          "She had followed her friend into the medical room through its outside door, heard the girl on the sofa humming in the lounge, made the two deaf to each other, and stabbed her friend with the scissors. Then she slipped out the same way and up to the library, so the girl on the sofa would say nothing had happened while she sat there.",
+          "Long before the prison, she had grown up travelling with her family's puppet theatre, and in the one winter it stayed in a single town, she made her first friend. When she said the theatre would leave in spring and asked the girl to write, the girl said, \"So you were only passing time with me,\" and would not listen to another word; {WITCH_NAME} never understood why.",
+          "Back in the prison, after the shouting, the girls who had watched told her friend that the other girl had been shouting that she forgave her. Her friend told her, \"You made sure I never heard it. You just want me to have no one but you.\" Whatever {WITCH_NAME} said after that, her friend turned away and from then on would not speak to her. {WITCH_NAME} could not tell whether her friend would ever speak to her again, so she took it that her friend never would, and rather than watch her friend turn away from her every day, she decided to kill her."
+        ],
+        "epitaph": "She could make any two people deaf to each other, but never once make one person hear her.",
+        "epithet": "The Friend Always Heard Wrong",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, with a huge bronze bell hanging from its top and the bell's rope dropping into her hands. She pulled the rope again and again, harder each time, and the bell swung without a sound. Then the bell tore loose from the frame and came down over her."
+        ],
+        "magic": {
+          "name": "Deaf to Each Other",
+          "text": "She can make any two people unable to hear each other at all."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

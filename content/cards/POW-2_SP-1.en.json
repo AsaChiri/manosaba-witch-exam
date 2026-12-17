@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Self-Punisher",
+  "tag": "POW-2_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A gardener among the prisoners tended a flower bed every evening at the edge of the flower field, under an old tree. One day at noon, as the gardener's seedlings were drying out, {WITCH_NAME} made the storm that was coming that night break over the field at once, while the prisoners watched.",
+          "One hot, still evening, prisoners saw her walking back alone across the field when a loud crack came from the tree behind her. They found the gardener dead in her flower bed under a big green limb and believed it had given way by itself. That night a storm tore two more limbs off the same tree.",
+          "At the trial, a prisoner pointed out that the limb's broken end was white and wet with sap, with no rot in it. A limb that gives way by itself has rotted, and a sound limb breaks only under great force, such as that night's storm. So the break that the storm would have made had come hours early, just as they had all seen her bring a storm early. Walking away, she had looked back at the limb over the gardener and made the fall that was coming happen at once.",
+          "Before she came to the prison, her father chose everything she did and kept her indoors, until the day he first sent her to the market alone to choose the eggs. On the way home she dropped her basket and two eggs broke, and from the next day on he went to the market himself again.",
+          "In the prison, the gardener gave her one corner of the bed to plant with whatever she chose. One hot day, {WITCH_NAME} forgot to water her corner, and her seedlings wilted. Before the gardener could speak, she said, \"I ruined them. I can't be trusted with anything.\"",
+          "\"Then I'll water your corner along with mine from now on,\" the gardener said. She wanted the corner to stay {WITCH_NAME}'s, so she left the wilted seedlings in the ground."
+        ],
+        "epitaph": "She only ever wanted to be allowed one mistake.",
+        "epithet": "Her Own First Judge",
+        "execution": [
+          "A tall wooden frame rises from the execution stand, a heavy iron blade hanging from its top by a rope. She lies strapped face up beneath it, her neck under the blade, while a candle burns slowly under the rope. She looks at the flame, and the rope burns through at once. The blade drops."
+        ],
+        "magic": {
+          "name": "Ahead of Time",
+          "text": "She can make anything that is going to happen, soon or later, happen right now."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
