@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Striker",
+  "copingSub": "ST-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Striker",
+  "tag": "ABN-1_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon in the courtyard, a girl tossed pool balls for {WITCH_NAME} to hit with a cue. Once, as a joke, the girl held her hand in front of a ball while the others watched, and {WITCH_NAME}'s swing bent around the hand and hit the ball anyway.",
+          "One evening a prisoner found that girl dead by the pool table in the dark recreation room. She had a straight red mark across her temple, and her glasses lay unbroken on the floor. Everyone believed she had tripped and struck the table's edge.",
+          "At the trial, a girl pointed out that the mark, now a dark bruise, was crossed by a thin clean line shaped like the arm of the glasses. So the glasses had been on her face when she was hit, and whatever hit her had bent around them, as no table edge could. Every girl had seen {WITCH_NAME}'s swing bend around a hand, and they turned to her.",
+          "Her cue had curved around the arm of the glasses into the girl's temple, and the girl fell by the table and died. {WITCH_NAME} pressed the girl's temple to the edge of the table, left the glasses where they had fallen, put the cue back in the rack and went out.",
+          "Long before, in a crowded children's home, she had learned to hit any child before that child could hit her. Every winter morning an older girl shared her coat with her, until one morning the older girl came out in a coat of her own and walked off with the other older girls without a word.",
+          "One afternoon in the prison, the girl in the courtyard caught a ball {WITCH_NAME} had hit, and after that she stopped coming, without a word. {WITCH_NAME} waited in the courtyard with the cue for three afternoons. On the fourth she found the girl alone in the recreation room, watching a film in the dark. When {WITCH_NAME} asked why she no longer came, the girl kept one hand in her sleeve and said, \"No reason.\"",
+          "Sure she had been dropped again, {WITCH_NAME} hit first, swinging the cue at the girl's head.",
+          "Inside that sleeve, the hand that had caught the ball was swollen, and the girl had hidden it so {WITCH_NAME} would never know she had hurt her."
+        ],
+        "epitaph": "Every swing she took landed, and not one kept anyone by her side.",
+        "epithet": "The First Strike",
+        "execution": [
+          "A tall iron ring rises from the execution stand, hung all around with heavy iron balls on chains. She stands chained by one ankle at its center, a pool cue in her hands. The balls swing in at her one after another from every side, and she hits every one away, and every one swings back. Her arms slow, the cue splinters in her hands, and an iron ball swings in and strikes her full in the chest."
+        ],
+        "magic": {
+          "name": "Never-Miss Swing",
+          "text": "Whatever she swings at, she hits, curving around anything in the way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

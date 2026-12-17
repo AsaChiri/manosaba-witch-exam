@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Depender",
+  "copingSub": "DP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Depender",
+  "tag": "DEF-6_DP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate was the girl everyone liked. She became {WITCH_NAME}'s friend and, because {WITCH_NAME} asked her to, decided everything for her. Once, when nobody picked {WITCH_NAME} at the pool table, she swapped how much the girls liked her with how much they liked her friend, so every girl wanted her and none wanted her friend, until her friend laughed and had her swap it back.",
+          "Lately her friend had been sleeping badly. Each evening she left a cup of tea by her bunk while she showered, then drank it with a few drops of sleeping drug.",
+          "One night just before lockup, a girl with a cell to herself asked {WITCH_NAME} to stay with her, and the guards locked them in. In the morning she went back to her own cell and found her friend dead in bed, the empty bottle of sleeping drug beside her. The prisoners believed her friend had drunk it all herself, alone behind a locked door.",
+          "At the trial, a girl checked her friend's phone. {WITCH_NAME} wasn't in her friend's group chat, where every girl had answered her friend's goodnight every night, but on her friend's last night, at lockup, nobody had answered, just as nobody had wanted {WITCH_NAME} at the pool table. Only {WITCH_NAME}'s Magic could have done that.",
+          "She had swapped it again before lockup, so the girl with the cell to herself asked her to stay. That evening, while her friend showered, she had poured most of the drug into the tea, leaving a few drops in the bottle. She had kept the swap until morning, to be liked all night.",
+          "Years before the prison, she had worked in her aunt's lodging house, where her aunt laughed with every lodger, even ones staying a single night, and spoke to her only to give her work. When she asked what she had done wrong, her aunt said, \"Get on with your work.\"",
+          "Weeks before the death, she would not eat while her friend lay sick. After that, her friend laughed with every girl but told her to decide things for herself and to sit somewhere else.",
+          "Once she was well, her friend had written in her notebook, \"She has to learn to live without me. I can't tell her why, or she'll just obey that too.\""
+        ],
+        "epitaph": "All her life she looked for what was wrong with her, and never noticed the one girl who found nothing.",
+        "epithet": "The Last One Picked",
+        "execution": [
+          "A tall wooden figure rose from the execution stand, its arms held wide open. The guards stood her inside its arms. The arms closed around her and pulled her against its chest, and they kept tightening, until the wood creaked and she went still."
+        ],
+        "magic": {
+          "name": "Swapped Affections",
+          "text": "She can trade how much people like someone for how much they like her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

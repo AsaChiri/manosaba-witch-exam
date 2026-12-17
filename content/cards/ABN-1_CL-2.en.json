@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Clinger",
+  "tag": "ABN-1_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} asked her friend so often whether they were still friends that her friend let her tie their little fingers together with a red thread. Girls tugged at it and ran the sword along it, but no one could break it.",
+          "In the lounge, her friend asked her to take it off, and she undid it, and the thread was gone.",
+          "Soon after, a girl from another cell found her friend dead on a log in the forest, under a fallen branch whose break was dark with old rot. Everyone believed the branch had snapped off by itself.",
+          "At the trial, the girl who had lifted the branch said a thin, deep groove ran round it near the break. A branch that snaps by itself leaves no such ring: a thread had been tied tight round it and pulled, and any ordinary thread that thin would have broken first. The only thread no one could break was {WITCH_NAME}'s, and it vanished when she undid it.",
+          "On the afternoon of the death, before her friend came, she had climbed the old tree, tied a cracked branch to herself and hidden in the bushes behind the log. When her friend sat down, she pulled hard, the branch fell on her friend's head, and she undid the thread.",
+          "As a child, she had asked her best friend every evening if they were still best friends, and the girl said, \"Always.\" Then the girl's mother let slip that her daughter spent every afternoon at another girl's house and called that girl her best friend. That evening she asked again, and still heard \"Always.\"",
+          "In the prison, after the thread came off, she followed her friend to the forest and saw her wait alone on the log until the girl from another cell came and took her hand. Asked where she went in the afternoons, her friend said, \"Nowhere. Of course we're still friends.\"",
+          "But before the thread came off, that girl had shown her friend a mark she feared meant she was turning into a witch, and begged her to tell no one and to come without the thread."
+        ],
+        "epitaph": "She could tie herself to anyone, and still never believed the knot would hold.",
+        "epithet": "The Girl Who Asked for Always",
+        "execution": [
+          "A pair of iron shears taller than a girl rises from the execution stand, held level with its blades open. {WITCH_NAME} kneels in chains with her neck between the blades, and a red cord runs from her little finger to the upper handle. A chain draws her tied hand slowly down, and the cord pulls the handle down after it, until the blades meet."
+        ],
+        "magic": {
+          "name": "Red Thread",
+          "text": "She can tie anything she touches to herself with a red thread nothing can cut."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

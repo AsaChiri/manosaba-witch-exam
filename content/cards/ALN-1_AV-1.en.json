@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "During one loud dinner in the dining hall, {WITCH_NAME} silenced the space around her with her Magic, and a plate a girl dropped beside her broke without a sound. After that she kept the silence around her wherever she went.",
+          "Each evening after dinner, her roommate drank her tea alone by the fountain in the courtyard. One evening after dark, a few girls sang together in the second-floor hall, and one of them filmed it. Before lockup, one of the singers went down to call the roommate up and found her face-down in the fountain, with a cut on her forehead and blood on the rim. Everyone believed she had slipped on the wet rim, hit her head and drowned.",
+          "At the trial, the girl who had filmed the singing played the video. Between two songs, while the girls chatted, the splashing of the fountain below stopped for a few minutes and then came back. The girls' voices never stopped, so only the courtyard had gone silent, the way the space around {WITCH_NAME} did. She had been at the fountain in those minutes, while her roommate sat there. Inside her silence, she had slammed the roommate's head against the rim and held her face under the water until she went still.",
+          "Years before, when she was twelve, she had told her twin sister, \"I don't want to sing at the festival,\" and her sister signed them both up to sing together. Whenever she said no, her sister said, \"You only say that because you're scared.\" So she sang, never understood why she wasn't believed, and stopped saying what she felt.",
+          "In the prison, her roommate sat beside her in her silence every night and wrote her notes. One night {WITCH_NAME} wrote, \"Please leave me alone.\" Her roommate wrote back, \"My little sister said that when she wanted me to stay,\" and stayed. When {WITCH_NAME} wrote, \"I mean it,\" her roommate wrote, \"So did she,\" and hugged her.",
+          "She couldn't change cells, and that night, lying awake in her bunk, she decided to kill her."
+        ],
+        "epitaph": "All she ever asked was to be believed the first time she said it.",
+        "epithet": "The Twin Heard Backward",
+        "execution": [
+          "Two giant tin cans joined by a long string rose from the execution stand, with {WITCH_NAME} standing between them. A guard looped the middle of the string once around her neck. A muffled voice came out of one can, too faint for anyone to make out. Then the two cans slid slowly apart across the floor until the string pulled tight around her neck."
+        ],
+        "magic": {
+          "name": "Hush",
+          "text": "She can silence the space around her, so no sound can be heard there."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "One evening, a girl found a prisoner dead on the courtyard path, her head broken open. Beside her hand, shaky marks like letters were scrawled in blood. The dead girl had climbed trees with her siblings and often sat on the upper railing in the evenings, so the prisoners believed she had fallen and scrawled nonsense as she died.",
           "At the trial, a girl pointed out faint bloody letters among dark ones. A finger wet with blood writes each letter fainter than the last, so the letters must have been moved around after they were written. Everyone remembered the dinner when the dead girl guessed aloud what {WITCH_NAME} felt, and {WITCH_NAME} turned the guess into babble.",
           "While she was still alive, the dead girl had written {WITCH_NAME}'s name in her own blood, and from the railing {WITCH_NAME} saw only dark marks in the dusk and scrambled them into nonsense.",

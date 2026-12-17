@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Reliant",
+  "tag": "DEF-3_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} did her chores with things she brought to life, and at supper she left her broom sweeping on its own. Her roommate, the only girl she let near her, often called her the gentlest girl in the prison. The roommate was afraid any girl might turn into a witch, so each evening she climbed the tall library bookcase for a witch-language volume and studied its pictures at a table.",
+          "One evening after supper, the girls, {WITCH_NAME} among them, heard a crash upstairs. They found the roommate dead in the library under the fallen bookcase, with its books spilled around her. They thought it had tipped over while she was climbing it.",
+          "At the trial, a girl who had helped lift the bookcase said its foot had been a step past the dark patch on the floor where it had always stood, with no scratches in between. A bookcase that tips keeps its foot in place, and no one had dragged this one, so it had walked. The girls had only ever seen things move when {WITCH_NAME} told them to.",
+          "On the afternoon of the crash, she had brought the bookcase to life and told it to fall on her roommate when the girl sat down at the table.",
+          "When she was nine, she had said she couldn't stand the girl next door, and the girl's mother had heard her. Her aunt, who had taught her that good girls don't bother anyone, called her a spiteful child in front of the neighbors and apologized to the mother.",
+          "The evening before the crash, the roommate began washing {WITCH_NAME}'s clothes, and {WITCH_NAME} snatched them back and glared. The next day the roommate told her that the pictures in the volume showed gentle girls glaring like that just before they turned into witches, and that at breakfast she would tell the others to watch {WITCH_NAME}. {WITCH_NAME} begged her not to.",
+          "\"They have to know,\" the roommate said."
+        ],
+        "epitaph": "She never let one unkind word out, so in the end her hands said it for her.",
+        "epithet": "The Gentlest Girl in the Prison",
+        "execution": [
+          "A great iron mangle rose from the execution stand, its two rollers as long as a girl is tall. She lay strapped face up on its wooden board, her feet against the rollers. The handle began to turn by itself, and the rollers drew her in feet first, pressing her hips flat, then her chest."
+        ],
+        "magic": {
+          "name": "Many Hands",
+          "text": "She can bring things to life, and they do whatever she tells them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -24,7 +24,10 @@
         "auto": "CL-2"
       },
       "origin": {
-        "auto": "ABN-7"
+        "options": [
+          "ABN-1",
+          "ABN-7"
+        ]
       }
     },
     "ABN|Depender": {
@@ -98,6 +101,14 @@
         "auto": "ABN-1"
       }
     },
+    "ABN|Striker": {
+      "coping": {
+        "auto": "ST-2"
+      },
+      "origin": {
+        "auto": "ABN-1"
+      }
+    },
     "ABN|Trickster": {
       "coping": {
         "auto": "TR-1"
@@ -161,6 +172,22 @@
           "ALN-6",
           "ALN-7"
         ]
+      }
+    },
+    "ALN|Detacher": {
+      "coping": {
+        "auto": "DT-2"
+      },
+      "origin": {
+        "auto": "ALN-1"
+      }
+    },
+    "ALN|Fantasist": {
+      "coping": {
+        "auto": "FA-2"
+      },
+      "origin": {
+        "auto": "ALN-10"
       }
     },
     "ALN|Performer": {
@@ -227,6 +254,14 @@
         "auto": "DEF-6"
       }
     },
+    "DEF|Catastrophizer": {
+      "coping": {
+        "auto": "CA-1"
+      },
+      "origin": {
+        "auto": "DEF-3"
+      }
+    },
     "DEF|Concealer": {
       "coping": {
         "options": [
@@ -247,10 +282,16 @@
     },
     "DEF|Depender": {
       "coping": {
-        "auto": "DP-3"
+        "options": [
+          "DP-1",
+          "DP-3"
+        ]
       },
       "origin": {
-        "auto": "DEF-4"
+        "options": [
+          "DEF-4",
+          "DEF-6"
+        ]
       }
     },
     "DEF|Doomer": {
@@ -317,6 +358,14 @@
       },
       "origin": {
         "auto": "DEF-8"
+      }
+    },
+    "DEF|Self-Reliant": {
+      "coping": {
+        "auto": "SR-1"
+      },
+      "origin": {
+        "auto": "DEF-3"
       }
     },
     "DEF|Watcher": {
@@ -439,7 +488,26 @@
         "auto": "SS-1"
       },
       "origin": {
-        "auto": "ED-4"
+        "options": [
+          "ED-4",
+          "ED-9"
+        ]
+      }
+    },
+    "ED|Sovereign": {
+      "coping": {
+        "auto": "SV-2"
+      },
+      "origin": {
+        "auto": "ED-1"
+      }
+    },
+    "ED|Watcher": {
+      "coping": {
+        "auto": "WT-2"
+      },
+      "origin": {
+        "auto": "ED-1"
       }
     },
     "FAI|Avoider": {
@@ -455,7 +523,10 @@
         "auto": "CA-1"
       },
       "origin": {
-        "auto": "FAI-1"
+        "options": [
+          "FAI-1",
+          "FAI-5"
+        ]
       }
     },
     "FAI|Concealer": {
@@ -502,6 +573,14 @@
     "FAI|Self-Soother": {
       "coping": {
         "auto": "SS-3"
+      },
+      "origin": {
+        "auto": "FAI-3"
+      }
+    },
+    "FAI|Sovereign": {
+      "coping": {
+        "auto": "SV-3"
       },
       "origin": {
         "auto": "FAI-3"
@@ -583,6 +662,14 @@
         ]
       }
     },
+    "MB|Thrill-Seeker": {
+      "coping": {
+        "auto": "TS-3"
+      },
+      "origin": {
+        "auto": "MB-9"
+      }
+    },
     "MB|Trickster": {
       "coping": {
         "auto": "TR-2"
@@ -614,6 +701,14 @@
           "MB-6",
           "MB-7"
         ]
+      }
+    },
+    "POW|Catastrophizer": {
+      "coping": {
+        "auto": "CA-4"
+      },
+      "origin": {
+        "auto": "POW-3"
       }
     },
     "POW|Clinger": {
@@ -681,6 +776,14 @@
         ]
       }
     },
+    "VC|Detacher": {
+      "coping": {
+        "auto": "DT-4"
+      },
+      "origin": {
+        "auto": "VC-2"
+      }
+    },
     "VC|Perfectionist": {
       "coping": {
         "auto": "PF-2"
@@ -700,6 +803,14 @@
     "VC|Ruminator": {
       "coping": {
         "auto": "RU-2"
+      },
+      "origin": {
+        "auto": "VC-5"
+      }
+    },
+    "VC|Self-Punisher": {
+      "coping": {
+        "auto": "SP-2"
       },
       "origin": {
         "auto": "VC-5"
@@ -725,52 +836,45 @@
     "ABN|Resigned": "ABN|Ruminator",
     "ABN|Self-Punisher": "ABN|Ruminator",
     "ABN|Sovereign": "ABN|Trickster",
-    "ABN|Striker": "ABN|Wall-of-Anger",
     "ABN|Thrill-Seeker": "ABN|Self-Soother",
     "ALN|Avenger": "ALN|Wall-of-Anger",
-    "ALN|Catastrophizer": "ALN|Performer",
+    "ALN|Catastrophizer": "ALN|Fantasist",
     "ALN|Depender": "ALN|Clinger",
-    "ALN|Detacher": "ALN|Self-Soother",
     "ALN|Doomer": "ALN|Resigned",
-    "ALN|Fantasist": "ALN|Performer",
-    "ALN|Perfectionist": "ALN|Performer",
-    "ALN|Ritualist": "ALN|Performer",
+    "ALN|Perfectionist": "ALN|Fantasist",
+    "ALN|Ritualist": "ALN|Fantasist",
     "ALN|Ruminator": "ALN|Resigned",
     "ALN|Self-Punisher": "ALN|Resigned",
     "ALN|Striker": "ALN|Wall-of-Anger",
     "ALN|Thrill-Seeker": "ALN|Self-Soother",
     "ALN|Trickster": "ALN|Wall-of-Anger",
-    "ALN|Watcher": "ALN|Performer",
+    "ALN|Watcher": "ALN|Fantasist",
     "DEF|Avoider": "DEF|Concealer",
     "DEF|Caretaker": "DEF|Pleaser",
-    "DEF|Catastrophizer": "DEF|Perfectionist",
-    "DEF|Clinger": "DEF|Pleaser",
+    "DEF|Clinger": "DEF|Depender",
     "DEF|Detacher": "DEF|Concealer",
     "DEF|Resigned": "DEF|Self-Punisher",
     "DEF|Ritualist": "DEF|Perfectionist",
     "DEF|Ruminator": "DEF|Doomer",
-    "DEF|Self-Reliant": "DEF|Concealer",
     "DEF|Self-Soother": "DEF|Concealer",
     "DEF|Sovereign": "DEF|Performer",
     "DEF|Striker": "DEF|Avenger",
     "DEF|Thrill-Seeker": "DEF|Concealer",
     "DEF|Trickster": "DEF|Avenger",
     "DEF|Wall-of-Anger": "DEF|Avenger",
-    "ED|Catastrophizer": "ED|Fantasist",
+    "ED|Catastrophizer": "ED|Watcher",
     "ED|Clinger": "ED|Caretaker",
     "ED|Depender": "ED|Caretaker",
-    "ED|Perfectionist": "ED|Fantasist",
+    "ED|Perfectionist": "ED|Watcher",
     "ED|Pleaser": "ED|Caretaker",
     "ED|Resigned": "ED|Doomer",
-    "ED|Ritualist": "ED|Fantasist",
+    "ED|Ritualist": "ED|Watcher",
     "ED|Ruminator": "ED|Doomer",
     "ED|Self-Reliant": "ED|Concealer",
-    "ED|Sovereign": "ED|Performer",
     "ED|Striker": "ED|Avenger",
     "ED|Thrill-Seeker": "ED|Self-Soother",
     "ED|Trickster": "ED|Avenger",
     "ED|Wall-of-Anger": "ED|Avenger",
-    "ED|Watcher": "ED|Fantasist",
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Caretaker": "FAI|Striker",
     "FAI|Clinger": "FAI|Striker",
@@ -783,7 +887,6 @@
     "FAI|Ruminator": "FAI|Concealer",
     "FAI|Self-Punisher": "FAI|Concealer",
     "FAI|Self-Reliant": "FAI|Concealer",
-    "FAI|Sovereign": "FAI|Performer",
     "FAI|Thrill-Seeker": "FAI|Self-Soother",
     "FAI|Wall-of-Anger": "FAI|Trickster",
     "FAI|Watcher": "FAI|Catastrophizer",
@@ -791,7 +894,7 @@
     "MB|Caretaker": "MB|Striker",
     "MB|Clinger": "MB|Striker",
     "MB|Depender": "MB|Striker",
-    "MB|Detacher": "MB|Concealer",
+    "MB|Detacher": "MB|Thrill-Seeker",
     "MB|Doomer": "MB|Self-Reliant",
     "MB|Fantasist": "MB|Avenger",
     "MB|Perfectionist": "MB|Watcher",
@@ -801,13 +904,11 @@
     "MB|Ritualist": "MB|Watcher",
     "MB|Ruminator": "MB|Self-Reliant",
     "MB|Self-Punisher": "MB|Self-Reliant",
-    "MB|Self-Soother": "MB|Concealer",
+    "MB|Self-Soother": "MB|Thrill-Seeker",
     "MB|Sovereign": "MB|Avenger",
-    "MB|Thrill-Seeker": "MB|Concealer",
     "POW|Avenger": "POW|Depender",
     "POW|Avoider": "POW|Ruminator",
     "POW|Caretaker": "POW|Clinger",
-    "POW|Catastrophizer": "POW|Perfectionist",
     "POW|Concealer": "POW|Ruminator",
     "POW|Detacher": "POW|Ruminator",
     "POW|Doomer": "POW|Ruminator",
@@ -824,18 +925,16 @@
     "POW|Thrill-Seeker": "POW|Ruminator",
     "POW|Trickster": "POW|Depender",
     "POW|Wall-of-Anger": "POW|Depender",
-    "POW|Watcher": "POW|Perfectionist",
+    "POW|Watcher": "POW|Catastrophizer",
     "VC|Avenger": "VC|Perfectionist",
     "VC|Caretaker": "VC|Clinger",
     "VC|Concealer": "VC|Avoider",
     "VC|Depender": "VC|Clinger",
-    "VC|Detacher": "VC|Thrill-Seeker",
     "VC|Doomer": "VC|Ruminator",
     "VC|Fantasist": "VC|Perfectionist",
     "VC|Performer": "VC|Perfectionist",
     "VC|Pleaser": "VC|Clinger",
     "VC|Ritualist": "VC|Perfectionist",
-    "VC|Self-Punisher": "VC|Resigned",
     "VC|Self-Reliant": "VC|Avoider",
     "VC|Self-Soother": "VC|Thrill-Seeker",
     "VC|Sovereign": "VC|Perfectionist",

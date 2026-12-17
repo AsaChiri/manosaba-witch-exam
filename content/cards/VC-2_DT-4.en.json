@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Detacher",
+  "copingSub": "DT-4",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Detacher",
+  "tag": "VC-2_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, a girl walking down the cell corridor looked through a barred cell door and saw a prisoner hanging by her scarf from the upper bunk. The cell had been locked all night, with the prisoner alone inside. {WITCH_NAME} showed the others a message the dead girl's phone had sent her in the night: \"I'm sorry for everything.\" The prisoners believed the girl had hanged herself.",
+          "At the trial, one girl noticed that the message was typed, though every other message from that phone had been spoken. The dead girl's notebooks held only drawings, because she had never been able to write and had kept that hidden. No one could have got into her locked cell, so someone else must have moved her hands, and {WITCH_NAME}'s Magic let her live in other girls' bodies.",
+          "The night before, {WITCH_NAME} had lain down on her own bunk and taken over the dead girl's body in that locked cell. With the girl's hands, she typed the message on the girl's phone and sent it to herself. Then she tied the girl's scarf to the upper bunk, looped it around the girl's neck, and left the body once it hung limp.",
+          "Before the prison, {WITCH_NAME} had been a diver who trusted her breath to last as long as it always had, until one day on the seabed, with breath to spare, she fainted without warning.",
+          "In the prison, she left her thin body lying on her bunk and lived in other girls' bodies while they gladly dozed. Then one day the dead girl, whose Magic woke anyone she touched, found {WITCH_NAME}'s body lying empty and touched it awake, pulling her back inside. {WITCH_NAME} stood up and fainted on the spot, without warning. She begged the girl to leave her body alone, but the girl only said, \"Every time I find it empty, I'll wake it up, so it eats.\""
+        ],
+        "epitaph": "Her body never failed her again; she never gave it the chance.",
+        "epithet": "The Diver Who Fled Her Own Body",
+        "execution": [
+          "Above {WITCH_NAME}, an iron diving helmet with no air hose rose from the execution stand. The guards lowered it over her head and bolted it to an iron collar on her shoulders. She tried to slip out of her body with her Magic, but she stayed where she was. Each breath fogged the small glass window more thickly, until the fog on the glass stopped coming and going."
+        ],
+        "magic": {
+          "name": "Possession",
+          "text": "She can possess anyone and live in their body, leaving her own lying empty."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Sovereign",
+  "copingSub": "SV-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Sovereign",
+  "tag": "ED-1_SV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At supper one evening, {WITCH_NAME} wanted more tea, and her Magic made her roommate's hands pour it again while the roommate laughed. At a later supper, her Magic made those hands pour again, but this time the roommate kept her face turned away and left without a word, and {WITCH_NAME} called after her, \"You are just like my mother.\"",
+          "Late the next afternoon, {WITCH_NAME} called the others to the cell she shared with the roommate. The roommate lay dead on her bunk beside an empty sleeping-drug bottle and a note in her handwriting that read, \"I can't bear it any longer. I'm sorry,\" with {WITCH_NAME}'s name below the words. Everyone believed that the roommate had taken the drug herself and had apologized to the girl she had stopped speaking to.",
+          "At the trial, a girl saw that the name stood alone at the right end of the last line, just like the name at the bottom of the letter above {WITCH_NAME}'s bunk, the one to her mother that the roommate had written out and signed for her. So the roommate's hand had not written to {WITCH_NAME} but signed for her again, and everyone had seen {WITCH_NAME}'s Magic make those hands pour for her again.",
+          "On the morning of the day the roommate died, {WITCH_NAME} had emptied the bottle into the cup of water by the roommate's bunk. After lunch, as the roommate lay drowsy, {WITCH_NAME} used her Magic to make the roommate's hand write down her words, just as that hand had once written her letter. Then {WITCH_NAME} left the note and the bottle beside the roommate.",
+          "Before the prison, she was a washerwoman's daughter. She burned her hand at the washtubs, and her mother held her all evening, leaving the washing undone. A customer took their washing elsewhere, and after that, whenever she was hurt or sick and called out, her mother kept scrubbing.",
+          "In the prison, the roommate poured her tea at their first supper. Later, when she lay in their cell with a fever and asked the roommate for tea again and again, the roommate turned to the wall without a word.",
+          "Before that fever, the roommate had found a mark on her wrist and written in her notebook, \"If I am turning into a witch, I must keep away from her.\""
+        ],
+        "epitaph": "Every hand that had once been kind would move for her again, but none would turn back to her.",
+        "epithet": "The Girl Who Was Held Once",
+        "execution": [
+          "A great iron laundry mangle rises from the execution stand, with two wooden rollers as long as a girl is tall and a large wheel at its side. {WITCH_NAME} lies strapped to its board, her feet against the rollers. The wheel starts to turn by itself, and the rollers draw in her feet and legs and press them flat. She cries for it to stop, but the wheel keeps turning until the rollers take her chest and close over her head."
+        ],
+        "magic": {
+          "name": "Once More",
+          "text": "She can make anyone do again for her anything they once did for her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

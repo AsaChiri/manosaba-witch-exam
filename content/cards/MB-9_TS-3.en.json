@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Thrill-Seeker",
+  "copingSub": "TS-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-9",
+  "style": "Thrill-Seeker",
+  "tag": "MB-9_TS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} walked up walls and across ceilings, out of the other girls' reach, and she slept clinging to the ceiling of her cell. Every evening her roommate washed the other girls' clothes in a tub in the shower room.",
+          "One evening a girl in the lounge, facing the shower room door, saw the roommate go in and saw no one go in or out after her. Later she went in to shower and found the roommate alone, face-down and dead in the tub with a bump on her head, and she ran out to fetch the others. They believed the roommate had slipped on the soapy floor, hit her head on the tub and drowned.",
+          "At the trial, one girl said she had seen faint soapy shoe prints on the ceiling, in a line from above the tub to above the door. Someone had walked across it while the roommate washed the clothes, and only {WITCH_NAME} walked on ceilings.",
+          "That evening, before the roommate came, she had climbed onto the shower room ceiling. In the steam she dropped onto the roommate, struck the roommate's head against the tub and held her face in the soapy water until the roommate died, then rinsed her shoes under the shower and climbed back up. When the girl from the lounge ran out, {WITCH_NAME} crossed the ceiling to the door, climbed down and went out to the courtyard.",
+          "Before the prison, she had grown up among strangers in a crowded lodging house. The one night she slept deeply, the lodger in the next bed took her tin of coins, and after that she slept on the roof.",
+          "In the prison, her roommate begged her for weeks to sleep in a bunk bed, afraid she would fall. A few nights before the death, she gave in and left her coat on the bedpost, its pockets full of apples she had saved. The next morning was cold, and while she slept, the roommate wore the coat to breakfast, gave the apples to the other girls and laughed, \"Now the two of us share everything!\" {WITCH_NAME} took the coat back without a word and decided to kill her before she could take anything more.",
+          "The roommate was the youngest of nine children on a farm, where clothes and food went to whoever needed them. And that morning had been cold."
+        ],
+        "epitaph": "She held on so tightly that her hands were never free to take what was offered.",
+        "epithet": "The Hands That Never Let Go",
+        "execution": [
+          "In the trial court an iron canopy stands on four posts, with iron spikes covering the posts and the floor beneath. She is pressed against its underside and, using her Magic, clings there upside down above the spikes. A fire is lit on top of the canopy, and the iron under her hands and knees grows hot. She holds on while her hands burn. Then she lets go and falls onto the spikes, and they run through her."
+        ],
+        "magic": {
+          "name": "Wall-Crawling",
+          "text": "She can climb any wall or ceiling and cling to it anywhere, even upside down."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
