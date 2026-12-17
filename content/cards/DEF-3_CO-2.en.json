@@ -1,0 +1,36 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Concealer",
+  "tag": "DEF-3_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night {WITCH_NAME} measured out her roommate's sleeping drug and sat with her until she fell asleep, and her roommate called her the kindest girl. Once, when a film frightened her roommate, she laid her shawl over the projector, and the projector vanished.",
+          "One evening she went to sleep as a guest in the next cell, where the girl living there had a free bunk. Before lockup, that girl saw {WITCH_NAME}'s roommate tie a red ribbon from her own bunk to the bottom of one of the door bars, the way her own mother used to at home to keep harm away.",
+          "When the cells were unlocked the next morning, the roommate was found dead in her bunk with her sleeping drug beside her. Everyone believed she had measured it herself for the first time and taken too much.",
+          "At the trial, the girl from the next cell said the red ribbon was already snapped and lying on the floor before anyone opened the roommate's door. Only the locked door swinging open in the night could have snapped it.",
+          "That night, unseen by the guards, {WITCH_NAME} had laid her shawl over the lock of the cell she was sleeping in, and the lock vanished. She slipped out, shut the door and took the shawl away. She did the same at her roommate's door, pressed the pillow over her roommate's face as she slept, and came back the same way.",
+          "Years before, when she was nine, she had whispered at a wake that she wished the weeping widow would be quiet. The widow never heard, but {WITCH_NAME}'s mother led her over and made her apologize to the widow in front of all the mourners. After that she met every mourner with the same gentle smile.",
+          "One night in the prison, woken for the third time, {WITCH_NAME} muttered into her pillow that she was sick of her roommate. At breakfast her roommate, who had heard, asked in front of everyone for {WITCH_NAME} to sleep in another cell for now.",
+          "After lockup that night, a message came from her roommate: \"Thank you for going. I measured my drug myself. I can sleep now.\" She read it and saw that no smile would ever make her roommate think her good again, and she decided to kill her.",
+          "Her roommate had only asked her to sleep somewhere else because her own father used to mutter like that and then hit her."
+        ],
+        "epitaph": "Nothing she covered was ever really gone; it only waited under the cloth for her.",
+        "epithet": "The Girl with the Same Gentle Smile",
+        "execution": [
+          "A tall wooden box with narrow slits in its sides rose from the floor. {WITCH_NAME} was shut inside it standing up, with only her face showing through a hole in the top. A cloth was thrown over the box and pulled away again, and she was still there. Then long swords slid in through the slits, one after another, and her face kept the same gentle smile."
+        ],
+        "magic": {
+          "name": "Vanishing Cloth",
+          "text": "Anything she covers with a cloth vanishes until she takes the cloth away."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
