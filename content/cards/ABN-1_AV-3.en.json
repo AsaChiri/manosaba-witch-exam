@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Avoider",
+  "tag": "ABN-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon a girl sat alone under a courtyard tree whose leaves hid her from the upper railing. {WITCH_NAME}, who could tell the girls what lay in sealed boxes or behind shut doors and was always right, used to sit with her but had stopped coming.",
+          "One afternoon a dead branch fell from the tree. Days later, girls found her dead there, the top of her head crushed, torn leaves over her and a thick dead branch beside her. They believed another branch had fallen on her.",
+          "At the trial, a girl who played pool well said she had seen woodlice crawl out from under the branch's bark. She had grown up cutting wood, and she said they live only in dead wood left on the ground, not in trees, so someone had brought the branch there. It had come through the leaves, so it had been dropped, not swung, and only the upper railing stood above the tree. Whoever dropped it had seen her through the leaves, and the court turned to {WITCH_NAME}.",
+          "That day she had carried the branch from the forest up to the railing, looking through the walls ahead so that no one would see her, and dropped it on the girl's head.",
+          "When she was small, she and the girl next door promised to learn to skate together on a pond once it froze. On the first morning the pond was frozen, she found the girl already skating with others, and the girl never mentioned the promise again.",
+          "Weeks before the death, the girl under the tree asked her every day if they could learn to play pool together, and every day she said, \"Tomorrow.\" One afternoon she finally went to the recreation room, looked through the door, and saw the girl laughing as the pool player guided her hands on the cue. She did not go in. That evening the girl said, \"We'll start whenever you're ready,\" and said nothing about the lessons.",
+          "She had asked for them in secret, so that one day she could put the cue in {WITCH_NAME}'s hands and teach her herself."
+        ],
+        "epitaph": "She could see through any door, but not the kindness kept behind one.",
+        "epithet": "Always Tomorrow",
+        "execution": [
+          "A glass tank full of water, with a glass lid over it, rises from the execution stand, and {WITCH_NAME} stands on the lid. She does not move, yet cracks spread across the glass to her feet. The lid breaks, and she drops into the water. A second glass lid slides shut above her. Her hands press against its underside as the water fills her mouth."
+        ],
+        "magic": {
+          "name": "X-Ray Vision",
+          "text": "She can see through walls, doors, boxes and anything else, as if they were glass."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

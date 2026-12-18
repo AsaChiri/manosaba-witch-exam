@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avoider",
+  "copingSub": "AV-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Avoider",
+  "tag": "MB-2_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The other prisoners had often watched {WITCH_NAME} turn invisible when a quarrel started near her.",
+          "One afternoon, two prisoners picking flowers in the flower field saw her roommate come alone, sit down with an apple and lie back among the flowers, out of sight. When they went over, she was dead with the apple in her mouth, and everyone believed she had choked.",
+          "At the trial, one of the two recalled that the dead girl had charcoal fingerprints on her lip but none on her hands. So someone else's hand had pressed over her mouth, and since no one else had come into the field, that someone had been invisible, as {WITCH_NAME} could make herself.",
+          "She had wiped her hands after drawing, but once invisible she could not see the charcoal left on her fingers. She had followed her roommate out there and, as the girl chewed, covered her mouth and nose.",
+          "Long before the prison, she had told only her best friend that she still slept with a candle lit because she was afraid of the dark, and asked her to tell no one. The friend, who sang ballads in the market, sang one about it there, and the whole town knew.",
+          "In the prison, her roommate was the eldest of ten children who kept nothing from each other, and the two talked every night. One night she showed only her roommate a sketchbook of drawings of the other prisoners, which she had made in charcoal while she sat invisible among them. The next day, as {WITCH_NAME} stood by unseen, her roommate told the others that {WITCH_NAME} sat among them drawing them, and asked them to talk to her because she was shy.",
+          "That night, the last before the flower field, she asked her roommate to tell no one anything else. Her roommate just smiled and said, \"Friends hide nothing from each other.\""
+        ],
+        "epitaph": "All she ever wanted was one friend who would see her and keep what she saw.",
+        "epithet": "The Unseen Portraitist",
+        "execution": [
+          "A drawing board rose from the execution stand with {WITCH_NAME} strapped upright against its white paper. A giant eraser swung down and pressed into her chest, then rubbed back and forth across her, pressing harder with each stroke. At last it rubbed up over her face and ground her head into the board, and when it swung away, the paper was blank."
+        ],
+        "magic": {
+          "name": "Invisibility",
+          "text": "She can turn herself invisible whenever she likes, so no one around her can see her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

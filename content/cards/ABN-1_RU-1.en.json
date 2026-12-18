@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ruminator",
+  "tag": "ABN-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} watched a film in the recreation room beside a friend who had grown up barefoot and wore her shoes with the heels trodden flat. Whenever her friend got up to leave, {WITCH_NAME}'s Magic held her feet until she laughed and said goodbye.",
+          "One night, when her friend went out, {WITCH_NAME} slept on the sofa in front of everyone and was still asleep when the film ended. Then a girl heading down the stairs found {WITCH_NAME}'s friend dead and barefoot at the bottom, and everyone believed the friend had tripped on her trodden-down shoes.",
+          "At the trial, the girl who had found her said the shoes had been standing upright on the stairs, one on the third step and one on the fourth. Shoes fly off a girl who tumbles, but these had stood as if the friend's feet had stopped dead mid-step while her body went on, the way the other girls had seen {WITCH_NAME}'s Magic stop her friend's feet every evening.",
+          "{WITCH_NAME} had only pretended to sleep. She followed her friend through the dark recreation room to its doorway, and as her friend started down the stairs, she stopped her friend's feet. Her friend pitched headlong out of sight, and {WITCH_NAME} went straight back to the sofa.",
+          "Long before she came to the prison, when she was a child, she had flown on the trapeze in a travelling circus, and every night an older girl had caught her by the wrists. Then, at a crossroads, the older girl's wagon took a different road and never came back, and the older girl never said goodbye.",
+          "In the weeks before that night, her friend had started slipping out without a word while {WITCH_NAME} dozed, and when {WITCH_NAME} asked where she went, her friend only said, \"Nowhere.\"",
+          "All that time, her friend had been sitting in her own cell drawing a present for {WITCH_NAME}: {WITCH_NAME} on a trapeze, with the friend's own hands catching her by the wrists."
+        ],
+        "epitaph": "She made everyone say goodbye, and let go of the one girl who never meant to.",
+        "epithet": "The Flyer No One Said Goodbye To",
+        "execution": [
+          "An iron trapeze rises high, and on a second one across from it hangs an iron figure with its hands held out. She hangs from the first bar, chained by the wrists, as the two swing toward each other. At the top of the swing the chains open and she flies. The iron hands close a moment too late, on empty air, and she falls toward a bed of iron spikes."
+        ],
+        "magic": {
+          "name": "Last Word",
+          "text": "No one can walk away from her until they have said goodbye."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
