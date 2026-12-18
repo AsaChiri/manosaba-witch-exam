@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Doomer",
+  "copingSub": "DM-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Doomer",
+  "tag": "POW-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter evening, her roommate took her into the forest for dead wood. She came back alone, said her roommate was gathering more, and watched a film in the recreation room. When it began to snow, a girl asked the roommate in the group chat where she was, and the roommate's phone answered: \"Still getting wood in the forest. Back before lockup.\"",
+          "In the morning the girls found the roommate dead under the trees, buried in snow, with a dead branch across her head and her phone in her pocket. They believed a branch heavy with snow had broken off and fallen on her after she replied.",
+          "At the trial, a girl who had helped lift the body said the ground under it had no snow. So the roommate had died before the snow and before the reply, and that reply had cleared no one but {WITCH_NAME}, who never left the film.",
+          "Under the trees, she had brought a dead branch down on her roommate's head, and during the film she had drawn the dead girl's phone into her hand, typed the reply and let it go.",
+          "Before the prison, her elder brother chose her clothes, her meals and her days. When she was fourteen, he gave her a coin at the town fair to spend as she liked, and she walked past every stall until the fair closed.",
+          "In the prison she never asked anyone for anything: when she wanted to read another girl's book, she pulled it into her hand with her Magic, and it flew back to the girl when she let go. Each morning she stood at the bowl of apples for a long time before picking one, until her roommate, once a nursemaid, began handing her one first.",
+          "Under the trees, her roommate had said, \"From now on I will choose everything for you, so you never have to stand at that bowl again.\""
+        ],
+        "epitaph": "Nothing she ever held stayed in her hand, not even one choice of her own.",
+        "epithet": "The Little Sister Who Never Asked",
+        "execution": [
+          "A painted fairground wheel rose with {WITCH_NAME} strapped across it and began to spin. A wooden arm threw knives one by one, and they stuck in the wood around her until the last one sank into her chest."
+        ],
+        "magic": {
+          "name": "Without Asking",
+          "text": "She can pull anyone's things into her hand from anywhere, and they go back when she lets go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

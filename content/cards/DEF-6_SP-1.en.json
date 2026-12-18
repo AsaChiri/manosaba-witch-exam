@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Punisher",
+  "tag": "DEF-6_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When girls asked about her Magic, {WITCH_NAME} repeated what they had said of her in rooms she was not in, and told them it heard only what was said about her.",
+          "One evening a girl said in her cell, \"She's late coming back down from changing her bandage,\" and then went up and found her roommate dead on the medical room floor, beside a fallen stool under the bandage shelf.",
+          "{WITCH_NAME} said she had lain on her bunk all evening in the next cell, and she repeated the roommate's words exactly. Everyone believed she had been there, and that the dead girl had fallen from the stool reaching for bandages.",
+          "At the trial, a girl opened the dead girl's clenched hand and found a button from {WITCH_NAME}'s sleeve. So {WITCH_NAME} had not been on her bunk, and her Magic had heard the roommate talking about the dead girl.",
+          "That evening she had followed the girl into the medical room and pushed her down hard. The girl caught at her sleeve, struck her head on the bed frame and fell on that hand. {WITCH_NAME} laid a stool on its side under the shelf and listened through her Magic for anything said about the girl until she heard the roommate's words.",
+          "Years before, her grandmother had raised her and her cousins; she called each cousin by a pet name but called {WITCH_NAME} only by her name, and when {WITCH_NAME} asked why, she told her not to be silly.",
+          "In the prison, the girl who died laughed with everyone at meals, but every evening she walked alone with {WITCH_NAME} in the courtyard. Then she stopped being alone with {WITCH_NAME}, though she still laughed with everyone at meals. On the day she died, {WITCH_NAME} told her, \"I know it's something in me,\" and the girl said only, \"It isn't you. Keep away from me.\"",
+          "The girl had found a dark mark on her arm, taken it for the first sign of turning into a witch and hidden it under a bandage, and she had kept away from {WITCH_NAME} for fear of what she might do to her if she herself turned into one."
+        ],
+        "epitaph": "She heard every word ever said about her, except the one she was waiting for.",
+        "epithet": "Her Own Accuser",
+        "execution": [
+          "A wooden gallows rises from the execution stand, with a noose hanging over a trapdoor and a lever beside it. Guards stand her on the trapdoor and put the noose around her neck. A wooden hangman with a blank face rises beside her and reaches for the lever. Before its hand gets there, she pulls the lever herself. The trapdoor drops open, and the noose snaps tight as she falls."
+        ],
+        "magic": {
+          "name": "Behind Her Back",
+          "text": "She hears whatever is said about anyone she thinks of, no matter where it is said."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
