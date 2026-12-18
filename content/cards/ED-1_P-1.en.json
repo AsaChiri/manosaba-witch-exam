@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Performer",
+  "tag": "ED-1_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} filled the lounge with images of herself and danced until every girl was watching. Whenever her images filled a room, her roommate shut her eyes and felt her way out along the wall. Her roommate played pool every evening until just before lockup, then ran down to their cell.",
+          "One night just before lockup, girls in the cell corridor heard a crash and found her dead at the foot of the stairs. They believed she had slipped while running down.",
+          "At the trial, a prisoner pointed out blue chalk marks at hand height along the wall of the trial-court corridor, ending at the top of the stairs; the dead girl's fingertips were blue with chalk from the pool cues. She had felt her way there with her eyes shut, through a corridor full of {WITCH_NAME}'s images. {WITCH_NAME} had been waiting at the top and pushed her down, then walked into the dining hall, and only there did she let the images fade.",
+          "Long before the prison, whenever {WITCH_NAME} got hurt, she went into her father's workshop and stood silently where she could be seen in whatever mirror he was silvering. He looked at her in the glass, said, \"Not now,\" and did not turn round.",
+          "In the prison, her roommate bandaged her scrapes and mended her torn clothes. On the morning of the day her roommate died, {WITCH_NAME} cut her palm on a broken cup and, without a word, filled their cell with images of herself, each one holding up a bleeding palm. Her roommate shut her eyes and felt her way out along the wall.",
+          "The images made her sick, but so as not to spoil the dancing, she had only ever told {WITCH_NAME} that she didn't like shows."
+        ],
+        "epitaph": "She could make every wall show her pain, but never once learned to say it out loud.",
+        "epithet": "The Girl in Every Mirror",
+        "execution": [
+          "A tall pane of glass in a wooden frame rose in the trial court, and she stood strapped upright a hand's breadth behind it, facing the glass. An iron ladle full of molten silver hung above the frame. The ladle tipped, and the silver poured down between her and the glass, rising over her chest, then over her face. From the front, the spectators saw only themselves in the glass."
+        ],
+        "magic": {
+          "name": "Gallery of Me",
+          "text": "She can make every surface around her show her, life-sized and moving as she moves."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
