@@ -1,0 +1,36 @@
+{
+  "cell": "ED|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Wall-of-Anger",
+  "tag": "ED-1_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl asked {WITCH_NAME} what was wrong, black-and-white quills burst out all over her and the girl drew back.",
+          "Her roommate liked shooting the crossbow from the sofa in the lounge and kept it loaded beside her. Once it slid off and fired into the ceiling.",
+          "One afternoon a prisoner found the roommate dead there, with a bolt in her chest and the crossbow at her feet. Everyone believed it had slipped and fired again.",
+          "But when they lifted her, they found a small hole through the cushion and a black-and-white quill tip in the wood beneath. The bolt had stopped inside her, and only {WITCH_NAME} grew such quills.",
+          "That afternoon she had found the roommate alone and, for the first time, held out her arms. As the roommate hugged her, she grew a long quill from her chest through the roommate's heart and drew it back. She never saw its tip snap off in the sofa frame. Then she pushed a bolt into the wound and dropped the crossbow.",
+          "Before the prison, she had shared a bed with her older sister, who got up before dawn to bake. Every night one winter when she was sick, she shook her sister's shoulder and asked for water, and her sister pulled the blanket over her own head. After that she slept on the floor and asked no one for anything.",
+          "On one of her first nights in the prison, her roommate woke to her sobbing, climbed down and sat beside her without a word. After that, the roommate was the only one she let near her.",
+          "Weeks later, feverish in the locked cell, she called up for water again and again, and the roommate never stirred. In the morning she asked, \"Didn't you hear me?\" and the roommate said, \"I slept right through.\" She was sure the roommate had heard and lain still, as her sister once had. She had to spend every night locked in with the roommate, so she decided to kill her.",
+          "But the roommate was worn out from waking at every sound, and she had been taking the sleeping drug each evening without telling her. That night she had swallowed it before climbing to the upper bunk."
+        ],
+        "epitaph": "After all those years she called out once more, and the girl above her was only asleep.",
+        "epithet": "The Porcupine Who Asked for Nothing",
+        "execution": [
+          "A tall wooden bunk bed rises from the execution stand, and she lies strapped on her back on its lower bunk. The upper bunk begins to sink slowly toward her. Quills burst out all over her and snap one by one against its boards. It presses down on her chest and keeps sinking until it lies flat on the lower bunk."
+        ],
+        "magic": {
+          "name": "Bristle",
+          "text": "She can grow sharp quills anywhere on her body and pull them back in."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

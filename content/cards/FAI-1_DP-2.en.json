@@ -1,0 +1,31 @@
+{
+  "cell": "FAI|Depender",
+  "copingSub": "DP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Depender",
+  "tag": "FAI-1_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, red-haired {WITCH_NAME} trusted no choice of her own, so each day she asked a fisher's daughter what to do, and did it. She never went into the lake past her knees and said she could not swim, so every evening she waited on the shore while the fisher's daughter swam far out. Once, told to skip a stone, she made it skip exactly as many times as the fisher's daughter's stones did, while the others watched.",
+          "One evening she ran into the dining hall soaked, saying the fisher's daughter had gone under far out and she had waded in after her up to her chin. A girl who could swim dived there, into deep water, and brought the fisher's daughter up drowned. The others believed she had drowned alone, too far out for a girl who couldn't swim to reach her.",
+          "At the trial, a girl noticed red hairs caught tight in the drowned girl's fist. On the shore that evening, {WITCH_NAME} had called out to the fisher's daughter to ask whether she should swim. Told to, she swam out with the fisher's daughter's own skill, held her under, pulled her own hair free of the fist, and swam back.",
+          "Years before, in a mountain town, she had practised in the bell tower every evening and rung the feast-day bells alone without a single slip, and her father, the town's bell-ringer, told the priest she had just been lucky with the ropes. In the prison, after that first stone, she practised alone on the shore each morning before the others came. On the afternoon of the drowning, told to skip a stone, she threw without her Magic, and the stone skipped more times than any stone the fisher's daughter had ever thrown. The fisher's daughter turned to the others. \"That's just my throw, borrowed,\" she said. \"And a lucky stone.\""
+        ],
+        "epitaph": "Once, a single stone had been all her own, and no one believed it.",
+        "epithet": "The Bell-Ringer's Lucky Daughter",
+        "execution": [
+          "A bronze church bell taller than two girls hangs from a wooden frame on the execution stand. Inside it, iron bands hold her upright against the bronze wall. The bell begins to swing, back and forth, the way it would on a feast day. The heavy iron clapper swings across and strikes her head against the bronze, and the bell rings out."
+        ],
+        "magic": {
+          "name": "By Your Word",
+          "text": "When someone tells her to do something, she does it exactly as well as they could."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

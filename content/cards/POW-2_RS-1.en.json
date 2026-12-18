@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Resigned",
+  "copingSub": "RS-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Resigned",
+  "tag": "POW-2_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening one girl washed the other prisoners' clothes in a tub of water in the shower room.",
+          "Once, at breakfast in the dining hall, {WITCH_NAME} told a girl pouring tea to keep still, and by her Magic the girl kept still with her hand in the steam of the teapot until {WITCH_NAME} let her go.",
+          "One evening a girl who came to shower found the girl who did the washing slumped over the tub with her face in the water, on a floor slick with soap. The prisoners believed she had slipped, hit her head on the tub and drowned.",
+          "At the trial, the girl who found her said the dead girl's hands had been clenched on the rim of the tub, and the girls who lifted her out had seen no bruise or cut on her head. A girl who has been knocked out cannot grip anything, so she had been awake with her face in the water; and no one who is awake keeps her face under until she drowns unless she is made to, the way the girl at breakfast had been made to keep still.",
+          "That evening {WITCH_NAME} had ordered the girl who did the washing to put her face in the water and keep it there, and then had walked out of the shower room.",
+          "Long before the prison, {WITCH_NAME}'s father had chosen her clothes, her meals and every hour of her day. A neighbor took her in, away from him, and told her she could choose for herself now. Then she went out into the cold in a thin dress she had picked herself and fell ill, and after that the neighbor chose all her clothes and meals, just as her father had.",
+          "In the prison she still did nothing unless she was told to, until the girl who did the washing began asking her every morning what she wanted to do. {WITCH_NAME} started going alone to the flower field each evening, and one evening she slipped there in the rain and twisted her ankle.",
+          "On the evening of the death, {WITCH_NAME} stopped at the tub, still limping, and said she was going to the field. The girl who did the washing, who had wrapped that ankle with her own hands, looked down at it and said, \"No. From now on you go out only with me.\""
+        ],
+        "epitaph": "The only order she ever gave for herself was the one no one could take back.",
+        "epithet": "The Puppet Waiting to Be Cut Free",
+        "execution": [
+          "A round stone well, as tall as two girls, rose at the center of the trial court, and {WITCH_NAME} stood at the bottom of it. A rope with a loop at its end came down to her from the top. She stood still beneath it and waited with her arms held up. The loop dropped over her head and settled around her neck. Then the rope was drawn up, and it lifted her off the floor by the neck, toward the circle of light above, while her raised hands slowly came down."
+        ],
+        "magic": {
+          "name": "Command",
+          "text": "Anyone she gives an order to has to do exactly what she says."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

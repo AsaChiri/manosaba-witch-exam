@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Soother",
+  "tag": "ED-1_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening after supper, {WITCH_NAME}'s short-sighted roommate drew in green ink in the dining hall, with her glasses pushed up into her hair. She covered the page with her arm whenever anyone came near, and she wiped her fingers before she touched anything.",
+          "Once {WITCH_NAME} cut her hand there and cried, and every girl in the room dropped what she was holding and ran to {WITCH_NAME}.",
+          "One evening, a girl going down to the cells found the roommate dead at the foot of the stairs, her glasses still up in her hair. Everyone believed she had gone down without putting them on, missed a step and fallen.",
+          "At the trial, a girl sitting behind {WITCH_NAME} saw green fingertip marks on the back of her pale cardigan. The ink was the roommate's, and she always wiped her fingers before she touched anything, unless she had dropped her pen and run, as every girl did when {WITCH_NAME} cried.",
+          "On the evening of the death, while the others were in the shower room, {WITCH_NAME} had sat at the top of the stairs to the cells and cried. Her roommate ran out of the dining hall with her glasses still in her hair and put her arms around {WITCH_NAME}. \"You only came because I made you,\" {WITCH_NAME} said, and pushed her down the stairs.",
+          "Before {WITCH_NAME} came to the prison, whenever she was sick and called for her mother, her mother stood boiling sugar and said, \"I can't leave the sugar, it will burn.\" One winter, when she was sick, she dragged her blanket onto the kitchen floor, and for three days her mother stepped over her and went on stirring.",
+          "In the prison, on the night {WITCH_NAME} cut her hand, her roommate changed her bandage, though she had not cried. Then one evening in the dining hall, sick from the apples she ate whenever she felt alone, she asked her roommate, without crying, to come and sit with her. Her roommate covered the page with her arm, said, \"Not now,\" and did not get up.",
+          "Under that arm was a drawing of {WITCH_NAME}, almost finished, for her birthday the next day."
+        ],
+        "epitaph": "She could make anyone come to her, but never learned who would have come anyway.",
+        "epithet": "The Girl on the Kitchen Floor",
+        "execution": [
+          "A huge copper pot of boiling sugar stands in the trial court, with a long wooden paddle upright in it. {WITCH_NAME} hangs tied to the broad blade of the paddle above the pot. The paddle lowers her into the boiling sugar and begins to stir. She cries, and the paddle keeps stirring."
+        ],
+        "magic": {
+          "name": "Tend to Me",
+          "text": "When she cries, everyone who hears her drops everything and comes to look after her."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
