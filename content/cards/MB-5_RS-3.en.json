@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Resigned",
+  "copingSub": "RS-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-5",
+  "style": "Resigned",
+  "tag": "MB-5_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when a girl snatched another girl's hair ribbon, {WITCH_NAME} sent it flying out of the thief's hand and back into its owner's hands while everyone watched.",
+          "One winter morning, a girl found the ribbon's owner face down in the courtyard fountain, with a cut on her forehead and ice along the rim. Everyone believed she had gone out alone after supper, slipped on the ice, hit her head and drowned.",
+          "At the trial, a girl pointed out a line of frozen holes in the untouched snow, running straight from the fountain to the wall below the second-floor hall. Something dripping wet had flown from the fountain up to the hall, and everyone remembered the ribbon.",
+          "The evening before the body was found, {WITCH_NAME} had met the ribbon's owner at the fountain, pushed her so her forehead struck the icy rim, and held her face under the water. As she went under, the girl tore the scarf from {WITCH_NAME}'s neck, and in the dark it fell where no one could see. Back inside, {WITCH_NAME} found it gone, so from the second-floor hall she called the soaked scarf across the courtyard into her hands.",
+          "Long before the mansion, when {WITCH_NAME} was a child, she picked fruit every summer, and her mother kept her pay in a tin. \"I'm keeping it safe for you,\" her mother said. One day {WITCH_NAME} opened the tin and found it empty. \"Spending it on the household is how I look after you,\" her mother said.",
+          "In the mansion, after the trouble over the ribbon, the girl who owned it sat beside {WITCH_NAME} at every meal. {WITCH_NAME}, who never asked anyone for anything, once asked her what she wanted in return, and the girl only laughed.",
+          "{WITCH_NAME} never refused the girls who asked her to clean and bandage their scrapes in the medical room, and they thanked her. Then the girl with the ribbon told her, \"From now on I'll do the tending. I'm looking after you.\" After that, while {WITCH_NAME} watched from the doorway, the girls brought their scrapes to the girl with the ribbon and thanked her.",
+          "That girl had raised her younger sisters, and she had seen the disinfectant crack {WITCH_NAME}'s hands until they bled."
+        ],
+        "epitaph": "She could send any stolen thing home, but never believed a gift was hers to keep.",
+        "epithet": "The Hands That Never Asked",
+        "execution": [
+          "A machine rises from the execution stand, two iron arms in front and a heap of wrapped gift boxes behind. The arms set a small box in her hands, and she holds it. Then they stack box after box on top, each heavier than the last, and she lets none of them fall, until the pile bends her to her knees and presses her flat to the floor beneath it."
+        ],
+        "magic": {
+          "name": "Homeward",
+          "text": "She can make anything taken from someone fly straight back into its owner's hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

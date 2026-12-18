@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Striker",
+  "copingSub": "ST-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Striker",
+  "tag": "ALN-1_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On cold evenings, {WITCH_NAME} split logs for the lounge fireplace by chopping them with her bare hand while the prisoners watched. Only the girl from the next cell sat beside her and drew {WITCH_NAME}'s hands.",
+          "One evening the prisoners saw that girl crying alone. The next morning they found her hanging from her cell door by a strip of her own sheet. Her cell had been locked all night, and they believed she had hanged herself.",
+          "At the trial, a prisoner pointed to a drawing above the girl's bed. It was cut through in a perfectly straight line, right along the joints around one stone. The prisoners pushed that stone, and it slid out of the wall into {WITCH_NAME}'s cell. Nothing in a locked cell could cut paper that straight, and only a hand like the one that split the logs could cut a stone loose, so they turned to her.",
+          "On the night the girl died, {WITCH_NAME} had cut that stone free and crawled through. She strangled the sleeping girl with a strip of the girl's sheet and tied it to the bars of the door. Then she crawled back and slid the stone into place.",
+          "Years before, when she was eleven, she had yanked her little half-sister back from a passing cart, and the child fell and cut her forehead. Her mother had not seen the cart and said, \"You could have killed her.\" After that her mother never left the child alone with her. Whenever she spoke of the cart, her mother said, \"I saw what I saw,\" and she never understood why she was not believed.",
+          "The day before she died, a heavy shield fell from the lounge wall toward the girl. {WITCH_NAME} chopped it in two and cut off a lock of the girl's hair. The next day the girl gave her a pair of gloves she had sewn and said, \"For your hands.\" {WITCH_NAME} asked, \"Do you think I would hurt you?\" The girl said, \"Not on purpose,\" and {WITCH_NAME} walked away.",
+          "After the shield fell, the girl had seen {WITCH_NAME} staring at her own shaking hands. On the night after she gave the gloves to {WITCH_NAME}, the girl pinned her drawing of those hands above her own bed, on the wall between their cells, where {WITCH_NAME} never saw it."
+        ],
+        "epitaph": "She pulled away before anyone could push her, never knowing she was being held.",
+        "epithet": "The Hand Taken for a Blade",
+        "execution": [
+          "A narrow ring of square stone blocks rose from the execution stand around her. Block by block, the wall grew higher and drew in. She chopped at the stones with the edge of her bare hand, but her hand did not cut them. The stones pressed in against her arms, her chest and her face. The last stone slid into place above her head, and the wall stood whole and still."
+        ],
+        "magic": {
+          "name": "Clean Cut",
+          "text": "She can slice straight through anything with one chop of her bare hand."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

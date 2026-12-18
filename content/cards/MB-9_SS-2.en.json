@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-9",
+  "style": "Self-Soother",
+  "tag": "MB-9_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night {WITCH_NAME} slept shut in a silk cocoon, and she kept inside it with her the skeins she had wound from each cocoon she broke out of.",
+          "One evening after dinner, her roommate, a coal miner's daughter, went into the shower room as she always did, and girls in the lounge could see its door. No one came out until another girl went in and found the roommate alone, dead on the wet floor with a wound on the back of her head. Everyone believed she had slipped and hit her head.",
+          "At the trial, a girl pointed out a white silk thread caught on the rim of the garbage chute and hanging down inside it. A thread thrown down the chute would have dropped to the bottom, so this one had been torn from something wrapped in silk that slid past it, and only {WITCH_NAME} made silk.",
+          "That evening the lounge and the back corridor had been empty when she went into the shower room after dinner and waited. When her roommate came in, {WITCH_NAME} pushed her down on the wet floor and beat her head against the tiles until she lay still. Then she sat on the rim of the chute, wrapped herself in a cocoon and slid down into the cold incinerator, and the thick silk softened her fall. She broke out, climbed out through the lid with the broken cocoon and went back to her cell.",
+          "When she was a child selling her family's silk, a woman at the next stall told her that her shoelace was undone, and while she bent to tie it, the woman's son took the box that held the day's money.",
+          "In the prison, one night, her roommate heard her gasping in her sleep, set the skeins on her own bunk and unwound the cocoon. She woke and told her roommate never to touch it again, and her roommate said, \"You couldn't breathe in there,\" and promised. The night before the killing, her roommate heard the gasping again and unwound the cocoon, and {WITCH_NAME} woke to see her skeins on her roommate's bunk.",
+          "Every night before bed, her roommate had opened the little window high in their cell and said her father had died of bad air."
+        ],
+        "epitaph": "The only hands that ever opened her cocoon were trying to let her breathe.",
+        "epithet": "The Sleeper Who Let No One In",
+        "execution": [
+          "A copper vat of boiling water rose from the execution stand, with a wooden reel of silk thread turning above it. Thread from the reel wound around {WITCH_NAME} until she was shut in a cocoon. The reel lowered the cocoon into the vat, and the boiling water soaked through the silk onto her skin. In the steam, the reel began to draw the silk off the cocoon."
+        ],
+        "magic": {
+          "name": "Silk Cocoon",
+          "text": "She can wrap herself in a silk cocoon and break out of it whenever she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
