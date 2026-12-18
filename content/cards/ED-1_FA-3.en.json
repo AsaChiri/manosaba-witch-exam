@@ -10,6 +10,30 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME} often vanished from her cell at night into a world she imagined, and any message sent to her while she was there reached her phone only when she stepped back out the next morning.",
+          "When a fever went round the cells, her roommate caught it and lay burning in her bunk for three days. On the third evening, while another girl sat with her, {WITCH_NAME} vanished. After lockup, that girl sent her a message: \"She is worse. Come back.\"",
+          "In the morning that girl found {WITCH_NAME}'s roommate dead in her bunk, and as the others crowded in, {WITCH_NAME} stepped back into the cell. Everyone believed the fever had killed her roommate while she lay alone in the locked cell.",
+          "At the trial, the girl who had sent the message looked at her phone and saw that it had reached {WITCH_NAME}'s phone in the middle of the night. So {WITCH_NAME} had been back in the locked cell that night, beside her roommate as she died.",
+          "She had stepped back into the cell in the dark with her phone silent in her pocket, pressed a pillow over her roommate's face until she lay still, and vanished again until morning.",
+          "Long before she came to the prison, her mother bred songbirds and got up in the night whenever one of them cried. One winter {WITCH_NAME} lay sick with fever and called for her mother every night, but her mother went only to the birds, saying, \"A girl can wait; a bird cannot.\" After that, {WITCH_NAME} lay in bed living in a country she made up, where everyone came when she called.",
+          "Her roommate was the eldest of nine children and went to any girl who called her; when {WITCH_NAME} twisted her ankle, her roommate sat with her all evening.",
+          "Days before her roommate fell ill, the same fever kept {WITCH_NAME} in bed, and for three evenings she asked her roommate to stay. Each time, a girl came to call her roommate away to someone sicker, and her roommate went and did not come back until lockup. On the third evening, as her roommate went out again, {WITCH_NAME} decided to kill her."
+        ],
+        "epitaph": "She made a country where everyone came when she called, and never once went when someone called her.",
+        "epithet": "The Unanswered Call",
+        "execution": [
+          "A tall domed birdcage rises from the execution stand. {WITCH_NAME} stands inside it on its swinging perch, with a cord from the top of the dome tied around her neck. She calls out, and no one comes. The perch swings out from under her feet, and the cord pulls tight. She hangs turning inside the cage while the empty perch swings back and forth beneath her."
+        ],
+        "magic": {
+          "name": "Into the Daydream",
+          "text": "She can step bodily into a world she imagines, and step back out again."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "{WITCH_NAME} once used her Magic to bring out a tall woman no prisoner had ever seen, who wore a flowered apron that buttoned at the back with flower-printed buttons. The woman brushed {WITCH_NAME}'s hair while the other prisoners touched the woman's hands.",
           "One evening a prisoner came to shower and found a girl dead on the wet floor, the back of her head broken on the tiles and a crushed bar of soap under her heel. Everyone believed she had slipped.",
           "At the trial, that prisoner said a flower-printed button had been lying in the floor drain beside the body. No prisoner's clothes had buttons like that, and the only stranger anyone had seen was the woman in the apron.",

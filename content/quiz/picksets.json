@@ -10,7 +10,10 @@
     },
     "ABN|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
         "options": [
@@ -74,6 +77,7 @@
       },
       "origin": {
         "options": [
+          "ABN-1",
           "ABN-6",
           "ABN-10"
         ]
@@ -168,7 +172,10 @@
         "auto": "P-2"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-5"
+        ]
       }
     },
     "ALN|Pleaser": {
@@ -213,10 +220,16 @@
     },
     "ALN|Wall-of-Anger": {
       "coping": {
-        "auto": "WA-1"
+        "options": [
+          "WA-1",
+          "WA-3"
+        ]
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-10"
+        ]
       }
     },
     "DEF|Avenger": {
@@ -316,7 +329,19 @@
         ]
       },
       "origin": {
-        "auto": "DEF-8"
+        "options": [
+          "DEF-3",
+          "DEF-6",
+          "DEF-8"
+        ]
+      }
+    },
+    "DEF|Self-Soother": {
+      "coping": {
+        "auto": "SS-1"
+      },
+      "origin": {
+        "auto": "DEF-3"
       }
     },
     "DEF|Watcher": {
@@ -340,7 +365,10 @@
         "auto": "AV-1"
       },
       "origin": {
-        "auto": "ED-4"
+        "options": [
+          "ED-1",
+          "ED-4"
+        ]
       }
     },
     "ED|Caretaker": {
@@ -469,12 +497,23 @@
         "auto": "FAI-3"
       }
     },
+    "FAI|Depender": {
+      "coping": {
+        "auto": "DP-2"
+      },
+      "origin": {
+        "auto": "FAI-3"
+      }
+    },
     "FAI|Fantasist": {
       "coping": {
         "auto": "FA-1"
       },
       "origin": {
-        "auto": "FAI-3"
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
       }
     },
     "FAI|Perfectionist": {
@@ -486,6 +525,7 @@
       },
       "origin": {
         "options": [
+          "FAI-1",
           "FAI-3",
           "FAI-5"
         ]
@@ -535,6 +575,14 @@
           "MB-2",
           "MB-6"
         ]
+      }
+    },
+    "MB|Avoider": {
+      "coping": {
+        "auto": "AV-2"
+      },
+      "origin": {
+        "auto": "MB-2"
       }
     },
     "MB|Catastrophizer": {
@@ -606,11 +654,13 @@
       "coping": {
         "options": [
           "WT-1",
+          "WT-2",
           "WT-3"
         ]
       },
       "origin": {
         "options": [
+          "MB-2",
           "MB-6",
           "MB-7"
         ]
@@ -681,6 +731,14 @@
         ]
       }
     },
+    "VC|Doomer": {
+      "coping": {
+        "auto": "DM-1"
+      },
+      "origin": {
+        "auto": "VC-1"
+      }
+    },
     "VC|Perfectionist": {
       "coping": {
         "auto": "PF-2"
@@ -703,6 +761,14 @@
       },
       "origin": {
         "auto": "VC-5"
+      }
+    },
+    "VC|Striker": {
+      "coping": {
+        "auto": "ST-2"
+      },
+      "origin": {
+        "auto": "VC-1"
       }
     },
     "VC|Thrill-Seeker": {
@@ -745,15 +811,14 @@
     "DEF|Caretaker": "DEF|Pleaser",
     "DEF|Catastrophizer": "DEF|Perfectionist",
     "DEF|Clinger": "DEF|Pleaser",
-    "DEF|Detacher": "DEF|Concealer",
+    "DEF|Detacher": "DEF|Self-Soother",
     "DEF|Resigned": "DEF|Self-Punisher",
     "DEF|Ritualist": "DEF|Perfectionist",
     "DEF|Ruminator": "DEF|Doomer",
     "DEF|Self-Reliant": "DEF|Concealer",
-    "DEF|Self-Soother": "DEF|Concealer",
     "DEF|Sovereign": "DEF|Performer",
     "DEF|Striker": "DEF|Avenger",
-    "DEF|Thrill-Seeker": "DEF|Concealer",
+    "DEF|Thrill-Seeker": "DEF|Self-Soother",
     "DEF|Trickster": "DEF|Avenger",
     "DEF|Wall-of-Anger": "DEF|Avenger",
     "ED|Catastrophizer": "ED|Fantasist",
@@ -772,12 +837,11 @@
     "ED|Wall-of-Anger": "ED|Avenger",
     "ED|Watcher": "ED|Fantasist",
     "FAI|Avenger": "FAI|Trickster",
-    "FAI|Caretaker": "FAI|Striker",
-    "FAI|Clinger": "FAI|Striker",
-    "FAI|Depender": "FAI|Striker",
+    "FAI|Caretaker": "FAI|Depender",
+    "FAI|Clinger": "FAI|Depender",
     "FAI|Detacher": "FAI|Self-Soother",
-    "FAI|Doomer": "FAI|Striker",
-    "FAI|Pleaser": "FAI|Striker",
+    "FAI|Doomer": "FAI|Depender",
+    "FAI|Pleaser": "FAI|Depender",
     "FAI|Resigned": "FAI|Concealer",
     "FAI|Ritualist": "FAI|Perfectionist",
     "FAI|Ruminator": "FAI|Concealer",
@@ -787,11 +851,10 @@
     "FAI|Thrill-Seeker": "FAI|Self-Soother",
     "FAI|Wall-of-Anger": "FAI|Trickster",
     "FAI|Watcher": "FAI|Catastrophizer",
-    "MB|Avoider": "MB|Concealer",
     "MB|Caretaker": "MB|Striker",
     "MB|Clinger": "MB|Striker",
     "MB|Depender": "MB|Striker",
-    "MB|Detacher": "MB|Concealer",
+    "MB|Detacher": "MB|Avoider",
     "MB|Doomer": "MB|Self-Reliant",
     "MB|Fantasist": "MB|Avenger",
     "MB|Perfectionist": "MB|Watcher",
@@ -801,9 +864,9 @@
     "MB|Ritualist": "MB|Watcher",
     "MB|Ruminator": "MB|Self-Reliant",
     "MB|Self-Punisher": "MB|Self-Reliant",
-    "MB|Self-Soother": "MB|Concealer",
+    "MB|Self-Soother": "MB|Avoider",
     "MB|Sovereign": "MB|Avenger",
-    "MB|Thrill-Seeker": "MB|Concealer",
+    "MB|Thrill-Seeker": "MB|Avoider",
     "POW|Avenger": "POW|Depender",
     "POW|Avoider": "POW|Ruminator",
     "POW|Caretaker": "POW|Clinger",
@@ -825,12 +888,11 @@
     "POW|Trickster": "POW|Depender",
     "POW|Wall-of-Anger": "POW|Depender",
     "POW|Watcher": "POW|Perfectionist",
-    "VC|Avenger": "VC|Perfectionist",
+    "VC|Avenger": "VC|Striker",
     "VC|Caretaker": "VC|Clinger",
     "VC|Concealer": "VC|Avoider",
     "VC|Depender": "VC|Clinger",
     "VC|Detacher": "VC|Thrill-Seeker",
-    "VC|Doomer": "VC|Ruminator",
     "VC|Fantasist": "VC|Perfectionist",
     "VC|Performer": "VC|Perfectionist",
     "VC|Pleaser": "VC|Clinger",
@@ -839,9 +901,8 @@
     "VC|Self-Reliant": "VC|Avoider",
     "VC|Self-Soother": "VC|Thrill-Seeker",
     "VC|Sovereign": "VC|Perfectionist",
-    "VC|Striker": "VC|Clinger",
-    "VC|Trickster": "VC|Clinger",
-    "VC|Wall-of-Anger": "VC|Clinger",
+    "VC|Trickster": "VC|Striker",
+    "VC|Wall-of-Anger": "VC|Striker",
     "VC|Watcher": "VC|Catastrophizer"
   }
 }

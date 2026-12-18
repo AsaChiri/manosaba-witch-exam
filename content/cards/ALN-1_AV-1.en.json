@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "Her roommate drew every girl in the prison smiling and covered the reception room walls with the drawings. Once, in the dining hall, her roommate grabbed her wrist to pull her over for a drawing, but she never let anyone touch her, so she turned into mist and left her roommate's hand wet.",
+          "One afternoon a girl pushed the reception room door, and it opened only a little against her roommate's body. The back of her roommate's head was bleeding, a chair lay tipped over beside her, and a new drawing of {WITCH_NAME} smiling was pinned above the door. Since the body had held the only door shut, the girls believed her roommate had fallen off the chair by herself while pinning up the drawing.",
+          "At the trial, one girl showed that her roommate's sketchbook lay hidden under the body and reached the gap beneath the door, and that the ink had run along the sketchbook's edge just at that gap, though nothing else in the room was wet. Mist had wet that edge as it passed under the door, the way it had wet her roommate's hand in the dining hall. So someone had left as mist after the fall, and she was the girl who could turn into mist.",
+          "While her roommate stood pinning up the drawing, she pulled the chair away, and her roommate's head struck the floor. Then she turned into mist and drifted out under the door, beneath the body.",
+          "Long before the prison, she had grown up with her grandfather, a beekeeper, who taught her to sit still and silent beside anything frightened. When she was eleven, she sat like that for an hour beside her weeping mother, who said, \"You sit there like a stranger,\" and then laughed. She never understood why.",
+          "One night in their cell, before the fall, her roommate wept, and she sat still and silent beside her for an hour. \"You don't care at all, do you?\" her roommate said. Then her roommate pinned up a drawing of her smiling and told her, \"I'll draw you like this every day until you smile.\""
+        ],
+        "epitaph": "Keeping still beside someone was the only way she ever knew to say she was there.",
+        "epithet": "The Stranger Who Sat Still",
+        "execution": [
+          "A wooden beehive as tall as a girl rose from the execution stand, and she stood tied to a post beside it. The hive's door opened, and a dark swarm of bees poured out and settled over her face, her neck and her hands until they covered her. She kept still and silent while the bees stung her again and again."
+        ],
+        "magic": {
+          "name": "Mist Body",
+          "text": "She can turn her whole body into mist and then turn back into herself again."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "One evening, a girl found a prisoner dead on the courtyard path, her head broken open. Beside her hand, shaky marks like letters were scrawled in blood. The dead girl had climbed trees with her siblings and often sat on the upper railing in the evenings, so the prisoners believed she had fallen and scrawled nonsense as she died.",
           "At the trial, a girl pointed out faint bloody letters among dark ones. A finger wet with blood writes each letter fainter than the last, so the letters must have been moved around after they were written. Everyone remembered the dinner when the dead girl guessed aloud what {WITCH_NAME} felt, and {WITCH_NAME} turned the guess into babble.",
           "While she was still alive, the dead girl had written {WITCH_NAME}'s name in her own blood, and from the railing {WITCH_NAME} saw only dark marks in the dusk and scrambled them into nonsense.",

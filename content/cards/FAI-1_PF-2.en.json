@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Perfectionist",
+  "tag": "FAI-1_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, while the prisoners watched a film in the dark recreation room, {WITCH_NAME}'s only friend was drawing in the library. Afterward, a girl found her there, dead on the floor beside a fallen chair.",
+          "The girls asked which of them no one had seen during the film. {WITCH_NAME} had sat alone at the back, and she described the film scene by scene, down to its briefest moments, though none of the girls had seen it before. They had once doubted her Magic, until she glanced at a page and recited it word for word, so now they believed her. Every other girl had been at the film, so the girls believed her friend had fallen while alone in the library.",
+          "At the trial, the girl who had run the projector said the film had snapped and burned for a moment, and she held up the frames she had cut out. They showed a short scene that {WITCH_NAME} had described, and no girl had seen it that night. {WITCH_NAME} knew it from her first weeks in the prison, when she read every rule and map and watched every film so that nothing could catch her off guard. So she had left her seat, and nothing placed her at the film while her friend was alone.",
+          "During the film she had gone to the library and pulled the chair out from under her friend, who fell and struck her head on a table. Then she went back to her seat before the film ended.",
+          "It began one winter in her childhood, when she got up before dawn every day to learn to bake bread beside her mother. Her loaf won the prize at the fair, and her mother told the judges it was a lucky batch.",
+          "In the prison, her friend lost her sketchbook, and {WITCH_NAME} searched the flower field row by row for three evenings. She marked each row in her notebook and found the sketchbook at the far end, where she had never been. At supper the girls praised her, and her friend told them, \"Her Magic must have remembered where it was.\" In the library during the film, she told her friend about the three evenings, and her friend laughed. \"Your Magic must have seen it there once without you noticing.\"",
+          "Every evening, as she drew her family's faces in that sketchbook, her friend would tell {WITCH_NAME} that she wished she had that Magic, so that she could never forget them."
+        ],
+        "epitaph": "She remembered every word her friend said, and never heard a single one as praise.",
+        "epithet": "The Lucky Batch",
+        "execution": [
+          "A brick bread oven taller than two girls rises from the execution stand, with fire glowing behind its open iron door. She lies bound to a baker's long wooden paddle in front of it. The paddle slides her through the door onto the glowing bricks, and the iron door swings shut."
+        ],
+        "magic": {
+          "name": "Perfect Memory",
+          "text": "She remembers every detail of anything she has ever seen or heard, and never forgets it."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

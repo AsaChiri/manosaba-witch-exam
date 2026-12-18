@@ -1,0 +1,32 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Watcher",
+  "tag": "MB-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When her sketchbook went missing in the lounge, {WITCH_NAME} used her Magic, and the girls saw a sofa cushion glow where it had been laid over the sketchbook. She told them her Magic worked only on things. Every evening she and her roommate watched a film in the dark recreation room and played one long game of chess by the door.",
+          "One night before lockup, a girl walked in and found the roommate dead by the pool table, with blood on its corner and the film still running. The girls believed the roommate had tripped in the dark and hit her head.",
+          "At the trial, a girl who had seen the roommate tuck a note under {WITCH_NAME}'s king that afternoon said the note now lay on the floor, while every piece stood just where she had seen it. Only a fallen king could have freed the note, and the roommate would have put the note back, so someone else had knocked the board and reset it with every piece on its exact square, yet had missed the note at their feet. Whoever reset it had seen only what moved, the way the cushion had glowed and the sketchbook had not.",
+          "That evening, in the dark during the film, {WITCH_NAME} had shoved her roommate hard, and the roommate's head struck the corner of the pool table. As she left, she bumped the chess table, made each piece that had moved glow along with the square it had left, and set them all back.",
+          "Long before the prison, as a sign painter's apprentice, she had told only the painter's daughter, her friend, that she couldn't tell red from green, and asked her to tell no one. At supper the daughter told every apprentice. One night in their cell, {WITCH_NAME} told her roommate that her Magic worked on people as well, and asked her, too, to tell no one. At lunch on the day of the death, when a girl called that Magic small, the roommate, proud of {WITCH_NAME}, told the whole table the secret. After that the girls looked away whenever she looked at them. While {WITCH_NAME} kept away, her roommate slipped the note under {WITCH_NAME}'s king as some of the girls watched. The note gave {WITCH_NAME} the game, so that she would come back and start a new one."
+        ],
+        "epitaph": "She caught every change but the kind one.",
+        "epithet": "The Eye That Saw Every Change",
+        "execution": [
+          "A great chessboard rose at the center of the trial court, with {WITCH_NAME} chained on her back across its squares. On the square beside her head stood a white king as tall as a tree. Its crown began to glow, and the king tipped toward her and came down across her chest and face."
+        ],
+        "magic": {
+          "name": "Spot the Difference",
+          "text": "She can make anything she has seen before glow wherever it has changed since."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
