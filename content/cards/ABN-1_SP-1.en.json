@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Self-Punisher",
+  "tag": "ABN-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One girl picked flowers for {WITCH_NAME} every day, and the thorns scratched her hands. Each evening in the dining hall, {WITCH_NAME} held those hands and said the scratches were her fault, and though the girl asked her not to take them, the scratches closed right there and opened on {WITCH_NAME}'s own hands.",
+          "One evening before lockup, a prisoner walked into the library and found the girl dead under the unwilting cherry tree, with a bitten apple by her hand and a piece of it in her mouth. The girls who came loosened her scarf and saw no mark on her neck, and they believed she had choked on her apple while she sat there alone.",
+          "At the trial, the girl who had put ointment on the dead girl's neck after dinner turned the scarf inside out and showed a line of ointment and dried blood on it. A scratch that fresh could not have healed by lockup, so someone had taken it, and {WITCH_NAME} was the only one anyone had seen take a hurt into her own body.",
+          "That evening, as the girl stood up to leave the library, {WITCH_NAME} pulled the scarf tight from behind until the girl was dead. Then she took the marks off the dead girl's neck through the cloth, and they opened on her own neck, under her collar. She pushed a piece of the apple into the dead girl's mouth and went back to her cell.",
+          "Years before, when they were children, she and her best friend had pressed their cut thumbs together and called each other blood sisters. Then one summer her friend started walking home with another girl, and she saw the two of them press cut thumbs together, but her friend never said a word to her about it.",
+          "Here in the prison, the girl with the flowers went off with another girl every evening after dinner and never told her why. That last evening in the empty library, {WITCH_NAME} asked her where she had been going, and the girl said, \"Nowhere.\"",
+          "Under her scarf was a long scratch from a thorn, and she had covered it so that {WITCH_NAME} would not take this hurt too."
+        ],
+        "epitaph": "Of all the hurts she carried, the only one kept from her was kept out of love.",
+        "epithet": "Bearer of Everyone's Wounds",
+        "execution": [
+          "A tall iron rosebush grew up out of the execution stand, its stems covered in long iron thorns. She stood chained with her back against its thick main stem. The thorny stems bent down over her and closed around her until the thorns pierced her arms and her shoulders. Then one long thorn slid out of the main stem, into her back and out through her chest."
+        ],
+        "magic": {
+          "name": "Borrowed Wounds",
+          "text": "She heals anyone's injury by taking the wound into her own body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

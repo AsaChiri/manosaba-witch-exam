@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Resigned",
+  "copingSub": "RS-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Resigned",
+  "tag": "POW-3_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, the prisoners in the lounge watched a girl go into the shower room alone. No one else went in or out until another girl went in and found her dead on the wet floor, her hair still wet and the back of her head broken. Everyone believed she had been alone when she slipped and hit her head.",
+          "At the trial, one girl turned the dead girl's hand over and showed everyone ash on the palm. The dead girl's hair had still been wet, so the ash had got onto her hand after she washed, in a shower room that had no ash in it and that she never left. The only ash nearby was in the incinerator at the bottom of the garbage chute, and no girl could climb the chute. But they had all once seen {WITCH_NAME} slip on the stairs and hold out her hand, and seen the dead girl, at the top with her back turned, stretch her arm all the way down the stairs, take the hand and pull {WITCH_NAME} up.",
+          "That evening, {WITCH_NAME} had climbed into the cold incinerator, shut the lid over herself and held her hand up the chute. The girl in the shower felt it and, thinking {WITCH_NAME} was falling again, reached for it; her arm stretched down the chute, and she took the hand and pulled {WITCH_NAME} up into the shower room. There {WITCH_NAME} pushed the girl to the floor and beat the girl's head against it until she lay still, then wiped the ash off her own feet and the floor with a towel and slid back down the chute with the towel.",
+          "Years before, when {WITCH_NAME} was small, she wrote a letter to her grandmother by herself for the first time. Her mother read it, said it was written all wrong, and wrote one in her own hand to send instead.",
+          "In the prison, the girl {WITCH_NAME} killed kept a notebook about her plants. While that girl lay sick, {WITCH_NAME} wrote that week's page herself, without holding out her hand to anyone. On the day she died, that girl read it, said every name in it was wrong, tore the page out and wrote it again in her own hand."
+        ],
+        "epitaph": "Even the one thing she ever did alone took the hand of the girl she killed.",
+        "epithet": "The Hand Always Held Out",
+        "execution": [
+          "A narrow chute rises around {WITCH_NAME}. She holds her open hand up above its rim, toward the girls watching. From a spout above, grey ash pours down over her head. It rises over her shoulders, then over her mouth and nose, and fills the chute to the rim, until only her held-out hand sticks up out of the ash, and no one takes it."
+        ],
+        "magic": {
+          "name": "Take My Hand",
+          "text": "Anyone she holds her hand out to can reach it and take it, wherever they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
