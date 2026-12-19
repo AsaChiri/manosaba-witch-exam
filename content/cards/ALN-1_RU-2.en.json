@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Ruminator",
+  "tag": "ALN-1_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At tea one day, {WITCH_NAME}'s roommate picked one of the upside-down cups on the tray at random, turned it over and carried her tea alone to the library. A girl later found her dead there, with an empty packet of sleeping drug in her coat. Everyone believed she had put the drug in her own tea.",
+          "At the trial, a girl remembered a ring of powder on the tray where a cup had stood upside down. So the drug had been in the cup before anyone chose it, and whoever put it there knew which cup the roommate would take. Only {WITCH_NAME} could know what a girl would do before she did it. She had once proved it by going back in time and telling each girl what that girl was about to say.",
+          "Each time she lived that afternoon over, her roommate took the same cup. The last time, she went back to just before tea, wet the inside of that cup with dissolved sleeping drug, let it dry and set it upside down on the tray. Then she slipped an empty packet into her roommate's coat. Once her roommate was dead, she never went back in time again, because however many times she had gone back, things had never come out right.",
+          "Years before, at an orphanage, a couple had asked if she wanted to come home with them, and she gave the answer she had practised for weeks. The wife said, \"Someone taught her to say that.\" They took another girl, and she never understood why.",
+          "In the prison, whenever a talk with her roommate went wrong, she went back and said it again until it came out right. On the day of that tea, her roommate asked if she redid their talks. She said yes, and her roommate said, \"Then none of it was real.\" She went back again and again, but however she answered, her roommate called her a liar. At the next breakfast her roommate told the others never to trust her, and they stopped speaking to her.",
+          "Her roommate's mother was an actress, and she had only ever spoken to her daughter in lines she had rehearsed."
+        ],
+        "epitaph": "She could go back to any moment, but never to one where she was believed.",
+        "epithet": "The Rehearsed Heart",
+        "execution": [
+          "A tape recorder rose from the execution stand, with two reels as tall as a girl. Its tape ran from one reel around {WITCH_NAME}, who stood between them, and on to the other. Then the recorder began to rewind. The tape wound back around her, turn after turn, and pinned her arms to her sides. It wound over her mouth and nose and pulled tight."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can go back in time to any earlier moment, and only she remembers what came after."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
