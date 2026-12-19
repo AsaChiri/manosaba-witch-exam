@@ -17,6 +17,14 @@
       "ABN-6|AV-2": 0
     }
   },
+  "ABN|Caretaker": {
+    "table": {
+      "ABN-1|CT-3": "ABN-1_CT-3"
+    },
+    "tiers": {
+      "ABN-1|CT-3": 0
+    }
+  },
   "ABN|Clinger": {
     "table": {
       "ABN-7|CL-2": "ABN-7_CL-2"
@@ -31,6 +39,14 @@
     },
     "tiers": {
       "ABN-1|DP-2": 0
+    }
+  },
+  "ABN|Doomer": {
+    "table": {
+      "ABN-1|DM-2": "ABN-1_DM-2"
+    },
+    "tiers": {
+      "ABN-1|DM-2": 0
     }
   },
   "ABN|Fantasist": {
@@ -123,14 +139,18 @@
     "table": {
       "ALN-10|AV-1": "ALN-10_AV-2",
       "ALN-10|AV-2": "ALN-10_AV-2",
+      "ALN-10|AV-3": "ALN-10_AV-2",
       "ALN-1|AV-1": "ALN-1_AV-1",
-      "ALN-1|AV-2": "ALN-1_AV-2"
+      "ALN-1|AV-2": "ALN-1_AV-2",
+      "ALN-1|AV-3": "ALN-1_AV-3"
     },
     "tiers": {
       "ALN-10|AV-1": 1,
       "ALN-10|AV-2": 0,
+      "ALN-10|AV-3": 1,
       "ALN-1|AV-1": 0,
-      "ALN-1|AV-2": 0
+      "ALN-1|AV-2": 0,
+      "ALN-1|AV-3": 0
     }
   },
   "ALN|Caretaker": {
@@ -281,22 +301,30 @@
     "table": {
       "DEF-1|FA-3": "DEF-1_FA-3",
       "DEF-1|FA-4": "DEF-1_FA-3",
+      "DEF-3|FA-3": "DEF-3_FA-3",
+      "DEF-3|FA-4": "DEF-3_FA-4",
       "DEF-8|FA-3": "DEF-8_FA-4",
       "DEF-8|FA-4": "DEF-8_FA-4"
     },
     "tiers": {
       "DEF-1|FA-3": 0,
       "DEF-1|FA-4": 1,
+      "DEF-3|FA-3": 0,
+      "DEF-3|FA-4": 0,
       "DEF-8|FA-3": 1,
       "DEF-8|FA-4": 0
     }
   },
   "DEF|Perfectionist": {
     "table": {
+      "DEF-3|PF-1": "DEF-3_PF-1",
+      "DEF-3|PF-2": "DEF-3_PF-1",
       "DEF-8|PF-1": "DEF-8_PF-1",
       "DEF-8|PF-2": "DEF-8_PF-2"
     },
     "tiers": {
+      "DEF-3|PF-1": 0,
+      "DEF-3|PF-2": 1,
       "DEF-8|PF-1": 0,
       "DEF-8|PF-2": 0
     }
@@ -483,12 +511,34 @@
       "ED-4|SS-1": 0
     }
   },
-  "FAI|Avoider": {
+  "ED|Thrill-Seeker": {
     "table": {
-      "FAI-5|AV-2": "FAI-5_AV-2"
+      "ED-4|TS-2": "ED-4_TS-2"
     },
     "tiers": {
-      "FAI-5|AV-2": 0
+      "ED-4|TS-2": 0
+    }
+  },
+  "ED|Trickster": {
+    "table": {
+      "ED-2|TR-1": "ED-2_TR-1"
+    },
+    "tiers": {
+      "ED-2|TR-1": 0
+    }
+  },
+  "FAI|Avoider": {
+    "table": {
+      "FAI-1|AV-2": "FAI-1_AV-3",
+      "FAI-1|AV-3": "FAI-1_AV-3",
+      "FAI-5|AV-2": "FAI-5_AV-2",
+      "FAI-5|AV-3": "FAI-5_AV-3"
+    },
+    "tiers": {
+      "FAI-1|AV-2": 1,
+      "FAI-1|AV-3": 0,
+      "FAI-5|AV-2": 0,
+      "FAI-5|AV-3": 0
     }
   },
   "FAI|Catastrophizer": {
@@ -603,6 +653,22 @@
       "MB-6|CO-5": 1
     }
   },
+  "MB|Detacher": {
+    "table": {
+      "MB-2|DT-2": "MB-2_DT-2"
+    },
+    "tiers": {
+      "MB-2|DT-2": 0
+    }
+  },
+  "MB|Pleaser": {
+    "table": {
+      "MB-2|PL-2": "MB-2_PL-2"
+    },
+    "tiers": {
+      "MB-2|PL-2": 0
+    }
+  },
   "MB|Self-Reliant": {
     "table": {
       "MB-1|SR-1": "MB-1_SR-1"
@@ -631,10 +697,12 @@
   },
   "MB|Trickster": {
     "table": {
-      "MB-1|TR-2": "MB-1_TR-2"
+      "MB-1|TR-2": "MB-1_TR-2",
+      "MB-2|TR-2": "MB-2_TR-2"
     },
     "tiers": {
-      "MB-1|TR-2": 0
+      "MB-1|TR-2": 0,
+      "MB-2|TR-2": 0
     }
   },
   "MB|Wall-of-Anger": {
@@ -663,10 +731,12 @@
   },
   "POW|Clinger": {
     "table": {
-      "POW-2|CL-1": "POW-2_CL-1"
+      "POW-2|CL-1": "POW-2_CL-1",
+      "POW-2|CL-2": "POW-2_CL-2"
     },
     "tiers": {
-      "POW-2|CL-1": 0
+      "POW-2|CL-1": 0,
+      "POW-2|CL-2": 0
     }
   },
   "POW|Depender": {
@@ -681,6 +751,14 @@
       "POW-2|DP-2": 0,
       "POW-4|DP-1": 1,
       "POW-4|DP-2": 0
+    }
+  },
+  "POW|Detacher": {
+    "table": {
+      "POW-3|DT-4": "POW-3_DT-4"
+    },
+    "tiers": {
+      "POW-3|DT-4": 0
     }
   },
   "POW|Perfectionist": {
@@ -718,11 +796,21 @@
   "VC|Clinger": {
     "table": {
       "VC-1|CL-3": "VC-1_CL-3",
+      "VC-2|CL-3": "VC-2_CL-3",
       "VC-8|CL-3": "VC-8_CL-3"
     },
     "tiers": {
       "VC-1|CL-3": 0,
+      "VC-2|CL-3": 0,
       "VC-8|CL-3": 0
+    }
+  },
+  "VC|Doomer": {
+    "table": {
+      "VC-2|DM-1": "VC-2_DM-1"
+    },
+    "tiers": {
+      "VC-2|DM-1": 0
     }
   },
   "VC|Perfectionist": {

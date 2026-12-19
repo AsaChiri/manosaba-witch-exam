@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Trickster",
+  "copingSub": "TR-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Trickster",
+  "tag": "ED-2_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew {WITCH_NAME}'s Magic: she had once whispered \"Stand up and sing\" into a teacup, and the girl who picked it up stood up and sang. Her roommate sewed toys for any prisoner who cried, and every evening after dinner she laid the thickest log on the lounge fire.",
+          "One evening a prisoner went up to the library and found the roommate dead on the floor under the unwilting cherry tree, with a blossom in her hand. The prisoners believed she had fallen from the tree while reaching for the blossom.",
+          "But the next morning, the thickest log lay on the cold ashes in the lounge, only blackened. A prisoner lifted it out and put it back on the fire, then went straight up to the library and started climbing the cherry tree until the others pulled her down. Whoever held that log did what the roommate had done. No other girl had ever been seen using her Magic to put an order into a thing.",
+          "On the day of the death, {WITCH_NAME} had been alone in the lounge before dinner, and she had whispered into the thickest log: \"Lay this on the fire, then climb to the top of the library's cherry tree and reach as far as you can for the highest blossom.\"",
+          "Long before the prison, she had grown up above her mother's toy shop. When she was ten, she went down to the counter and said, \"Mama, I need to tell you something.\" Without looking up, her mother put a doll in her arms and said, \"There. Now go and play.\"",
+          "In their cell, her roommate listened every night while she talked. The night before the death, {WITCH_NAME} began for the first time to talk about her mother, and her eyes filled. Her roommate had once sewn toys for her own little sisters whenever they cried. She pressed a cloth rabbit with a cherry blossom on its ear into {WITCH_NAME}'s hands and said, \"Shh, you don't have to tell me. Hold this and sleep.\""
+        ],
+        "epitaph": "No one would take her words, so she hid them in things people had to pick up.",
+        "epithet": "Hands Always Full of Toys",
+        "execution": [
+          "A tall wooden shop counter rose from the execution stand, with a stool in front of it. Guards sat {WITCH_NAME} on the stool and strapped her wrists to the counter. From behind it, two wooden arms lifted a cloth rabbit as big as she was. She opened her mouth to speak. The arms pressed the rabbit over her face and held it there, and behind the cloth her voice stopped."
+        ],
+        "magic": {
+          "name": "Whispered Orders",
+          "text": "She whispers an order into any object, and whoever picks it up obeys it as their own idea."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

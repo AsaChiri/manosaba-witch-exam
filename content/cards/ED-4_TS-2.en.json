@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Thrill-Seeker",
+  "tag": "ED-4_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} took dares at the lake, like swimming across it, while her roommate, who couldn't swim, held the bets on the shore. Her roommate also wrote joke notes in other girls' handwriting, and {WITCH_NAME} bet she could spot every one. Each time, in front of the others, she used her Magic to turn the copied writing into her roommate's own. When another girl lost the same bet, {WITCH_NAME}'s roommate showed that girl the tiny star she hid in every fake, but she never had to show it to {WITCH_NAME}.",
+          "One evening, a girl walking along the shore found {WITCH_NAME}'s roommate drowned near the edge of the water. On a stone by the water lay a letter in her own handwriting: \"I'm so unhappy I can't bear this prison any longer.\" The girls believed she had written it before walking into the lake.",
+          "At the trial, a girl who had once lost a bet to {WITCH_NAME}'s roommate found a tiny star in the letter. So it was one of her roommate's fakes, first written in someone else's hand, and only {WITCH_NAME}'s Magic had ever turned a fake into her roommate's writing.",
+          "On the afternoon her roommate died, {WITCH_NAME} had pushed her into the lake at a spot where the water was too deep for her to stand, and had not pulled her out. Then she used her Magic on a copy her roommate had made of one of {WITCH_NAME}'s letters, so that the copy showed her roommate's handwriting. She left it on the stone and dropped her own letter down the garbage chute.",
+          "When {WITCH_NAME} was ten, she ran away from home. When her father found her, she told him she had run away, but he laughed, hugged her and said she had only got lost.",
+          "On the morning of the day her roommate died, {WITCH_NAME} wrote that letter in her own handwriting and left it for her roommate. That afternoon on the shore, her roommate laughed, hugged her and handed it back with a perfect copy in {WITCH_NAME}'s hand.",
+          "\"Bet you can't tell which one is yours.\""
+        ],
+        "epitaph": "For once, what she did was taken for exactly what she meant.",
+        "epithet": "The Runaway Who Was Only Lost",
+        "execution": [
+          "A huge iron coin rose from the execution stand, spinning on its edge. She lay chained flat on her back beside it. The coin slowed, wobbled and tipped toward her, then fell flat onto her chest."
+        ],
+        "magic": {
+          "name": "Unmasking",
+          "text": "She can make anything fake show everyone what it really is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
