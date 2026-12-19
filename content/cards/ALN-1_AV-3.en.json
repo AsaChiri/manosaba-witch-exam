@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} spent every afternoon in the same chair in the library, and the other prisoners often saw the books she wanted slide across to her. A talkative girl who loved the pictures in the old volumes sat beside her each day and talked, though {WITCH_NAME} seldom answered.",
+          "One afternoon, the girls in the recreation room with {WITCH_NAME} heard a heavy thud from the library. They ran in and found no one there but the talkative girl, dead at the foot of a tall bookcase, with a stepladder fallen beside her and an old volume lying on her. They believed she had climbed for the book and fallen.",
+          "At the trial, a girl who had climbed the stepladder said the top of the bookcase was thick with dust, with a clean line where the volume had slid from far back to the edge, yet the dead girl's fingers had no dust on them. The volume had slid off by itself, the way books slid to {WITCH_NAME}.",
+          "{WITCH_NAME} had struck the talkative girl on the back of the head with that volume, then climbed the ladder, set the book far back on top of the bookcase, laid the ladder on its side by the body and gone to the recreation room. There, sitting among the others, she waited for the volume, and it slid off and fell onto the body.",
+          "Years before, she had grown up with her aunt, the matron of a girls' boarding school, and slept in its dormitory. At eleven she asked the girls there to let her join the club that met after lights-out; they said, \"So the matron sent you,\" and from then on stopped talking whenever she came in. She never learned what they had heard in her question, and after that she never spoke to anyone first.",
+          "On the afternoon of the death, the talkative girl had not come, so {WITCH_NAME} waited for her as she waited for books. The girl walked in, stopped beside her chair and said, \"My feet brought me here by themselves. Is that why I came every day?\"",
+          "{WITCH_NAME} said, \"This is the first time. You always came by yourself.\"",
+          "\"How can I know that now? The others have to know before it happens to them,\" the girl said, and turned to the door."
+        ],
+        "epitaph": "Everything she waited for came to her, except someone who understood her.",
+        "epithet": "The Matron's Niece Who Never Spoke First",
+        "execution": [
+          "A giant chessboard rose from the execution stand, with {WITCH_NAME} tied to a chair on a square at one edge. On the far edge stood an iron queen taller than a girl. {WITCH_NAME} made no move. The queen slid across the board to her square on its own, tipped forward and fell onto her chest."
+        ],
+        "magic": {
+          "name": "Beckoning",
+          "text": "Anyone or anything she waits for comes to her all on its own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
