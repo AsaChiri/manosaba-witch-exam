@@ -1,0 +1,36 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Concealer",
+  "tag": "DEF-6_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} smiled and said she was fine whenever anyone asked about her. When a girl at dinner pressed her about her past, {WITCH_NAME} said she had already told the girl everything, and the girl agreed, though the whole table knew she never had.",
+          "One day at the end of afternoon free time, a girl found {WITCH_NAME}'s roommate dead under the unwilting cherry tree in the library, her own scarf tight around her neck and a snapped twig in her hand. A girl who had spent the afternoon reading in the lounge said {WITCH_NAME} had sat beside her the whole time, and everyone believed her.",
+          "At the trial, {WITCH_NAME} said nothing, but a girl noticed a cherry blossom in the back of her hair and one bare stem on the dead girl's twig. The tree never drops a blossom, so the one in her hair had come off when the twig snapped, with {WITCH_NAME} right beside the dying girl. The girl from the lounge had been sure of an afternoon that never happened, just as the girl at dinner had been sure of a past never told.",
+          "That afternoon, {WITCH_NAME} had strangled her roommate under the tree with the girl's own scarf, and the girl snapped off a twig as she fought. Then {WITCH_NAME} went down to the lounge and made the girl reading there believe they had sat together since lunch.",
+          "Years before, she had grown up in an orphanage, and the matron's husband had fathered her by another woman. Every evening for years, the matron let the other girls sit by the stove and sent her to bed. When she asked why, the matron smiled and said, \"Off to bed now.\"",
+          "In the prison, she and her roommate talked in the dark every night until they fell asleep. Her roommate drew every girl's face and gave each girl her page, but never gave her one. When she asked why, her roommate said, \"No reason,\" and kept drawing.",
+          "But while she slept, her roommate had been drawing her face in a notebook hidden under her own pillow, to give her once it was full. Back in their cell after the body was found, she came across it, every page her own sleeping face. Then she found the cherry blossom in her hair and left it there."
+        ],
+        "epitaph": "Someone wanted to draw the face she hid behind her smile.",
+        "epithet": "The Girl Who Was Always Fine",
+        "execution": [
+          "A tall wooden post rises from the execution stand, a smiling white mask hanging from its top.",
+          "Iron bands on the post close around her and hold her upright against it.",
+          "The mask comes down over her face and presses tight over her mouth and nose, still smiling."
+        ],
+        "magic": {
+          "name": "Sure Word",
+          "text": "She can make anyone believe whatever she tells them, whether it is true or not."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

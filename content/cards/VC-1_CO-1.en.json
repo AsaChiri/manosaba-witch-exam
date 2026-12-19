@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Concealer",
+  "copingSub": "CO-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Concealer",
+  "tag": "VC-1_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, the girls found a girl who loved to draw lying cold on the dining hall floor, a pin in her fist and a chair tipped over on the table. Her roommate said, \"She never came back before lockup.\" Every other girl had been locked in her cell all night. They believed she had climbed up alone to pin something, and fallen.",
+          "At the trial, a girl spotted the torn corner of a drawing on a pin above the table. The rest was gone, so someone must have slipped between the bars of a locked cell to take it. The corner showed a hand as flat as paper coming out of a book, and only {WITCH_NAME} had shown the girls a hand like that, saying, \"Only my hands can do this.\"",
+          "The night before, she had made her whole body that flat, slipped through her barred cell door to the dining hall, and pushed over the chair the girl was standing on. The girl fell head first, and in the dark {WITCH_NAME} took the drawing from her hand and slipped back.",
+          "As a child, she had woken barely breathing as neighbors dragged her from her burning house. In the prison, afraid any girl might turn into a witch at night, she slept only in the afternoons, flat inside a picture book in the library.",
+          "The afternoon before she died, the girl who loved to draw saw the book shut by itself, opened it, and drew {WITCH_NAME} sliding out flat. {WITCH_NAME} begged, \"Don't show it. A girl who turns would know where to find me asleep.\" The girl said, \"Everyone will see it at breakfast.\" Once a shy child, she had been happiest the day a teacher hung her drawings for all to see."
+        ],
+        "epitaph": "The one girl who truly saw her wanted everyone else to see her too.",
+        "epithet": "Sleeper Between the Pages",
+        "execution": [
+          "A book with iron covers, taller than a girl, rises from the execution stand and falls open. Guards strap her across its pages. She tries to go flat and cannot. The iron cover slams shut, and the end of a strap hangs out."
+        ],
+        "magic": {
+          "name": "Paper Fold",
+          "text": "She can make her body as flat as a sheet of paper, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
