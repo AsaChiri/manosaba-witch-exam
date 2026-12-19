@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ruminator",
+  "tag": "ABN-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, a girl who had grown up running her mother's travelling cinema showed a horror film in the recreation room, with the projector set on top of a shoulder-high cupboard. {WITCH_NAME} was afraid of horror films, so she sat beside the girl and watched her instead of the film on the wall. Once, when a film broke, she made the room replay the last evening it was shown, and everyone saw the ending.",
+          "One evening the prisoners came for the film and found the girl dead at the foot of the cupboard, with the projector on her head. {WITCH_NAME} made the room replay what she said was the hour before. The girl was alone, testing a film, when the projector slid off the cupboard above her. There {WITCH_NAME} stopped, saying she couldn't watch the rest.",
+          "At the trial, a girl who came to the films most evenings saw that the film in the fallen projector was not the one in the replay. The replay had shown the film from the evening before. So it had shown the day before, and only {WITCH_NAME} chose the day. That evening, before the others came, the girl who showed the films had knelt at the foot of the cupboard. {WITCH_NAME} stood beside it, pushed the projector onto her head, and left.",
+          "Years before, as a child, {WITCH_NAME} had moved away and written to her best friend every week. Every week an answer came back signed with the friend's name, until the friend's sister told her she had written them all. The friend had stopped reading the letters within the first month.",
+          "In the prison, after every film, {WITCH_NAME} replayed one of her evenings with the girl. On the afternoon of the death, she replayed the day before to watch her. She saw the girl, alone, catch the projector as it slid off the cupboard. Then the girl typed a message, and {WITCH_NAME} read it over her shoulder: \"For weeks I have pretended to like it, for her sake. I can't keep it up any longer, and I don't know how to tell her.\" That evening {WITCH_NAME} asked the girl if she still liked their evenings. \"Of course,\" the girl said. {WITCH_NAME} decided to kill her, so that only the girl in her replays, the one who still cared, would be left.",
+          "It was the replays the girl had pretended to like. She had never looked back at a town once she left it, yet every evening, for {WITCH_NAME}'s sake, she had sat through their old evenings smiling, with her eyes on the floor."
+        ],
+        "epitaph": "I watched her every evening, and never once saw what she was trying to show me.",
+        "epithet": "Keeper of Yesterday's Friend",
+        "execution": [
+          "A tall iron film reel rose on its edge, and a long band of steel film ran from it across the floor. The end of the film was locked around {WITCH_NAME}'s waist. The reel began to turn backwards, winding the film in and dragging her across the floor to it. Then it wound her onto itself, and each turn of steel pressed tighter than the last around her chest."
+        ],
+        "magic": {
+          "name": "Replay",
+          "text": "She can make the place around her replay its past before everyone's eyes, just as it happened."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

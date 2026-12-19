@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Sovereign",
+  "tag": "ALN-1_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} only had to glance at a girl and say a word, and her Magic made the girl understand exactly what {WITCH_NAME} wanted, so the girl usually gave way. Her roommate had been a housemaid since she was small and could not read or write, so she left notes as little drawings, which {WITCH_NAME} could never make out. Every morning the roommate braided {WITCH_NAME}'s hair, and {WITCH_NAME} let no other girl touch it.",
+          "One evening a girl came to their cell for a dress the roommate was mending and found the roommate asleep in her bunk. {WITCH_NAME} glanced from the girl to a folded drawing under the roommate's hand, and the girl understood her to mean, \"It says she took the sleeping drug and must not be woken.\"",
+          "When the cells opened in the morning, {WITCH_NAME} called the others, and they found the roommate dead in her bunk with an empty bottle of the sleeping drug by her pillow. The prisoners believed she had taken too much because she could not read the bottle.",
+          "At the trial, the girl unfolded the drawing and saw a dress and a needle, and beside them the little bow the roommate always drew on notes for her. The note only told her that the dress was mended, so {WITCH_NAME} had made her understand a lie. On the evening the girl came to the cell, {WITCH_NAME} had already stirred so much of the sleeping drug into the roommate's tea that the roommate would never wake, and that night {WITCH_NAME} set the empty bottle by the roommate's pillow.",
+          "Long before the prison, when {WITCH_NAME} was ten, she spent a month making up a song for her father's birthday and sang it to him. Her father bargained over everything, and he asked, \"And what do you want for it?\" She never understood why he said that.",
+          "The day before the roommate died, {WITCH_NAME} gave the roommate her own hairpin and used her Magic to make the roommate understand that she gave it only out of love. The roommate said, \"My mistress always said that too, miss,\" and asked what she must do for it. {WITCH_NAME} asked what she meant, and the roommate laid the hairpin back in her hand and turned her face to the wall."
+        ],
+        "epitaph": "Everyone understood her at a glance, but she never understood a single one of them.",
+        "epithet": "The Daughter Who Never Had to Explain",
+        "execution": [
+          "A tall wooden frame rose in the middle of the trial court, with three long ropes hanging from its top and their ends knotted together around her neck. The three ropes began to braid themselves together, over and under, from the top down, and the braid grew shorter and shorter. It drew the knot tight around her throat and lifted her off the floor."
+        ],
+        "magic": {
+          "name": "Understood",
+          "text": "She can make anyone understand exactly what she means, without a word of explanation."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Ruminator",
+  "copingSub": "RU-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Ruminator",
+  "tag": "FAI-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} tossed apples from the upper railing at the small top bowl of the courtyard fountain, and once one finally landed in it, she landed every one after that, so the prisoners came to watch. Below her, a girl ran laps around the courtyard each evening and then bent over that bowl to drink.",
+          "One evening a prisoner found the runner dead beside the fountain, her head bleeding on stones wet and green with slime, and the prisoners believed she had slipped and hit her head on the fountain.",
+          "At the trial, a prisoner who had looked down at the body from the upper railing said there was a faint smear of green slime on the railing. Slime could not have got upstairs by itself, so a wet stone from the fountain must have rested there, and only {WITCH_NAME} could land whatever she tossed from that railing in the bowl the runner drank from.",
+          "On the evening the runner died, no one had come to watch. {WITCH_NAME} wiped a fountain stone dry and set it on the railing while the runner ran. When the runner bent to drink, she tossed it at the bowl with her Magic, and it struck the runner's head and fell back into the fountain among the other stones.",
+          "Years before, as a girl, she had fished the river every dawn for a year beside her older brother, who had taught her to fish. When she landed the biggest fish her village had ever seen, he told the fishermen it had swum onto her hook by luck.",
+          "In the prison, for weeks her missed apples had fallen near the runner, and the runner had thrown each one back up to her, cheering her on. The day before the runner died, a prisoner asked {WITCH_NAME} how she never missed, and the runner said the first apple to land had been luck. {WITCH_NAME} answered that it had been her own shot, and the runner laughed and said that after so many misses, one had to land.",
+          "Yet when that first apple dropped into the bowl, the runner was the one who shouted up that it was a perfect shot."
+        ],
+        "epitaph": "Only one girl ever called her first shot her own, and that was the girl she killed.",
+        "epithet": "The Sure Shot Called Luck",
+        "execution": [
+          "An iron fish twice as tall as a girl rose on its tail from the execution stand, its open mouth full of iron teeth. A huge iron fishing hook dropped from above it and caught {WITCH_NAME} by the back of her collar. The line hauled her up off the floor and swung her out over the open mouth, then let her drop, and the iron jaws snapped shut."
+        ],
+        "magic": {
+          "name": "Encore",
+          "text": "Anything she has pulled off once, she can pull off again every time she tries."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

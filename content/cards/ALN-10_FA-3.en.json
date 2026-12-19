@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Fantasist",
+  "tag": "ALN-10_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the lounge one evening, in front of the other girls, {WITCH_NAME} stepped into her roommate's story about her home island, with its shore of pink sand, and came back out with a pink shell for her.",
+          "Every morning the roommate went up to the library to write, rereading her last page as she climbed the stairs.",
+          "One morning a girl found her dead at the foot of the stairs, her head bleeding and her notebook open beside her. Everyone believed she had been reading as she climbed and had fallen.",
+          "At the trial, a girl noticed grains of pink sand in the blood in the roommate's hair. The prison had no pink sand anywhere; it lay only on the shore in her story, so something from that story had hit her. Only {WITCH_NAME} could carry things out of a story, as she had carried the shell, so the court turned to her.",
+          "The night before, in their cell, she had stepped into the story and brought a stone out from its shore. In the morning she waited at the top of the stairs, and as her roommate came up, she struck her on the head with the stone, and the roommate fell to the bottom. There {WITCH_NAME} stepped into the notebook, left the stone on the story's shore, came back out and laid the notebook open beside the body.",
+          "Long before the prison, she had grown up in her family's circus, where her parents and brothers walked the tightrope together. She was afraid of heights and sold sweets down below, and her mother laughed and told the crowd, \"This one has no circus in her.\"",
+          "In the prison she read every story in the library, until her roommate began reading her own stories to her each night. Then the roommate wrote a story of all the girls living in a house on that shore and read it aloud to them. Every girl had a room in it except {WITCH_NAME}, who appeared as a stranger wandering in from other stories. The girls laughed.",
+          "The roommate had not written the last page yet. On it, the girls would bring out a chair they had kept for her."
+        ],
+        "epitaph": "She walked into every story except the one that was saving her a chair.",
+        "epithet": "The Guest in Every Story",
+        "execution": [
+          "A book taller than a girl rises from the execution stand and falls open. Its right-hand page shows a long table with every chair taken. Iron clasps on the page fasten her against the picture of the table. Then the heavy left half of the book swings shut and presses her flat between the pages."
+        ],
+        "magic": {
+          "name": "Walking into Stories",
+          "text": "She can step bodily into any story, live among its people, and step back out."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

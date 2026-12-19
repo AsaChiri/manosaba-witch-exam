@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Pleaser",
+  "copingSub": "PL-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Pleaser",
+  "tag": "ED-1_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever the prisoners quarrelled, {WITCH_NAME}, who couldn't bear a fight, made each raised fork or broken cup fly out of its owner's hand into hers, and she often cut herself catching it.",
+          "Every evening a girl whose father taught fencing practised alone with the sword from the lounge, in a circle she had trodden into the flower field, until it was too dark to see her feet. One morning a prisoner found her there face down, the blade through her chest and her hand on the hilt. Everyone believed she had tripped in the dark and fallen on her own sword.",
+          "At the trial, a girl spoke of a straight line of flowers she had found running from the circle to the edge of the field, their heads cut off level at the height of a hand and the stems below unbroken. No one had walked there swinging the sword, and a thrown sword could not cut that level, so the sword must have flown straight out of the fencer's grip, just as they had all seen weapons fly to {WITCH_NAME}.",
+          "The evening before the body was found, after dark, {WITCH_NAME} had stood at the edge of the field and, to kill her, pulled the sword out of the girl's hands into her own. She ran it into the girl's chest, laid her face down on it in the circle and closed the limp fingers round the hilt.",
+          "Before she came to the prison, she would show her cuts to her mother, who plucked geese, and her mother would say, \"You have two hands, see to it yourself,\" and go on plucking. So she tied up her cuts with strips torn from her hem.",
+          "In the prison, the fencing teacher's daughter once saw her tying one up, took her hand and bandaged it, and from then on she did the same after every quarrel.",
+          "Then one evening {WITCH_NAME} brought a cut to the circle, and the girl said, \"Bandage it yourself,\" and went on practising. The next evening she said the same, and {WITCH_NAME} tore a strip from her hem on the walk back.",
+          "Ever since she began bandaging {WITCH_NAME}'s cuts, the girl had seen them come more often, just as her father's pupils grew careless once someone always bandaged their cuts. So on the third evening, to make {WITCH_NAME} careful, she said it once more and turned back to her sword."
+        ],
+        "epitaph": "She took every blade into her own hands, when all she wanted was for someone to take hers.",
+        "epithet": "Catcher of Blades, Binder of Her Own Cuts",
+        "execution": [
+          "A ring of wooden fencers rises from the execution stand, their blades pointed at one another, and she stands bound in the middle, arms spread and hands open. The fencers lunge and slash over her head. Then every wooden fist flies open, and every blade flies straight at her, through her open palms and into her chest."
+        ],
+        "magic": {
+          "name": "Disarm",
+          "text": "She can make any weapon fly out of anyone's hand and straight into her own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Detacher",
+  "tag": "ALN-1_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, the girls asked why her face never changed, so she put her sadness into a teacup, and each girl who held the cup began to cry.",
+          "Every evening in the lounge, her roommate took the sword down from the wall, tossed it spinning into the air and caught it by the hilt. Then one day the trick stopped, and when the girls asked why, the roommate told them she would never touch the sword again, because {WITCH_NAME} was afraid of her.",
+          "About two weeks later, the girls heard a scream and ran into the lounge. They found {WITCH_NAME} holding her dead roommate, her hands red with blood.",
+          "At the trial, one girl pointed out that the sword in the roommate's chest was the same sword the roommate had sworn never to touch again. So the girls believed that someone else had taken the sword down and stabbed the roommate, and that it was {WITCH_NAME}, the girl found with her and the one who was afraid of her.",
+          "But no one had stabbed her. That evening {WITCH_NAME} had found her roommate secretly doing the trick in the empty lounge. The roommate looked up, tripped on a sofa leg and fell on her back, and the sword came down point-first into her chest. When the girls asked {WITCH_NAME} to put what she felt into a cup for them, she said, \"You would only laugh,\" and told them nothing about the fall.",
+          "Years before, when she was ten, her father climbed a ladder onto the roof in a high wind. She held the ladder and said, \"Please come down, I'm frightened for you.\" He looked at her calm face, laughed and said, \"You? You look bored.\" From then on he took everything she said as a joke, and she never understood why he believed her face and not her words.",
+          "In the prison, each time she said \"Stop,\" her roommate laughed too. So one evening during the trick, she put her fear into her hair ribbon and handed it over. The roommate held it, went pale, laughed and said, \"So you're scared of me too,\" and hung the sword back on the wall. When {WITCH_NAME} said she had been afraid for her, the roommate laughed again. The roommate had grown up juggling swords at a travelling fair, where people kept away from her. \"Everyone is scared of the sword girl,\" she said, and she never spoke to {WITCH_NAME} again."
+        ],
+        "epitaph": "She could hand anyone exactly what she felt, and still no one held it the way she meant.",
+        "epithet": "The Face No One Could Read",
+        "execution": [
+          "A giant white teacup rose in the middle of the trial court, and she sat at its bottom. A teapot as big as a cart tipped forward above the cup and poured tea down onto her. She sat still with her hands in her lap as the tea rose to her chest, then over her head, until the cup was full to the brim."
+        ],
+        "magic": {
+          "name": "Feelings by Touch",
+          "text": "She puts her feelings into anything she touches, and whoever holds it feels them instead."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

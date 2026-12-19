@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Fantasist",
+  "copingSub": "FA-4",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Fantasist",
+  "tag": "VC-1_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One cold evening, {WITCH_NAME} pointed at the lounge fireplace, and a small bolt of lightning lit the logs and left a black branching mark on the hearth. After that she used her Magic only to light the fire.",
+          "Her roommate had grown up helping her mother nurse the sick, and she kept herbs in pots outside the door that led out of the medical room. One evening a thunderstorm broke during free time, and when it passed, a prisoner found the roommate dead on the grass by her pots, burned by lightning, with the door open behind her. The prisoners believed the roommate had gone out for her herbs and been struck.",
+          "At the trial, a girl who had searched the medical room said that there was a black branching mark around one of the bed's iron legs, hidden by the blanket that hung down over it. Lightning from the sky could not reach under a bed indoors, and the mark matched the one on the lounge hearth.",
+          "During the storm, {WITCH_NAME} had found her roommate on the medical room bed, slipping packets of the sleeping drug into her pocket. She pointed, and lightning struck the roommate dead. Then she dragged the body out through that door onto the wet grass by the herb pots and left the door open.",
+          "When she was ten, she had collapsed in the middle of an ordinary school lesson and had not woken for a month. In the prison, her phone woke her every hour of the night. A few days before the storm, she fainted from lack of sleep, and her roommate slipped the sleeping drug into her tea, so she passed out again. The next day the roommate told her what she had done. When {WITCH_NAME} begged her never to do it again, the roommate laughed and said she would do it whenever it was needed, without warning.",
+          "The roommate had watched her mother do the same for restless patients, and the packets in her pocket that stormy evening were meant for {WITCH_NAME}'s next cup of tea."
+        ],
+        "epitaph": "She spent her life watching for the worst to come without warning, and in the end she was the one who brought it.",
+        "epithet": "The Eyes That Would Not Close",
+        "execution": [
+          "An iron chair rises from the execution stand beneath a tall iron rod with a copper ball on top. Iron bands close over her wrists and ankles, and a black hood drops over her head. In the dark under the hood, she turns her head at every small sound. Without any warning, a bolt of lightning leaps from the copper ball down onto her head."
+        ],
+        "magic": {
+          "name": "Call Lightning",
+          "text": "She can point at anything and strike it with a bolt of lightning out of thin air."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
