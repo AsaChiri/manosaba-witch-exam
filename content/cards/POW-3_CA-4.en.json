@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Catastrophizer",
+  "copingSub": "CA-4",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Catastrophizer",
+  "tag": "POW-3_CA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew {WITCH_NAME} made each cup safe with her Magic before she carried it. The girls once saw one drop from her hand and bounce on the floor without a crack.",
+          "Each evening a charcoal burner's daughter ate an apple by the lounge fire and never let the fire burn low. One evening the others left her by a high fire to watch a film upstairs, and {WITCH_NAME} joined them until it ended. When they came back down, they found the charcoal burner's daughter dead against the hearth, with a bitten apple by her hand and the bite still white. They believed she had fallen while eating, just before they came down, while {WITCH_NAME} sat with them.",
+          "At the trial, a girl pointed out that the fire had burned down to ash. Left unfed, a fire burns down to ash in about an hour, and the dead girl never let hers burn low, so she had been dead that long. A bitten apple turns brown within minutes, so something had kept hers from harm all that hour, the way {WITCH_NAME}'s Magic had kept her own cup whole.",
+          "Left alone with the charcoal burner's daughter by the fire, {WITCH_NAME} had struck the girl's head against the hearth, made the apple safe, and gone up.",
+          "It began long before the prison. Whenever she tried to plait her hair or carry wood, the aunt who raised her said, \"You're doing it wrong,\" and did it herself, until she tried nothing without her aunt beside her.",
+          "From her first day in the prison she stayed beside the charcoal burner's daughter, and each evening the charcoal burner's daughter let her lay the fire. It was the first thing anyone had let her do, but her fire smoked. Then one evening, in front of the girls, the charcoal burner's daughter took the logs from her hands, said, \"You're doing it wrong,\" and laid the fire herself.",
+          "{WITCH_NAME} never knew that the night before, while she was away, the girls had laughed about her smoky fire in front of the charcoal burner's daughter. That evening the fire burned clean, and nobody laughed."
+        ],
+        "epitaph": "Just once she did something by herself, and no one could ever undo it.",
+        "epithet": "The Ever-Empty Hands",
+        "execution": [
+          "A tall iron cage rises around her, with a row of identical levers inside. Overhead, a heavy iron plate begins to sink. She reaches for one lever, pulls her hand back, and reaches for another. The plate meets her head and presses her down onto the floor. It keeps sinking until iron lies flat on iron."
+        ],
+        "magic": {
+          "name": "Safekeeping",
+          "text": "She can make anything safe from harm, so nothing can break, burn or spoil it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

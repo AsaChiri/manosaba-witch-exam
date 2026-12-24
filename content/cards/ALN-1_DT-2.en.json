@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Detacher",
+  "tag": "ALN-1_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} answered what other girls were about to say before they said it. Most girls kept away from her, but her roommate just laughed: \"Saves me looking for words.\"",
+          "One evening the roommate came into the lounge, changed the passcode on her phone while shielding the screen with one hand, and said, \"At least my phone is mine.\" She went straight back out alone, and later a message from her phone appeared in the girls' group chat: \"I want to be alone in the flower field. Don't wait for me.\"",
+          "The next morning she was found dead in the flower field, the back of her head on a bloody stone, her phone beside her. Everyone believed she had stayed out and fallen backward onto the stone in the dark.",
+          "At the trial, a girl found four smears of blood on the phone's screen, each fainter than the last, though the roommate's hands were clean. Another girl tried those four keys in every order until the phone unlocked. So after the roommate was hurt, someone with a bloody hand had used the new code and sent the message. No one had seen the new code typed in, so someone must have read it from the roommate's mind, and {WITCH_NAME} could read minds.",
+          "That evening she had followed the roommate out, struck her with a stone and laid her head on it, then wiped her hands on the grass and sent the message.",
+          "When she was twelve, every talk with the aunt who raised her went wrong, so she wrote all she had meant to say in a notebook and left it on her aunt's pillow. Her aunt read it, said, \"So you've been keeping a list against me,\" and put it in the stove. {WITCH_NAME} never found out which part of it had read that way.",
+          "On that last evening, out in the flower field, the roommate told her how her little brother had died while she was out with the sheep. To comfort her, {WITCH_NAME} said what she had told herself about every hurt since she was twelve: \"It doesn't matter so much now.\" She heard the roommate think, \"So even this is nothing to her,\" and asked what she had said wrong. The roommate said, \"Stop reading me,\" and turned to walk away."
+        ],
+        "epitaph": "She heard every thought in the prison, but never heard how her own words landed.",
+        "epithet": "The Mind Reader Who Never Understood",
+        "execution": [
+          "A giant black typewriter rose from the execution stand, a sheet of paper as tall as a girl rolled into it. The guards bound {WITCH_NAME} face up across the paper, right where the iron keys struck. One key after another slammed down beside her, typing out \"It doesn't matter so much now\". The last key, the full stop, slammed down onto her forehead."
+        ],
+        "magic": {
+          "name": "Mind Reading",
+          "text": "She can read anyone's mind and hear their thoughts as clearly as spoken words."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

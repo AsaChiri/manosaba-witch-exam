@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Self-Soother",
+  "tag": "ED-9_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls showed one another their Magics, {WITCH_NAME} bit a pebble and her body turned to grey stone. When girls asked her to lift heavy things that way, she told everyone she couldn't move as stone. Every afternoon she stood as stone somewhere new in the courtyard while her roommate, a sculptor's daughter, drew her, and the others saw that she never moved and that her feet sank deep into the grass.",
+          "One afternoon, a girl crossing the second-floor hall looked down and saw the roommate drawing {WITCH_NAME}, who stood as stone beside the fountain. On her way back from the library, the girl saw the roommate lying there and {WITCH_NAME} still standing as stone, and she ran down to find the roommate dead, with blood on the fountain's rim. Later {WITCH_NAME} turned back from stone and said she had seen her roommate slip on the wet rim and hadn't been able to move. The prisoners believed the roommate had slipped and hit her head.",
+          "At the trial, the girl from the hall said that under one of {WITCH_NAME}'s deep footprints she had found the roommate's drawing of {WITCH_NAME} as stone by the fountain, pressed into the earth. The drawing had to be from that afternoon, {WITCH_NAME}'s first time standing by the fountain, and only the weight of stone could press a foot that deep. When her roommate came close, {WITCH_NAME} had stepped forward as stone to kill her, pushed her against the rim and stepped straight back without looking, and her stone foot never felt the drawing that had fallen behind her.",
+          "Years before, as a little girl, she won a race and ran home to show her ribbon to her father, a miller. He didn't look at it but sent her to carry the flour sacks, and when she had carried them all, he smiled and called her his good girl.",
+          "In the prison, it was her roommate who had asked to draw her as stone. The evening before the roommate died, {WITCH_NAME} asked to be drawn just once as herself. Her roommate smiled and said, \"As yourself you are like anyone else, but as stone you are the most beautiful thing in this prison.\""
+        ],
+        "epitaph": "Just once, she wanted to be looked at while she could still feel it.",
+        "epithet": "The Statue Who Wanted to Be Seen",
+        "execution": [
+          "A pair of huge millstones rose from the execution stand, the lower one flat and the upper one hanging above it from a turning iron shaft. She was laid on the lower stone, and iron bands held her down. She bit the edge of the lower stone, and her body turned to grey stone. The upper millstone came down onto her and began to turn, and grey dust poured out from between the two stones."
+        ],
+        "magic": {
+          "name": "Material Bite",
+          "text": "Whatever she bites, her whole body turns into what that thing is made of."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

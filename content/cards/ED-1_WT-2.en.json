@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Watcher",
+  "copingSub": "WT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Watcher",
+  "tag": "ED-1_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When {WITCH_NAME} noticed a girl hiding a burned hand, she made everyone in the dining hall feel the burn until they took the girl to the medical room.",
+          "Her closest friend, a tightrope walker's daughter, walked along the upper railing of the second-floor hall every afternoon, and every evening {WITCH_NAME} bandaged her scraped palms. Once, the others saw her friend slip, catch the railing with both hands and laugh, \"That's nothing.\"",
+          "One afternoon, girls in the courtyard heard a fall and found the tightrope walker's daughter dead on the path. Everyone believed she had finally slipped.",
+          "At the trial, one of the girls who had found her said that the dead girl's left hand was still closed around her right wrist, and that the wrist had no mark on it. A girl who slips grabs for the railing, as the tightrope walker's daughter had done the time before, so the wrist must have hurt her before she fell. A pain that bad in an unmarked wrist had to come from someone else, and {WITCH_NAME}'s own right wrist was crooked.",
+          "That afternoon {WITCH_NAME} had stood just inside the library door, and while her friend walked the railing, she twisted her own wrist hard and made her friend feel the pain. Her friend grabbed her right wrist with her left hand and fell into the courtyard, and {WITCH_NAME} stayed in the library.",
+          "Long before the prison, she had lived with her aunt, a bonesetter. When she fell and her right wrist swelled, she showed it to her aunt three times in one week, and each time her aunt pressed it, said, \"That's nothing,\" and turned back to her work. The wrist healed crooked.",
+          "In the prison, on a cold afternoon the day before the fall, her crooked wrist ached, and she asked her friend to sit with her instead of walking the railing. Her friend glanced at the wrist, said, \"That's nothing,\" and went up to the railing. {WITCH_NAME} followed her up and made her feel the same ache in her own right wrist. Her friend rubbed her wrist and laughed, \"See? That's nothing,\" just as her father had said to her after every fall, and walked on along the railing."
+        ],
+        "epitaph": "All she ever wanted was one person to tell her it wasn't nothing.",
+        "epithet": "The Pain That Was Always Nothing",
+        "execution": [
+          "A tall wooden splint board rises from the execution stand, and she stands strapped against it. Three more boards swing in and close against her front and sides. A broad white bandage winds round and round them, from her feet to the top of her head, and with each turn it pulls tighter and the boards press harder on her chest, until only a white bundle stands there, straight and still."
+        ],
+        "magic": {
+          "name": "Shared Ache",
+          "text": "She can make everyone near her feel the pain of anyone she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
