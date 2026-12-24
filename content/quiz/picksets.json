@@ -442,6 +442,14 @@
         "auto": "ED-4"
       }
     },
+    "ED|Sovereign": {
+      "coping": {
+        "auto": "SV-2"
+      },
+      "origin": {
+        "auto": "ED-4"
+      }
+    },
     "FAI|Avoider": {
       "coping": {
         "auto": "AV-2"
@@ -705,6 +713,14 @@
         "auto": "VC-5"
       }
     },
+    "VC|Self-Soother": {
+      "coping": {
+        "auto": "SS-2"
+      },
+      "origin": {
+        "auto": "VC-1"
+      }
+    },
     "VC|Thrill-Seeker": {
       "coping": {
         "auto": "TS-3"
@@ -765,7 +781,6 @@
     "ED|Ritualist": "ED|Fantasist",
     "ED|Ruminator": "ED|Doomer",
     "ED|Self-Reliant": "ED|Concealer",
-    "ED|Sovereign": "ED|Performer",
     "ED|Striker": "ED|Avenger",
     "ED|Thrill-Seeker": "ED|Self-Soother",
     "ED|Trickster": "ED|Avenger",
@@ -829,7 +844,7 @@
     "VC|Caretaker": "VC|Clinger",
     "VC|Concealer": "VC|Avoider",
     "VC|Depender": "VC|Clinger",
-    "VC|Detacher": "VC|Thrill-Seeker",
+    "VC|Detacher": "VC|Self-Soother",
     "VC|Doomer": "VC|Ruminator",
     "VC|Fantasist": "VC|Perfectionist",
     "VC|Performer": "VC|Perfectionist",
@@ -837,7 +852,6 @@
     "VC|Ritualist": "VC|Perfectionist",
     "VC|Self-Punisher": "VC|Resigned",
     "VC|Self-Reliant": "VC|Avoider",
-    "VC|Self-Soother": "VC|Thrill-Seeker",
     "VC|Sovereign": "VC|Perfectionist",
     "VC|Striker": "VC|Clinger",
     "VC|Trickster": "VC|Clinger",

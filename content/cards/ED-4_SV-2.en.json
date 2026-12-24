@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Sovereign",
+  "copingSub": "SV-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Sovereign",
+  "tag": "ED-4_SV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon in the dining hall, a girl who had once been a café waitress poured tea, and {WITCH_NAME}, who had always been waited on, made each cup poured for someone else fly into her own hand. The girl only laughed, called her \"Your Majesty\" and poured another cup.",
+          "One day the tea ran out before the others had any, and when the girl fetched more from the kitchen, the guards locked her in a punishment cell for the night. In the morning they unlocked the cell, and she was found dead, sitting on the floor at the back of it, with an empty packet of sleeping drug beside her and nothing to drink. The prisoners believed she had swallowed the drug herself.",
+          "At the trial, one prisoner said that when she lifted the dead girl's hands, the skirt under them was stiff with dried tea, except for one dry round patch the size of a cup's base. So a cup had stood in the dead girl's lap until the spill dried, long after the cell was locked, and now the cup was gone, though no arm through the bars could reach the back wall. And every afternoon they had all watched a cup poured for another girl go from that girl to {WITCH_NAME}'s hand.",
+          "On the evening the girl was locked in, {WITCH_NAME} had mixed some sleeping drug into the tea, poured the girl a cup and handed it to her through the bars. When the cells opened the next morning, she used her Magic to make that cup her own, and it flew from the dead girl's lap through the bars into her hand. Then she threw the empty packet into the cell.",
+          "Years before, when she was ten, she had sobbed to her mother, a famous stage actress, that she wished she had never been born. Her mother clapped, laughed, kissed her and said she would be a great actress one day.",
+          "One afternoon in the prison, before the tea ran out, she took the waitress's hand and said quietly, \"Never pour for anyone but me. You are all I have.\" The girl laughed, curtsied, said, \"As Your Majesty commands,\" and poured her a cup."
+        ],
+        "epitaph": "Every cup in the prison came to her hand, but not one true word of hers was ever believed.",
+        "epithet": "The Applauded Queen",
+        "execution": [
+          "A wooden stage rose, hung with red velvet curtains, with a row of footlights along its front. She was chained kneeling between the footlights, bent forward in a bow. On both sides of the stage, rows of wooden hands began to clap with a loud clatter. Then a heavy iron curtain dropped from above and came down across the back of her neck."
+        ],
+        "magic": {
+          "name": "Tribute",
+          "text": "Whatever anyone does for someone else, she can make it be done for her instead."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

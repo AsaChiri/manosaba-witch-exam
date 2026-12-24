@@ -639,6 +639,19 @@
       "family": "ED",
       "style": "Self-Soother"
     },
+    "ED|Sovereign": {
+      "authoredTags": [
+        "ED-4_SV-2"
+      ],
+      "coveredCoping": [
+        "SV-2"
+      ],
+      "coveredOrigin": [
+        "ED-4"
+      ],
+      "family": "ED",
+      "style": "Sovereign"
+    },
     "FAI|Avoider": {
       "authoredTags": [
         "FAI-5_AV-2"
@@ -1018,6 +1031,19 @@
       ],
       "family": "VC",
       "style": "Ruminator"
+    },
+    "VC|Self-Soother": {
+      "authoredTags": [
+        "VC-1_SS-2"
+      ],
+      "coveredCoping": [
+        "SS-2"
+      ],
+      "coveredOrigin": [
+        "VC-1"
+      ],
+      "family": "VC",
+      "style": "Self-Soother"
     },
     "VC|Thrill-Seeker": {
       "authoredTags": [
@@ -1762,6 +1788,19 @@
       "tag": "ED-4_SS-1",
       "variants": 1
     },
+    "ED-4_SV-2": {
+      "cell": "ED|Sovereign",
+      "copingSub": "SV-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-4",
+      "tag": "ED-4_SV-2",
+      "variants": 1
+    },
     "ED-5_DT-2": {
       "cell": "ED|Detacher",
       "copingSub": "DT-2",
@@ -2280,6 +2319,19 @@
       ],
       "originSub": "VC-1",
       "tag": "VC-1_RS-2",
+      "variants": 1
+    },
+    "VC-1_SS-2": {
+      "cell": "VC|Self-Soother",
+      "copingSub": "SS-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-1",
+      "tag": "VC-1_SS-2",
       "variants": 1
     },
     "VC-1_TS-3": {
