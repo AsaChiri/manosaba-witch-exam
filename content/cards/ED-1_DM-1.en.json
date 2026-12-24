@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl tripped toward {WITCH_NAME} with a hot teapot, and {WITCH_NAME} screamed. Everyone in the dining hall froze where they stood until she fell silent. She never asked anyone for anything, yet every evening in the shower room one girl washed her hair without being asked. That same girl stayed on after the others had showered, cleaned up alone and dropped the paper towels down the garbage chute.",
+          "One night her roommate found her bunk empty at lockup. The next morning the roommate found the chute open and the girl dead in the incinerator below, her neck broken. The prisoners believed she had leaned in to push the towels down, slipped and fallen.",
+          "At the trial, the roommate said the ash around the body showed no mark of her hands. A girl who slips throws out her hands, so this girl had not moved as she fell, and the prisoners had only ever seen one thing hold a girl that still: {WITCH_NAME}'s scream.",
+          "The evening before, {WITCH_NAME} had gone unseen into the shower room while the girl leaned over the open chute with the towels in her arms. Behind the soundproof walls she screamed, and the girl stopped dead. Still screaming, {WITCH_NAME} dropped the towels down the chute, tipped the girl in after them, and fell silent at the thud.",
+          "Long before she came to the prison, her grandmother had raised her, believing that a child who is answered when she cries learns only to cry. When she fell and cut her knee open, she called out, and her grandmother looked at her and walked on past. It went the same way every time after that, until she stopped calling.",
+          "On the day the girl died, {WITCH_NAME} fell on the stairs, and as the girl who washed her hair came down, {WITCH_NAME} called her name. The girl looked at her and walked on past without a word.",
+          "{WITCH_NAME} never knew that, days earlier, the girl had found a mark on her own arm, told no one, and stopped going near {WITCH_NAME}, afraid that she herself was turning into a witch and might hurt her."
+        ],
+        "epitaph": "She only ever needed one person to stop when she called.",
+        "epithet": "The Child No One Answered",
+        "execution": [
+          "A tall round iron mold, open at the top, rises from the execution stand with her strapped upright inside it. Freezing water pours in and turns to ice around her feet and knees as it rises. She screams, and the ice keeps climbing past her waist and her chest, closes over her open mouth, then over her face. The mold falls away, and she stands inside a clear pillar of ice, her mouth still open."
+        ],
+        "magic": {
+          "name": "Paralyzing Scream",
+          "text": "Her scream paralyzes anyone who hears it, stopping them dead where they stand."
+        }
+      },
+      "variant": 3
     }
   ]
 }

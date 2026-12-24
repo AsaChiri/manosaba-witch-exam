@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Self-Reliant",
+  "tag": "VC-2_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, {WITCH_NAME} gathered fallen wood in the forest and carried it to the fireplace in the lounge, and she let no one help her. The other girls had seen her stand high in dead trees with nothing to hold on to, breaking off branches with both hands.",
+          "One week the frost broke dead branches off the trees every night, and every branch the girls burned showed a pale, fresh break. Then one morning two girls walking in the forest found the body of a midwife's daughter. She lay under a leaning dead tree, with a heavy branch across her and the wood she had been gathering scattered around her. Everyone believed a frozen branch had snapped off the tree and fallen on her.",
+          "At the trial, one girl pointed out that the broken end of that branch was grey and weathered. It had broken off long before, so it had not fallen that night, and someone must have lifted it and dropped it on her. It was far too heavy to throw, so whoever dropped it had stood on the leaning tree with both arms around the branch and nothing to hold on to, and the girls had only ever seen {WITCH_NAME} stand like that.",
+          "That morning, in the dark before dawn, she had stood on the leaning tree holding a fallen branch, and when the midwife's daughter came gathering wood below, {WITCH_NAME} dropped it on her.",
+          "Before the prison, she had poled her family's river ferry by herself, and she was proud that her legs never tired. Then one day, in the middle of the river, her legs went limp without warning, and she lay on the deck until evening while the ferry drifted downstream.",
+          "The midwife's daughter often noticed when a girl was unwell, and one evening, only days before she died, she saw {WITCH_NAME}'s legs shake as she set the wood down. From the next morning on, the midwife's daughter went out and gathered the wood herself. When {WITCH_NAME} told her to stop, she answered, \"I've seen legs like that give way.\""
+        ],
+        "epitaph": "No one ever had to catch her, and in the end no one could.",
+        "epithet": "The Ferrywoman Who Swore Never to Fall Again",
+        "execution": [
+          "A yoke rises from the execution stand and locks around her neck and shoulders, with an empty basket hanging from each end. A chute overhead begins dropping stones into the baskets, one at a time. Her Magic keeps her standing as they fill, while the yoke presses down harder and harder on her shoulders. At last her knees give way, and the loaded yoke crushes her to the floor."
+        ],
+        "magic": {
+          "name": "Sure Footing",
+          "text": "Wherever she stands, nothing can ever knock her down or make her fall."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
