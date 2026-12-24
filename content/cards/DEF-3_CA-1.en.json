@@ -1,0 +1,36 @@
+{
+  "cell": "DEF|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Catastrophizer",
+  "tag": "DEF-3_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At breakfast one day, {WITCH_NAME} told her roommate, \"Your teapot is going to crack,\" and it cracked as her roommate set it down.",
+          "That evening the girls watched a film in the recreation room, joking in a group chat, while her roommate read alone in the library. {WITCH_NAME} sat by herself at the back, by the door. When the film snapped, the girls checked their phones and found her message: \"It broke on the bride's face!\" Everyone took it to mean she had been in the dark with them. When the lights came up she was in her chair. Then a girl went to fetch her roommate from the library and found her strangled with her own scarf.",
+          "At the trial, a video one girl had taken on her phone showed the message arriving four seconds before the film snapped. The message had come before the film broke, yet it said where it broke. Only someone who saw it coming could know that, just as {WITCH_NAME} had seen the teapot crack before it did.",
+          "She had foreseen when and where the film would snap. Well before the film snapped, she slipped out behind the others' backs, found her roommate asleep over a book, strangled her with her own scarf, sent the message at the very minute she had foreseen, and slipped back while everyone was reading their phones.",
+          "Years before, when she was nine, she said she hoped the girl chosen to carry the village lantern would trip. Her mother, the village healer, bandaged her daughter's hand and told everyone who asked, \"A girl who wishes a hurt has done one.\"",
+          "In the prison, her roommate told her, \"You can say anything to me.\"",
+          "At lunch on the day of the film, her roommate took her apple as a joke. \"I hope it chokes you,\" {WITCH_NAME} said, and her roommate choked until she coughed it up. Her roommate had been taught to fear unkind words. \"Your wish did that,\" she said. \"At breakfast tomorrow I'll warn the others.\"",
+          "\"My Magic only shows what's coming.\"",
+          "\"Then you saw it,\" her roommate said, \"and wished it anyway.\""
+        ],
+        "epitaph": "She could see everything coming, but never that a wish is only a wish.",
+        "epithet": "A Bandage for Every Wish",
+        "execution": [
+          "A tall wooden post rose from the execution stand, and beside it stood a roll of white bandage as tall as a girl. Guards tied her hands to the post above her head. Her eyes went far away; she was already seeing the next minute. The roll began to circle the post, winding the bandage tight around her from her feet upward, over her chest, then over her mouth and nose, layer on layer, until she was white to the top of her head."
+        ],
+        "magic": {
+          "name": "Foresight",
+          "text": "She can see anything that is going to happen before it actually happens."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

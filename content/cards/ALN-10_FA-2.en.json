@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Fantasist",
+  "tag": "ALN-10_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening after dark, {WITCH_NAME}'s roommate, a shepherd's daughter, was knitting alone at the upper railing when her ball of yarn went over and landed in the courtyard tree. She climbed trees easily, so she went down for it. Girls in the lounge saw her pass alone toward the courtyard, and no one else went that way until she was found.",
+          "Later a girl found her hanging from a branch by her grey scarf, beside the yarn. Everyone believed she had climbed up, slipped, and been caught by her scarf.",
+          "At the trial, a girl said that before anyone climbed up to take the roommate down, she had seen that the green moss on the trunk was unbroken all the way up to that branch, and that the roommate's palms had no green on them. No one had climbed that tree, so the roommate had been carried up through the air. The only girl anyone had ever seen fly was {WITCH_NAME}.",
+          "That evening she had passed her roommate at the railing and knocked the yarn into the tree. Once her roommate was in the courtyard, she flew down, strangled her with the grey scarf, carried her up, hooked the scarf over the branch beside the yarn, and flew back to the second-floor hall.",
+          "Years before, after her father died, she was raised in her stepmother's house with her stepmother's three daughters. Each spring a painter came, and her stepmother had her stand beside him holding his brushes while the four of them sat for him. She was in none of the paintings. She told herself her real people lived far away and would come for her.",
+          "In the prison, her roommate knitted with other girls every evening in the second-floor hall. She made grey scarves for herself and the others and began one for {WITCH_NAME}, saying, \"So we all match.\" Then one evening a ball fell over the railing, and {WITCH_NAME}, who had kept her Magic secret, flew down and caught it while the knitters watched. After that her roommate sent her down for every dropped ball and knitted her a sky-blue scarf instead, saying, \"Sky for you. You're not like us.\"",
+          "From then on {WITCH_NAME} never spoke to her roommate, who went on wearing her grey scarf every day."
+        ],
+        "epitaph": "She could fly above every one of them, and all she wanted was to be one of them.",
+        "epithet": "The Girl Who Did Not Match",
+        "execution": [
+          "A tall iron birdcage rises around {WITCH_NAME} and shuts her in. Its heavy iron roof begins to slide down the bars. She flies up and pushes against it with both hands, but the roof keeps coming. It forces her back down to the floor of the cage, presses her flat against it, and goes on sinking."
+        ],
+        "magic": {
+          "name": "Skylark",
+          "text": "She can fly through the air, lifting whatever she is holding along with her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
