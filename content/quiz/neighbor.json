@@ -483,6 +483,14 @@
       "ED-4|SS-1": 0
     }
   },
+  "ED|Sovereign": {
+    "table": {
+      "ED-4|SV-2": "ED-4_SV-2"
+    },
+    "tiers": {
+      "ED-4|SV-2": 0
+    }
+  },
   "FAI|Avoider": {
     "table": {
       "FAI-5|AV-2": "FAI-5_AV-2"
@@ -747,6 +755,14 @@
     },
     "tiers": {
       "VC-5|RU-2": 0
+    }
+  },
+  "VC|Self-Soother": {
+    "table": {
+      "VC-1|SS-2": "VC-1_SS-2"
+    },
+    "tiers": {
+      "VC-1|SS-2": 0
     }
   },
   "VC|Thrill-Seeker": {

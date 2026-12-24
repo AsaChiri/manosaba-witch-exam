@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Self-Soother",
+  "tag": "VC-1_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl from the mountains couldn't sleep because she missed home. In the lounge, she begged {WITCH_NAME} to help her sleep, and while the others watched, she dropped off mid-sentence under {WITCH_NAME}'s Magic.",
+          "The two became friends. Every morning the mountain girl knocked on {WITCH_NAME}'s cell door on her way to watch the sunrise from a tall tree in the forest, as she had at home.",
+          "One night it rained, and the next morning two prisoners found her dead at the foot of the tree with her phone beside her. Everyone believed she had slipped on a wet branch.",
+          "At the trial, a prisoner played the last video on the phone, a video the mountain girl had recorded at the top of the tree that morning. \"Good morning! I'll knock every—\" the mountain girl said, and her eyes fell shut mid-word; she gave no cry before the picture dropped. A girl who slips cries out. The mountain girl had fallen asleep at once, just as she had under {WITCH_NAME}'s Magic in the lounge. {WITCH_NAME} had followed her into the forest unseen and put her to sleep from far off as she sat at the top.",
+          "Soon after they became friends, {WITCH_NAME} had started waking each morning and lying there, waiting for the knock. One morning it never came. She ran to the mountain girl's cell and found her lying still, not answering when she called her name. Then the mountain girl woke, laughed, said she had only overslept, and promised never to miss a morning again. Rather than wait every dawn for the morning she would lose the mountain girl with no warning, {WITCH_NAME} chose the morning herself. Long before, as a child, she had knocked on her best friend's door every morning, until one day the friend's mother opened it and told her that her friend had died in her sleep, with no sign of any illness."
+        ],
+        "epitaph": "She chose the morning the knock would not come, and it hurt no less.",
+        "epithet": "Listener for the Morning Knock",
+        "execution": [
+          "A tall canopy bed rose with {WITCH_NAME} tied down on it under a blanket. A hammer on the headboard knocked slowly, again and again. She tried to put herself to sleep with her Magic, but her eyes would not close. Then the knocking stopped, and a huge feather pillow dropped from the canopy onto her face and pressed down."
+        ],
+        "magic": {
+          "name": "Lullaby",
+          "text": "She can put anyone at all into a deep sleep in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
