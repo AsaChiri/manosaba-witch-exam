@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Wall-of-Anger",
+  "tag": "ED-4_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} breathed fire at any girl who came to comfort her, until the girl stepped back. Every morning her roommate, who had grown up climbing trees on a farm, stood on a high branch of the tallest oak in the forest to look out over the wall. One morning in the dining hall, {WITCH_NAME} breathed fire at her roommate too, and the roommate stepped back, laughed, and said she would hold her through every storm.",
+          "Some days later the roommate missed lunch, and the girls found her dead at the foot of the oak. They believed she had fallen from her branch.",
+          "At the trial, a girl who had climbed to the branch afterward said the leaves above it hung limp and curled while the rest of the oak was fresh, and another said they had turned brown by the morning of the trial. A fall could not wither leaves; fire could. No girl could climb an oak holding a burning stick, but {WITCH_NAME} needed none.",
+          "On the morning her roommate died, {WITCH_NAME} had climbed the oak below her and breathed fire up past her face, and the roommate drew back from the flame and fell. The flame had gone on past the branch, into leaves the branch hid from below.",
+          "When {WITCH_NAME} was six, she screamed that she was afraid of the sea, and her father laughed, held her tight, said she would love it, and carried her into the waves.",
+          "In the prison, her roommate never tried to comfort her; she only told stories about the farm each night until {WITCH_NAME} fell asleep. The night before that morning in the dining hall, a thunderstorm came, and {WITCH_NAME} shook in her bunk at every crash. Her roommate climbed down into her bunk and held her tight, laughing softly, and would not let go however {WITCH_NAME} begged. In the locked cell, any fire she breathed would have set their bedding alight.",
+          "Her roommate was the eldest of eight, and back on the farm she had held her little brothers and sisters just like that through every storm."
+        ],
+        "epitaph": "All she ever wanted was one pair of arms that would let go when she asked.",
+        "epithet": "The Flame No Arms Could Hold",
+        "execution": [
+          "An iron stove rises from the execution stand, its door hanging open. Guards push her inside and bolt the door shut behind her. In the dark she breathes fire at the door, and the flame rolls back off the iron and wraps around her. Black smoke rises from the chimney."
+        ],
+        "magic": {
+          "name": "Fire Breath",
+          "text": "She can breathe a stream of fire from her mouth, like a dragon."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

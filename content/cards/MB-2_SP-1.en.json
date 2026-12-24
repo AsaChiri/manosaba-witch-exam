@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Punisher",
+  "tag": "MB-2_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate liked to sit on the upper railing of the second-floor hall and braid the hair of any girl who stood before her. One day, in front of the other girls there, {WITCH_NAME} said aloud, \"My hair reaches my waist,\" and her short hair grew down to her waist so the roommate could braid it.",
+          "One morning a girl in the courtyard looked up and saw the roommate hanging from the railing by her scarf, and everyone took it for a fall.",
+          "At the trial, a girl said she had found one hair pressed into the roommate's neck under the scarf, and that it was longer than a girl is tall. No girl's hair grows that long, and the only girl the girls had seen grow hers by Magic was {WITCH_NAME}, so they decided the hair was hers and had gone round the neck before the scarf.",
+          "That morning, as the roommate sat on the railing to braid {WITCH_NAME}'s hair, {WITCH_NAME} had said, \"My hair is as long and strong as a rope,\" and it became so. She wound it round the roommate's neck and pulled until the roommate was dead. Then she said, \"My hair is short,\" and it was, all except one hair that had torn out as she pulled and stayed long in the mark her hair had left on the roommate's neck. She wound the scarf over the mark, wedged the end of the scarf between two bars and tipped the roommate backward over the railing.",
+          "Years before, at fourteen, she had been a kitchen maid in a manor. She told only the old cook, who had been kind to her, that she had once been sent to a reformatory for stealing bread, and asked her to tell no one. That evening the cook told the housekeeper, and by morning every servant knew. From then on she told each new servant herself that she had been a thief, before the others could.",
+          "In the prison, when the roommate called her the dearest friend she had, {WITCH_NAME} told the roommate about the reformatory too and asked her to tell no one. Later, when a girl's ribbon went missing in the lounge, she said before anyone spoke, \"Search me first,\" and the girls looked at her. The next day a girl told her she had heard about the bread and didn't mind.",
+          "She never heard how that girl had come to hear it: after she left the lounge, the roommate had turned to the girls and said, \"She only talks like that because she was sent to a reformatory once for stealing bread. She'd never steal again.\""
+        ],
+        "epitaph": "She only wanted the worst of her to come from her own mouth.",
+        "epithet": "Her Own First Accuser",
+        "execution": [
+          "A huge brick oven like a baker's rises, its iron door open on a roaring fire, and in front of it lies the long wooden paddle a baker uses to slide bread in. Before the guards can take hold of her, she lies down on the paddle herself. The paddle slides through the door with her on it, the fire closes over her, and the iron door swings shut."
+        ],
+        "magic": {
+          "name": "Say It So",
+          "text": "Whatever she says out loud about her own body comes true at once."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
