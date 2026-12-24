@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-5",
+  "style": "Self-Punisher",
+  "tag": "VC-5_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME}'s roommate found her lying on the shower-room floor, not breathing. The prisoners carried her to the medical room, wrapped her in a clean white towel and left her there, and her roommate went out through the door that led outside to pick flowers for her.",
+          "When the prisoners came back, they saw {WITCH_NAME} start to breathe again. Soon after, her roommate was found in the flower field, strangled with her own scarf. The prisoners believed {WITCH_NAME} had lain lifeless the whole time while someone else killed her roommate.",
+          "At the trial, a prisoner noticed yellow pollen from the flower field on her towel, which had been clean when they laid her down.",
+          "Alone in the medical room, she had come back to life, and she knew that with her roommate beside her she would let herself rest again and get hurt again. Through the door that led outside she saw her roommate among the flowers, so she walked out to her and strangled her. Then she came back the same way, wrapped herself in the towel and lay down just as she had been left.",
+          "Back when she was a child in a fishing family, she had fallen asleep on a rock by the sea one rare free afternoon. She woke with the tide up to her chest, and only a boat that happened to pass pulled her out.",
+          "In the prison she took only cold showers and slept without a blanket. Her roommate, who had grown up in a bathhouse, saw her shivering and kept begging her to take a hot shower, just to get warm for once. That evening she finally gave in, and under the warm water her eyes closed, her feet slipped, and her head hit the floor."
+        ],
+        "epitaph": "She came back from death itself, and still never once believed she was safe.",
+        "epithet": "The Girl Who Would Not Rest",
+        "execution": [
+          "A glass tank rises from the execution stand, and she is chained to a rock at its bottom. Seawater pours in and climbs around her like the tide. A small fishing boat floats on the water above her and drifts past without stopping. The water closes over her head."
+        ],
+        "magic": {
+          "name": "Second Breath",
+          "text": "Whenever she dies, she can come back to life and breathe again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

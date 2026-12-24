@@ -533,6 +533,14 @@
         ]
       }
     },
+    "ED|Thrill-Seeker": {
+      "coping": {
+        "auto": "TS-2"
+      },
+      "origin": {
+        "auto": "ED-1"
+      }
+    },
     "ED|Wall-of-Anger": {
       "coping": {
         "auto": "WA-1"
@@ -882,6 +890,14 @@
         "auto": "VC-5"
       }
     },
+    "VC|Self-Punisher": {
+      "coping": {
+        "auto": "SP-2"
+      },
+      "origin": {
+        "auto": "VC-5"
+      }
+    },
     "VC|Self-Reliant": {
       "coping": {
         "auto": "SR-2"
@@ -951,7 +967,6 @@
     "ED|Ruminator": "ED|Doomer",
     "ED|Self-Reliant": "ED|Concealer",
     "ED|Striker": "ED|Wall-of-Anger",
-    "ED|Thrill-Seeker": "ED|Self-Soother",
     "ED|Trickster": "ED|Avenger",
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Caretaker": "FAI|Striker",
@@ -1009,7 +1024,6 @@
     "VC|Performer": "VC|Perfectionist",
     "VC|Pleaser": "VC|Clinger",
     "VC|Ritualist": "VC|Perfectionist",
-    "VC|Self-Punisher": "VC|Resigned",
     "VC|Sovereign": "VC|Perfectionist",
     "VC|Striker": "VC|Clinger",
     "VC|Trickster": "VC|Clinger",

@@ -769,6 +769,19 @@
       "family": "ED",
       "style": "Sovereign"
     },
+    "ED|Thrill-Seeker": {
+      "authoredTags": [
+        "ED-1_TS-2"
+      ],
+      "coveredCoping": [
+        "TS-2"
+      ],
+      "coveredOrigin": [
+        "ED-1"
+      ],
+      "family": "ED",
+      "style": "Thrill-Seeker"
+    },
     "ED|Wall-of-Anger": {
       "authoredTags": [
         "ED-4_WA-1"
@@ -1282,6 +1295,19 @@
       ],
       "family": "VC",
       "style": "Ruminator"
+    },
+    "VC|Self-Punisher": {
+      "authoredTags": [
+        "VC-5_SP-2"
+      ],
+      "coveredCoping": [
+        "SP-2"
+      ],
+      "coveredOrigin": [
+        "VC-5"
+      ],
+      "family": "VC",
+      "style": "Self-Punisher"
     },
     "VC|Self-Reliant": {
       "authoredTags": [
@@ -2143,6 +2169,19 @@
       "tag": "ED-1_SV-2",
       "variants": 1
     },
+    "ED-1_TS-2": {
+      "cell": "ED|Thrill-Seeker",
+      "copingSub": "TS-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-1",
+      "tag": "ED-1_TS-2",
+      "variants": 1
+    },
     "ED-1_WT-2": {
       "cell": "ED|Watcher",
       "copingSub": "WT-2",
@@ -2986,6 +3025,19 @@
       ],
       "originSub": "VC-5",
       "tag": "VC-5_RU-2",
+      "variants": 1
+    },
+    "VC-5_SP-2": {
+      "cell": "VC|Self-Punisher",
+      "copingSub": "SP-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-5",
+      "tag": "VC-5_SP-2",
       "variants": 1
     },
     "VC-8_CL-3": {
