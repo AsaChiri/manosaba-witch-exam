@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Thrill-Seeker",
+  "tag": "ED-1_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often had the others throw pool balls at her face. Each ball missed her by a hair, yet she cried out as if hit; her roommate ran over, and {WITCH_NAME} laughed.",
+          "One wet night, the roommate took an old sheet out to the flower field to cover her seedlings against frost. Later, {WITCH_NAME} came into the lounge in clean clothes. At the end of free time, a prisoner found the roommate face down in a flooded furrow, her forehead cut, the sheet beside her. Everyone believed she had slipped, hit a stone and drowned alone.",
+          "At the trial, the muddy sheet had two clean knee-shaped patches, with mud just as thick behind them. Mud had flown past whoever knelt there, as the pool balls flew past {WITCH_NAME}, so the prisoners named her.",
+          "She had slipped out the medical room's outside door, knelt on the sheet and held her roommate's face in the water until the roommate went still, and all the thrashing missed her.",
+          "One winter before she came to the prison, sick with fever, she went each evening to her father's surgery to ask him to look at her. Each evening he said, \"I have seen sick people all day,\" and sent her to bed.",
+          "On a cold, rainy afternoon a few days before her roommate died, she stood in the courtyard calling for her, and no one came. That night, burning with fever, she asked three times for water, and her roommate lay facing the wall.",
+          "Before that afternoon, the roommate had written in her notebook that, however much {WITCH_NAME} cried out, she would not go to her again, so that {WITCH_NAME} would stop."
+        ],
+        "epitaph": "All she wanted was for something to reach her.",
+        "epithet": "The Untouched Target",
+        "execution": [
+          "A huge iron watering can tilts over her as she stands strapped in place. It tips, and knives rain down, each missing her by a hair and standing in a ring around her feet. It tips further, the knives come faster than her Magic can turn them aside, and the ring stops growing."
+        ],
+        "magic": {
+          "name": "By a Hair",
+          "text": "Anything that would hit her misses her by a hair."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

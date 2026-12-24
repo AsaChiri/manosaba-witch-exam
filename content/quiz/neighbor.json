@@ -571,6 +571,14 @@
       "ED-4|SV-2": 0
     }
   },
+  "ED|Thrill-Seeker": {
+    "table": {
+      "ED-1|TS-2": "ED-1_TS-2"
+    },
+    "tiers": {
+      "ED-1|TS-2": 0
+    }
+  },
   "ED|Wall-of-Anger": {
     "table": {
       "ED-4|WA-1": "ED-4_WA-1"
@@ -921,6 +929,14 @@
     },
     "tiers": {
       "VC-5|RU-2": 0
+    }
+  },
+  "VC|Self-Punisher": {
+    "table": {
+      "VC-5|SP-2": "VC-5_SP-2"
+    },
+    "tiers": {
+      "VC-5|SP-2": 0
     }
   },
   "VC|Self-Reliant": {
