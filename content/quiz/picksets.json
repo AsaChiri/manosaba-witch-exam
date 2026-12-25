@@ -561,6 +561,14 @@
         ]
       }
     },
+    "ED|Perfectionist": {
+      "coping": {
+        "auto": "PF-1"
+      },
+      "origin": {
+        "auto": "ED-9"
+      }
+    },
     "ED|Performer": {
       "coping": {
         "options": [
@@ -1118,10 +1126,9 @@
     "ED|Catastrophizer": "ED|Watcher",
     "ED|Clinger": "ED|Caretaker",
     "ED|Depender": "ED|Caretaker",
-    "ED|Perfectionist": "ED|Watcher",
     "ED|Pleaser": "ED|Caretaker",
     "ED|Resigned": "ED|Self-Punisher",
-    "ED|Ritualist": "ED|Watcher",
+    "ED|Ritualist": "ED|Perfectionist",
     "ED|Ruminator": "ED|Doomer",
     "ED|Trickster": "ED|Avenger",
     "FAI|Avenger": "FAI|Trickster",
