@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Detacher",
+  "copingSub": "DT-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Detacher",
+  "tag": "ABN-1_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In {WITCH_NAME}'s first week, a girl knocked a teacup off the dining table, and the next instant it was in {WITCH_NAME}'s hand. {WITCH_NAME} told everyone at the table that she had stopped time and walked round to catch it. After that, the girl brought tea down to the basement every evening, one cup for {WITCH_NAME} and one for herself.",
+          "One evening weeks later, a prisoner heard a crash and ran straight down the stairs. At the bottom the girl with the tea lay dead beside her broken cup, with no one else in sight. Everyone believed she had slipped on the stairs alone while carrying her tea.",
+          "At the trial, a prisoner pointed out that the spilled tea covered the floor around the cup except for one dry strip, as wide as a girl, running toward the cells. Someone had been standing there when the tea fell. Yet the prisoner who ran down saw no one, so whoever stood there had left without any time passing, and only {WITCH_NAME} could do that.",
+          "She had pushed the girl in the back at the top of the stairs and followed her down. When the cup broke, she stopped time and walked to her cell, the hem of her long skirt sweeping through the tea that hung in the air beneath it.",
+          "Long ago, as a small child, she did the crossword with her mother every morning. One morning she found that her mother had filled it in alone, and from then on it was always done before she woke, and her mother never said why. For a year she went over everything she had said, looking for the reason, and never asked.",
+          "Years later, in the prison, on the evening before the fall, the girl came down with no tea. {WITCH_NAME} asked what she had done wrong, and the girl said, \"It's nothing,\" and walked away. At those words, {WITCH_NAME} stopped time and studied the girl's face, which was turned away from her.",
+          "That morning the girl had found a dark mark on her wrist. Afraid she was turning into a witch and might hurt her friend, she had pulled her sleeve down over it."
+        ],
+        "epitaph": "She could make time wait for her, but she never once asked why.",
+        "epithet": "The Crossword Filled In Without Her",
+        "execution": [
+          "A tall glass hourglass rose from the execution stand, with {WITCH_NAME} chained upright in its lower half. Sand began to pour from the upper half onto her head. She tried to stop time, but the sand kept falling. It rose past her waist, then over her shoulders, and at last closed over her head, and then only the glass and the falling sand could be seen."
+        ],
+        "magic": {
+          "name": "Time Stop",
+          "text": "She can stop time and move freely while everything else stands frozen."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

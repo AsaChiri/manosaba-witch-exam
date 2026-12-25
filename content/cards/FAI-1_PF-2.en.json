@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Perfectionist",
+  "tag": "FAI-1_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When her roommate fell ill with a fever, {WITCH_NAME} used her Magic on their nearly empty bottle of fever medicine. The other prisoners watched dose after dose come out of it without the medicine in it ever going down.",
+          "Three days after the fever broke, when the cells were unlocked, {WITCH_NAME} called the others to the cell she shared with her roommate. Her roommate lay cold in bed with no mark on her. They believed the fever had come back in the night and killed her. One girl asked whether someone had given the dead girl the sleeping drug, so another went to the medical room and found the tin of sleeping drug full.",
+          "At the trial, a girl showed everyone some white powder and a crumb of a tablet that she had found in the floor cracks beside the bed, and the crumb looked like the tablets in the sleeping drug tin. The tin had stayed full, just as the medicine bottle had. The day before the death, {WITCH_NAME} had made the tin never run out and taken a handful of tablets. While her roommate was in the shower room, {WITCH_NAME} crushed them on the floor with her cup. Then she stirred the powder into the strong tea she had brought her roommate every night of the fever. Her roommate drank it at bedtime, fell asleep and never woke.",
+          "Long before the prison, in her family's circus, {WITCH_NAME} had practised on the high rope every night for a year. When she first crossed it before a crowd, her mother told her it was luck, so she would not grow careless.",
+          "Before the fever, her roommate had told everyone that {WITCH_NAME} could do anything, since she always carried whatever anyone needed. {WITCH_NAME} answered that she had only been lucky to have it, and that night she wrote her roommate's words on the first page of her notebook.",
+          "When the fever broke, her roommate told the others she had been lucky the medicine happened to last. That day, {WITCH_NAME} tore the first page out of her notebook."
+        ],
+        "epitaph": "She could make anything last but the belief that she deserved it.",
+        "epithet": "The Tightrope Walker Who Was Only Lucky",
+        "execution": [
+          "A wooden wheel painted like a circus target rises from the execution stand, with a knife-throwing machine facing it. Straps bind {WITCH_NAME} to the wheel with her arms and legs spread wide. The wheel spins, and the machine throws knife after knife from a rack of hundreds. Each one thuds into the wood around her, a little closer every turn. Then a knife strikes her in the chest, and the wheel keeps turning."
+        ],
+        "magic": {
+          "name": "Bottomless Supply",
+          "text": "She can make any supply, from a bottle to a tin, never run out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

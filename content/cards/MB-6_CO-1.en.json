@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Concealer",
+  "tag": "MB-6_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore plain grey, kept her hair over her face, and let only one girl sit beside her: the girl who folded paper fish and hung them on strings across the reception room. Once, when a prisoner leaned close to see her face, {WITCH_NAME} stepped behind a broom handle and was gone.",
+          "One afternoon a prisoner who was the girl's friend folded a fish from a page of her sketchbook, gave it to the girl, then left her climbing onto a chair to hang it. A few steps into the entrance hall, the prisoner heard a crash behind her. She ran back and found no one else in the room and the girl dead beside the fallen chair; the girl had struck her head on the corner of a table. The prisoners believed the girl had slipped and fallen. While they gathered, {WITCH_NAME} stayed at the back of the entrance hall and never went in.",
+          "At the trial, the prisoner saw the fish from her sketchbook caught in the long hair at the back of {WITCH_NAME}'s head. That fish had dropped from her friend's hand as she fell, and {WITCH_NAME} had never gone into the room afterward, so she had been right there beside the chair. She had stood hidden behind a string of paper fish, and as the prisoner stepped out, she pulled the chair out from under the girl, hid again, and slipped away once the prisoner ran for help.",
+          "Long before, when she was a small child, the head seamstress she adored sent her to the shops to borrow a box of buttonholes. Every shopkeeper smiled and sent her on to the next, and when she came back empty-handed, the whole workroom laughed.",
+          "On the first of April, a week before the fall, the girl hugged {WITCH_NAME} and pinned a paper fish on her back. All day the prisoners smiled at her, and no one told her why. That evening her friend pulled the fish off and said with a laugh, \"April fish! You wore it all day!\"",
+          "Earlier that morning, before {WITCH_NAME} came to breakfast, her friend had told the prisoners that back home, on that day, you pin a paper fish on your best friend's back."
+        ],
+        "epitaph": "Everyone could see that she was loved; she was the only one who never looked.",
+        "epithet": "The Face Kept Behind Her Hair",
+        "execution": [
+          "A steel needle as tall as a girl rises from the execution stand, a long red thread through its eye and its point turned toward {WITCH_NAME}. She steps behind it, and everyone can still see her. The needle turns and drives through her chest. The thread draws her up, and she hangs from it, turning slowly in front of everyone."
+        ],
+        "magic": {
+          "name": "Behind Anything",
+          "text": "She can step behind anything, even a single thread, and vanish from sight."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
