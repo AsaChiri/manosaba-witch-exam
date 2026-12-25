@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Ritualist",
+  "copingSub": "RI-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-9",
+  "style": "Ritualist",
+  "tag": "ALN-9_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning {WITCH_NAME} tied a long cloth to a tree in the courtyard, warmed up on it and left it hanging there. When two prisoners laughed at her and dared her to prove her Magic, she made them forget each other. Soon after, a girl who had always wanted to perform asked to learn from her, and the two of them practised on the cloth each morning for a show they would put on for the others.",
+          "One evening a prisoner walked into the courtyard and found that girl hanging from the cloth, which was wound round her neck. The prisoners believed she had climbed it alone and got caught.",
+          "At the trial, though, they found a sketchbook in the dead girl's pocket, full of drawings of another prisoner sewing beside her. Yet that prisoner said she had never spoken to her. Someone had made the dead girl's closest friend forget her, so the friend could not tell what she knew of that evening, and only {WITCH_NAME} had ever been seen to do that.",
+          "After dinner that evening, she had asked her pupil to come to the courtyard for one last practice. There she made the pupil and the sewing girl forget each other, so that whatever the pupil had told her friend was gone too. Then, while the pupil was hanging upside down, {WITCH_NAME} pulled the end of the cloth tight round the girl's neck, as if fixing the way it was wrapped, and held it until she hung still.",
+          "Long before the prison, a travelling acrobat troupe had raised her to be the girl they threw through the air. When she grew too tall to throw, they drove on without her, and no other troupe would take her.",
+          "In the days before that evening, her pupil had spent all her time with the sewing girl, and told her teacher to leave the rest of the show to the two of them.",
+          "What the two had been hiding was a flyer's costume, sewn for {WITCH_NAME} to wear at the show."
+        ],
+        "epitaph": "The whole time, someone was sewing her a place to fly.",
+        "epithet": "The Flyer Left Behind",
+        "execution": [
+          "A tall iron frame rose with a trapeze hanging from it. {WITCH_NAME}'s wrists were strapped to the bar, and the bar was drawn back high. From the far side of the frame, a pair of iron hands swung toward her on a second bar. As she reached them, the straps opened and the iron hands pulled away, and she dropped onto the stone floor."
+        ],
+        "magic": {
+          "name": "Make Strangers",
+          "text": "She can make any two people forget each other, as if they had never met."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

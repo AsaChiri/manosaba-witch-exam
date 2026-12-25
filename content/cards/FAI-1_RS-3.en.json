@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Resigned",
+  "copingSub": "RS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Resigned",
+  "tag": "FAI-1_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} played chess at the long dining table with a girl whose father had taught her the game. The other girl always won, and told her she had a head for the game. After tea, {WITCH_NAME} would let go of the iron teapot, and it would float down the middle of the table to its shelf at the far end.",
+          "For weeks she read a chess book every night, until one evening she beat the other girl for the first time. The other girl stayed on alone at the table, setting up the pieces, and the next morning the prisoners found her dead beside it, her head against its corner. They believed she had slipped and struck it.",
+          "At the trial, a prisoner held up an apple that she had taken at breakfast, with a dried drop of blood on it. Then the prisoners found small drops, dark on the dark wood, in a straight line down the middle of the wide table from that corner to the teapot shelf, where no girl carrying anything would walk. They also found dried blood on the side of the teapot.",
+          "On the night of the game, before the cells were locked, {WITCH_NAME} had come back and hit the other girl on the head with the teapot. She laid the dead girl's head against the corner and let go of the teapot, and it floated home.",
+          "Years before, at home, she had sat up for a week over the account book of her family's mill and found the mistake that had lost them money all year. Her father told her mother that their daughter had been lucky to open the book at the right page.",
+          "On the evening she first won, the other girl laughed and told the girls at the table that {WITCH_NAME} had got lucky. She said nothing and went down to her cell."
+        ],
+        "epitaph": "Everything she let go of found its way home, except what she had done.",
+        "epithet": "The Mill's Lucky Daughter",
+        "execution": [
+          "A tall wooden grain hopper rose over a deep wooden bin, and the guards put her in the bin. The hopper opened, and grain poured down over her, rising until it lay smooth and still at the top of the bin."
+        ],
+        "magic": {
+          "name": "Everything in Its Place",
+          "text": "Anything she lets go of floats back by itself to where it belongs."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

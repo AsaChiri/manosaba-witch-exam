@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Catastrophizer",
+  "tag": "FAI-3_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} looked ahead before every step that mattered, and the other prisoners often watched pale, ghostly figures act out the next moments around her.",
+          "A girl who had grown up among travelling actors began putting on a play in the recreation room, and she gave {WITCH_NAME} the second-biggest part. No one in the prison had ever chosen her for anything before. At the first rehearsal, everyone watched a pale copy of her stand silent, and then she stood silent herself and couldn't get her lines out.",
+          "Every evening at dusk, the actress went alone into the forest to practise where no one could hear. Two mornings after the rehearsal, a prisoner found her dead among the trees, her head on a bloody stone and one foot caught under a root. Everyone believed she had tripped in the dusk and hit her head as she fell.",
+          "Then, at the trial, a girl who had gone ghost-hunting in the forest the evening before the body was found showed a photo on her phone. Far off among the trees, two pale, see-through figures stood out, and one was bending over the other on the ground. The trees in the photo were the ones around the spot where the actress was found, and figures like those had only ever appeared around {WITCH_NAME}.",
+          "She had followed the actress into the forest at dusk that evening, meaning to kill her, and while the actress was saying her lines, {WITCH_NAME} hit her on the head with a stone. Then she looked ahead, and when the figures showed no one coming, she laid the actress down with her head on the bloody stone and pushed one of her feet under a root.",
+          "Years before, when {WITCH_NAME} was small, she was raised by her grandmother, who rang the bell in the village tower every evening. The first time her grandmother let her ring it, {WITCH_NAME} rang it out of time, so her grandmother took the rope from her hands and finished it. After that, her grandmother always rang the bell herself and never gave her the rope again.",
+          "On the evening of the rehearsal, the actress told {WITCH_NAME} she would play the part herself. {WITCH_NAME} asked to try once more, and the actress smiled and said, \"You won't have to stand up there again.\"",
+          "That night, the actress wrote in her notebook, \"Her hands shook the whole time. I won't make her go through that again.\""
+        ],
+        "epitaph": "She could see every next moment coming, except the second try she longed for.",
+        "epithet": "The Bell-Ringer Who Rang Once",
+        "execution": [
+          "A wooden frame rises with a great bronze bell hanging in it and a heavy iron clapper inside the bell. She is chained upright against the inside of the bell, her head pressed to the bronze where the clapper strikes. She looks ahead, and a pale, ghostly clapper swings at her head a breath before the real one. Then the iron clapper swings in and slams her head against the bronze, again and again, and the bell rings out, every stroke in time."
+        ],
+        "magic": {
+          "name": "A Breath Ahead",
+          "text": "She can watch the next few moments play out first, acted by pale, ghostly figures around her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

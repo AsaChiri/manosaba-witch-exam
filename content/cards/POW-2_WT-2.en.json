@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Watcher",
+  "copingSub": "WT-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Watcher",
+  "tag": "POW-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners threw cushions at {WITCH_NAME} to test her Magic, every one turned aside.",
+          "One stormy evening, a gardener's daughter she spent her free time with in the flower field ran from the lounge to cover the seedlings there. {WITCH_NAME} soon left, saying she was going to the library, and came back dry while the rain still poured, saying she had been reading. When the gardener's daughter didn't return, two girls went out and came back soaked, carrying her body. There was a wound on her head. Everyone believed she had slipped on the wet path and struck her head on a stone.",
+          "At the trial, one of those girls showed a button she had found lying beside the body, on top of flowers the storm had beaten flat. It matched {WITCH_NAME}'s coat, which was missing one. So the button had fallen after the storm began, and {WITCH_NAME} had been out in the storm, yet she had come in dry: the rain had turned aside from her, like the cushions.",
+          "Knowing the rain would not touch her, she had followed the gardener's daughter out and struck her with a stone, and in the dark she never felt the button fall.",
+          "Before she came to the prison, her mother had settled everything in her life without asking her, and told her only when it was done. Here she watched every girl's face for what was coming, except the gardener's daughter's. She kept one patch of the flower field bare, unable to decide what to plant. On the morning of the storm she found it full of seedlings. She stared at them, and the gardener's daughter smiled and said, \"You never could decide, so I chose for you.\""
+        ],
+        "epitaph": "Nothing could ever touch her, but she only wanted to be asked.",
+        "epithet": "The Girl Who Was Never Asked",
+        "execution": [
+          "A ring of carved wooden faces rises around {WITCH_NAME}. The faces turn slowly, and she turns with them, watching each one. Above them an iron weight hangs on a chain. The chain gives way, and the weight drops straight down, turning aside for nothing, and strikes the top of her head. The faces stop."
+        ],
+        "magic": {
+          "name": "Untouched",
+          "text": "Anything thrown or falling at her turns aside and misses her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

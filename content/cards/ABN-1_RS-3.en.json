@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Resigned",
+  "copingSub": "RS-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Resigned",
+  "tag": "ABN-1_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} drank tea in the dining hall with another girl. An empty cup from any other prisoner turned to warm milk in her hands, but whatever that girl handed her stayed as it was. Then the girl began going alone to the reception room each evening and never said why, and {WITCH_NAME} set out two cups and sat with them alone until lockup.",
+          "One evening before lockup, a prisoner found the girl dead on the reception room sofa, with her sketchbook, a teacup and an empty bottle of sleeping drug beside her. A note written in pencil in her handwriting read, \"I am sorry. I cannot go on. Goodbye,\" and its torn edge fit a stub in her sketchbook. The prisoners believed she had drunk the whole bottle herself.",
+          "At the trial, a prisoner rubbed a pencil over the page under the stub to read the words pressed into it, but the lines of a drawing of {WITCH_NAME}'s face showed up instead. The note showed no trace of that drawing and no sign that anything had been rubbed out, so only a Magic like hers could have changed it.",
+          "On the evening the girl died, {WITCH_NAME} had stirred the whole bottle into one cup and carried both cups to the reception room. The girl handed her a folded page and said, \"Open it later.\" Without opening the page, {WITCH_NAME} turned it into a goodbye note in the girl's handwriting. The girl drank the tea and fell asleep on the sofa, and {WITCH_NAME} laid the note and the empty bottle beside the sleeping girl and took her own cup away.",
+          "Long before, as a child, she lived with her grandmother in a village, and her mother wrote to her every week from the city. After her mother married, the letters came less often each season, then stopped without warning, and for years she met the letter carrier every week and never wrote to ask why.",
+          "In the prison, one evening after the girl had begun going off alone, {WITCH_NAME} followed her into the reception room, and the girl shut her sketchbook and said, \"Please don't come in here.\"",
+          "All that time, the girl had been drawing her face in that sketchbook to give to her."
+        ],
+        "epitaph": "She wanted a goodbye so badly that she never looked at the gift in her hands.",
+        "epithet": "The Girl Who Waited for the Last Letter",
+        "execution": [
+          "An iron postbox as tall as a girl rises from the execution stand, a narrow slot in its front. An iron collar holds her neck against the slot, and chains hold her hands at her sides. Inside the postbox, something heavy slides slowly down toward the slot. Then a thin iron envelope with a sharpened edge shoots out of the slot, edge first, into her throat."
+        ],
+        "magic": {
+          "name": "Open Hands",
+          "text": "Anything a person hands to her turns into the thing she wants most."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
