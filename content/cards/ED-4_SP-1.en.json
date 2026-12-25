@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Self-Punisher",
+  "tag": "ED-4_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day in the dining hall, {WITCH_NAME} knocked over another prisoner's tray. Then she said, \"I sentence myself to one stroke on each palm,\" and a welt rose on each. Her roommate took her hands, kissed them and told her she had done nothing wrong.",
+          "One morning, the girl from the next cell found {WITCH_NAME} on the floor of her cell, holding her roommate, who was dead. The two had been locked in alone all night, so the prisoners believed she had struck her roommate down.",
+          "At the trial, a prisoner pointed out that the roommate had cracked her head on the floor beside {WITCH_NAME}'s bunk, and the prisoners decided she had thrown her roommate down there. When they asked her what happened, she kept the fresh welts on her back hidden and said only, \"Sentence me.\"",
+          "The night before, she had sentenced herself to twenty strokes across her back. Welts rose there, and she cried out. Her roommate climbed down from the upper bunk in the dark to hold her, but slipped, struck the back of her head on the floor and died in {WITCH_NAME}'s arms.",
+          "Long before the prison, when she was ten, she pushed a girl off a wall in a quarrel, and the girl broke her arm. She went to her father, the town judge, and begged him to punish her. As always, he laughed, hugged her and said, \"My girl could never do anything wrong.\"",
+          "On the evening before her roommate died, she spilled tea on her roommate's sketchbook and ruined a week's worth of drawings. She asked her roommate what punishment she deserved. Her roommate only laughed, hugged her and said, meaning every word, \"You could never do anything wrong to me.\""
+        ],
+        "epitaph": "At last, someone believed she could do wrong.",
+        "epithet": "The Judge's Spotless Daughter",
+        "execution": [
+          "A tall judge's bench rises from the execution stand, with a giant wooden gavel raised high above a block in front of it. Guards strap her face up across the block. The gavel swings down and strikes her chest, then rises again and strikes her chest a second time."
+        ],
+        "magic": {
+          "name": "Spoken Sentence",
+          "text": "She can sentence anyone aloud to a punishment, and they suffer it at once."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

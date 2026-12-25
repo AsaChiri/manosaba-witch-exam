@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Avoider",
+  "copingSub": "AV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Avoider",
+  "tag": "DEF-3_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had tea with a friend every afternoon. One day the friend knocked the teapot over in front of the others, and {WITCH_NAME} touched it. It hung in the air, its tea held still, until she touched it again.",
+          "On the evening the friend was to sing for everyone, the others waited an hour in the lounge with {WITCH_NAME}. Then they went to the reception room and found the friend dead, stabbed in the neck. {WITCH_NAME} knelt first and took her hand, and the body was still warm, with fresh blood running from the wound. They believed someone had stabbed her only minutes before, while {WITCH_NAME} sat with them.",
+          "At the trial, one girl remembered that when they lifted the body, she had seen dry, dark drops of blood under the table, in a line from the friend's chair. Blood takes a long time to dry that dark, so the friend had died long before they came. Only Magic could have kept the friend's body just as it was at the moment of her death, the way {WITCH_NAME} had held the teapot. And {WITCH_NAME} had been the first to touch her.",
+          "She had stabbed the friend in the neck with a pair of sewing scissors from the table and touched the body to stop time for it. Then she wiped up the blood she could see, washed the scissors, and only then went to the lounge.",
+          "Years before, when she was ten, she had sat up three nights with her sick little sister, and on the third night she said crossly, \"I'm tired of her.\" Her mother sent her out of the sickroom, saying, \"I won't have an unkind girl near the sick,\" and never let her back in.",
+          "She had promised to sew the friend's dress for the singing, and then she put it off for days. The evening before the singing, the friend found her asleep over it in the reception room and woke her, saying with a laugh, \"It's only half done!\" {WITCH_NAME} said, \"I wish I'd never promised to sew it.\" The friend took the dress from her hands. \"Go to bed. I'll finish it myself.\"",
+          "The next evening, {WITCH_NAME} went back and asked for the dress, and the friend, sewing the last seam, told her, \"Go and wait in the lounge.\""
+        ],
+        "epitaph": "She could stop any moment but the one she wished had never come.",
+        "epithet": "The Girl Sent Out of the Room",
+        "execution": [
+          "A glass hourglass twice as tall as a girl rose from the execution stand, with {WITCH_NAME} shut inside its lower half. Sand began to pour down on her through its narrow middle. She reached up into the stream, and the grains she touched stopped in the air around her fingers. The rest poured on past her hand and rose over her knees, then her waist, then her chest, until it closed over her head and around her raised hand."
+        ],
+        "magic": {
+          "name": "Held Moment",
+          "text": "She can stop time for anything she touches, freezing it just as it is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

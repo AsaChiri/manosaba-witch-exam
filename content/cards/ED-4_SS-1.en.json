@@ -28,6 +28,30 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME}'s roommate taught pool to new players in the recreation room, and the new players often sent balls flying off the table.",
+          "One afternoon, a girl who came up for a game found the roommate dead on the floor, with blood on a corner of the pool table and a ball by the roommate's foot. The prisoners believed the roommate had stepped on a loose ball, fallen and hit her head on the corner.",
+          "Before the trial, a girl looking under the table found a sliver of shiny candy with a yellow stripe and part of a 9 on it, and the 9 ball was gone from the room.",
+          "That afternoon, {WITCH_NAME} had gone up to the recreation room, where her roommate was setting up the balls alone. {WITCH_NAME} had hit her roommate on the head with the 9 ball, and the roommate had fallen against the corner of the table. {WITCH_NAME} set another ball by the roommate's foot, then bit the bloody 9 ball into candy, crunched it to pieces and ate it right there.",
+          "When she was ten, she had hidden and cried all night. Her family, who never talked about sad things, found her, hugged her, cooked her a feast and asked nothing.",
+          "On her first evening in the prison, she bit her pen into a candy pen and gave it to her roommate, and soon every girl had tasted her candy. After that, the roommate brushed {WITCH_NAME}'s hair every morning and used games and treats to cheer up any girl who cried.",
+          "On the evening before her roommate died, {WITCH_NAME} sat alone in the cell crying, biting her pencils into candy and eating them, as she had done whenever she was sad ever since that feast. When her roommate came in, {WITCH_NAME} said, \"I can't stop.\" The roommate laughed, hugged her, said, \"Then we'll all help you eat it,\" and called the other girls in for a party. No one asked why she had been crying.",
+          "The roommate had been the oldest girl in an orphanage. That night, she was the first to bite into a candy pencil."
+        ],
+        "epitaph": "She made everything sweet, and no one asked what she was swallowing.",
+        "epithet": "The Girl No One Asked",
+        "execution": [
+          "A long feast table rose from the execution stand, with {WITCH_NAME} tied to the chair at its head. Above her chair hung a huge copper kettle of boiling sugar. The kettle tipped, and the sugar poured over her head and shoulders, then set hard and shiny around her, from her hair down to her feet."
+        ],
+        "magic": {
+          "name": "Sugar Bite",
+          "text": "Anything she bites turns into candy that still looks just like what it was."
+        }
+      },
+      "variant": 2
     }
   ]
 }

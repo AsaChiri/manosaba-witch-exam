@@ -1,0 +1,36 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Concealer",
+  "tag": "MB-2_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening after supper, {WITCH_NAME} drank tea with the girl who lived in the solo cell, a girl who looked after all the other girls. Everyone knew {WITCH_NAME}'s Magic: when a prisoner asked about it, she put a smile on that prisoner's face.",
+          "One night just before lockup, a prisoner brought the girl in the solo cell an apple. The prisoner found the girl lying under her blanket, smiling with her eyes open, and tossed the apple onto the blanket from the door.",
+          "In the morning the girl was found dead in her locked cell with empty sleeping drug packets in her hand, and the others believed she had taken the drug herself after lockup.",
+          "At the trial, the prisoner who had brought the apple pointed out that it still lay right where it had landed. Had the girl taken the drug after lockup, she would have moved, and the apple would have rolled off. So she had already been asleep when it fell, and only {WITCH_NAME}'s Magic could keep a sleeping face smiling with its eyes open.",
+          "Earlier that evening, {WITCH_NAME} had put sleeping drug in the girl's tea, and once the girl was asleep, she had set a wide-awake smile on the girl's face and put the empty packets in her hand.",
+          "Years before, after her mother died, {WITCH_NAME} had cried every night. She told only her grandmother about it and asked her to keep it a secret, but her grandmother told the neighborhood women, and from then on the neighbors asked her each morning whether she had cried.",
+          "In the prison she used her Magic to keep a smile on her own face all day, and each evening she cried alone in the shower room. One evening the girl from the solo cell walked in and saw tears running down that smiling face, and {WITCH_NAME} told her the truth and asked her to tell no one.",
+          "Two mornings later, a prisoner asked her whether she had cried in the night.",
+          "At supper the evening before, the girl had told the others about it and asked them to watch over {WITCH_NAME}, because a girl who hid her pain could turn into a witch."
+        ],
+        "epitaph": "She could set a smile on any face, but she could never make one keep a secret.",
+        "epithet": "The Smile That Never Slipped",
+        "execution": [
+          "A giant white porcelain mask with a painted smile rose on an iron arm beside a tall iron post, where she stood chained upright. The arm swung the mask onto her face, and its rim closed tight over her nose and mouth. Tears ran out from under the edge of the smiling mask, and then they stopped."
+        ],
+        "magic": {
+          "name": "Held Face",
+          "text": "She can put any expression she likes on anyone's face and hold it there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

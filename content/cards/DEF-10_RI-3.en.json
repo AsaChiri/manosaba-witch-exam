@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Ritualist",
+  "copingSub": "RI-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-10",
+  "style": "Ritualist",
+  "tag": "DEF-10_RI-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} scrubbed her hands at the fountain many times a day, until they cracked and bled. Once, in front of the others, she washed her roommate's darned stockings with her Magic, and they came out new, the darns gone.",
+          "Later her roommate stopped letting {WITCH_NAME} touch her or anything of hers, and scrubbed her own hands at the fountain too. One afternoon in the library, while {WITCH_NAME} was away, the roommate stitched {WITCH_NAME}'s name inside the hem of her own dress. \"Back home, it's how we pray for a sick girl we're afraid to nurse,\" she told the girls around her.",
+          "That evening a prisoner found the roommate face down in the fountain, her forehead cut and a bar of soap on the rim. Everyone believed she had slipped, hit her head and drowned.",
+          "At the trial, a girl who had watched the stitching turned up the hem to show {WITCH_NAME} her name and found no thread, not even needle holes. The dress had been made new like the stockings, and since the roommate would not let {WITCH_NAME} wash anything of hers, it had been washed while she was wearing it.",
+          "At the fountain, {WITCH_NAME} had pushed her roommate's head under the water, cutting her forehead on the rim, and held her down until she stopped moving. Her cracked hands had bled on the collar, so she had washed the dress with her Magic.",
+          "Long before the prison, when she was small, village boys pushed her into a dung pit, and her mother scrubbed her with lye outside the door until her skin bled. \"You brought filth home,\" her mother said.",
+          "In the prison, her roommate braided {WITCH_NAME}'s hair every night, until some girls who laughed at {WITCH_NAME}'s washing pushed her into the lake and red spots broke out on her arms. The roommate stepped back. \"My brothers died of a fever that started like that,\" she said.",
+          "That last evening, while the others ate, {WITCH_NAME} found her roommate at the fountain, showed her the arms she had washed clear, and took her hand. The roommate pulled free. \"Washed or not, you brought the fever in,\" she said, and scrubbed that hand with soap in the fountain, the hand that had stitched {WITCH_NAME}'s name that afternoon."
+        ],
+        "epitaph": "She washed away the one thread that said she was loved.",
+        "epithet": "The Washer Who Never Felt Clean",
+        "execution": [
+          "A laundry wringer as tall as a girl rose from the execution stand, two white rollers pressed together and a crank at its side. Guards strapped {WITCH_NAME} face up on a board in front of it, her feet toward the rollers. A guard turned the crank, and the rollers began to turn. They caught her feet and drew her in between them, slowly, until they pressed across her chest, and the crank kept turning."
+        ],
+        "magic": {
+          "name": "Wash Anew",
+          "text": "Anything she washes comes out new, as if nothing had ever touched it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Avoider",
+  "tag": "VC-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A pool ball once hit {WITCH_NAME} on the head without leaving a mark, just as a cue against the far wall snapped in two.",
+          "One day at lunch her roommate kept nodding off, and said she hadn't slept the night before. That evening a prisoner in the lounge, sitting with her back to the doorway to the back corridor, saw the roommate get up alone by the fireplace and fall forward, and heard a knock. The roommate lay dead on the stone hearth with her forehead split open, and everyone believed she had got dizzy standing up.",
+          "At the trial, a prisoner found a fleck of paint in {WITCH_NAME}'s fringe, and it matched a fresh chip at head height on the frame of that doorway. A knock that hard should have split {WITCH_NAME}'s forehead, but it was unmarked. And nothing in the lounge had broken except the roommate's forehead.",
+          "She had stood in the doorway, and as her roommate rose, she drove her forehead into the frame and turned the blow onto the girl by the fire. Then she ran round by the side corridor and came in with the others.",
+          "As a child, she had crossed a footbridge every morning until it gave way under her, and she broke both legs on the rocks below.",
+          "In the prison she slept sitting up every night, and told her roommate that when she was deeply asleep she couldn't turn harm aside. One evening the roommate, an apothecary's daughter, stirred the sleeping drug into her tea, and that night she slept. Next morning she begged her never to do it again, and the roommate said, \"I'll put it in whatever you drink until you can sleep on your own.\"",
+          "She never knew that her roommate had sat awake by her bunk till dawn, making sure the dose did her no harm."
+        ],
+        "epitaph": "She kept watch every night for the worst, and slept through the one night someone kept watch over her.",
+        "epithet": "The Sentry Who Never Slept",
+        "execution": [
+          "A tall wooden frame rose with a chair at its foot and a heavy blade swinging above it on a long arm. She was strapped in among shelves of cloth dolls. Each time the blade swung down, a doll split open instead. It swung on for hours, and her eyes began to close. Her head dropped in sleep, and the blade swung through her chest."
+        ],
+        "magic": {
+          "name": "Redirected Harm",
+          "text": "Any harm about to hit her lands instead on someone or something she picks."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
