@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Concealer",
+  "tag": "ALN-1_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, a blacksmith's daughter, kept a fire in the lounge. When sparks caught {WITCH_NAME}'s skirt, she calmed the flames with her Magic, and they stayed low until her roommate poked them up.",
+          "Later, while she watched a film, a girl passing the lounge saw her roommate feeding a high fire. Soon after the film, a girl found her roommate dead on the hearth, her head bleeding, the log basket tipped over at her feet and the fire low. Everyone believed her roommate had tripped over the logs during the film, since the fire looked as if no one had tended it for an hour.",
+          "At the trial, the girl who had found the body said that she had looked after a stove at home, and that the logs in the low fire were whole and barely blackened, when an hour would have burned them to ash. Someone had calmed the fire after the film, the way everyone had seen {WITCH_NAME} do it.",
+          "She had calmed her roommate with her Magic and shoved her so hard her head struck the stone edge of the hearth, then tipped the basket at her feet and calmed the fire low.",
+          "At eleven, when she was a rich girl whose maids tended every fire, she had given her new winter coat, in front of the whole class, to a classmate who had lost her home in a flood. The classmate threw it down and said, \"You just want them to see you're better than me,\" and the class turned their backs on {WITCH_NAME}. She never knew what she should have done, and after that gave everyone the same gentle smile and nothing else.",
+          "In the prison, her roommate cried every night, and she secretly calmed her with her Magic. On the night of the film, in the lounge, her roommate asked {WITCH_NAME} if she had been calming her crying the way she calmed the fire. \"Every night,\" she said. \"So I never got better, you just made me stop,\" her roommate said. Her roommate said that at breakfast she would tell everyone to watch {WITCH_NAME} whenever they felt calm. \"I only wanted you to sleep,\" she said.",
+          "\"That's exactly what I mean,\" her roommate said."
+        ],
+        "epitaph": "She quieted every fire and every tear, and never once asked what they were trying to tell her.",
+        "epithet": "The Same Gentle Smile for Everyone",
+        "execution": [
+          "A tall wooden coat stand rose from the execution stand, a huge winter coat hanging from its top above her. The coat slid down over her and closed around her. Its sleeves wrapped around her and pinned her arms to her sides. Its buttons fastened one by one, from the hem up to her chin. Last, its thick fur collar folded over her mouth and nose and buttoned shut."
+        ],
+        "magic": {
+          "name": "Lull",
+          "text": "She can calm anything that is stirred up, whether flames, water or a person's feelings."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

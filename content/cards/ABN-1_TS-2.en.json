@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Thrill-Seeker",
+  "tag": "ABN-1_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening her friend sat up in a courtyard tree while {WITCH_NAME} talked with her from the fountain's edge. In front of the prisoners, her friend promised never to keep away from her without saying why, and {WITCH_NAME}'s Magic put a glowing ring on her friend's finger.",
+          "Then her friend kept away without a word, a bandage on her arm, and the ring shattered. In front of the others, {WITCH_NAME} promised not to get up from the lounge sofa until her friend came to her, and a ring showed on her own finger. She stayed there while the others went up to watch a film.",
+          "After the film, a prisoner found her friend dead under the tree, her head against the fountain's edge. When the news reached the lounge, {WITCH_NAME} stood up and her ring shattered. It had held until then, so everyone believed she had never left the sofa.",
+          "At the trial, a prisoner found ash deep in the dead girl's hair and on the back of {WITCH_NAME}'s dress, just where a carried girl's head would hang. The only open ash was in the lounge fireplace.",
+          "During the film, her friend had come and sat beside her, and the ring faded. {WITCH_NAME} asked why she had kept away and what the bandage hid, and her friend said only, \"Nothing has changed between us.\" {WITCH_NAME} pushed her down and struck her head against the stone edge of the fireplace until she was dead. She carried her out over her shoulder, laid her under the tree, and brushed out the ash she could see. Back on the sofa, she promised the dead girl not to get up until she came to her, and a new ring showed.",
+          "When {WITCH_NAME} was small, her older sister held her hand in their bed each night until she fell asleep. One night she woke alone and found her sister asleep on the couch. After that, her sister slipped off to the couch every night once she slept and was back before morning, and never said a word about it.",
+          "The day her friend began keeping away, she had found a dark mark on her arm. Afraid she was turning into a witch, she had hidden it under a bandage."
+        ],
+        "epitaph": "A ring could show her when a promise broke, but never why.",
+        "epithet": "The Girl Who Made Them Swear",
+        "execution": [
+          "An iron chair rose from the execution stand, with a huge glowing glass ring hanging level above it. Iron bands closed over her arms and held her in the seat. A crack ran all the way around the ring, and it shattered, its heavy glass pieces falling onto her head and shoulders."
+        ],
+        "magic": {
+          "name": "Promise Ring",
+          "text": "She can turn anyone's promise into a glowing ring on their finger that shatters if broken."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

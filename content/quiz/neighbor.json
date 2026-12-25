@@ -71,6 +71,14 @@
       "ABN-1|PL-3": 0
     }
   },
+  "ABN|Resigned": {
+    "table": {
+      "ABN-1|RS-3": "ABN-1_RS-3"
+    },
+    "tiers": {
+      "ABN-1|RS-3": 0
+    }
+  },
   "ABN|Ritualist": {
     "table": {
       "ABN-1|RI-2": "ABN-1_RI-2"
@@ -109,6 +117,14 @@
     },
     "tiers": {
       "ABN-1|SS-2": 0
+    }
+  },
+  "ABN|Thrill-Seeker": {
+    "table": {
+      "ABN-1|TS-2": "ABN-1_TS-2"
+    },
+    "tiers": {
+      "ABN-1|TS-2": 0
     }
   },
   "ABN|Trickster": {
@@ -168,13 +184,19 @@
   "ALN|Concealer": {
     "table": {
       "ALN-1|CO-1": "ALN-1_CO-1",
+      "ALN-1|CO-2": "ALN-1_CO-2",
       "ALN-6|CO-1": "ALN-6_CO-1",
-      "ALN-7|CO-1": "ALN-7_CO-1"
+      "ALN-6|CO-2": "ALN-6_CO-1",
+      "ALN-7|CO-1": "ALN-7_CO-1",
+      "ALN-7|CO-2": "ALN-7_CO-1"
     },
     "tiers": {
       "ALN-1|CO-1": 0,
+      "ALN-1|CO-2": 0,
       "ALN-6|CO-1": 0,
-      "ALN-7|CO-1": 0
+      "ALN-6|CO-2": 1,
+      "ALN-7|CO-1": 0,
+      "ALN-7|CO-2": 1
     }
   },
   "ALN|Detacher": {
@@ -223,6 +245,22 @@
     },
     "tiers": {
       "ALN-5|RS-1": 0
+    }
+  },
+  "ALN|Ritualist": {
+    "table": {
+      "ALN-9|RI-2": "ALN-9_RI-2"
+    },
+    "tiers": {
+      "ALN-9|RI-2": 0
+    }
+  },
+  "ALN|Self-Punisher": {
+    "table": {
+      "ALN-5|SP-2": "ALN-5_SP-2"
+    },
+    "tiers": {
+      "ALN-5|SP-2": 0
     }
   },
   "ALN|Self-Reliant": {
@@ -285,12 +323,16 @@
       "DEF-3|CO-2": "DEF-3_CO-2",
       "DEF-3|CO-3": "DEF-3_CO-2",
       "DEF-3|CO-5": "DEF-3_CO-2",
+      "DEF-6|CO-1": "DEF-6_CO-1",
+      "DEF-6|CO-2": "DEF-6_CO-1",
+      "DEF-6|CO-3": "DEF-6_CO-1",
+      "DEF-6|CO-5": "DEF-6_CO-1",
       "DEF-7|CO-1": "DEF-7_CO-1",
       "DEF-7|CO-2": "DEF-7_CO-1",
       "DEF-7|CO-3": "DEF-7_CO-1",
       "DEF-7|CO-5": "DEF-7_CO-5",
-      "DEF-8|CO-1": "DEF-8_CO-3",
-      "DEF-8|CO-2": "DEF-8_CO-3",
+      "DEF-8|CO-1": "DEF-8_CO-1",
+      "DEF-8|CO-2": "DEF-8_CO-1",
       "DEF-8|CO-3": "DEF-8_CO-3",
       "DEF-8|CO-5": "DEF-8_CO-3"
     },
@@ -303,11 +345,15 @@
       "DEF-3|CO-2": 0,
       "DEF-3|CO-3": 1,
       "DEF-3|CO-5": 1,
+      "DEF-6|CO-1": 0,
+      "DEF-6|CO-2": 1,
+      "DEF-6|CO-3": 1,
+      "DEF-6|CO-5": 1,
       "DEF-7|CO-1": 0,
       "DEF-7|CO-2": 1,
       "DEF-7|CO-3": 1,
       "DEF-7|CO-5": 0,
-      "DEF-8|CO-1": 1,
+      "DEF-8|CO-1": 0,
       "DEF-8|CO-2": 1,
       "DEF-8|CO-3": 0,
       "DEF-8|CO-5": 1
@@ -407,6 +453,14 @@
     },
     "tiers": {
       "DEF-3|SS-1": 0
+    }
+  },
+  "DEF|Sovereign": {
+    "table": {
+      "DEF-6|SV-1": "DEF-6_SV-1"
+    },
+    "tiers": {
+      "DEF-6|SV-1": 0
     }
   },
   "DEF|Watcher": {
@@ -551,6 +605,14 @@
       "ED-3|SP-1": 0
     }
   },
+  "ED|Self-Reliant": {
+    "table": {
+      "ED-4|SR-1": "ED-4_SR-1"
+    },
+    "tiers": {
+      "ED-4|SR-1": 0
+    }
+  },
   "ED|Self-Soother": {
     "table": {
       "ED-4|SS-1": "ED-4_SS-1",
@@ -569,6 +631,14 @@
     "tiers": {
       "ED-1|SV-2": 0,
       "ED-4|SV-2": 0
+    }
+  },
+  "ED|Striker": {
+    "table": {
+      "ED-1|ST-2": "ED-1_ST-2"
+    },
+    "tiers": {
+      "ED-1|ST-2": 0
     }
   },
   "ED|Thrill-Seeker": {
@@ -605,10 +675,12 @@
   },
   "FAI|Catastrophizer": {
     "table": {
-      "FAI-1|CA-1": "FAI-1_CA-1"
+      "FAI-1|CA-1": "FAI-1_CA-1",
+      "FAI-3|CA-1": "FAI-3_CA-1"
     },
     "tiers": {
-      "FAI-1|CA-1": 0
+      "FAI-1|CA-1": 0,
+      "FAI-3|CA-1": 0
     }
   },
   "FAI|Concealer": {
@@ -655,6 +727,14 @@
       "FAI-5|P-3": 0
     }
   },
+  "FAI|Resigned": {
+    "table": {
+      "FAI-1|RS-3": "FAI-1_RS-3"
+    },
+    "tiers": {
+      "FAI-1|RS-3": 0
+    }
+  },
   "FAI|Self-Punisher": {
     "table": {
       "FAI-1|SP-1": "FAI-1_SP-1"
@@ -685,6 +765,14 @@
     },
     "tiers": {
       "FAI-2|ST-1": 0
+    }
+  },
+  "FAI|Thrill-Seeker": {
+    "table": {
+      "FAI-5|TS-1": "FAI-5_TS-1"
+    },
+    "tiers": {
+      "FAI-5|TS-1": 0
     }
   },
   "FAI|Trickster": {
@@ -759,10 +847,12 @@
   },
   "MB|Self-Reliant": {
     "table": {
-      "MB-1|SR-1": "MB-1_SR-1"
+      "MB-1|SR-1": "MB-1_SR-1",
+      "MB-2|SR-1": "MB-2_SR-1"
     },
     "tiers": {
-      "MB-1|SR-1": 0
+      "MB-1|SR-1": 0,
+      "MB-2|SR-1": 0
     }
   },
   "MB|Striker": {
@@ -877,6 +967,22 @@
       "POW-2|RU-2": 0
     }
   },
+  "POW|Self-Reliant": {
+    "table": {
+      "POW-2|SR-3": "POW-2_SR-3"
+    },
+    "tiers": {
+      "POW-2|SR-3": 0
+    }
+  },
+  "POW|Watcher": {
+    "table": {
+      "POW-2|WT-2": "POW-2_WT-2"
+    },
+    "tiers": {
+      "POW-2|WT-2": 0
+    }
+  },
   "VC|Avoider": {
     "table": {
       "VC-2|AV-2": "VC-2_AV-2"
@@ -901,6 +1007,14 @@
     "tiers": {
       "VC-1|CL-3": 0,
       "VC-8|CL-3": 0
+    }
+  },
+  "VC|Depender": {
+    "table": {
+      "VC-1|DP-2": "VC-1_DP-2"
+    },
+    "tiers": {
+      "VC-1|DP-2": 0
     }
   },
   "VC|Detacher": {

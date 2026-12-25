@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Sovereign",
+  "tag": "DEF-6_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One night {WITCH_NAME}'s roommate stayed out past lockup to avoid her, and from her own locked cell {WITCH_NAME} watched guards lead her roommate to the punishment room. In the morning, some girls found the roommate hanging by a restraint strap from the bars of a cell in the punishment room, with the cell door still locked. Everyone knew she was grieving a little sister who had died, so they believed she had hanged herself behind bars no one had broken.",
+          "At the trial, a girl said two bars of that cell had been bent a little apart, with bright metal showing through fresh cracks in the rust. No girl's hands could bend iron, but everyone remembered the evening when some girls, as a game, held the library door shut against {WITCH_NAME}, and she kept pushing until the door tore off its hinges.",
+          "That night she had walked out between the bars of her locked cell and pushed them straight behind her. In the dark punishment room she found her roommate by the sound of her crying, pushed her way between the bars, strangled her with a restraint strap and hung her from them. Then, working by feel, she pushed the bars back as straight as she could and went back to her cell.",
+          "When she was a child, her family sat for a portrait every New Year, and her mother, who had not wanted another child, placed her half out of the picture. When she asked why, her mother said only, \"Stand still.\"",
+          "In the prison, her roommate braided the other girls' hair each evening and laughed with them, while {WITCH_NAME}, who had never waited for anyone, sat waiting her turn. Each evening her roommate put the comb away and said, \"Not tonight.\" On that last evening {WITCH_NAME} asked why she was the only one whose hair was never braided, and her roommate looked away and said nothing.",
+          "Weeks before, while {WITCH_NAME} was out, her roommate had shown another girl a drawing of that dead little sister, and the sister in the drawing had {WITCH_NAME}'s face."
+        ],
+        "epitaph": "She went through every door, but never found the one that had first been closed to her.",
+        "epithet": "The Girl at the Edge of the Picture",
+        "execution": [
+          "A giant paper cutter rose from the execution stand, with a huge photograph of a smiling family lying on it and a long blade hinged along one edge. {WITCH_NAME} lay strapped down at the very edge of the photograph, under the blade. She tried to walk away, and the straps held her where she had been put. The blade swung down along the edge of the photograph and across her, and the family in the picture went on smiling."
+        ],
+        "magic": {
+          "name": "Unstoppable Body",
+          "text": "Nothing can stop her body; whatever stands in her way bends, breaks or tears loose."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

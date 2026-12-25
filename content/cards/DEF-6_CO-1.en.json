@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Concealer",
+  "tag": "DEF-6_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every girl who looked at {WITCH_NAME} saw a different face, the one she liked best.",
+          "One evening, girls in the entrance hall heard a crash from the lounge. They ran in and found {WITCH_NAME}'s roommate stabbed to death beside a fallen shield, and the back doorway open. A moment later {WITCH_NAME} came in from the entrance hall, her clothes spotless. Whoever stabbed the roommate would have been splashed with blood, so the girls believed someone else had done it and had fled out the back.",
+          "At the trial, a girl showed photos she had taken of the courtyard from the second-floor hall that evening. In one, {WITCH_NAME} stood at the fountain. Her face was plain, as in every photo of her, and her sleeves were red with blood. Her Magic had shown everyone clean clothes.",
+          "She had taken a sword from the lounge wall and stabbed her roommate, who pulled the shield down as she fell. Then she ran out the back doorway, washed her hands at the fountain and went round by a side corridor.",
+          "Weeks before, her roommate had laughed with every other girl but looked away whenever {WITCH_NAME} came near. When {WITCH_NAME} asked what she had done wrong, her roommate said, \"It's nothing,\" and looked away.",
+          "Long before the prison, she had rowed her stepfather's ferry with him. He laughed with every passenger but spoke to her only about the oars. She changed her hair and her clothes, but he never told her why he spoke to her only about the oars, so she left him.",
+          "Back in the prison, she asked the warden for another cell, and it answered that no one changes cells. With no way to leave, she decided to kill her roommate.",
+          "In her notebook, her roommate had written: \"{WITCH_NAME}'s face is so lovely I can't look at it.\""
+        ],
+        "epitaph": "She made every eye love her, and never saw the one that already did.",
+        "epithet": "The Face Everyone Loved",
+        "execution": [
+          "A tank of water rose from the execution stand, with a ferry boat floating in it. She sat in the boat, her wrists tied to its two oars. Water welled up through the floor of the boat and filled it until the boat sank, and the water closed over her head."
+        ],
+        "magic": {
+          "name": "Glamour",
+          "text": "Anyone who looks at her sees her exactly as they would most like her to look."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

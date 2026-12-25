@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Striker",
+  "copingSub": "ST-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Striker",
+  "tag": "ED-1_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate hardly ever spoke, and every evening after supper she walked alone in the forest. One winter evening the other girls saw her head out that way, and soon after, snow began to fall and kept falling all night.",
+          "In the morning they found her in the forest, face down under the snow, without a wound on her. They believed the snow had covered the paths, and she had lost her way in the dark and died of the cold.",
+          "At the trial, the girls who had lifted her remembered snow under her body but bare ground under each of her shoes. So she had stood on that spot without moving her feet from before the snow began until she fell, hours later. No girl lost in the cold stands still that long, but everyone knew {WITCH_NAME} hit any girl who came at her suddenly, and every girl she hit had stood stiff just like that.",
+          "That evening {WITCH_NAME} had followed her roommate into the forest, hit her before the snow began, and left her standing there to die of the cold. In the night, alone in their locked cell, {WITCH_NAME} released her, and out in the forest her roommate fell face down.",
+          "Long before the prison, she was a goatherd's daughter, and the family's buck goat butted her every day. Each evening she showed her bruises to her mother, who went on milking without looking up. After that, whenever the buck lowered its head, she hit it on the nose.",
+          "In the prison her hand swelled each time she hit a girl, and each time her roommate bandaged it. Then one winter evening her roommate wrote that she would not bandage it again until {WITCH_NAME} stopped hitting girls. Over the next three days {WITCH_NAME} held out her swollen hand three times, and each time her roommate looked at it and went back to her book. On the third evening, after supper, her roommate went out toward the forest."
+        ],
+        "epitaph": "No one bandaged her hand again, and it never hit anyone again.",
+        "epithet": "The Hand That Strikes First",
+        "execution": [
+          "A wooden buck goat taller than a girl rises from the execution stand, its great horns curving back. She stands tied to a post in front of it, her hands bound behind her back. The goat rocks back on its legs, lowers its head and rams its horns into her chest. It draws back and rams her again, and again, harder each time."
+        ],
+        "magic": {
+          "name": "Paralyzing Blow",
+          "text": "One hit from her leaves anyone paralyzed, stuck standing exactly where they were."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
