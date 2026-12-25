@@ -989,12 +989,15 @@
     },
     "MB|Catastrophizer": {
       "authoredTags": [
+        "MB-2_CA-3",
         "MB-6_CA-1"
       ],
       "coveredCoping": [
-        "CA-1"
+        "CA-1",
+        "CA-3"
       ],
       "coveredOrigin": [
+        "MB-2",
         "MB-6"
       ],
       "family": "MB",
@@ -2622,6 +2625,19 @@
       ],
       "originSub": "MB-2",
       "tag": "MB-2_AV-2",
+      "variants": 1
+    },
+    "MB-2_CA-3": {
+      "cell": "MB|Catastrophizer",
+      "copingSub": "CA-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-2",
+      "tag": "MB-2_CA-3",
       "variants": 1
     },
     "MB-2_CO-1": {

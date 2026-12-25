@@ -681,10 +681,16 @@
     },
     "MB|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
-        "auto": "MB-6"
+        "options": [
+          "MB-2",
+          "MB-6"
+        ]
       }
     },
     "MB|Concealer": {
