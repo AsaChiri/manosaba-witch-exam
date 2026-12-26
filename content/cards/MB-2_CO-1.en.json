@@ -26,6 +26,28 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners asked to see her Magic, {WITCH_NAME} covered one girl's ears with her hands, made her deaf, and said she needed her hands for it.",
+          "Her roommate couldn't sleep at night, so she had started dozing off at the dining table after lunch. One day {WITCH_NAME} left her asleep there and went with the others to the lounge. She said she wanted to make up with her and called her phone twice, but no one answered. She went to fetch her, then screamed, and the others found the roommate dead on the floor with the back of her head broken. They believed that before the first call she had fallen from her chair in her sleep and hit her head.",
+          "But when they lifted her, one girl found her phone under her. In her chat with {WITCH_NAME}, the roommate had typed \"I can't hear anything\" and never sent it. The roommate had woken up deaf, and only {WITCH_NAME}'s Magic had ever done that to her. So the calls proved nothing, and she might still have been alive until {WITCH_NAME} went to her alone.",
+          "On her way out of the dining hall, {WITCH_NAME} had made the sleeping girl deaf so the calls wouldn't wake her. When she went back, the roommate was sitting with her head bowed. {WITCH_NAME} hit her from behind with a heavy iron teapot, then wiped it and set it back.",
+          "Years before the prison, at school, she had told only the girl who sat beside her that her own two front teeth were carved from bone, and asked her to tell no one. During a game where each girl shared a secret, that girl told {WITCH_NAME}'s instead of her own, and soon the whole school knew. After that she let no one see more of her than she had to.",
+          "In the prison, her roommate woke at every small sound, so each night {WITCH_NAME} made her deaf from her own bunk and asked her to tell no one. When the others laughed at {WITCH_NAME} for needing her hands, the roommate told them about the nights. {WITCH_NAME} stopped making her deaf and wouldn't speak to her, however much the roommate begged. The roommate had only been taking her side. \"She makes me deaf from across our cell every night,\" she had said, \"so I can sleep.\""
+        ],
+        "epitaph": "She only wanted one person who could hear a secret and keep it.",
+        "epithet": "Keeper of a Twice-Told Secret",
+        "execution": [
+          "A giant mouth of carved white bone rose from the execution stand, its jaws wide open, and she lay chained on her back across its lower teeth. The upper jaw came down, driving its two great front teeth into her chest until the jaws shut over her."
+        ],
+        "magic": {
+          "name": "Hush",
+          "text": "She can make anyone go deaf, and then give them their hearing back."
+        }
+      },
+      "variant": 3
     }
   ]
 }

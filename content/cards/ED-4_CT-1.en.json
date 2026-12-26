@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Caretaker",
+  "copingSub": "CT-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Caretaker",
+  "tag": "ED-4_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A peddler's daughter had grown up riding on the roof of her mother's ribbon wagon, and she could tell at a glance what a girl wanted. {WITCH_NAME} held the girl's hand, and by Magic a red ribbon with white stars, her mother's, appeared in the girl's palm. She wore it in her hair every day. {WITCH_NAME} granted many girls' secret wishes like that, and no girl ever asked what hers was.",
+          "Every evening the peddler's daughter perched on the upper railing as she had on her wagon roof. She told the girls at the fountain about her mother's red lantern with white stars, and she often dozed off up on the railing.",
+          "One evening, as she sat there alone, she slumped over and fell onto the path, dead, while {WITCH_NAME} and two girls watched from the fountain. {WITCH_NAME} stayed by the body while one of the two girls ran upstairs and found the second-floor hall empty. The other girls believed the dead girl had dozed off and fallen.",
+          "At the trial, the girl who had run upstairs held up a red lantern with white stars. She had found it on the hall floor where the peddler's daughter had sat, out of sight of anyone below. The prison had no lantern like it, and only {WITCH_NAME}'s Magic had ever brought a girl's old things into the prison, so the court turned to her.",
+          "From the fountain, {WITCH_NAME} had used her Magic on the peddler's daughter to make her fall, sure that the girl's only wish was to sleep. But the peddler's daughter wished to sleep under her mother's lantern, so the lantern appeared beside her, and she fell asleep at once.",
+          "When {WITCH_NAME} was nine, long before she came to the prison, she cried on the night before her older sister left home to get married. Her parents were both dressmakers. They laughed and said, \"You want a white dress like hers,\" then sewed her one and hugged her.",
+          "A few evenings before the fall, {WITCH_NAME} told the peddler's daughter there was something she had never told anyone. The peddler's daughter laughed. \"I know, you keep looking at my ribbon,\" she said, and she tied it in {WITCH_NAME}'s hair and hugged her."
+        ],
+        "epitaph": "She made every girl's wish come true and waited for someone to ask for hers.",
+        "epithet": "The Wish-Giver Whose Own Heart Went Unread",
+        "execution": [
+          "A dressmaker's form as tall as two girls rises from the execution stand, wearing a white dress laced up the back with red ribbon. She is buttoned into the dress on the form. The red laces draw tight, crossing after crossing, and the dress closes around her chest. They keep pulling until the dress is too tight for her to draw a breath."
+        ],
+        "magic": {
+          "name": "Heart's Wish",
+          "text": "She can make the secret wish deep in anyone's heart come true."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

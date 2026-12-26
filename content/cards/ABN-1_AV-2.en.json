@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "After the afternoon lockdown, {WITCH_NAME}'s roommate was found dead on the library floor under the unwilting cherry tree, a blossom in her hand. Her phone held a photo of the blossoms taken after the cells were locked, so the prisoners believed she had climbed the tree alone and fallen while everyone else was locked in.",
+          "That evening a girl found a hair with one end sunk into a bar of {WITCH_NAME}'s cell door, and a hair can sink into iron only while the iron is soft. The prisoners had all seen a pool ball fly at {WITCH_NAME}, go soft in her hand and harden again after she pressed it flat; no one else could soften a hard thing.",
+          "Locked in alone because her roommate hadn't come back, {WITCH_NAME} had softened two bars, slipped out unseen and pressed them straight behind her. In the library she found her roommate on a branch of the cherry tree picking a blossom, climbed up and pulled her down by the ankle, and her roommate's head struck the floor.",
+          "As a child, she had lain all winter in a hospital bed she couldn't leave, talking every night with the girl in the next bed until they fell asleep. One morning that girl drew the curtain between them and kept it drawn, never saying why.",
+          "In the prison, she and her roommate talked bunk to bunk every night until they fell asleep. Then one night her roommate hung up her own blanket to close off the lower bunk, and wrote behind it every night after that. When she asked why, her roommate said, \"It's nothing. Go to sleep.\" {WITCH_NAME} asked the warden to move her to another cell.",
+          "All the while, in the library, her roommate was sewing her drawings of the two of them into a book with {WITCH_NAME}'s name on its cover."
+        ],
+        "epitaph": "She could soften every hard thing she touched, yet never once reached for the curtain.",
+        "epithet": "The Girl Beside the Curtain",
+        "execution": [
+          "An iron chair rose, a giant iron fist hanging over it from a long iron arm. She sat strapped in, her hands locked in thick iron gloves. The arm swung the fist high above her, and she raised her gloved hands toward it as it fell. It came down on top of her head and drove her into the chair."
+        ],
+        "magic": {
+          "name": "Softening Touch",
+          "text": "She can make anything she touches go soft, even iron."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "In the recreation room, a few prisoners once tried to pull a pool cue out of {WITCH_NAME}'s hand, and none of them could. In the evenings her roommate, who always wore gloves, sat on the upper railing and leaned out over the courtyard while {WITCH_NAME} held her gloved hand.",
           "One Sunday evening, a prisoner by the fountain heard a scream, looked up, and saw the roommate fall to her death on the fountain's rim. Up at the railing, {WITCH_NAME} stood holding an empty glove and crying out, \"Her hand slid right out of it!\" The prisoners believed her Magic had held the glove and the fall was an accident. Among the roommate's things they found her sketchbook, with \"For you\" on the first page and drawings of the two of them on the railing, holding hands.",
           "At the trial, a prisoner noticed that the glove was inside out. When someone holds a glove and the wearer's hand slips out of it, the glove stays right side out. On that Sunday evening, sitting on the railing, the roommate had peeled off her glove, handed it to {WITCH_NAME}, and put her bare hand in {WITCH_NAME}'s other one. Nothing could have pulled that hand out of hers.",
