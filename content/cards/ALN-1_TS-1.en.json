@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Thrill-Seeker",
+  "copingSub": "TS-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Thrill-Seeker",
+  "tag": "ALN-1_TS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Girls in the shower room often saw her hanging by her hands inside the garbage chute, making her heart glow so she could watch it pound. It was the one place where she was sure what that pounding meant. They also saw that her roommate no longer sat with her.",
+          "Then one evening {WITCH_NAME} brought the others down to the incinerator room, saying only that her roommate had fallen down the chute, and there they found the roommate dead.",
+          "At the trial, a prisoner pointed out that the roommate's heart had stopped but was still glowing. Only {WITCH_NAME}'s Magic made hearts glow, and she had known about the fall before anyone else, so she must have been there. The court took it that she had pushed the roommate down the chute for shutting her out. They asked her to make her own heart glow and tell them how the roommate fell, and she did neither.",
+          "In truth, the roommate, still wet from her shower, had hung in the chute and asked to see her own heart glow. {WITCH_NAME} made it glow, and as it pounded, the roommate's wet hands slipped.",
+          "Long before the prison, when {WITCH_NAME} was small, she went stiff and shook each time the aunt who raised her hugged her, and each time she told her aunt, \"Don't stop.\" Her aunt said, \"Your body says you're afraid of me,\" and never hugged her again, and {WITCH_NAME} never understood why she was not believed.",
+          "In the prison, when her roommate sat by her, {WITCH_NAME} made her own heart glow to show she was glad, and it raced. The roommate said, \"I frighten you, I can see it,\" and kept away, though {WITCH_NAME} told her she was not afraid.",
+          "The roommate had grown up among horses, and a horse whose heart races at your touch is afraid of you. She had climbed into the chute to feel what {WITCH_NAME} felt there, and with her heart pounding in the dark, she said, \"So this is how I make you feel.\""
+        ],
+        "epitaph": "Her heart never once lied; people only ever read it wrong.",
+        "epithet": "The Misread Heart",
+        "execution": [
+          "A giant heart made of red iron bands rose from the execution stand with {WITCH_NAME} shut inside it. The iron heart began to beat, and with each beat its bands closed in on her, until on the last beat they clenched around her chest and did not open again."
+        ],
+        "magic": {
+          "name": "Heartglow",
+          "text": "She can make anyone's heart glow through their chest, so everyone around sees it beat."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

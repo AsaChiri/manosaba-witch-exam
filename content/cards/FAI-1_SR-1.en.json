@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Reliant",
+  "tag": "FAI-1_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning when the cells opened, one prisoner sat on the edge of the courtyard fountain and tossed a coin to see if the day would be lucky. Once her coin caught in the tree above, and {WITCH_NAME} grew taller than the tree and picked it off.",
+          "One night a strong wind blew until morning. Soon after the cells opened, a prisoner found the girl with the coin dead beside the fountain, under a big branch that had broken off the tree. Everyone believed the wind had snapped it and dropped it on her.",
+          "Later that morning, rain pooled beside the tree in two foot-shaped hollows, each as long as a girl is tall. Only someone as tall as the tree could have stood there and reached that branch, and only {WITCH_NAME} had been seen to grow so tall.",
+          "That morning, while the girl with the coin sat with her back to the tree, {WITCH_NAME} had stood behind it, grown as tall as the tree, snapped off the branch and brought it down on her. The grass had sprung back over the shallow dents where she had stood, hiding them.",
+          "Years before, as a little girl, {WITCH_NAME} spent one whole winter teaching herself to read from her father's old almanac. When she read its frost warning and the frost came, her father called it a lucky guess.",
+          "In the prison, the girl with the coin asked only her to play cards each evening and offered to teach her how to win. {WITCH_NAME} said she would learn by herself, and every night she wrote out the hands she had played and worked out how she should have played them. After a month, on the evening the wind began, she beat the girl with the coin for the first time, and the girl told everyone at the table, \"She's the luckiest girl I've ever met.\"",
+          "The girl with the coin had grown up in her father's gambling house, where he taught her that luck was worth more than any skill."
+        ],
+        "epitaph": "She grew taller than any tree, but never out from under one word: lucky.",
+        "epithet": "The Luckiest Girl",
+        "execution": [
+          "A house of iron playing cards rises from the execution stand, each card more than twice as tall as a girl, and she stands inside it. A coin falls from above and rings against the top card. The iron cards tip inward and crash down on her, folding flat."
+        ],
+        "magic": {
+          "name": "Giant Growth",
+          "text": "She can make herself grow as big as she wants, all the way up to the size of a giant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

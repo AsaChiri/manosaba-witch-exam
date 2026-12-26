@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate was a lighthouse keeper's daughter, and every night she told {WITCH_NAME} a story about the lighthouse. Once, when a girl raised her hand at the roommate, {WITCH_NAME} only glared at the girl, and an unseen slap knocked the hand aside with a loud crack.",
+          "Later the roommate took to sitting every afternoon on the upper railing over the courtyard. She had grown up sitting on the gallery around the top of her father's lighthouse, and the other girls often saw her sway on the upper railing, though {WITCH_NAME} never came to watch. One afternoon a girl found the roommate dead on the courtyard path below, and everyone believed she had swayed too far and fallen.",
+          "At the trial, a girl played the last recording on the roommate's phone. On it, the roommate was telling herself a lighthouse story so she would not forget it, until a crack cut it off; then came a cry and the sound of her fall. A girl who loses her balance makes no crack, and the recording held no one else's footsteps or voice.",
+          "That afternoon {WITCH_NAME} had been sitting in the lounge, and from there she struck her roommate on the back of the head with a slap no one could see.",
+          "Long before the prison, when {WITCH_NAME} was a nine-year-old miller's daughter, her mother called her in, and {WITCH_NAME} shouted that she hated her mother. Her mother put a hand to her cheek as if she had been slapped, and kept telling the family all evening, \"Her words hit me here.\" After that {WITCH_NAME} never said an unkind word aloud.",
+          "Then one day at dinner her roommate told the whole table a story she had told only to {WITCH_NAME}. {WITCH_NAME} glared at her roommate and held her Magic back, but the roommate flinched and put a hand to her cheek, and the girls beside {WITCH_NAME} moved their chairs away.",
+          "That night {WITCH_NAME} told her roommate she would never strike her, and the roommate told no story and turned her face to the wall. The next morning {WITCH_NAME} asked the warden for another cell, and the warden answered that no one changes cells."
+        ],
+        "epitaph": "All her life they called her anger a blow, until the day she let it be one.",
+        "epithet": "The Slap No One Gave",
+        "execution": [
+          "A great mill wheel with iron paddles rose from the execution stand. She was chained kneeling in front of it, with her face where the paddles came down. The wheel began to turn, and each paddle struck her across the cheek. It turned faster and faster, and the paddles struck her head again and again, until the cracks ran together into one long sound and the wheel kept turning by itself."
+        ],
+        "magic": {
+          "name": "Unseen Hand",
+          "text": "She can strike anyone she thinks of, from any distance, with a blow no one can see."
+        }
+      },
+      "variant": 3
     }
   ]
 }
