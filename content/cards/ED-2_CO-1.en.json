@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Concealer",
+  "tag": "ED-2_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first day, {WITCH_NAME} touched her own hair and clothes and turned them a dull brown while the other prisoners watched.",
+          "One night weeks later, a prisoner in the entrance hall heard a cry, looked up and saw a girl falling down the stairs with no one at the top. She ran over and found the girl dead below among her sketchbooks.",
+          "Before the trial, another prisoner went up and found, on the floor by the wall at the top of the stairs, a hair the same color as the wall. No prisoner had hair that color, and only {WITCH_NAME} could change colors by touch.",
+          "On the night of the fall, she had turned her hair, skin and clothes the color of the wall and stood against it beside the stairs. When the girl came to carry her drawing board and sketchbooks down, as she did every night, {WITCH_NAME} pushed her from behind and stepped back. While the prisoner who saw the fall knelt by the body, {WITCH_NAME} slipped into the library, turned herself dull brown again and came down with the others.",
+          "Years before, when she was twelve, her father came home after months away, handed her a dress box without a word and went into his study. Inside was a dress two years too small.",
+          "In the prison, the girl had asked to draw her, and for weeks {WITCH_NAME} sat for her each afternoon in the second-floor hall. One day the girl asked what color her hair had really been. On the afternoon of the fall, {WITCH_NAME} turned it back to copper and went to sit. The girl was drawing the courtyard and did not look up. She tore out the finished drawing, brown hair and all, held it out and said, \"It's done. You can keep it.\""
+        ],
+        "epitaph": "No one looked at her closely until they were looking for her.",
+        "epithet": "The Sitter in Dull Brown",
+        "execution": [
+          "A tall plain wall rises from the execution stand. Iron bands pin her flat against it. A wide roller heavy with wet plaster rolls up over her from her feet to her face and leaves her the color of the wall. It passes again and again until her shape no longer shows."
+        ],
+        "magic": {
+          "name": "Second Coat",
+          "text": "She can turn anything she touches, even herself, any color she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

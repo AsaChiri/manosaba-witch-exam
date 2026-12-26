@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-2",
+  "style": "Concealer",
+  "tag": "DEF-2_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, {WITCH_NAME} sank into the shadow of a girl who had been a clockmaker's apprentice and stepped out of it in front of the others. After that, with the apprentice's permission, she went everywhere in it.",
+          "One evening the others saw the apprentice go down alone to the cell she had to herself. When she missed breakfast the next morning, a girl went down and found her alone there, dead by her bunk bed with blood under her head. The girl ran back up the stairs to tell the others. Everyone believed the apprentice had been locked in alone all night, had slipped as she got up, and had hit her head.",
+          "At the trial, a girl remembered seeing bloody footprints on the stairs as she went down. They pointed upward, began halfway up and faded within a few steps, with none below them. A girl walking out of the cell would have left prints all the way, so whoever made these had been carried up unseen. The girl who found the body had just run up those stairs, and everyone had seen {WITCH_NAME} travel hidden in a shadow.",
+          "At first light on the day of the death, as the apprentice got up, {WITCH_NAME} stepped out of her shadow and pushed her. The apprentice fell and struck her head. Then {WITCH_NAME} crouched under the bunk bed until the cells opened, and the spreading blood reached her shoe. When the girl came and knelt by the body, {WITCH_NAME} slipped into her shadow, stepped out halfway up the stairs as the girl ran on, and followed her up.",
+          "Long before the prison, when {WITCH_NAME} was small, she slept every night pressed against her older sister's back in the room they shared. When the sister turned sixteen, she hung a sheet across the room and told her, \"You are too much. Stay on your side.\"",
+          "In the prison, the apprentice had always worked alone at her clocks. She asked {WITCH_NAME} to keep out of her shadow in the evenings, when she wrote alone in her cell, and {WITCH_NAME} smiled and said that was fine. On the evening before the death, {WITCH_NAME} slipped unseen into that shadow anyway, and the guard locked them in together. From there she read what the apprentice wrote in her notebook: \"She is with me every hour. It is too much.\""
+        ],
+        "epitaph": "All she wanted was to stay close to someone and weigh nothing there.",
+        "epithet": "The Little Sister Who Was Too Much",
+        "execution": [
+          "An iron figure of a smiling girl, twice a girl's height, rose from the execution stand with its arms held open. Guards set {WITCH_NAME} inside its arms. The iron face kept its gentle smile as the arms closed around her and pressed her to its chest, tighter and tighter, until no room was left between them."
+        ],
+        "magic": {
+          "name": "Second Shadow",
+          "text": "She can sink into anyone's shadow and travel hidden in it wherever they go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

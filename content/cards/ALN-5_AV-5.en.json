@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-5",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avoider",
+  "tag": "ALN-5_AV-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning a girl raised a broom at a web in the entrance hall. As the girl watched, {WITCH_NAME} pointed at the spider in the web, and the girl fell in love with it.",
+          "That girl sat every afternoon beside the library door in the second-floor hall. One afternoon she saw {WITCH_NAME}'s roommate go in, and later she found her dead beside a fallen ladder, a picture book from the top shelf by her hand. Since the girl said she had been in the hall all afternoon, the prisoners believed the roommate had been alone when she fell.",
+          "At the trial, the girl showed a video, covering most of the time the roommate was alone, in which she told the fountain she loved it. She had always walked past that fountain without a glance, and now she had fallen for it as suddenly as she had for the spider.",
+          "{WITCH_NAME} had made her love it. While the girl held her phone up toward it from the upper railing, {WITCH_NAME} slipped into the library behind her back, asked her roommate to fetch a picture book from the top shelf, and pulled the ladder over with her on it.",
+          "Years before, when {WITCH_NAME} was a child, she kept spiders in jars, and only her sister would look at them; each night the two of them named the spiders together. One day her sister's friends found the jars and asked about them, and her sister said, \"They're hers. I've never touched them.\"",
+          "In the prison, she and her roommate watched a spider in their cell every night by the light of her phone; giving light was the only thing she knew how to use the phone for. The day before the death, as she came in at the dining hall door, she heard her roommate say, \"I don't care about spiders at all.\" That night she left her phone dark and decided to kill her.",
+          "She never heard the question that came before those words. The girl had asked the roommate whether she too was under {WITCH_NAME}'s Magic, and said that if so, she would tell everyone to keep away from {WITCH_NAME}."
+        ],
+        "epitaph": "She only wanted someone to say out loud that they loved the spiders too.",
+        "epithet": "The Keeper of Unclaimed Spiders",
+        "execution": [
+          "A great web of white rope rose from the execution stand, with {WITCH_NAME} bound at its center. A black iron spider as large as a girl climbed down the web toward her. It turned her round and round, winding white thread over her from her feet upward, over her mouth and nose, and finally over her eyes."
+        ],
+        "magic": {
+          "name": "Love Spell",
+          "text": "She can make anyone fall head over heels for anything she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

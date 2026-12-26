@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Fantasist",
+  "tag": "ED-4_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew how {WITCH_NAME} played hide-and-seek: she would wander off the wrong way and step out right beside the hidden girl. The girl in the solo cell took the sleeping drug every night.",
+          "One evening that girl went down to her cell early, while {WITCH_NAME} stayed at the pool table practising until lockup and then left with its chalk.",
+          "In the morning, a girl passing the solo cell found the girl inside dead in her bunk. The prisoners believed she had taken too much of her sleeping drug behind her locked door.",
+          "At the trial, a girl held up the chalk from the pool table; she had found it under the bunk that morning. {WITCH_NAME} had left with it after the solo cell was locked, so someone had carried it in that night, and only her Magic could take a girl past a locked door and bring her out beside what she was looking for.",
+          "That night she had walked in circles inside her own locked cell until she stepped out beside the girl's bunk, held the pillow over the sleeping girl's face until the breathing under it stopped, and walked back into her own cell.",
+          "Back in her village, years before, she had come last in the river race and vowed to win the next one. Her parents hugged her, told her she never had to swim again, and kept her home on race day.",
+          "In the prison, the girl in the solo cell beat her at pool every evening, and {WITCH_NAME} wrote down each loss as one step nearer to winning. One evening, after a loss, the girl found her crying with her fists clenched, hugged her and said, \"You never have to beat me. Let's stop playing.\" {WITCH_NAME} said she wanted to play on. \"You don't have to pretend,\" the girl said. The girl only wanted the crying to stop, and from the next evening she walked past the pool table without picking up a cue."
+        ],
+        "epitaph": "All she ever asked was the chance to lose again.",
+        "epithet": "The Swimmer Kept on the Bank",
+        "execution": [
+          "A small round maze of tall white walls rose from the execution stand, a red finish tape stretched across its center. The guards set her down at its edge, and the walls closed behind her. She ran left, then right, then back, and every turn brought her out at the center. She ran into the finish tape, and it wrapped round her neck, pulled tight, and lifted her off her feet."
+        ],
+        "magic": {
+          "name": "Every Wrong Turn",
+          "text": "Whichever way she walks, she comes out right beside whatever she is looking for."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

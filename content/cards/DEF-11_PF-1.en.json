@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-11",
+  "style": "Perfectionist",
+  "tag": "DEF-11_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening her roommate played pool in the recreation room, left the balls lying on the floor, and laughed off any fault anyone found in her. {WITCH_NAME} never played but sat by the table, and the others had often seen her run her hand over a chipped cup and make it flawless.",
+          "One night a prisoner found the roommate dead beside the pool table, with blood on its edge and a ball by her foot, and everyone believed she had slipped on one of her own balls and struck her head.",
+          "At the trial, a girl who had picked up the scattered balls told everyone about a bloody splinter of wood under the table that had come from a cue, yet every cue in the rack was whole. A slip could not splinter a cue, so one must have broken against the roommate and then been made whole again, the way {WITCH_NAME} made chipped cups whole.",
+          "Earlier that evening, while her roommate played alone, {WITCH_NAME} had taken a cue from the rack and struck her on the head, and the cue cracked as the roommate fell against the table and died. She ran her hand over the bloody cue until it was whole and clean, and put it back in the rack.",
+          "Years before, her mother, a piano teacher, had stopped her at every wrong note. At her recital she played without a single one, and her mother said only that she had held her wrists wrong.",
+          "In the prison she smoothed every page she wrote, except the ones she wrote while sitting beside her roommate. Once another prisoner picked up one of those rough pages, and she snatched it back and smoothed it while her roommate watched.",
+          "On the afternoon before the death, she drew her roommate with great care and, for the first time, left the page rough when she gave it to her. Her roommate said only, \"Smooth it before I pin it up,\" and she smoothed it.",
+          "Her roommate had remembered the snatched page and had only meant to spare her a rough page on the wall, and had pinned the drawing over her own bunk."
+        ],
+        "epitaph": "She could make anything flawless, but never felt she was enough until it was.",
+        "epithet": "The Pupil Who Was Never Finished",
+        "execution": [
+          "A metronome rose from the execution stand over a piano bench where she sat with her ankles strapped down, and its swinging arm was a nicked blade. The arm swung and ticked, hanging a little lower with every tick. She reached up and ran her hand along the nicked edge, and the edge became flawless and sharp. On the next swing the blade cut across her throat, and the ticking went on."
+        ],
+        "magic": {
+          "name": "Flawless Palm",
+          "text": "She runs her hand over anything and smooths away every flaw, leaving it perfect."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

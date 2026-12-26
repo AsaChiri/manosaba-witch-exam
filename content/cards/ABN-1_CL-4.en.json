@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Clinger",
+  "tag": "ABN-1_CL-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} and another prisoner swapped hair ribbons, promising to keep each other's always, and {WITCH_NAME} tied her friend's ribbon around her wrist. Once, when her friend missed dinner, {WITCH_NAME} watched her through the ribbon and said she was asleep in the library, and that was where the others found her.",
+          "Her friend had grown up selling flowers folded from scrap paper, so every Monday, before the incinerator was lit, she went down alone to pick paper out of it. One Monday her roommate found her there dead, bent head-first into the incinerator under the garbage chute, the incinerator lid shut across her neck. Everyone believed the lid had slipped.",
+          "At the trial, the roommate said the dead girl's blouse had a pink stain across the shoulders, the same pink as the soaked towels lying under her. The girls dipped the red ribbon on {WITCH_NAME}'s wrist in water, and it bled that same pink. No one at the top of the chute could see down into the incinerator, yet the towels had fallen just as she leaned in.",
+          "At noon that Monday, with the ribbon on her wrist, {WITCH_NAME} had soaked some towels, watched her friend through the ribbon, and dropped the towels down the chute. They knocked the open lid down onto her friend's neck.",
+          "Years before, when {WITCH_NAME} was a child, her father, a glassblower, had made a blue glass bead for her and one for her best friend, and each girl wore hers. Then one day she saw her best friend's bead on a new girl's wrist, and from then on her best friend walked home with the new girl without a word.",
+          "In the prison, she watched her friend through the ribbon every night after lockup. One night she saw her friend fold up {WITCH_NAME}'s ribbon and hand it to her roommate, who put it away among her own things. The next morning her friend showed up without it, and when {WITCH_NAME} asked, her friend said only, \"It's safe.\"",
+          "Earlier that day the ribbon had caught and torn in her hair, and she had folded the tear inside and asked her roommate to mend it before {WITCH_NAME} saw. The roommate was holding the mended ribbon when she found the body."
+        ],
+        "epitaph": "She saw everything, except why.",
+        "epithet": "The Glassblower's Daughter Who Never Looked Away",
+        "execution": [
+          "A tall iron frame rises from the execution stand, and giant blue glass beads hang from it, strung on a wire with one gap in the string. {WITCH_NAME} is chained standing in the gap. A long iron needle on the end of the wire drives through her chest from behind, and the beads on both sides slide along the wire and close against her."
+        ],
+        "magic": {
+          "name": "Keepsake Sight",
+          "text": "She can watch anyone, wherever they are, through something of theirs she holds."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

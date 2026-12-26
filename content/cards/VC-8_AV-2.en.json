@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Avoider",
+  "tag": "VC-8_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In games of tag, her roommate always chased {WITCH_NAME} and could never take a step after her. She strained forward while {WITCH_NAME} walked off without looking back, until {WITCH_NAME} let her go and she stumbled ahead.",
+          "One evening {WITCH_NAME} walked into the lounge, where some prisoners were sitting, and sat down with them. Then a crash came from the entrance hall, and they ran out and found her roommate dead at the foot of the stairs. They believed the girl had fallen on her own while {WITCH_NAME} sat with them.",
+          "At the trial, a prisoner found many short black scrapes side by side on the top step, as if shoes had pushed against it again and again in one spot. A girl who simply falls leaves no such marks, so {WITCH_NAME}'s roommate must have stood there pushing forward without moving, just as she did in tag.",
+          "That evening, {WITCH_NAME} had suddenly run down from the top of the stairs, and her roommate had run after her as always but got stuck on the top step, straining forward. {WITCH_NAME} walked into the lounge, and as she sat down, she let her roommate go, and the girl pitched down the stairs.",
+          "It had started a few weeks earlier, at the lake. {WITCH_NAME} never went near water, but her roommate, who often laughed about how her brothers had thrown her off a pier to teach her to swim, promised to hold {WITCH_NAME}'s hand the whole time, so {WITCH_NAME} waded in. In the deep water her roommate let go, saying it was for {WITCH_NAME}'s own good, and {WITCH_NAME} went under.",
+          "When she was seven, her father, who was always sure the river would flood one day though it never did, had thrown her into the deep part of the river to make her swim, and had stood on the bank while she went under, saying the same thing.",
+          "Back at the lake, her roommate pulled her out. When {WITCH_NAME} said she would never go in again, her roommate laughed and said she had told her brothers just that, and that she and {WITCH_NAME} would come back every day until {WITCH_NAME} could swim."
+        ],
+        "epitaph": "She ran from everything, and no one could ever follow her.",
+        "epithet": "The Runaway Who Never Looked Back",
+        "execution": [
+          "A round stone channel rises from the execution stand, with a huge stone ball resting in it. She is set down in the channel in front of the ball. The ball starts to roll after her, and she runs and runs around the channel. For the first time, she looks back, and the stone ball rolls over her."
+        ],
+        "magic": {
+          "name": "Left Behind",
+          "text": "Anyone she runs away from cannot take a single step after her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

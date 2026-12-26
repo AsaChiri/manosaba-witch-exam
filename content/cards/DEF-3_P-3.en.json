@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Performer",
+  "tag": "DEF-3_P-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, a girl coming back from the shower room through the lounge found another girl dead on the hearth, her head against its stone edge, which was wet with blood. The prisoners believed she had slipped by the fireplace and hit her head.",
+          "At the trial, one girl parted the dead girl's hair and found a black petal stuck in the blood. Another girl saw that the black iron poker was gone from beside the fireplace. No flower in the prison was black, so the petal had come from something black that had been burst into petals, like the missing poker. Only {WITCH_NAME}'s Magic burst things into petals the colour of what she struck, so it was her Magic that had burst the poker.",
+          "That evening she had pulled the poker from the girl's hands and struck her on the head with it, and the girl fell with her head against the stone edge. Then she burst the bloody poker into black petals and swept them into the fire.",
+          "Years before the prison, when she was eight, she lived with her grandmother at a toll gate. One day she scowled at a girl in a fine dress who rode through in a carriage. Her grandmother begged the girl's mother to forgive the hurt the scowl had done, and shut her granddaughter in the toll house. After that, she turned cartwheels beside every carriage until the passengers clapped.",
+          "In the prison, she burst grey stones and green branches into grey and green petals every day, and the prisoners clapped. One girl came to every show and pressed the petals in her sketchbook. One evening that girl beat her at pool in front of the others, and she scowled at her. The girl covered her head and cried, \"Please don't hit me,\" and the others led her away. After that the girl kept away from her, and the others stopped coming to her shows.",
+          "A few evenings later, while the others showered, she came to the girl alone by the lit fireplace to burst something for her. The girl, whose father used to beat her, snatched up the iron poker and cried, \"Stay away from me.\""
+        ],
+        "epitaph": "Of everything she ever struck, only the one she loved did not come down as flowers.",
+        "epithet": "The Fist That Bloomed",
+        "execution": [
+          "A great iron flower bud rose from the execution stand, with {WITCH_NAME} chained kneeling beneath it, and the bud opened above her into a flower of heavy iron petals. The first petal fell, and she struck it with her fist, and it stayed iron. The rest fell one after another onto her head and back, until she lay buried beneath them."
+        ],
+        "magic": {
+          "name": "Petal Burst",
+          "text": "She can burst anything she strikes into a shower of flower petals."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
