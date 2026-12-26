@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Performer",
+  "tag": "ED-1_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} showed every scrape and bruise to everyone and took each one to a midwife's daughter to bandage in the medical room. When a girl laughed at {WITCH_NAME}'s burnt finger and said it was nothing, {WITCH_NAME} put the same burn on that girl's finger, and everyone watched the blister rise.",
+          "Every afternoon the midwife's daughter, who had gone barefoot all her childhood, took off her boots to walk in the clover of the flower field. One afternoon the prisoners found her dead at the edge of the field with her boots on, her face swollen and her throat swollen shut, and believed a bee in the clover had stung her.",
+          "At the trial, a girl unlaced the dead girl's boot. The sting was on top of her foot, the sole was clean of earth, and no crushed bee lay inside the boot. Everyone remembered the blister.",
+          "On the morning of the death, {WITCH_NAME} had caught a bee in the flower field and let it sting the top of her own foot. That afternoon, believing the midwife's daughter was already barefoot in the clover, she gave her the same sting, but the midwife's daughter still had her boots on that day.",
+          "Before {WITCH_NAME} came to the prison, her belly hurt for a week, and each time she told her father, a ferryman, about it, he said, \"Show me the blood,\" and sent her back to the oars. On the eighth day something burst inside her as she rowed, and she nearly died.",
+          "In the prison, the midwife's daughter once laughed as she told {WITCH_NAME} that a bee sting had nearly closed her throat and that her mother had fussed over nothing. On the morning of the death, before she caught the bee, {WITCH_NAME} came to the medical room with a sharp pain in her side. The midwife's daughter pressed {WITCH_NAME}'s side, found nothing, and said, \"You come every day, and there's nothing there.\" {WITCH_NAME} put the same pain in the midwife's daughter's side. The midwife's daughter held her side, said, \"It's only a stitch,\" and went back to rolling bandages."
+        ],
+        "epitaph": "All she wanted was for someone to believe a pain they couldn't see.",
+        "epithet": "The Ferryman's Unbelieved Daughter",
+        "execution": [
+          "A ferry boat rises from the execution stand with her strapped on her back along its rowing bench. A great oar stands in its oarlock above her and begins to row by itself, and with each stroke the end of its handle sweeps down into her belly. The oar rows faster, each stroke harder than the last, until it stops with its handle pressed deep into her belly."
+        ],
+        "magic": {
+          "name": "Mirror Wound",
+          "text": "She can make any hurt on her own body appear on someone else's too."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

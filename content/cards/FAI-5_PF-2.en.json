@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Perfectionist",
+  "tag": "FAI-5_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first days in the prison, {WITCH_NAME} laid her hand on every closed book in the library and recited any page the others asked for. One girl had never learned to read, so every evening {WITCH_NAME} recited stories to her there, and the girl told her, \"Nobody knows as much as you.\" Each day the girl copied a line from a library book, folded the paper into a boat and stuck it shut, and kept the boats in a jar so she could read them herself one day.",
+          "One evening, as free time ended, a prisoner found the girl dead under a tree in the courtyard, holding a paper boat that was stuck shut, with an empty bottle of sleeping drug beside her. The others pulled the boat open and read, \"Forgive me, I am going where no one can follow.\" They believed she'd had her phone read her that line, kept it as her farewell and drunk the drug.",
+          "At the trial, a girl looked through the dead girl's phone, and none of the pages saved on it held that line. So no one had ever read it to her, and no one had seen it, because the boat was still stuck shut. Whoever put the boat in her hand had known the line through the shut paper, the way {WITCH_NAME} knew a closed book at a touch.",
+          "On the day of the death, {WITCH_NAME} had touched the boats in the girl's jar, found the one with that line and taken it. That evening in the courtyard she gave the girl tea with sleeping drug stirred in, and once the girl stopped breathing, she put the boat in her hand, set the empty bottle beside her and took the cup away.",
+          "Long before the prison, as a child, she could name every star, and each night her father, a ship's navigator, took her up on deck to name them for the crew. When she was fourteen, the cabin boy learned them too, and her father took him instead and told the crew any child with a good memory could learn them.",
+          "A few days before the death, the girl had shown her that her phone read aloud any page she photographed. \"It reads just as well as you do,\" the girl said, and after that she spent her evenings in the courtyard with the phone and never came to the library again.",
+          "When she first showed {WITCH_NAME} the phone, the girl had smiled and told her, \"You don't have to give up your evenings for me any more.\""
+        ],
+        "epitaph": "At last she had done what no one else could, and that was how they knew it was her.",
+        "epithet": "The Navigator's Replaceable Daughter",
+        "execution": [
+          "A huge iron book rises from the execution stand, lying open, its pages as long as a girl. The guards lay her on the right-hand page and strap her wrists down. Under her palm a line is cut into the iron, and by her Magic she knows its words: \"Anyone could have learned this.\" The heavy iron cover swings over and slams shut on her."
+        ],
+        "magic": {
+          "name": "Reading by Touch",
+          "text": "She knows any writing word for word the moment she touches it, even when it's shut."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

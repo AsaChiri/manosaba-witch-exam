@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Concealer",
+  "tag": "ED-1_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once cut her hand deeply on a broken plate and kept carrying plates, saying it was nothing. A girl bandaged it without being asked, and from then on that girl was {WITCH_NAME}'s friend, the only one she took her hurts to.",
+          "Weeks later, the friend began to shower alone, with a towel pushed under the shower room door. One Monday evening, a girl who came to shower found the door wedged as usual and waited. When no one came out, the girls forced it open and found the friend dead on the tiles, the water running and the towel under the door. They believed she had died alone, from a fall or by her own hand.",
+          "At the trial, the girls opened the incinerator to see if anyone had left by the garbage chute, and in fresh soot on the incinerator wall they found the print of a foot folded sideways. Someone had dropped down the chute after that afternoon's burning, broken an ankle, and climbed out by pushing up on it, which only a body that kept working as if unhurt could do, the way {WITCH_NAME}'s body had kept working when she cut her hand.",
+          "When {WITCH_NAME} heard someone try the shower room door, she turned on the water, dropped down the chute and climbed out of the incinerator on that ankle.",
+          "Before the prison, she had lived one week with her mother and the next with her father, and whenever she got hurt, each sent her to the other.",
+          "That Monday evening, she had followed the friend into the shower room with a burned hand and asked her to dress it. The friend held her sleeve down and said, \"Go to someone else, and don't come to me any more.\" {WITCH_NAME} struck the friend's head against the wall.",
+          "Under that sleeve was a spreading dark mark the friend had found weeks before, the kind of sign the prisoners had been told comes before turning into a witch. The friend had held the sleeve down so that {WITCH_NAME} would be safe with someone else."
+        ],
+        "epitaph": "All she wanted was one person who would keep her instead of sending her on.",
+        "epithet": "The Parcel Nobody Kept",
+        "execution": [
+          "A post-office counter rises from the execution stand, and on it she lies wrapped in brown paper and tied with string like a parcel. Above her hangs a rubber stamp as wide as the counter. It comes down on her and lifts, leaving \"Return to sender\" across the paper over her chest. Each time it lifts, she says she is fine, and each time it comes down harder, until it presses flat against the counter."
+        ],
+        "magic": {
+          "name": "Unbroken",
+          "text": "Her body keeps working as if unhurt, no matter what harm is done to it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

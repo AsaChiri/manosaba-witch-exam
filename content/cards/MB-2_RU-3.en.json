@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Ruminator",
+  "tag": "MB-2_RU-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} ran to tell the others that her roommate had fallen. They found the roommate dead on the shower-room floor, the back of her head bleeding. Only {WITCH_NAME} had been with her, so no one knew whether the girl had slipped or been struck.",
+          "At the trial, a girl pointed to red finger marks around the roommate's wrist: someone had gripped it hard as she fell. Once, at supper, when two girls argued over who had cracked the lid of a teapot, {WITCH_NAME} had made the teapot tell who did it, and then repeat every word said over it that day, one girl's secret among them. So now the others asked her to make the soap tell what had happened. She would not, and only said that her roommate had slipped.",
+          "On the evening of the fall, she had taken out her left eye, which was glass, and was standing under the hot water holding it when her roommate came in with a bottle of disinfectant. The roommate slipped on the wet floor. {WITCH_NAME} caught her by the wrist but could not hold her, and the back of the girl's head struck the floor.",
+          "The trouble had begun when she was twelve. She wrote about the eye only to her pen-friend and asked her to tell no one. But the pen-friend thought the letter brave and sent it to a children's magazine, which printed it under {WITCH_NAME}'s name, and from then on every girl at her school knew.",
+          "In the prison, she told only her roommate about the eye and the letter, and asked her, too, to tell no one. Night after night she went over the old letter with her roommate, arguing again over whether she had ever written that the letter could be shown. Each evening she washed the eye alone in the shower room, and each night her roommate, who had nursed her little brothers at home, laid a wet cloth on the red skin around the glass eye.",
+          "On the day of the fall, the skin had swollen, and she heard her roommate tell another girl that {WITCH_NAME}'s left eye was glass. She walked away before her roommate asked what would heal the skin."
+        ],
+        "epitaph": "She could make anything speak, and still left the kindest truth unsaid.",
+        "epithet": "The Silent Witness",
+        "execution": [
+          "A steep wooden slope rose from the execution stand, with a glass eye taller than a girl resting at its top. She lay chained on her back at its foot. The eye began to roll down, its painted iris turning over and over toward her, until it rolled onto her chest and on over her head."
+        ],
+        "magic": {
+          "name": "Making Things Speak",
+          "text": "She can make any object say aloud what happened around it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

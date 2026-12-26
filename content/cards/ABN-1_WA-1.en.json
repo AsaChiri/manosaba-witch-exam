@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ABN-1_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, whenever a girl asked {WITCH_NAME} how she felt, she raised a wall between them and walked away. Her walls stood all over the flower field, some as tall as the trees.",
+          "One prisoner had once climbed sea cliffs, and she climbed the walls by kicking holes into them for her toes. When {WITCH_NAME} raised a wall against her, the climber went up the far side and sat on top, talking to her from above. After that the climber sat up there every evening while {WITCH_NAME} sat at its foot, and {WITCH_NAME} never once went round to the far side.",
+          "One evening at dusk, a girl out picking flowers found the climber dead at the foot of a wall as tall as the trees, her neck broken. The prisoners believed she had climbed it and fallen.",
+          "At the trial, a prisoner said, \"This wall has no toeholds on any side. She couldn't have climbed it. It rose out of the ground under her feet.\" Only {WITCH_NAME} raised walls.",
+          "That evening the climber had walked past her toward the far end of the field without looking at her. {WITCH_NAME}, who had never seen her kick a toehold, raised a wall as tall as the trees right under the climber's feet, and the climber fell from the top.",
+          "Back when {WITCH_NAME} was a child, she talked every afternoon with the girl next door through a gap in the fence. One day the girl didn't come. After that, {WITCH_NAME} heard her playing beyond the fence every afternoon, but the girl never came to the gap again or said why.",
+          "In the prison, one evening, the climber said from the top of the wall, \"You're the best thing in this place.\" Once she had climbed down, {WITCH_NAME} cried at its foot. From the next evening on, the climber sat on a wall at the far end of the field while {WITCH_NAME} watched from the wall they had shared, and the climber never came back or said why.",
+          "Walking off that evening, the climber had heard the crying, and she had written in her notebook, \"My visits make her cry, so I will leave her alone.\""
+        ],
+        "epitaph": "She never once walked round her walls to see who was climbing toward her.",
+        "epithet": "Behind Her Own Walls",
+        "execution": [
+          "A ring of iron bricks rises from the execution stand around her as she stands chained at its center. One by one, the iron bricks stack themselves row on row, higher and higher, until the wall they form closes over her head, leaving one gap in front of her face. A last iron brick slides into the gap and presses flat against her mouth and nose."
+        ],
+        "magic": {
+          "name": "Rising Walls",
+          "text": "She can raise a wall out of the ground anywhere she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Self-Soother",
+  "tag": "ABN-1_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the basement, {WITCH_NAME} brought the cups, books and shoes in her cell to life every day, and they hopped, walked and chattered. She never let them go still, even while she slept, so her cell was never quiet.",
+          "One evening, girls walking into the library found her roommate dead in a chair under a fallen bookcase. Everyone believed the old bookcase, heavy with old books on its top shelves, had tipped over onto her as she slept.",
+          "At the trial, a girl pointed to four deep dents in the carpet, one step behind where the bookcase's feet now lay; its feet had pressed them there over the years. A bookcase that tips over falls from where it stands, so this one had walked a step first. Only a thing brought to life walks, the way her shoes did, so the court turned to {WITCH_NAME}. While her roommate slept, she had brought the bookcase to life, made it take one step and fall onto the sleeping girl, and then let it go still.",
+          "As a child, she had fallen asleep every night to her father playing the fiddle beside her bed, until one winter he began playing at a tavern every night instead and never said a word to her about it.",
+          "In the prison, her roommate at first laughed at the dancing cups every evening, and the two of them played with them. Soon the roommate lay awake every night while the things chattered, and said nothing. Then she began going off alone every afternoon, and when {WITCH_NAME} asked where she went, she said only, \"To read.\" One afternoon {WITCH_NAME} looked into the library and found her asleep in a chair, with no book.",
+          "The roommate had grown up in a silent convent, where no girl asked for anything for herself. Rather than ask for quiet, she had drawn the library curtains every afternoon and slept in a chair."
+        ],
+        "epitaph": "She gave every thing a voice, and never heard the one who lay awake.",
+        "epithet": "The Fiddler's Daughter Who Filled Every Silence",
+        "execution": [
+          "A tall glass bell jar rises above an iron chair, where she sits chained, with cups and shoes lying still at her feet. The jar comes down over her, its glass close against her face and shoulders, and seals against the floor. No sound reaches her inside it. Her breath clouds the glass in front of her mouth, and then the cloud fades and does not come back."
+        ],
+        "magic": {
+          "name": "Bringing Things to Life",
+          "text": "She can bring any object to life, so it moves and chatters on its own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

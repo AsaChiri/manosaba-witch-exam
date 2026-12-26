@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Ruminator",
+  "copingSub": "RU-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Ruminator",
+  "tag": "FAI-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, a girl from a fishing village took {WITCH_NAME} to the lake and taught her to fish. {WITCH_NAME} caught those mornings in glass balls, and the other girl showed everyone the one where she sang her village's morning boat song over and over.",
+          "Every night after lockup, the other girl sang her evening song in her solo cell and took her sleeping drug, and the girl in the next cell fell asleep to the song.",
+          "One evening at tea, the other girl grew sleepy, and {WITCH_NAME} walked her down to the solo cell before lockup. That night the girl next door heard her sing the boat song instead, recorded a little of it to keep, and fell asleep. When the cells opened, {WITCH_NAME} came to take the other girl fishing and called the others, and they found her dead beside an empty bottle of the drug. She had sung after lockup, so they believed she had taken it all herself.",
+          "At the trial, the girl from next door played her recording: one verse, over and over, with the same breath in the same place each time. No girl sings a verse the same way twice, but the glass ball had played it exactly the same way every time.",
+          "At that tea, {WITCH_NAME} had emptied the bottle into the other girl's cup. In the solo cell, she set the ball under the bunk bed, left the bottle beside the other girl, and went back to her own cell. The other girl slept on while the ball sang, and in the morning {WITCH_NAME} was first through the door and took the ball back.",
+          "Back when she was small, the grandfather who raised her played chess with her every evening. The first time she beat him, after six years, he told her it had only been luck.",
+          "At the lake, the other girl praised every good cast. On their last morning there, {WITCH_NAME} pulled in the biggest fish any girl had caught, and the other girl told everyone that {WITCH_NAME} had the luckiest hands she had ever seen.",
+          "As a child on the docks, the other girl had heard her whole village call its best fisherman lucky."
+        ],
+        "epitaph": "She never learned that, in the other girl's village, lucky meant the best.",
+        "epithet": "The Winner Called Lucky",
+        "execution": [
+          "A glass ball taller than two girls rose from the execution stand, open at the top. A huge fishing hook came down from above and caught her by the back of her collar. The line lifted her over the ball and dropped her inside. Lake water poured in after her and rose over her head, until only her hands moved against the glass."
+        ],
+        "magic": {
+          "name": "Moment in Glass",
+          "text": "She can catch a moment around her inside a glass ball, where it plays again and again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
