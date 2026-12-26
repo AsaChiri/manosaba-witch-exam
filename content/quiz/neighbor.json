@@ -16,11 +16,15 @@
   "ABN|Avoider": {
     "table": {
       "ABN-1|AV-2": "ABN-1_AV-2",
-      "ABN-6|AV-2": "ABN-6_AV-2"
+      "ABN-1|AV-3": "ABN-1_AV-3",
+      "ABN-6|AV-2": "ABN-6_AV-2",
+      "ABN-6|AV-3": "ABN-6_AV-2"
     },
     "tiers": {
       "ABN-1|AV-2": 0,
-      "ABN-6|AV-2": 0
+      "ABN-1|AV-3": 0,
+      "ABN-6|AV-2": 0,
+      "ABN-6|AV-3": 1
     }
   },
   "ABN|Clinger": {
@@ -99,12 +103,16 @@
     "table": {
       "ABN-10|RU-1": "ABN-10_RU-1",
       "ABN-10|RU-4": "ABN-10_RU-1",
+      "ABN-1|RU-1": "ABN-1_RU-1",
+      "ABN-1|RU-4": "ABN-1_RU-1",
       "ABN-6|RU-1": "ABN-6_RU-4",
       "ABN-6|RU-4": "ABN-6_RU-4"
     },
     "tiers": {
       "ABN-10|RU-1": 0,
       "ABN-10|RU-4": 1,
+      "ABN-1|RU-1": 0,
+      "ABN-1|RU-4": 1,
       "ABN-6|RU-1": 1,
       "ABN-6|RU-4": 0
     }
@@ -237,10 +245,12 @@
   },
   "ALN|Performer": {
     "table": {
-      "ALN-1|P-2": "ALN-1_P-2"
+      "ALN-1|P-2": "ALN-1_P-2",
+      "ALN-5|P-2": "ALN-5_P-2"
     },
     "tiers": {
-      "ALN-1|P-2": 0
+      "ALN-1|P-2": 0,
+      "ALN-5|P-2": 0
     }
   },
   "ALN|Pleaser": {
@@ -303,10 +313,16 @@
   },
   "ALN|Wall-of-Anger": {
     "table": {
-      "ALN-1|WA-1": "ALN-1_WA-1"
+      "ALN-10|WA-1": "ALN-10_WA-3",
+      "ALN-10|WA-3": "ALN-10_WA-3",
+      "ALN-1|WA-1": "ALN-1_WA-1",
+      "ALN-1|WA-3": "ALN-1_WA-1"
     },
     "tiers": {
-      "ALN-1|WA-1": 0
+      "ALN-10|WA-1": 1,
+      "ALN-10|WA-3": 0,
+      "ALN-1|WA-1": 0,
+      "ALN-1|WA-3": 1
     }
   },
   "DEF|Avenger": {
@@ -461,10 +477,18 @@
   },
   "DEF|Self-Punisher": {
     "table": {
+      "DEF-3|SP-1": "DEF-3_SP-1",
+      "DEF-3|SP-2": "DEF-3_SP-1",
+      "DEF-6|SP-1": "DEF-6_SP-1",
+      "DEF-6|SP-2": "DEF-6_SP-1",
       "DEF-8|SP-1": "DEF-8_SP-1",
       "DEF-8|SP-2": "DEF-8_SP-2"
     },
     "tiers": {
+      "DEF-3|SP-1": 0,
+      "DEF-3|SP-2": 1,
+      "DEF-6|SP-1": 0,
+      "DEF-6|SP-2": 1,
       "DEF-8|SP-1": 0,
       "DEF-8|SP-2": 0
     }
@@ -511,9 +535,11 @@
   },
   "ED|Avoider": {
     "table": {
+      "ED-1|AV-1": "ED-1_AV-1",
       "ED-4|AV-1": "ED-4_AV-1"
     },
     "tiers": {
+      "ED-1|AV-1": 0,
       "ED-4|AV-1": 0
     }
   },
@@ -599,7 +625,7 @@
       "ED-2|FA-4": "ED-2_FA-3",
       "ED-4|FA-3": "ED-4_FA-3",
       "ED-4|FA-4": "ED-4_FA-3",
-      "ED-9|FA-3": "ED-9_FA-4",
+      "ED-9|FA-3": "ED-9_FA-3",
       "ED-9|FA-4": "ED-9_FA-4"
     },
     "tiers": {
@@ -609,7 +635,7 @@
       "ED-2|FA-4": 1,
       "ED-4|FA-3": 0,
       "ED-4|FA-4": 1,
-      "ED-9|FA-3": 1,
+      "ED-9|FA-3": 0,
       "ED-9|FA-4": 0
     }
   },
@@ -739,12 +765,22 @@
       "FAI-3|CO-2": 0
     }
   },
+  "FAI|Depender": {
+    "table": {
+      "FAI-3|DP-2": "FAI-3_DP-2"
+    },
+    "tiers": {
+      "FAI-3|DP-2": 0
+    }
+  },
   "FAI|Fantasist": {
     "table": {
+      "FAI-1|FA-1": "FAI-1_FA-1",
       "FAI-3|FA-1": "FAI-3_FA-1",
       "FAI-5|FA-1": "FAI-5_FA-1"
     },
     "tiers": {
+      "FAI-1|FA-1": 0,
       "FAI-3|FA-1": 0,
       "FAI-5|FA-1": 0
     }
@@ -957,15 +993,25 @@
   },
   "MB|Watcher": {
     "table": {
+      "MB-2|WT-1": "MB-2_WT-2",
+      "MB-2|WT-2": "MB-2_WT-2",
+      "MB-2|WT-3": "MB-2_WT-2",
       "MB-6|WT-1": "MB-6_WT-1",
+      "MB-6|WT-2": "MB-6_WT-1",
       "MB-6|WT-3": "MB-6_WT-1",
       "MB-7|WT-1": "MB-7_WT-3",
+      "MB-7|WT-2": "MB-7_WT-3",
       "MB-7|WT-3": "MB-7_WT-3"
     },
     "tiers": {
+      "MB-2|WT-1": 1,
+      "MB-2|WT-2": 0,
+      "MB-2|WT-3": 1,
       "MB-6|WT-1": 0,
+      "MB-6|WT-2": 1,
       "MB-6|WT-3": 1,
       "MB-7|WT-1": 1,
+      "MB-7|WT-2": 1,
       "MB-7|WT-3": 0
     }
   },
@@ -1085,6 +1131,14 @@
       "VC-2|DT-4": 0
     }
   },
+  "VC|Doomer": {
+    "table": {
+      "VC-1|DM-1": "VC-1_DM-1"
+    },
+    "tiers": {
+      "VC-1|DM-1": 0
+    }
+  },
   "VC|Perfectionist": {
     "table": {
       "VC-1|PF-2": "VC-1_PF-2"
@@ -1131,6 +1185,14 @@
     },
     "tiers": {
       "VC-1|SS-2": 0
+    }
+  },
+  "VC|Striker": {
+    "table": {
+      "VC-1|ST-2": "VC-1_ST-2"
+    },
+    "tiers": {
+      "VC-1|ST-2": 0
     }
   },
   "VC|Thrill-Seeker": {
