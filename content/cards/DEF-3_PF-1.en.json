@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Perfectionist",
+  "tag": "DEF-3_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} kept her Magic turned on her own words, so whenever she began to say something unkind, it dropped from her mouth as a toad, and she started the sentence over. Her roommate, who had settled every quarrel among her younger sisters back home, picked up each toad and carried it to the lake so it would not dry out.",
+          "One morning a girl walking by the lake found the roommate dead at the water's edge with her head on a rock, and the prisoners believed she had slipped on the wet stones while carrying a toad down to the water.",
+          "At the trial, a girl pointed to the dried grey mud on {WITCH_NAME}'s shoes, mud from the lake's edge. And though only {WITCH_NAME} could have known that her roommate never came back to their cell that night, she had told no one.",
+          "The evening before, in their cell, she had begun to tell her roommate she wished her gone, and the words fell from her mouth as a toad. Her roommate picked it up and carried it out toward the lake. {WITCH_NAME} went after her to say sorry, and at the water's edge she saw her roommate slip on the wet stones and hit her head on a rock. She went back to the cell and told no one, sure her wish had done it. At the trial she said nothing about seeing her slip, and the prisoners decided she had pushed her roommate onto the rock.",
+          "Her grandmother raised her while her mother worked, and when {WITCH_NAME} was nine, she wrote her mother a letter saying she was angry that her mother never came home. Her grandmother read it, burned it, and made her write a new one saying sorry for hurting her mother.",
+          "On the afternoon before her roommate died, a girl laughed at her toads, and {WITCH_NAME} began to answer her. Her roommate made her say sorry to the girl for what she had started to say. She did, and walked away. Behind her, her roommate turned to the girl and said, \"I just didn't want you to think badly of her.\""
+        ],
+        "epitaph": "No one had ever told her that a feeling was only a feeling.",
+        "epithet": "The Apology Written Over Every Angry Word",
+        "execution": [
+          "A great iron toad, taller than a girl, rose from the execution stand in front of her. Its wide mouth opened, and a long iron tongue shot out and wound around her waist. The tongue pulled her into the toad's mouth up to her shoulders, and the heavy iron jaws shut on her chest."
+        ],
+        "magic": {
+          "name": "Toad Words",
+          "text": "She can make anyone's unkind words drop from their mouth as toads while they speak."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

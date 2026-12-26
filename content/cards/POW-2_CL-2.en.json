@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Clinger",
+  "copingSub": "CL-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Clinger",
+  "tag": "POW-2_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When her roommate was late to dinner one evening, {WITCH_NAME} made a photo of her come alive on her phone, and the girls at the table watched the roommate in it carrying books. Soon the roommate came in carrying those same books.",
+          "One afternoon {WITCH_NAME} went alone to the flower field, where a girl sat painting. Her roommate kept calling her. That afternoon a girl in the cell corridor heard a heavy thud from the incinerator room and wrote in the group chat that something had fallen in there. The girls lifted the incinerator lid and found the roommate dead beside the rubbish bag she took to the garbage chute every afternoon. In the same minute that message was sent, {WITCH_NAME} answered the calls with a photo of the painter at her easel, seen from behind, so the girls believed the roommate had leaned into the chute and fallen while {WITCH_NAME} was out in the field.",
+          "At the trial, the painter played a video she had taken of herself that afternoon, her phone propped on the front of her easel. In the minute the photo was sent, she was sitting just as it showed her, and no one stood behind her, where it had been taken from.",
+          "{WITCH_NAME} had left the field and was waiting in a back corridor, and when her roommate leaned into the chute, {WITCH_NAME} took her by the legs and tipped her headfirst down it. Then she made an old photo of the field come alive, showing it as it was right then, and sent that.",
+          "Before she came to the prison, her father kept a lighthouse and told her each morning which streets she could walk. He watched her through a telescope, and whenever she turned toward a friend's house, he rang the bell until she came home.",
+          "She had never kept a friend, and many times a day she asked her roommate, a girl who had looked after younger brothers and sisters, if they were still friends. Then the roommate kept her in sight, said only \"Stay where I can see you\" when she asked to go off alone, and called her again and again whenever she went, until she came back.",
+          "She never knew that one night, while she slept, the roommate had looked at a dark bruise on her wrist, and then, in a witch-language volume, at a picture of a girl with dark marks on her arm."
+        ],
+        "epitaph": "She could watch anyone, anywhere, and only once wanted to walk where no one was watching.",
+        "epithet": "The Daughter Called Home by the Bell",
+        "execution": [
+          "A great bronze bell, taller than a girl, rises from the execution stand, hanging from an iron frame. It sinks over {WITCH_NAME} until its rim hangs just above the floor. Then the bell begins to swing, ringing, and inside it the heavy iron clapper swings too, striking her head again and again until only the ringing is left."
+        ],
+        "magic": {
+          "name": "Living Picture",
+          "text": "She can make any picture come alive and show what it pictures right now."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

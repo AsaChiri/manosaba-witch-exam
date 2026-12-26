@@ -31,6 +31,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "When the girls showed one another their Magic, {WITCH_NAME} laid her hand on an apple, turned it to grey stone and back, and said, \"It works by my touch.\"",
+          "One afternoon, two girls found her roommate dead beneath a thick branch, under the tree by the lake where the roommate read every day. No girl could have lifted that branch, and it had snapped off right where it grew, so everyone believed it had come down by itself.",
+          "At the trial, a girl showed a small piece of grey stone, with lines of bark on one side, that she had found under the branch when it was lifted. It fitted exactly into a fresh notch on the underside of the branch, which meant the branch had been stone when it fell and had snapped off under its own weight. Turning things to stone was {WITCH_NAME}'s Magic.",
+          "She had stood among the trees and glared at the branch above her roommate, and it turned to stone, snapped off and fell on the girl below. Then she glared at it again to turn it back to wood, and walked away.",
+          "Years before, her aunt had raised her in the orphanage she ran. When {WITCH_NAME} shouted \"I hate you!\" at a boy who had broken her doll, her aunt kept every other orphan away from {WITCH_NAME} for a month, because she believed that an angry heart harms others.",
+          "In the prison, her roommate sat beside her at every meal and called her \"the gentlest girl in the prison.\" Then one evening in their cell, the roommate spilled tea over {WITCH_NAME}'s sketchbook, and {WITCH_NAME} glared at the cup, which turned to stone and dropped from the roommate's fingers. She turned it back at once and smiled, but her roommate had seen that {WITCH_NAME} had not touched it, and from then on looked away whenever {WITCH_NAME} looked at her.",
+          "The day before the branch fell, {WITCH_NAME} begged her, \"Please don't tell them it works by my look.\" Her roommate answered, \"They have to know, so they won't make you angry.\""
+        ],
+        "epitaph": "She smiled her whole life so that no one would ever fear her eyes.",
+        "epithet": "The Smile That Hid Her Eyes",
+        "execution": [
+          "A tall mirror rose from the execution stand, with a great stone hammer raised on an iron arm beside it. Iron bands held her standing before the mirror, face to face with her own reflection. She glared at her own face, and her body turned to grey stone. The iron arm swung the hammer into her, and she broke into pieces across the floor."
+        ],
+        "magic": {
+          "name": "Stone Glare",
+          "text": "She can turn anything she glares at into stone, and turn it back again."
+        }
+      },
+      "variant": 2
     }
   ]
 }

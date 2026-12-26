@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Detacher",
+  "copingSub": "DT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Detacher",
+  "tag": "MB-2_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners played tag in the courtyard, every hand that grabbed {WITCH_NAME} slid right off her.",
+          "One evening, a girl stepped out into the courtyard and found {WITCH_NAME}'s roommate face down in the fountain, dead, with blood on the rim. She took photos with her phone. The stones all around were wet with splashed water. Everyone believed the roommate had slipped on the wet rim, hit her head and drowned.",
+          "At the trial, another girl found a dry patch in the photos, two knees wide, among the wet stones by the rim. The girl who had found the body said the corridor floor inside the courtyard door had been dry. So someone had been kneeling there as the water splashed, yet she had dripped nothing on her way back inside. The water had slid off her, the way the girls' hands slid off {WITCH_NAME} at tag.",
+          "She had asked her roommate to meet her alone at the fountain, and there she struck the roommate's head on the rim. Then she knelt in the dark and held the roommate's face under the water. The roommate's hands and every splash slid off her, and she felt none of it.",
+          "Long before the prison, she had flown on the trapeze in her family's circus, and every night her cousin caught her in the air. She told only her cousin that she was sick with fear before every show and asked her to keep it secret, but that night at supper the cousin told the whole troupe.",
+          "In the prison, {WITCH_NAME}'s roommate showered with her and saw a sign of turning into a witch on her body. {WITCH_NAME} laughed and asked her to tell no one. On her last afternoon, the roommate said she would tell the other girls at breakfast so they could all look after {WITCH_NAME}. {WITCH_NAME} begged her not to, and the roommate answered that her own sister had hidden an illness until it killed her."
+        ],
+        "epitaph": "Nothing could ever hold on to her, except a secret she had shared.",
+        "epithet": "The Flier No One Could Catch",
+        "execution": [
+          "A tall trapeze frame rose from the execution stand, with a bar at its top, a pair of giant iron hands hanging on the far side, and stone below. She hung from the bar by straps around her wrists, high above the stone. The bar swung out, the straps opened, and she flew toward the iron hands. They closed on her wrists, her wrists slid out of them, and she fell head first onto the stone."
+        ],
+        "magic": {
+          "name": "Slip",
+          "text": "Nothing can hold on to her or stay on her; hands, water and dirt slide right off."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

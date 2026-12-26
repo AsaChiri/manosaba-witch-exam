@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Doomer",
+  "tag": "ABN-1_DM-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} and the girl in the wide-brimmed hat watched films in the recreation room, making shadow animals on the screen. Every night, as her friend walked to her own cell, {WITCH_NAME} kept the girl's shadow until morning. Then her friend stopped coming to the films and walked alone into the forest instead.",
+          "One evening it began to rain while the prisoners were at supper. Afterward, her friend's roommate passed the dark recreation room and saw two shadows on the screen: {WITCH_NAME}'s head, and beside it the hat. When the film ended, {WITCH_NAME} came to the lounge with her friend's shadow beside her own, said her friend had gone out, and stayed until lockup.",
+          "In the morning the prisoners found the girl dead on a forest path, her head on a wet stone and her hat beside her. They believed she had gone out in the rain after the film, slipped and hit her head.",
+          "At the trial, the roommate said the ground under the body had been dry, though all around it was soaked. So the girl had lain there since before the rain, and the hat on the screen had been a shadow with no girl under it; only {WITCH_NAME}'s Magic kept such shadows.",
+          "Before supper, {WITCH_NAME} had followed her friend into the forest and asked why her friend kept away from her. Her friend said, \"Nothing has changed,\" and walked off. As she went, {WITCH_NAME} kept her shadow and struck her on the head with a stone.",
+          "Long before the prison, when she was a little girl, she and the girl next door had flown the same kite on a hill every windy day, both of them holding its string, until the girl next door stopped coming. {WITCH_NAME} found her on the other side of the hill with a kite of her own, which the girl said she had been making all summer.",
+          "She never knew why her friend in the hat had stopped coming. The girl had found a mark on her skin and told her roommate, \"I'll keep away from her, so I won't hurt her if I turn into a witch.\""
+        ],
+        "epitaph": "She kept the shadow of every girl who left her, never knowing this one left to keep her safe.",
+        "epithet": "Mourner of Those Not Yet Gone",
+        "execution": [
+          "A tall iron pole rises from the execution stand, and a giant iron kite hangs from its top on a chain, its sharp nose pointing down. {WITCH_NAME} lies chained on her back at the foot of the pole. A lamp above the kite lights up, and the kite's shadow falls across her. Then the chain is released, and the kite drops nose first through its own shadow into her chest."
+        ],
+        "magic": {
+          "name": "Shadow Keeping",
+          "text": "When someone walks away from her, she can keep their shadow, and they leave without one."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

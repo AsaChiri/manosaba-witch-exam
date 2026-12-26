@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Trickster",
+  "tag": "MB-2_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The girl in the solo cell stammered whenever she spoke to the others, even in voice messages, but never with {WITCH_NAME}. When a girl laughed at her stammer, {WITCH_NAME} said, \"I'm sorry I laughed at you,\" and the laughing girl said the same words in her own voice. So everyone believed {WITCH_NAME}'s Magic only made a girl repeat her, and one evening they laughed and called it a parrot's trick.",
+          "The next morning, a girl found the stammering girl dead, an empty sleeping drug bottle beside her. On her phone was a recording, made after the cells were locked, in which only her voice stammered that she had taken it all herself.",
+          "At the trial, a girl listened to the recording again and heard the dead girl snoring right up to the first word and right after the last. A sleeping girl does not say such things on her own, so the girls decided a Magic had moved her mouth, and the only Magic they knew of that made a girl speak was {WITCH_NAME}'s.",
+          "The evening before, ahead of lockup, {WITCH_NAME} had given the girl tea with the whole bottle in it; once the girl was asleep, {WITCH_NAME} set the empty bottle beside her, along with the girl's phone, which was recording, and left. Then, from her own locked cell, she made the sleeping girl stammer out the words.",
+          "It had started when she was thirteen. She told only her best friend, in a message, that she and her mother slept in their car, and asked her to tell no one. The friend posted a picture of the message in the class group chat, and the whole class knew.",
+          "In the prison she became whatever kind of girl each girl liked best, and everyone trusted her. The girl in the solo cell, who had raised six younger sisters, looked after her the same way. When the girl stammered in front of the others, {WITCH_NAME} made her words come out smoothly without saying them herself first, and then asked the girl to keep it secret.",
+          "On the evening of the parrot joke, the girl said that at breakfast she would tell everyone what {WITCH_NAME}'s Magic could really do. {WITCH_NAME} begged her not to. The girl shook her head. \"Then they'll stop laughing at you.\""
+        ],
+        "epitaph": "She never stumbled over a word with me.",
+        "epithet": "Everyone's Best Friend",
+        "execution": [
+          "A small, rusty car rises at the center of the trial court under a great iron press, with {WITCH_NAME} chained in its back seat. The press comes down onto the roof, and the roof folds down onto her. The press keeps going until the car lies flat."
+        ],
+        "magic": {
+          "name": "Ventriloquism",
+          "text": "She can make anyone say out loud whatever words she chooses, in their own voice."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
