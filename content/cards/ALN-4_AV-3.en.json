@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Avoider",
+  "tag": "ALN-4_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, after the circle that read plays aloud in the library finished, the others left, and the girl who led it stayed behind, as she did every evening, to climb the ladder and put the books back on the shelves. Later, {WITCH_NAME} sat talking with two girls in the second-floor hall, in sight of the library door. A crash came from the library, and they ran in to find the leader dead on the floor under the fallen ladder, with no one else inside. Everyone believed she had fallen from it at the moment they heard the crash.",
+          "At the trial, a girl pointed out that the ladder's rail lay across a trickle of blood, dry and unsmeared beneath it, so the leader had fallen long before the crash. Then the girls remembered how {WITCH_NAME} had signed the circle's list in see-through ink, and how an hour later, while she was across the library, the pen had written her name for real as they watched.",
+          "Soon after the reading, she had slipped back into the library and pushed the leader off the ladder, and the leader struck her head on the floor. Then {WITCH_NAME} tipped the ladder over onto her as a see-through trial, and later, from the hall, made it real.",
+          "Before she came to the prison, {WITCH_NAME} had always turned the skipping rope for the girls on her street, and once, when she asked to jump in, they said no one turned it as steadily as she did and handed the rope back.",
+          "In the prison, the leader had been the first to speak to her and had asked her into the circle. At the first reading, afraid to read her first line wrong, {WITCH_NAME} put it off until the leader gave it to another reader and handed her the stage directions, which she read from then on. That last evening she asked for a part, and the leader smiled and handed her the stage directions, saying no one read them as well as she did.",
+          "One day, while {WITCH_NAME} was away, the leader had told the others that {WITCH_NAME} froze before a first line, and that the directions never made her begin one."
+        ],
+        "epitaph": "She only ever wanted one line that was hers to begin.",
+        "epithet": "The Reader of Stage Directions",
+        "execution": [
+          "A guillotine rose from the execution stand, and she lay held fast beneath it with her neck under the blade. The blade dropped through her neck, see-through, and rose back up. It dropped through her again, and once more. Then the solid blade came down, and this time it did not rise."
+        ],
+        "magic": {
+          "name": "Rehearsal",
+          "text": "Anything she does can happen first as a see-through trial, and becomes real only if she keeps it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

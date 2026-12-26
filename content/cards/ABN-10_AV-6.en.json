@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Avoider",
+  "copingSub": "AV-6",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Avoider",
+  "tag": "ABN-10_AV-6",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate read a picture book aloud on the lounge sofa, under the heavy metal shield on the wall. One evening a prisoner heard a crash, ran in, and found her dead on the sofa with the shield fallen onto her head. Its strap was old and cracked and had come open where its loop was sewn, so the prisoners believed the worn stitching had given way.",
+          "At the trial, a prisoner held up the strap's thread, found behind the sofa. It was new and unbroken. Everyone remembered the day the clasp on the roommate's necklace had stuck and {WITCH_NAME} had made it spring open from across the table, and they turned to her.",
+          "Earlier, while {WITCH_NAME} was out, the roommate had sewn the cracked strap with new thread. That evening, {WITCH_NAME} stood out of sight in the back corridor, heard the roommate reading under the shield, and made the stitches spring apart.",
+          "Before the prison, her mother had braided her hair every morning, and they talked while she did it. Then her mother braided it on fewer mornings, then on none, and they stopped talking, and {WITCH_NAME} never knew which morning had been the last.",
+          "In the prison she kept her hair short and spoke to no one. Her roommate had read to the children at her own mother's nursery, and now she read to {WITCH_NAME} every evening on the sofa. {WITCH_NAME} came every evening but never said a word. One evening, during a story, the roommate took her hand, and she pulled it away.",
+          "The roommate said sorry. After that she read shorter stories, then read on fewer evenings, and at last, not wanting to press her, she read only to herself while {WITCH_NAME} stood in the corridor doorway, listening."
+        ],
+        "epitaph": "She could break any bond in a breath, but never asked anyone to stay.",
+        "epithet": "The Daughter with No Last Morning",
+        "execution": [
+          "A wooden frame rose from the execution stand, and three ropes hanging from it went around her neck. The ropes began to braid themselves together, one crossing at a time. She used her Magic to try to make the braid spring apart, but it held. Each crossing pulled it tighter against her throat, until the last one finished the braid."
+        ],
+        "magic": {
+          "name": "Clean Break",
+          "text": "She can make anything joined together snap apart in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

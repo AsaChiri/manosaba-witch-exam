@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Self-Reliant",
+  "tag": "ALN-1_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first day in the prison, one girl asked {WITCH_NAME} never to read her memories, and she promised. She read the memories of every other girl and told each of them things from their pasts, and they all agreed those things were true. Every evening she talked with the girl she had made the promise to.",
+          "Then that girl began turning her back whenever {WITCH_NAME} came near, and the others all saw it.",
+          "One afternoon a prisoner in the entrance hall heard a shout and a crash from the lounge. She ran in and found {WITCH_NAME} lifting a heavy metal shield off that girl, who lay dead.",
+          "At the trial, a girl pointed out that the hook on the wall and the loop on the shield were both unbroken, so the court decided that the shield had been lifted down. {WITCH_NAME} said it had fallen, but the others said any girl would step aside at a shout, and she did not tell them why this one had not. So they judged that she had shouted at the girl who had been avoiding her, then struck her with the shield.",
+          "In truth, she had followed the girl into the lounge and slammed the door, and the girl had turned her back, right under the shield. The slam shook it off its hook. {WITCH_NAME} shouted, but the girl did not move, and the shield struck her head before {WITCH_NAME} reached her.",
+          "When {WITCH_NAME} was twelve, her sister told her in secret that she loved the baker's son, and soon the whole village knew. Her sister said, \"You told them,\" and never believed her or confided in her again. {WITCH_NAME} never learned how it got out, and from then on she believed nothing she was told and worked things out by watching.",
+          "In the prison, on those evenings, she noticed that the girl always watched the mouth of whoever spoke and never answered anyone behind her. \"I know you can't hear,\" she told the girl, and offered to always face her when speaking to her. But the girl had hidden her deafness from everyone, and she would not believe that {WITCH_NAME} had only watched. \"You promised never to read me,\" the girl said."
+        ],
+        "epitaph": "She knew every girl's past but one, and kept that one's secret to the end.",
+        "epithet": "The Memory Reader Who Kept Her Promise",
+        "execution": [
+          "A giant iron padlock rose from the execution stand with its shackle open. The guards held {WITCH_NAME}'s neck against the top of the lock, inside the open shackle. Then the shackle swung down and clicked into the lock, closing tight around her neck."
+        ],
+        "magic": {
+          "name": "Memory Reading",
+          "text": "She can see anyone's memories as if she had lived them herself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

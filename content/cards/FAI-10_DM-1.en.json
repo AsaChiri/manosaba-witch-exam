@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-10",
+  "style": "Doomer",
+  "tag": "FAI-10_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl who grew up playing pool in her mother's pub once asked aloud where her lost cue ball was, and {WITCH_NAME} told her it was behind the projector, where it turned up. After that the pool player taught her the game every evening, laughing loudly at her own misses, and {WITCH_NAME} never asked her a single question. The pool player kept her phone locked with a code she had told no one.",
+          "One night it rained while {WITCH_NAME} sat in the library with two girls. When the rain stopped, a message from the pool player's phone reached her phone, and the two girls read it with her: \"Going down to sit by the fountain.\"",
+          "Later a girl crossing the courtyard found the pool player dead beside the fountain, the back of her head broken on its wet stone edge. Everyone believed she had gone down after sending the message, slipped and struck her head.",
+          "At the trial, the girl who had turned the body over said the clothes were dry on the side the dead girl had lain on and soaked on the side that faced the sky. She had lain there since before the rain, so someone else had sent that message after she died.",
+          "Before the rain, {WITCH_NAME} had pushed the pool player as she stood with her back to the fountain, and the girl fell backward onto the stone. Then {WITCH_NAME} simply knew the phone's code, and she set a message on it to send itself later.",
+          "It had begun the evening before the rain, at the pool table. {WITCH_NAME} sank the black ball early and lost, by a rule the pool player had never told her. The pool player laughed, \"Everyone knows that!\", just as loudly as she laughed at her own misses, and the watching girls laughed with her.",
+          "{WITCH_NAME} had heard that laughter before. Her grandfather raised her and never sent her to school, so she taught herself letters from the ferry timetables. When the priest asked her to read aloud in church and she could not, her grandfather laughed along with everyone and said she never could learn anything.",
+          "That night, back in the prison, she decided to kill the girl who had taught her."
+        ],
+        "epitaph": "She knew every answer, and never learned how to ask.",
+        "epithet": "The Pupil Without a Teacher",
+        "execution": [
+          "A school desk rises from the execution stand with {WITCH_NAME} strapped into its seat, beneath a heavy bell hanging from a frame. Chalk on the slate before her writes a question: \"Will the bell fall?\" She knows the answer at once. The bell rings once, as if calling her to class, and then it drops."
+        ],
+        "magic": {
+          "name": "Every Answer Known",
+          "text": "She knows the true answer to any question the moment she hears it asked."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-4",
+  "style": "Self-Reliant",
+  "tag": "MB-4_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} and the girl next door each had a basement cell to herself, side by side. The other girls once watched {WITCH_NAME} take a cracked teapot apart with her Magic, and it came back together with no crack.",
+          "The girl next door had shown the others a crack in her wall, where she was hiding a card they were all secretly writing in.",
+          "One morning a girl found her dead on the upper bunk of her locked cell, with a stone by her head and a gap high in the wall above. Everyone believed the stone had fallen from the cracked wall while she slept.",
+          "Then a girl went to take the card and found the crack closed and the card on the floor. A wall loose enough to drop a stone could not close its own crack. It had come apart and gone back together whole, like the teapot. Only {WITCH_NAME}'s Magic put things back like that, and her cell was on the other side.",
+          "The night before, she had taken that wall apart, stepped through, struck the sleeping girl on the head with one of its stones and put the wall back together without it.",
+          "Years earlier, her father had died. For a year her mother wrote her a letter every week in his name, saying he was working far away, and she answered every one, until a neighbor's girl asked why she still wrote to a dead man when the whole street knew. From then on she believed nothing she had not checked.",
+          "Here, the girl next door let {WITCH_NAME} check her things and everything she said, and it all proved true, so {WITCH_NAME} stopped checking.",
+          "Then for days the girls went quiet when she came near. When she asked why, her friend said it was nothing. To her, it was her mother's letters all over again.",
+          "The card in the crack was for her birthday, and all the girls had been writing in it."
+        ],
+        "epitaph": "She opened the wall to find a lie, and missed the truth that fell out of it.",
+        "epithet": "The Doubter Who Stopped Checking",
+        "execution": [
+          "A ring of stacked stones rises around her, higher than her head. She touches them, and they come apart and hang in the air, then join again into a ring, closer than before. Each time she takes them apart, they come back together closer. The stones press tight against her arms and chest. The last ones join over her head, and the ring closes whole around her."
+        ],
+        "magic": {
+          "name": "Piece by Piece",
+          "text": "She can take apart anything she touches and put it back together whole."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
