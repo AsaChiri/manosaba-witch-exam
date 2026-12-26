@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-6",
+  "style": "Detacher",
+  "tag": "ED-6_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} sat on the lounge rug against the wall with another girl, who talked about the sisters she had left at home while {WITCH_NAME} listened. Above them, a heavy metal shield hung on the wall from an old wooden peg. The prisoners had also seen {WITCH_NAME} laugh at a teacup once, and the teacup had turned into a bright pink plastic toy.",
+          "One evening, girls in the entrance hall heard a crash from the lounge. They ran in and found the other girl dead on the rug under the fallen shield, and the peg was gone from the wall. They believed the old peg had given way and the shield had fallen on her by accident.",
+          "Before the trial, one girl looked into the empty peg hole and found a smear of bright pink plastic, the same pink as the teacup. Only the peg had ever filled that hole, so the peg had been plastic when it slid out.",
+          "On the evening of the crash, the other girl had sat waiting on the rug while {WITCH_NAME} stood in the doorway and laughed at the peg. The peg turned into a pink toy, bent under the weight and slid out of the wall, and the shield came down on the other girl's head. {WITCH_NAME} picked up the toy peg and walked off down a back corridor.",
+          "Back in middle school, she had passed a notebook back and forth with her best friend for a whole year, writing long replies to the pages her friend filled with troubles. When her parents started getting a divorce, she wrote a page about it, and the notebook came back with her friend's next page, which was all about a boy and did not say one word about what she had written. From then on, she made a joke of everything that hurt.",
+          "The evening before the shield fell, she showed the other girl a dark mark on her wrist, laughed, and said, \"Maybe I'm turning into a witch.\" The other girl laughed too and said, \"You always cheer me up.\" Then she went straight back to talking about her sisters."
+        ],
+        "epitaph": "If she had said it once without laughing, someone might have answered.",
+        "epithet": "The Confidante Who Laughed Off Her Own Pain",
+        "execution": [
+          "A giant open notebook rose from the execution stand, each page longer than {WITCH_NAME} was tall. She lay strapped flat across the blank right-hand page. The left-hand page was covered in lines of handwriting about other people's troubles. She laughed at the notebook, and it stayed just as it was. The left-hand cover swung up and slammed down on her, and the covers pressed together until the notebook was shut."
+        ],
+        "magic": {
+          "name": "Laughing Things into Toys",
+          "text": "Anything she laughs at turns into a bright plastic toy version of itself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

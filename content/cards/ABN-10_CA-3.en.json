@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Catastrophizer",
+  "tag": "ABN-10_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} could touch a wilted flower and name the minute it had died, and the others checked her and found her right. She used to spend every evening beside a girl who mended torn library books with glue.",
+          "One evening before lockup, the others found that girl dead on the reception room floor among fallen books, with the pieces of a cup by her hand. When they asked {WITCH_NAME} to touch the body, she said her Magic only worked on things. Then she touched the cup and said it broke while she sat with them in the dining hall. So they believed the girl had fallen among her books and broken her cup as she fell.",
+          "At the trial, a girl picking up the pieces found their edges sticky with fresh glue. The cup had broken, and been half mended, while the girl was still alive. And a Magic that knew when a cup ended could know when a life did.",
+          "In the reception room, {WITCH_NAME} had hit the girl on the head with a heavy book and pushed books down over her. Then she touched the broken cup on the table, learned it had broken while she sat in the dining hall, and swept its pieces to the floor with a book.",
+          "Before the prison, {WITCH_NAME}'s older sister slept in the bunk above hers and stayed out more nights each month. She went on saying goodnight to the empty bunk until her sister told her she hadn't really lived there for months.",
+          "For weeks before the death, the girl mended alone in the reception room each evening while she waited beside the empty chair, and her Magic told her their evenings together had ended weeks before. She asked if they were still friends. \"Ask me again in a week,\" her friend said.",
+          "All that time, her friend had been binding a book of drawings of their evenings together, to give her when the week was up."
+        ],
+        "epitaph": "She always learned too late when things ended, except for the one ending she made.",
+        "epithet": "Little Sister of the Empty Bunk",
+        "execution": [
+          "A bunk bed rose from the execution stand with {WITCH_NAME} strapped to its lower bunk, and the upper bunk empty above her. The upper bunk sank toward her a little at a time. It came down onto her chest and kept sinking until her chest could no longer rise."
+        ],
+        "magic": {
+          "name": "Last Minute",
+          "text": "She can touch anything and know the exact minute it came to an end."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
