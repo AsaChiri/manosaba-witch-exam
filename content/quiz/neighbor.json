@@ -98,14 +98,24 @@
   "ABN|Ruminator": {
     "table": {
       "ABN-10|RU-1": "ABN-10_RU-1",
+      "ABN-10|RU-2": "ABN-10_RU-1",
       "ABN-10|RU-4": "ABN-10_RU-1",
+      "ABN-1|RU-1": "ABN-1_RU-2",
+      "ABN-1|RU-2": "ABN-1_RU-2",
+      "ABN-1|RU-4": "ABN-1_RU-2",
       "ABN-6|RU-1": "ABN-6_RU-4",
+      "ABN-6|RU-2": "ABN-6_RU-4",
       "ABN-6|RU-4": "ABN-6_RU-4"
     },
     "tiers": {
       "ABN-10|RU-1": 0,
+      "ABN-10|RU-2": 1,
       "ABN-10|RU-4": 1,
+      "ABN-1|RU-1": 1,
+      "ABN-1|RU-2": 0,
+      "ABN-1|RU-4": 1,
       "ABN-6|RU-1": 1,
+      "ABN-6|RU-2": 1,
       "ABN-6|RU-4": 0
     }
   },
@@ -198,7 +208,9 @@
       "ALN-6|CO-1": "ALN-6_CO-1",
       "ALN-6|CO-2": "ALN-6_CO-1",
       "ALN-7|CO-1": "ALN-7_CO-1",
-      "ALN-7|CO-2": "ALN-7_CO-1"
+      "ALN-7|CO-2": "ALN-7_CO-1",
+      "ALN-8|CO-1": "ALN-8_CO-1",
+      "ALN-8|CO-2": "ALN-8_CO-1"
     },
     "tiers": {
       "ALN-11|CO-1": 0,
@@ -208,7 +220,9 @@
       "ALN-6|CO-1": 0,
       "ALN-6|CO-2": 1,
       "ALN-7|CO-1": 0,
-      "ALN-7|CO-2": 1
+      "ALN-7|CO-2": 1,
+      "ALN-8|CO-1": 0,
+      "ALN-8|CO-2": 1
     }
   },
   "ALN|Detacher": {
@@ -237,10 +251,16 @@
   },
   "ALN|Performer": {
     "table": {
-      "ALN-1|P-2": "ALN-1_P-2"
+      "ALN-1|P-1": "ALN-1_P-2",
+      "ALN-1|P-2": "ALN-1_P-2",
+      "ALN-4|P-1": "ALN-4_P-1",
+      "ALN-4|P-2": "ALN-4_P-1"
     },
     "tiers": {
-      "ALN-1|P-2": 0
+      "ALN-1|P-1": 1,
+      "ALN-1|P-2": 0,
+      "ALN-4|P-1": 0,
+      "ALN-4|P-2": 1
     }
   },
   "ALN|Pleaser": {
@@ -277,12 +297,24 @@
   },
   "ALN|Self-Reliant": {
     "table": {
+      "ALN-10|SR-1": "ALN-10_SR-2",
+      "ALN-10|SR-2": "ALN-10_SR-2",
       "ALN-1|SR-1": "ALN-1_SR-1",
-      "ALN-5|SR-1": "ALN-5_SR-1"
+      "ALN-1|SR-2": "ALN-1_SR-1",
+      "ALN-5|SR-1": "ALN-5_SR-1",
+      "ALN-5|SR-2": "ALN-5_SR-1",
+      "ALN-6|SR-1": "ALN-6_SR-1",
+      "ALN-6|SR-2": "ALN-6_SR-1"
     },
     "tiers": {
+      "ALN-10|SR-1": 1,
+      "ALN-10|SR-2": 0,
       "ALN-1|SR-1": 0,
-      "ALN-5|SR-1": 0
+      "ALN-1|SR-2": 1,
+      "ALN-5|SR-1": 0,
+      "ALN-5|SR-2": 1,
+      "ALN-6|SR-1": 0,
+      "ALN-6|SR-2": 1
     }
   },
   "ALN|Self-Soother": {
@@ -320,11 +352,15 @@
   "DEF|Avoider": {
     "table": {
       "DEF-3|AV-2": "DEF-3_AV-2",
-      "DEF-3|AV-3": "DEF-3_AV-3"
+      "DEF-3|AV-3": "DEF-3_AV-3",
+      "DEF-8|AV-2": "DEF-8_AV-2",
+      "DEF-8|AV-3": "DEF-8_AV-2"
     },
     "tiers": {
       "DEF-3|AV-2": 0,
-      "DEF-3|AV-3": 0
+      "DEF-3|AV-3": 0,
+      "DEF-8|AV-2": 0,
+      "DEF-8|AV-3": 1
     }
   },
   "DEF|Catastrophizer": {
@@ -461,10 +497,14 @@
   },
   "DEF|Self-Punisher": {
     "table": {
+      "DEF-6|SP-1": "DEF-6_SP-2",
+      "DEF-6|SP-2": "DEF-6_SP-2",
       "DEF-8|SP-1": "DEF-8_SP-1",
       "DEF-8|SP-2": "DEF-8_SP-2"
     },
     "tiers": {
+      "DEF-6|SP-1": 1,
+      "DEF-6|SP-2": 0,
       "DEF-8|SP-1": 0,
       "DEF-8|SP-2": 0
     }
@@ -487,10 +527,20 @@
   },
   "DEF|Sovereign": {
     "table": {
-      "DEF-6|SV-1": "DEF-6_SV-1"
+      "DEF-6|SV-1": "DEF-6_SV-1",
+      "DEF-6|SV-3": "DEF-6_SV-3"
     },
     "tiers": {
-      "DEF-6|SV-1": 0
+      "DEF-6|SV-1": 0,
+      "DEF-6|SV-3": 0
+    }
+  },
+  "DEF|Striker": {
+    "table": {
+      "DEF-4|ST-2": "DEF-4_ST-2"
+    },
+    "tiers": {
+      "DEF-4|ST-2": 0
     }
   },
   "DEF|Watcher": {
@@ -599,6 +649,8 @@
       "ED-2|FA-4": "ED-2_FA-3",
       "ED-4|FA-3": "ED-4_FA-3",
       "ED-4|FA-4": "ED-4_FA-3",
+      "ED-5|FA-3": "ED-5_FA-3",
+      "ED-5|FA-4": "ED-5_FA-3",
       "ED-9|FA-3": "ED-9_FA-4",
       "ED-9|FA-4": "ED-9_FA-4"
     },
@@ -609,6 +661,8 @@
       "ED-2|FA-4": 1,
       "ED-4|FA-3": 0,
       "ED-4|FA-4": 1,
+      "ED-5|FA-3": 0,
+      "ED-5|FA-4": 1,
       "ED-9|FA-3": 1,
       "ED-9|FA-4": 0
     }
@@ -637,10 +691,12 @@
   },
   "ED|Self-Punisher": {
     "table": {
+      "ED-2|SP-1": "ED-2_SP-1",
       "ED-3|SP-1": "ED-3_SP-1",
       "ED-4|SP-1": "ED-4_SP-1"
     },
     "tiers": {
+      "ED-2|SP-1": 0,
       "ED-3|SP-1": 0,
       "ED-4|SP-1": 0
     }
@@ -656,11 +712,15 @@
   "ED|Self-Soother": {
     "table": {
       "ED-4|SS-1": "ED-4_SS-1",
-      "ED-9|SS-1": "ED-9_SS-1"
+      "ED-4|SS-3": "ED-4_SS-3",
+      "ED-9|SS-1": "ED-9_SS-1",
+      "ED-9|SS-3": "ED-9_SS-1"
     },
     "tiers": {
       "ED-4|SS-1": 0,
-      "ED-9|SS-1": 0
+      "ED-4|SS-3": 0,
+      "ED-9|SS-1": 0,
+      "ED-9|SS-3": 1
     }
   },
   "ED|Sovereign": {
@@ -741,12 +801,20 @@
   },
   "FAI|Fantasist": {
     "table": {
+      "FAI-1|FA-1": "FAI-1_FA-4",
+      "FAI-1|FA-4": "FAI-1_FA-4",
       "FAI-3|FA-1": "FAI-3_FA-1",
-      "FAI-5|FA-1": "FAI-5_FA-1"
+      "FAI-3|FA-4": "FAI-3_FA-1",
+      "FAI-5|FA-1": "FAI-5_FA-1",
+      "FAI-5|FA-4": "FAI-5_FA-1"
     },
     "tiers": {
+      "FAI-1|FA-1": 1,
+      "FAI-1|FA-4": 0,
       "FAI-3|FA-1": 0,
-      "FAI-5|FA-1": 0
+      "FAI-3|FA-4": 1,
+      "FAI-5|FA-1": 0,
+      "FAI-5|FA-4": 1
     }
   },
   "FAI|Perfectionist": {
@@ -785,10 +853,12 @@
   },
   "FAI|Self-Punisher": {
     "table": {
-      "FAI-1|SP-1": "FAI-1_SP-1"
+      "FAI-1|SP-1": "FAI-1_SP-1",
+      "FAI-1|SP-2": "FAI-1_SP-2"
     },
     "tiers": {
-      "FAI-1|SP-1": 0
+      "FAI-1|SP-1": 0,
+      "FAI-1|SP-2": 0
     }
   },
   "FAI|Self-Soother": {
@@ -1015,6 +1085,14 @@
       "POW-2|PF-1": 0
     }
   },
+  "POW|Ritualist": {
+    "table": {
+      "POW-3|RI-2": "POW-3_RI-2"
+    },
+    "tiers": {
+      "POW-3|RI-2": 0
+    }
+  },
   "POW|Ruminator": {
     "table": {
       "POW-2|RU-2": "POW-2_RU-2"
@@ -1051,10 +1129,12 @@
   },
   "VC|Catastrophizer": {
     "table": {
-      "VC-1|CA-1": "VC-1_CA-1"
+      "VC-1|CA-1": "VC-1_CA-1",
+      "VC-5|CA-1": "VC-5_CA-1"
     },
     "tiers": {
-      "VC-1|CA-1": 0
+      "VC-1|CA-1": 0,
+      "VC-5|CA-1": 0
     }
   },
   "VC|Clinger": {
@@ -1083,6 +1163,14 @@
     "tiers": {
       "VC-1|DT-4": 0,
       "VC-2|DT-4": 0
+    }
+  },
+  "VC|Doomer": {
+    "table": {
+      "VC-8|DM-1": "VC-8_DM-1"
+    },
+    "tiers": {
+      "VC-8|DM-1": 0
     }
   },
   "VC|Perfectionist": {

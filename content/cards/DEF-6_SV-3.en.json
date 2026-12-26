@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Sovereign",
+  "tag": "DEF-6_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning in the lounge, {WITCH_NAME} used to arm-wrestle her roommate, the strongest girl there and the only one who still challenged her. She always won by a hair while the other girls watched. Each afternoon her roommate napped alone in the forest under an old tree, with dead branches high in its thick leaves.",
+          "One afternoon two girls found her roommate dead under that tree, a thick dead branch lying across her head and chest, and it took both of them to lift it off. Everyone believed a dead branch had broken off the old tree and fallen on her.",
+          "At the trial, one of those two girls said earthworms had been crawling on the dead girl's dress under the branch. A branch falling from the tree would never have touched the ground first, so this one had been lying on the forest floor until someone lifted it onto her. Only a girl as strong as the roommate could have done that alone, and {WITCH_NAME} had always beaten her, so the girls named {WITCH_NAME}.",
+          "On the afternoon of the death, while her roommate slept, {WITCH_NAME} took her on, and her Magic made {WITCH_NAME} only just stronger than the strongest girl there. She lifted a fallen branch off the ground and dropped it across her roommate's head and chest.",
+          "It had started weeks before, on a morning when her roommate didn't sit down across from her but took on the other girls instead, laughing whenever she won. Too proud to ask why, {WITCH_NAME} watched her laugh with every other girl, morning after morning.",
+          "When {WITCH_NAME} was a child, her father had married her mother only because her mother was expecting her. Every Saturday he danced with each girl in his dance hall, but never with his daughter, and he never told her why.",
+          "No girl in the prison ever changed roommates, and {WITCH_NAME} would not share a cell with a girl who liked everyone else better, so she decided to kill her.",
+          "Her roommate loved a contest she might win, and she had never once beaten {WITCH_NAME}. That first morning, she pinned another girl's hand down and laughed out loud."
+        ],
+        "epitaph": "She won every match by a hair, and never knew the one girl who stopped playing had stopped to keep her safe.",
+        "epithet": "The Champion No One Chose",
+        "execution": [
+          "A huge iron balance scale rises from the execution stand, with a frame of iron spikes hanging over one of its pans. {WITCH_NAME} stands chained to that pan, right beneath the spikes. Iron weights drop one by one onto the other pan, and with each one her pan rises a little higher, lifting her closer to the spikes until there is no space left between them."
+        ],
+        "magic": {
+          "name": "One Step Ahead",
+          "text": "Against anyone she takes on, her body becomes just a little stronger and quicker than theirs."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

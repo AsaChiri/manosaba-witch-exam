@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-5",
+  "style": "Catastrophizer",
+  "tag": "VC-5_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At night {WITCH_NAME} only dozed, sitting up. By day she sat at the upper railing in the second-floor hall, and she never went to watch a film. Once in the library a shelf tipped toward her, and she froze it in mid-fall, with the steam from a spilling teacup hanging still above it.",
+          "Her roommate, a projectionist's daughter, ran a film in the recreation room each afternoon with the projector set on a stack of film tins, and she fell asleep beneath it. One afternoon, when the film ended, the others switched the projector off and left her asleep.",
+          "Hours later, while {WITCH_NAME} sat at the railing with other girls, a crash came from behind the closed door of the recreation room. They ran in and found her roommate dead under the fallen projector and tins, and they believed the stack had finally given way.",
+          "At the trial, the girl who had lifted the projector showed her fingers, burned on its lamp. That lamp had been switched off when the film ended and should have gone cold. It had stayed hot because the projector had hung frozen in the air, like the steam in the library, until the crash.",
+          "After the others left, {WITCH_NAME} had opened the door, and it knocked the stack. She froze the falling projector just above her roommate's head, went to sit at the railing, and from there she let it fall.",
+          "Long before, as a child in a mountain village, she had walked to school each day watching the slope above, as her father had taught her, for the signs of a landslide. One morning the slope came down with no sign, and the rocks stopped against a fallen tree one step above her.",
+          "Shortly before that last film, after {WITCH_NAME} had gone three nights without sleep, her roommate slipped the sleeping drug into {WITCH_NAME}'s tea; it was the drug her own father, a projectionist, had taken to sleep by day. {WITCH_NAME} slept until morning, and her roommate told her, \"I'll do it again.\"",
+          "{WITCH_NAME} begged her never to. Her roommate laughed. \"Then I'll keep watch while you sleep.\""
+        ],
+        "epitaph": "Every fall she saw, she could stop; the ones she never saw, she never learned to live with.",
+        "epithet": "The Sleepless Lookout",
+        "execution": [
+          "A tall frame rises from the execution stand, with a low stool in front of it and a huge pendulum blade hanging behind it. She is strapped to the stool with her back to the blade, and a cloth is tied over her eyes. Behind her, the blade begins to swing, sinking lower with each pass. On the last pass, the blade cuts into the back of her neck."
+        ],
+        "magic": {
+          "name": "Frozen Mishap",
+          "text": "She can freeze any accident in time, holding it still partway until she lets it go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

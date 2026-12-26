@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Punisher",
+  "tag": "DEF-6_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl who had not laughed since she arrived sat beside {WITCH_NAME} at every meal. One evening in the dining hall, the girl said she wished she could laugh again, and {WITCH_NAME} used Magic to give her own laugh to the girl. Everyone there heard {WITCH_NAME}'s laugh come out of the girl's mouth, and after that the girl laughed with the others in the recreation room every evening.",
+          "Some days later {WITCH_NAME} twisted her ankle, and that evening the girl bandaged it without a word.",
+          "The next evening, when free time ended, the girl ran out of the recreation room first. The others behind her saw her ankle give way on the top step and watched her fall headfirst down the stairs, and at the bottom they found her dead, her skull cracked and her ankle swollen in its stocking.",
+          "At the trial, one girl pulled off the stocking and found the ankle dark purple all the way round. A bruise takes about a day to go that dark, so the ankle had been hurt the day before, not in the fall. Yet the dead girl had run on it a moment earlier, so a day-old sprain had suddenly appeared on her at the top of the stairs, and only Magic could do that. {WITCH_NAME}'s Magic had already given that girl a laugh, and it was {WITCH_NAME}'s ankle that had been sprained the day before.",
+          "{WITCH_NAME} had been lying on the lounge sofa, and through the open door she had watched the girl reach the top step and had given her the sprained ankle.",
+          "Years before, {WITCH_NAME}'s mother, who had been married to {WITCH_NAME}'s father against her will, laughed with every washerwoman in her laundry and went quiet whenever {WITCH_NAME} came near. When {WITCH_NAME} asked what she had done, her mother said nothing.",
+          "Once the girl had the laugh, she too went quiet whenever {WITCH_NAME} came near, and when {WITCH_NAME} asked her what she had done, she said, \"Nothing.\" So on the evening of the fall, {WITCH_NAME} lay on the sofa, heard her own laugh coming down from the recreation room, and decided to give the girl her sprain.",
+          "But out of her hearing, the girl had told the others why: whenever she laughed near {WITCH_NAME}, {WITCH_NAME} looked down, so she kept quiet rather than make her listen to the laugh that used to be hers."
+        ],
+        "epitaph": "Everything she gave away was loved; only the giver never was.",
+        "epithet": "The Giver of Her Own Laugh",
+        "execution": [
+          "A huge wooden laundry mangle rises from the execution stand, with two heavy rollers and a great crank. {WITCH_NAME} lies tied flat on its board, her feet against the rollers. The crank begins to turn by itself, and the rollers draw her in feet first, pressing slowly up over her legs and her body, the way wet sheets once went through the rollers in her mother's laundry."
+        ],
+        "magic": {
+          "name": "Giveaway",
+          "text": "She can give any part of herself to someone else, and it becomes theirs instead of hers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
