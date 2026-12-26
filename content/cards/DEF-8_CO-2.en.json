@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Concealer",
+  "tag": "DEF-8_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Girls who heard a crash in the library ran in and found a painter's daughter dead under a fallen bookcase, with {WITCH_NAME} kneeling beside it. Two days earlier, the painter's daughter had laughed and pulled at {WITCH_NAME}'s scarf in front of them, and the scarf had not moved however hard she pulled. {WITCH_NAME} had gripped her wrist until she cried out, then smiled again. So the prisoners believed she had pushed the bookcase.",
+          "At the trial, a girl noticed blood under the dead girl's fingernails, and the court decided the dead girl had scratched whoever pushed the bookcase. One by one, every girl bared her arms and neck, and none had a scratch. {WITCH_NAME} asked to show just one girl, but the court said all of them must see. She smiled, said there was nothing under her scarf, and left it where it was.",
+          "No one had pushed the bookcase. While {WITCH_NAME} read at the far end of the library, the painter's daughter had climbed the bookcase to reach a book, and it had tipped over onto her. As it fell, she clawed at its shelves, and her nails tore and bled.",
+          "Years before the prison, when {WITCH_NAME} was ten, a doctor teaching her class about skin diseases made her take off her blouse to show them the scaly skin on her neck and arms. The children stared and covered their mouths while the doctor pointed at the scales one by one.",
+          "In the prison, she always wore a scarf and long sleeves, and whenever anyone asked about them, she smiled and said she was fine. Then the painter's daughter saw her washing herself, and after that kept asking to paint her scales. {WITCH_NAME} only smiled.",
+          "When the painter's daughter pulled at the scarf in front of the others, she was laughing. \"Show them,\" she said. \"They're beautiful.\""
+        ],
+        "epitaph": "She stayed covered to the end, and her innocence stayed hidden with her.",
+        "epithet": "The Girl Who Would Not Be Seen",
+        "execution": [
+          "An iron post rises from the execution stand, with two iron arms that end in iron hands. Iron bands close around {WITCH_NAME} and hold her against the post. The iron hands take the two ends of her scarf and begin to pull them apart. She smiles and holds the scarf on with her Magic, and as the hands pull harder, the scarf tightens around her throat."
+        ],
+        "magic": {
+          "name": "The Unlifting Veil",
+          "text": "Anything she covers stays covered, and no one but her can uncover it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

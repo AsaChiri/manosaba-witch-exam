@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Caretaker",
+  "copingSub": "CT-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Caretaker",
+  "tag": "ALN-5_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} often told girls where their lost things were before they had even asked. One evening at supper, while {WITCH_NAME} was up in the library, a girl told the others that her glass bird had fallen down the garbage chute.",
+          "Later that evening, her roommate saw her go down to the basement alone. The roommate went after her and found her dead in the incinerator room, bent over into the incinerator under its iron lid, her hand closed on the bird beneath a brown paper bag. {WITCH_NAME} said she had been writing alone in the library all evening. The prisoners believed the girl had reached in for her bird by herself and the lid had fallen on her neck.",
+          "At the trial, the girls read a note she had made on her phone after supper: \"Back left, under the brown paper bag.\" At supper she had known only that the bird was down the chute, so someone had told her exactly where it was afterward, and only {WITCH_NAME} could know where a lost thing lay. So {WITCH_NAME} had, after all, seen the girl after supper.",
+          "That night in the library, {WITCH_NAME} had told her where the bird lay, then followed her down and held up the lid for her. When the girl reached in, {WITCH_NAME} brought the lid down on her neck.",
+          "Long before the prison, when {WITCH_NAME} was a weaver's eldest daughter, she kept house for her family and wrote poems at night in an almanac. The evening she filled its last page, she left it open on the table, and her brothers moved it aside to set out the bowls without asking what it was.",
+          "In the prison, she wrote poems every evening in the library beside the girl, who talked about her home and never asked what she wrote. That night after supper, to thank her, the girl handed her a cloth pouch she had sewn, with \"For the things you find for us\" embroidered on it. Then she asked her to find the glass bird first."
+        ],
+        "epitaph": "She found everything anyone lost, but no one ever came looking for her.",
+        "epithet": "The Finder No One Asked After",
+        "execution": [
+          "A cloth pouch taller than she is rises from the execution stand, its mouth gathered by a thick cord. She stands inside it, buried to her shoulders among combs, ribbons and pins, until the cord draws tight around her neck and the pouch hangs still."
+        ],
+        "magic": {
+          "name": "Lost and Found",
+          "text": "She always knows exactly where anything that has been lost is lying."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

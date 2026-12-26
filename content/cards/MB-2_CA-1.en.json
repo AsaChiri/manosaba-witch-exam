@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Catastrophizer",
+  "tag": "MB-2_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate climbed the tall tree at the edge of the forest every evening. Once, {WITCH_NAME} used her Magic to show a small, pale scene in the air: the handle of her roommate's teapot snapping. Her roommate checked the handle and found a crack in it.",
+          "One evening, just after a shower of rain stopped, she and two other prisoners saw her roommate slip high in the tall tree and fall behind the bushes at its foot. They ran around the bushes and found her roommate alone there, dead, face down among the roots. The two prisoners believed her roommate had fallen.",
+          "At the trial, one of the two prisoners pointed out that the front of the dead girl's clothes had no mud on it, though she lay in mud. The wet ground would have muddied her as she fell, so she had been lying there since before the rain, and the fall they watched had never happened. {WITCH_NAME}'s Magic could show things that never happened, and she had stood beside the two prisoners the whole time.",
+          "Early in free time that evening, before the rain, she had hit her roommate on the head with a stone as her roommate climbed down, and left her behind the bushes. After the rain, standing with the two prisoners, she made the fall appear full size, with her roommate as solid as a real girl, so her roommate would seem alive while she herself was with other people.",
+          "Before she came to the prison, back home where her father kept a canal lock, she told only her aunt that she could not swim and asked her to tell no one. The next morning she heard her aunt telling the bargemen, and soon every bargeman on the canal knew.",
+          "In the prison, one night, she told only her roommate the same thing and asked her to tell no one. Later, when a prisoner bathing in the lake called her a coward for staying on the bank, she walked away alone. The next morning another prisoner offered to teach her to swim, and from then on she did not speak to her roommate.",
+          "Earlier, at the lake, as she walked away, her roommate had turned to the bathers and told them {WITCH_NAME} could not swim, so they would stop calling her a coward."
+        ],
+        "epitaph": "She could picture every worst thing in full, but never once a friend's kindness.",
+        "epithet": "The Lock Keeper's Daughter Who Told Only One",
+        "execution": [
+          "A pair of giant wooden gates from a canal lock rose up, standing open, with her chained upright in the gap between them. The long beams on top swung inward, and the gates began to close. They closed on her from both sides and pressed together until they met, wood against wood."
+        ],
+        "magic": {
+          "name": "Living Illusion",
+          "text": "She can make anything she imagines appear as an illusion that plays out just as it really would."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
