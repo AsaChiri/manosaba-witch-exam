@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-5",
+  "style": "Clinger",
+  "tag": "ABN-5_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Often, {WITCH_NAME}'s closest friend would blink and suddenly have her hair in a long braid, then tell the others about the long talk the two had just had. Then her friend began dozing at meals, saying she lay awake at night.",
+          "One evening the girls watched a film in the recreation room. {WITCH_NAME} sat in a spot where her shadow would fall on the screen if she stood up, with her friend beside her at the end of the row. When the lights came on so the last reel could be put in, her friend was still sitting beside her, her hair loose and straight. After the film, the girls found her friend dead on the medical room bed, with an empty bottle of sleeping drug beside her. They believed she had slipped out during the last reel and taken too much, just to sleep.",
+          "At the trial, a long-haired girl saw that the dead girl's hair lay in the even waves a braid leaves. Hair only gets waves like that after hours in a braid, and one reel earlier hers had been straight. So hours had passed for the dead girl during one reel, just as they had every time her hair had appeared in a braid.",
+          "Before the film, {WITCH_NAME} had emptied the sleeping drug bottle into her water bottle, meaning to kill her friend. During the last reel she stopped time and, instead of talking, offered her friend water and a place to sleep on the medical room bed. While her friend slept, {WITCH_NAME} braided the girl's hair in the dark and stayed until the girl died, then undid the braid by touch and went back to her seat before letting time run.",
+          "Long before the prison, she had grown up on a children's ward with her hair cropped short, and the girl in the next bed taught her to braid using her own long hair. That girl got well and went home, promised to visit every Sunday, and never came again.",
+          "In their long talks, she kept asking her friend if they were still close. Then her friend said she needed sleep and asked that they talk only in ordinary time. She heard the girl from the ward walking away. But her friend was only tired, and she held {WITCH_NAME}'s hand as she finished speaking: \"We'll talk every evening, I promise.\""
+        ],
+        "epitaph": "She could stop the world for anyone, but she could never make anyone stay.",
+        "epithet": "The Patient Still Waiting for Sunday",
+        "execution": [
+          "A narrow white bed rose from the execution stand beneath a giant hourglass full of sand. Guards strapped {WITCH_NAME} onto the bed. The hourglass turned over, and sand poured onto her chest. She tried to stop time, but the sand kept falling until it covered her face."
+        ],
+        "magic": {
+          "name": "Still Hour",
+          "text": "She can freeze time for everyone except herself and whoever she is with."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

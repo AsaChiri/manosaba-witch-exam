@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Caretaker",
+  "copingSub": "CT-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Caretaker",
+  "tag": "ABN-2_CT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate had breathing fits that smoke could bring on, and in a fit her hands shook too hard to open her medicine bottle. Every time, {WITCH_NAME} was already there with the bottle open, because her Magic told her. Lately, though, she spent her evenings on the cold hearth of the lounge fireplace, where the ash kept her roommate away.",
+          "One evening, the girl from the next cell went looking for the roommate and found her dead on the shower room floor, with the bottle lying closed by the far wall. Everyone believed the fit had come while she was alone and the bottle had slipped from her hands out of reach.",
+          "At the trial, the girl from the next cell said she had seen ash smeared on the wet bottle before she picked it up. The dead girl never went near the fireplace, and older ash would have washed off, so someone had touched the bottle in the shower room that evening and left her without help. Only {WITCH_NAME} was known to sit on that hearth.",
+          "Earlier that evening, during her roommate's shower time, {WITCH_NAME}'s Magic told her that her roommate needed the medicine, and she went to the shower room. Her roommate lay in a fit with her eyes shut, clutching the bottle and mouthing the name of the girl from the next cell. Never noticing the ash on her fingers, {WITCH_NAME} took the bottle from her roommate's hand, set it down by the far wall, and walked out.",
+          "Years before, as a child, she went with her mother, a midwife, to every birth and handed her each tool. When she was fourteen, her mother took a town girl whose family paid for lessons to the next birth instead, and the next morning told her daughter that the girl was her apprentice now and that her daughter would stay home.",
+          "In the prison, one morning a few weeks before the death, her roommate asked for the bottle back and said the girl from the next cell would stay with her from then on. {WITCH_NAME} handed it over. The evening before, while she was away, her roommate had told the girl from the next cell how {WITCH_NAME} kept giving up film nights just to stay near her."
+        ],
+        "epitaph": "She always knew what every girl needed, and no one ever saw what she gave.",
+        "epithet": "The Hand Held Out First",
+        "execution": [
+          "A tall iron frame rises from the execution stand, many jointed iron arms folded along its sides. Guards chain her feet inside it, her arms held out in front of her. One by one, the iron arms lay heavy iron bottles into her arms. The pile climbs past her head until her knees give way and the bottles tumble onto her chest. The arms keep reaching down, laying bottle after bottle on the pile."
+        ],
+        "magic": {
+          "name": "Ready Hand",
+          "text": "She always knows what someone needs right now, before they say a word."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

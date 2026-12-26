@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Detacher",
+  "copingSub": "DT-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Detacher",
+  "tag": "DEF-8_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning the smallest prisoner, who had grown up too poor to own a camera, stood on the rim of the courtyard fountain to take pictures with her phone. One morning a girl crossing the courtyard found her dead beside the fountain, with a wound on her head, blood on the rim and her phone in the water. The prisoners believed she had slipped off the wet rim while taking a picture and hit her head.",
+          "At the trial, a girl said that while the others stood around the body, she had looked down from the second-floor hall and seen white rings on top of the highest leaves of the tree by the fountain. Once, when an angry girl threw a cup at {WITCH_NAME}, the cup had turned into soap bubbles that left the same white rings on the table, and {WITCH_NAME} had laughed. So she had been at the fountain that morning, and something there had been about to hurt her.",
+          "Early that morning, she had hit the smallest girl on the head with a stone, and the girl fell and struck her head on the rim. She threw the bloody stone up over her head, and as it fell back toward her it turned into soap bubbles, which drifted up into the tree while she knelt with her back to it, checking the girl's breath.",
+          "Her reason went back to her elder sister's wedding, when she was already taller than any grown man. Her mother took her out of the line of girls walking behind the bride, saying she would spoil it, and had her watch from behind the crowd. After that she walked stooped and laughed whenever anyone spoke of her height.",
+          "The smallest girl was the only one who walked beside her and told her to stand up straight. The day before she died, that girl gathered everyone by the fountain for a group picture and told {WITCH_NAME} to crouch behind the others so everyone would fit. {WITCH_NAME} laughed and crouched.",
+          "Early the next morning she found the girl alone on the rim, looking at that picture, where only the top of {WITCH_NAME}'s head showed."
+        ],
+        "epitaph": "Every blow turned to bubbles, but being left out never did.",
+        "epithet": "The Stooping Tower",
+        "execution": [
+          "A tall iron post, marked with lines for measuring height, rises from the execution stand, with a heavy iron bar resting across the top. Iron rings close around {WITCH_NAME}'s ankles at its foot. The bar slides down onto the top of her head and presses her down, past the line that the other girls' heads would reach, then the next line, and keeps pressing."
+        ],
+        "magic": {
+          "name": "Bubble Shrug",
+          "text": "Anything about to hurt her turns into soap bubbles before it can touch her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
