@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-4",
+  "style": "Catastrophizer",
+  "tag": "VC-4_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate swam in the cold lake every morning. Their cell window used to rattle in the wind. One night it went still, and {WITCH_NAME} kept it still with her Magic, and after that no girl could shake it.",
+          "One autumn evening the other girls saw the roommate at dinner, hot with fever. When the cells opened the next morning, {WITCH_NAME} called the others to her cell, and they found the roommate dead in her bunk. They all believed she had died of her fever in her sleep.",
+          "Then a girl lifted the pillow and found the roommate's phone underneath, still recording. At the trial they played it. There was one cough, then quiet breathing, then the breathing stopped, the bunk shook, and no gasp came. A girl dying of fever would have gasped for air, but this breathing had stopped and never started again, just like the window. In the night, when the roommate's breathing paused in her sleep, {WITCH_NAME} had kept it from ever starting again.",
+          "Years before the prison, she had shared a bed with her little brother, who coughed every winter. Each time, she stopped his cough with her Magic, and the family said he was well, but his sickness always came back another way, until he died beside her in their bed.",
+          "That autumn her roommate caught a cough. {WITCH_NAME} brought her medicine and lay awake listening. The cough stopped for two days, and at last {WITCH_NAME} slept through the night.",
+          "On the night of the fever, the roommate slipped her phone under her pillow to hear how often she coughed in her sleep. Lying below her in the dark, {WITCH_NAME} heard the cough start again, just the way her brother's sickness always had."
+        ],
+        "epitaph": "All she ever wanted was for one thing to end and stay ended.",
+        "epithet": "The Sister Who Never Trusted the Quiet",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, with {WITCH_NAME} strapped on her back beneath a great swinging blade. With each pass the blade swung lower, and at the end of every swing it hung still for a moment. In one of those moments she held it there for good. A second blade dropped into the frame and began to swing, and she stopped it the same way, and then a third. A fourth blade dropped in, swinging lower than all the rest, and on its first pass its edge slid across her throat."
+        ],
+        "magic": {
+          "name": "Never Again",
+          "text": "She can make anything that has stopped stay stopped, so it never starts again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

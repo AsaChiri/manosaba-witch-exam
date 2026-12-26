@@ -27,12 +27,16 @@
     },
     "ABN|Clinger": {
       "coping": {
-        "auto": "CL-2"
+        "options": [
+          "CL-1",
+          "CL-2"
+        ]
       },
       "origin": {
         "options": [
           "ABN-1",
-          "ABN-7"
+          "ABN-7",
+          "ABN-8"
         ]
       }
     },
@@ -47,6 +51,14 @@
     "ABN|Detacher": {
       "coping": {
         "auto": "DT-3"
+      },
+      "origin": {
+        "auto": "ABN-1"
+      }
+    },
+    "ABN|Doomer": {
+      "coping": {
+        "auto": "DM-4"
       },
       "origin": {
         "auto": "ABN-1"
@@ -167,7 +179,8 @@
       "coping": {
         "options": [
           "AV-1",
-          "AV-2"
+          "AV-2",
+          "AV-6"
         ]
       },
       "origin": {
@@ -197,7 +210,8 @@
       "coping": {
         "options": [
           "CO-1",
-          "CO-2"
+          "CO-2",
+          "CO-5"
         ]
       },
       "origin": {
@@ -227,10 +241,16 @@
     },
     "ALN|Fantasist": {
       "coping": {
-        "auto": "FA-2"
+        "options": [
+          "FA-2",
+          "FA-4"
+        ]
       },
       "origin": {
-        "auto": "ALN-10"
+        "options": [
+          "ALN-2",
+          "ALN-10"
+        ]
       }
     },
     "ALN|Performer": {
@@ -238,7 +258,10 @@
         "auto": "P-2"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-6"
+        ]
       }
     },
     "ALN|Pleaser": {
@@ -392,7 +415,11 @@
         ]
       },
       "origin": {
-        "auto": "DEF-8"
+        "options": [
+          "DEF-7",
+          "DEF-8",
+          "DEF-12"
+        ]
       }
     },
     "DEF|Performer": {
@@ -405,6 +432,7 @@
       "origin": {
         "options": [
           "DEF-3",
+          "DEF-4",
           "DEF-7"
         ]
       }
@@ -437,11 +465,15 @@
       "coping": {
         "options": [
           "SP-1",
-          "SP-2"
+          "SP-2",
+          "SP-4"
         ]
       },
       "origin": {
-        "auto": "DEF-8"
+        "options": [
+          "DEF-6",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Self-Reliant": {
@@ -585,10 +617,14 @@
     },
     "ED|Self-Punisher": {
       "coping": {
-        "auto": "SP-1"
+        "options": [
+          "SP-1",
+          "SP-2"
+        ]
       },
       "origin": {
         "options": [
+          "ED-1",
           "ED-3",
           "ED-4"
         ]
@@ -608,6 +644,7 @@
       },
       "origin": {
         "options": [
+          "ED-3",
           "ED-4",
           "ED-9"
         ]
@@ -658,10 +695,16 @@
     },
     "FAI|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
-        "auto": "FAI-5"
+        "options": [
+          "FAI-5",
+          "FAI-9"
+        ]
       }
     },
     "FAI|Catastrophizer": {
@@ -753,7 +796,10 @@
         "auto": "SV-3"
       },
       "origin": {
-        "auto": "FAI-3"
+        "options": [
+          "FAI-2",
+          "FAI-3"
+        ]
       }
     },
     "FAI|Striker": {
@@ -790,7 +836,8 @@
       "origin": {
         "options": [
           "MB-2",
-          "MB-6"
+          "MB-6",
+          "MB-7"
         ]
       }
     },
@@ -997,10 +1044,16 @@
     },
     "VC|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-4"
+        ]
       }
     },
     "VC|Clinger": {
@@ -1102,7 +1155,6 @@
     "ABN|Caretaker": "ABN|Pleaser",
     "ABN|Catastrophizer": "ABN|Watcher",
     "ABN|Concealer": "ABN|Avoider",
-    "ABN|Doomer": "ABN|Ruminator",
     "ABN|Performer": "ABN|Avenger",
     "ABN|Self-Punisher": "ABN|Ruminator",
     "ABN|Sovereign": "ABN|Avenger",

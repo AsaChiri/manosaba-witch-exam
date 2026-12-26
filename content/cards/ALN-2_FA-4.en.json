@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Fantasist",
+  "tag": "ALN-2_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever anything went wrong for her in the prison, {WITCH_NAME} folded her clothes on the edge of the courtyard fountain and burned herself to ashes, saying she would rise stronger. Each time, her roommate carried the ashes down to their cell at lockup, and at sunrise she rose whole, the way she said a phoenix does.",
+          "One evening she burned again while girls in the courtyard watched. That night another girl finished her shower, took a towel from the shower room and went to dry her hair in the courtyard, away from the fireplace. Just before lockup, that girl's roommate went looking for her and found her on the path beside the ashes, strangled with the towel. At sunrise {WITCH_NAME} rose from her ashes, and because she had been nothing but ashes since that evening, everyone believed someone else had killed the girl.",
+          "At the trial, the roommate held up the towel and showed that one end was singed brown. The only thing that burned in the courtyard was {WITCH_NAME}, and the girl had taken the towel from the shower room hours after {WITCH_NAME}'s evening fire died out, so {WITCH_NAME} must have burned a second time beside the body. That meant she had risen long before sunrise, while the girl was still alive.",
+          "In the dark she had come back from her ashes, strangled the girl with the towel, then lain down beside the body and burned again, so the others would think she had been ashes all night.",
+          "It had started when she was fifteen and joined her school's relay team. The other three runners had run together since they were small, and after every race that year they hugged one another and shook her hand.",
+          "In the prison, she sat each evening with the girl and the girl's roommate, and at lockup the two of them hugged at their cell door. One night {WITCH_NAME} opened her arms too, and the girl stepped back and held out her hand.",
+          "The girl had an old burn scar on her arm. She kept away from the fireplace and looked away every time {WITCH_NAME} burned."
+        ],
+        "epitaph": "She rose from every fire hoping that, just once, someone would be waiting with open arms.",
+        "epithet": "The Phoenix No One Held",
+        "execution": [
+          "A small ring of running track rose from the execution stand, with {WITCH_NAME} chained to a post at its center and three wooden runners standing on it. The runners circled her, passing a burning baton from hand to hand. On the last lap, the third runner pushed the baton into her chained hands. Fire ran up her arms, and she burned to ashes at the foot of the post. The three runners stopped and hugged one another over the ashes."
+        ],
+        "magic": {
+          "name": "Rising from the Ashes",
+          "text": "Like a phoenix, she can burn herself to ashes and come back alive and whole."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

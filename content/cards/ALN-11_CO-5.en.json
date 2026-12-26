@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-5",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-11",
+  "style": "Concealer",
+  "tag": "ALN-11_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, as the cells opened, a prisoner came to fetch her friend, a girl who read in the library every afternoon, and found her dead on her bunk. Her cell had been locked all night. Beside her stood a cup of tea and an empty bottle of sleeping drug, and her sketchbook lay open at its last drawing, in her own style: herself lying alone with her eyes closed, above the word \"Goodbye.\" The prisoners believed she had drunk the sleeping drug alone to end her life.",
+          "At the trial, a prisoner tilted the blank page after that drawing to the light. Pen lines had pressed through onto it, and they showed the library table, with no trace of the goodbye drawing. So the last page had once held the table, and only a Magic could have turned it into something else. The one Magic anyone had seen change a picture was {WITCH_NAME}'s.",
+          "The evening before, she had brought tea to the girl's cell and slipped sleeping drug into her cup. Once the girl fell asleep, she turned the table drawing into the goodbye drawing with her Magic, without turning a page, and left before the cells were locked at ten.",
+          "At her school, before she came to the prison, every club had asked her along to take its photos, because she had a camera. In the yearbook, every club's page showed its members together, and she was on none of those pages.",
+          "In the prison, the girl from the library had brought {WITCH_NAME} to sit at her table with her friends. When one of the girl's photos came out dark, {WITCH_NAME} brightened it with her Magic in front of everyone and said her Magic could do nothing more. After that she often showed everyone at the table photos of herself laughing among school friends, all made with her Magic.",
+          "A few days before the death, the girl drew the library table in pen in her sketchbook, with every girl who sat there except {WITCH_NAME}. When {WITCH_NAME} asked why, the girl smiled and said, \"You have friends waiting at home. We only have each other.\""
+        ],
+        "epitaph": "She could slip herself into any picture, yet no one ever drew her in.",
+        "epithet": "Always Behind the Camera",
+        "execution": [
+          "A giant sketchbook rose from the execution stand, lying open at a drawing of the girls around the library table. The guards laid {WITCH_NAME} on her back in the middle of the drawn table. Then the other half of the sketchbook swung up on its heavy board cover, stood over her for a moment, and slammed shut."
+        ],
+        "magic": {
+          "name": "Picture Perfect",
+          "text": "She can change any picture or drawing into whatever she imagines."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
