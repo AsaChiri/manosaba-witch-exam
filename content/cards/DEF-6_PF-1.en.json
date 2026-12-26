@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Perfectionist",
+  "tag": "DEF-6_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often had a girl look at a drawing, an outfit or {WITCH_NAME} herself, then lit every part the girl disliked, and once the girl agreed, changed each part until none glowed. Her roommate had grown up in a lighthouse and read every evening at the fountain by her phone's light.",
+          "One evening one of the girls on the second-floor hall took a photo of the small light at the fountain, and soon after, {WITCH_NAME} joined them up there. Just before lockup the light went out. {WITCH_NAME} and another girl went down and found her roommate strangled with her own scarf, her book open on the ground and her phone dark in her pocket. Everyone believed the roommate had read until she switched off the light herself, and that she had been killed after that, while {WITCH_NAME} was upstairs.",
+          "At the trial, the girl who took the photo enlarged it. It showed light lying in patches on the pages, and no phone near the book. A phone would light the whole page, but glowing patches came from {WITCH_NAME}'s Magic. At the fountain, {WITCH_NAME} had asked her roommate to look at the book, lit the parts her roommate disliked, strangled her, and tucked the dark phone into the roommate's pocket; later, from upstairs, she let the glow fade.",
+          "Back home, for six winters, her stepmother led the choir and after each concert hugged every singer but her, and never said why. In the prison, when a girl looked at {WITCH_NAME} and her long hair glowed, {WITCH_NAME} cut it short. After that her roommate looked at other girls' drawings and outfits, and nothing lit, but she shut her eyes whenever asked to look at {WITCH_NAME}. That last evening {WITCH_NAME} asked again, and her roommate shut her eyes and said nothing.",
+          "The day the hair came off, her roommate had told that girl in private, \"I won't help her cut away more of herself.\""
+        ],
+        "epitaph": "The one girl who would not look at her saw nothing in her to fix.",
+        "epithet": "The Fault No One Named",
+        "execution": [
+          "A tall wooden frame rose, with a great lamp behind a round glass lens. Iron bands held her upright, facing it. The lamp was lit, and the lens gathered its light into one small bright spot on her chest that burned through her dress and into her."
+        ],
+        "magic": {
+          "name": "Lamp of Dislike",
+          "text": "She can make anything someone looks at glow wherever they dislike it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

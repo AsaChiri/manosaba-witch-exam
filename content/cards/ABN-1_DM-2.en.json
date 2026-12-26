@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Doomer",
+  "tag": "ABN-1_DM-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when her roommate asked to see her Magic, {WITCH_NAME} made her roommate's hand invisible in front of the other girls, then brought it back into sight.",
+          "One day, with the curtains drawn, she watched a film with several girls in the recreation room. Near the end, a girl crossed the courtyard and saw no one. When the film ended, she stepped out into the second-floor hall, and the girl beside her looked down and saw {WITCH_NAME}'s roommate lying strangled on the stones beside the path. The other girls believed someone had killed the roommate after the girl crossed the courtyard, while {WITCH_NAME} was at the film.",
+          "At the trial, a girl showed a photo she had taken as the body was lifted: the stones under it were wet, and those around it were dry. The body had lain there since early morning, when the dew was still on the stones, and the girl who crossed the courtyard had not seen it; only {WITCH_NAME} was known to be able to make a girl invisible.",
+          "Early that morning she had strangled her roommate there and made the body invisible where it lay. After the film, from the second-floor hall, she brought it back into sight.",
+          "As a child, long before she came to the prison, she had lived in a lighthouse, and every evening the harbour master's daughter climbed up to watch the lamp come on with her. The daughter came less often each week, and by spring she had stopped coming, without ever saying she was going to stop.",
+          "In the prison, {WITCH_NAME} and her roommate ate breakfast side by side every morning, until one week her roommate stopped coming and, when asked why, said, \"It's nothing.\" Early one morning {WITCH_NAME} followed her roommate to the courtyard, where the roommate slipped something into her own pocket and told her to go back to bed. She made up her mind not to watch her roommate drift away a little at a time.",
+          "What her roommate had hidden was a handkerchief. Every morning in the courtyard, she had been sewing a lighthouse onto it for {WITCH_NAME}."
+        ],
+        "epitaph": "Every morning her roommate walked away, only to sew a lighthouse to bring back to her.",
+        "epithet": "The Keeper Who Said Goodbye First",
+        "execution": [
+          "An iron lighthouse as tall as the trial court rose from the execution stand, with a narrow iron stair winding around the outside. An iron chain around her waist pulled her up the stair, and each step folded into the wall behind her. At the top, she knocked on the iron door of the lamp room, and it stayed shut. The chain let go, the step under her feet folded away, and she fell headfirst toward the iron floor at the foot of the lighthouse."
+        ],
+        "magic": {
+          "name": "Invisibility",
+          "text": "She can make anyone invisible, then bring them back into sight whenever she likes."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

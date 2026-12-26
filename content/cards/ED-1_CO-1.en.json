@@ -10,6 +10,29 @@
     {
       "fields": {
         "crime": [
+          "Taught behind a puppet stage to stay unseen, {WITCH_NAME} hid in a thin haze of her breath whenever a girl looked closely at her. Only her roommate, who had been raised in a house where her aunt cared for the sick, ever reached through the haze to feel her forehead.",
+          "When she caught a cough, it kept the roommate up at night, and the roommate began nodding off over meals.",
+          "One morning a girl passing their cell saw it full of white fog. Later another girl found the roommate drowned, face down in the shower-room washtub where the roommate washed her clothes each morning. The prisoners believed she had dozed off over it while {WITCH_NAME} lay sick in bed.",
+          "At the trial, the girl behind {WITCH_NAME} saw grey ash on the back of her nightdress.",
+          "On the morning of the drowning, after waking alone again, {WITCH_NAME} had filled the cell with fog and followed her roommate to the shower room. There she held the roommate's face under the water until the girl went still, then slid down the garbage chute into the cold incinerator, pushed up its lid and went back to bed.",
+          "Years before, when she lay sick in her mother's puppet-show wagon and begged her to stay, her mother said, \"Sleep, and you'll be well by the show,\" and went out to the stage.",
+          "In the prison, when her cough came, three evenings running she asked her roommate to stay, and each time the roommate said, \"Sleep,\" and stepped out until lockup, leaving her to rest the way the sick were left in the house where the roommate's aunt cared for them."
+        ],
+        "epitaph": "Only one girl ever looked for her in the fog, and that girl walked away.",
+        "epithet": "The Daughter Always Told to Sleep",
+        "execution": [
+          "A narrow wooden sickbed rises with {WITCH_NAME} strapped to it, and over it hangs a wooden puppet of a woman, twice a girl's height, on long strings. The strings jerk, and its hands draw a blanket up to {WITCH_NAME}'s chin, then lay a large pillow over her face and press down as the strings pull tight and hold."
+        ],
+        "magic": {
+          "name": "Whiteout Breath",
+          "text": "She breathes out a thick white fog that fills the air around her."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "{WITCH_NAME} drew in charcoal and gave her drawings to a lighthouse keeper's daughter, and after each one she scrubbed her hands until they looked clean. When the girl asked to see her Magic, {WITCH_NAME} made her unnoticed in the dining hall, and the others looked right past her as she took their cups, until it wore off and she stood there holding them.",
           "One evening, as a film ended, the girl ran out of the recreation room first, and the girls behind her saw her fall the length of the empty stair, hit her head on the entrance hall floor and die. They believed she had tripped running down alone.",
           "At the trial, one girl pointed out two faint grey handprints side by side on the back of the dead girl's white cardigan; they showed that someone had pushed her at the top of the stair. The grey was charcoal, which only {WITCH_NAME} drew with. No one had seen anyone on the stair, so whoever pushed her had gone unnoticed, the way {WITCH_NAME}'s Magic can make a girl go unnoticed.",

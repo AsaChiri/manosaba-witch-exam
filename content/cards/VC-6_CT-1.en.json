@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Caretaker",
+  "copingSub": "CT-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-6",
+  "style": "Caretaker",
+  "tag": "VC-6_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners often saw things slip from {WITCH_NAME}'s fingers and fly into the hands of girls who needed them. Her roommate had grown up in the mountains, and whenever snow lay in the courtyard, she went out to sit by the fountain. The roommate slept badly and took the sleeping drug to get to sleep.",
+          "One snowy afternoon, two girls crossing the courtyard found the roommate dead by the fountain, an empty cup in her hands and only her own footprints in the snow. In the medical room, the bottle of sleeping drug was nearly empty. Everyone believed she had put too much of it in her tea and fallen asleep in the cold.",
+          "At the trial, one girl said she had seen a line of tea stains running across snow where no one had walked, from the wall below the second-floor hall out to the fountain. The tea had come through the air, and only {WITCH_NAME}'s Magic sent things flying into girls' hands.",
+          "She had stirred many doses of the sleeping drug into a cup of tea. That afternoon, once the snow had stopped, she let go of the cup at the upper railing, and it flew across the courtyard into the hands of her roommate, who was sitting in the cold by the fountain. The roommate drank the tea, fell asleep and never woke.",
+          "As a child, long before she came to the prison, she was walking home through a storm, holding her best friend's hand, when lightning struck the friend dead and left {WITCH_NAME} without a scratch.",
+          "In the weeks before the snow, her roommate cried at night, and she lay awake watching her. Then the roommate hung a sheet along her bunk. She went to the warden and asked to be moved to another cell, saying that behind the sheet her roommate might turn into a witch without her seeing it. The warden only answered that no one changes cells.",
+          "The roommate had hung that sheet for her. Pinning it up, she had said, \"You haven't slept in weeks because of me. Stop watching me and sleep.\""
+        ],
+        "epitaph": "Everything she ever let go of found someone who needed it, except her fear.",
+        "epithet": "The Lookout After the Lightning",
+        "execution": [
+          "A tall frame rose from the execution stand, a great curved blade hanging from its top on a long arm. Guards strapped her on her back to a table beneath it. The blade began to swing above her, dropping lower with every pass, and she watched it come, swing after swing. On the last pass, it swept across her chest."
+        ],
+        "magic": {
+          "name": "Into Needing Hands",
+          "text": "Whatever she lets go of flies on its own into the hands of whoever needs it most."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
