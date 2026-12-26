@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Self-Reliant",
+  "tag": "ALN-7_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate started a play in the recreation room with her and three other prisoners, and {WITCH_NAME} swept the room clean with one stroke of a broom. The backdrop sketch showed a supper table with five chairs.",
+          "With the show near and {WITCH_NAME} sick, the roommate cut {WITCH_NAME}'s part and took the fifth chair out of the sketch.",
+          "At lunch one day the roommate said, \"I'll stay in the recreation room through supper and color the whole backdrop.\" {WITCH_NAME} was with the others from supper on, until a cast member found the roommate dead under the finished backdrop, a chair beside her. Everyone believed she had colored all evening and fallen as she finished.",
+          "At the trial, a cast member pointed to the table on the backdrop: it had five chairs. Only {WITCH_NAME}, who had stayed away, still knew the first sketch. Coloring the backdrop by hand would take hours, and she was out of sight only before supper, but anything she started, she finished in an instant.",
+          "That evening, as the roommate stood on a chair taping blank paper high on the wall, {WITCH_NAME} pushed the chair over, and the roommate fell and struck her head. {WITCH_NAME} took a pen, colored the backdrop from memory in an instant, and went to supper.",
+          "At boarding school, before she came to the prison, she had come back from the infirmary to find the four girls in her room with their chairs pulled together and none left for her. \"We didn't think to keep your place,\" one said.",
+          "Here, the roommate gave her the youngest sister's part and rehearsed it with her every night. When {WITCH_NAME} fell sick, the roommate stayed by her bunk until {WITCH_NAME} said, \"Go, don't wait for me.\" Once she was well, the roommate told her, \"It's for four now. You can pull the curtain.\" She never went back.",
+          "While she lay sick, the roommate had told the cast, \"She said not to wait for her.\""
+        ],
+        "epitaph": "She could finish anything alone, but all she wanted was someone to keep her chair.",
+        "epithet": "The Fifth Chair No One Kept",
+        "execution": [
+          "A giant hourglass rises from the execution stand, its top bulb full of sand and its bottom bulb empty. {WITCH_NAME} is shut inside the lower bulb. The narrow neck opens wide, and all the sand drops at once onto her head and shoulders and fills her bulb to the top, over her head. Then the glass is still."
+        ],
+        "magic": {
+          "name": "Instant Finish",
+          "text": "Any task she starts, she can finish in the blink of an eye."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -25,6 +25,14 @@
         ]
       }
     },
+    "ABN|Catastrophizer": {
+      "coping": {
+        "auto": "CA-3"
+      },
+      "origin": {
+        "auto": "ABN-10"
+      }
+    },
     "ABN|Clinger": {
       "coping": {
         "auto": "CL-2"
@@ -52,6 +60,14 @@
         "auto": "ABN-1"
       }
     },
+    "ABN|Doomer": {
+      "coping": {
+        "auto": "DM-3"
+      },
+      "origin": {
+        "auto": "ABN-1"
+      }
+    },
     "ABN|Fantasist": {
       "coping": {
         "auto": "FA-1"
@@ -66,6 +82,14 @@
       },
       "origin": {
         "auto": "ABN-9"
+      }
+    },
+    "ABN|Performer": {
+      "coping": {
+        "auto": "P-2"
+      },
+      "origin": {
+        "auto": "ABN-1"
       }
     },
     "ABN|Pleaser": {
@@ -214,7 +238,10 @@
         "auto": "DT-2"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-10"
+        ]
       }
     },
     "ALN|Doomer": {
@@ -222,7 +249,10 @@
         "auto": "DM-3"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-2"
+        ]
       }
     },
     "ALN|Fantasist": {
@@ -235,10 +265,16 @@
     },
     "ALN|Performer": {
       "coping": {
-        "auto": "P-2"
+        "options": [
+          "P-2",
+          "P-3"
+        ]
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-4"
+        ]
       }
     },
     "ALN|Pleaser": {
@@ -280,7 +316,8 @@
       "origin": {
         "options": [
           "ALN-1",
-          "ALN-5"
+          "ALN-5",
+          "ALN-7"
         ]
       }
     },
@@ -350,7 +387,8 @@
           "DEF-3",
           "DEF-6",
           "DEF-7",
-          "DEF-8"
+          "DEF-8",
+          "DEF-11"
         ]
       }
     },
@@ -380,6 +418,7 @@
       "origin": {
         "options": [
           "DEF-1",
+          "DEF-6",
           "DEF-8"
         ]
       }
@@ -392,7 +431,10 @@
         ]
       },
       "origin": {
-        "auto": "DEF-8"
+        "options": [
+          "DEF-6",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Performer": {
@@ -468,6 +510,14 @@
         "auto": "DEF-6"
       }
     },
+    "DEF|Striker": {
+      "coping": {
+        "auto": "ST-2"
+      },
+      "origin": {
+        "auto": "DEF-1"
+      }
+    },
     "DEF|Watcher": {
       "coping": {
         "auto": "WT-3"
@@ -529,6 +579,7 @@
         "options": [
           "ED-1",
           "ED-5",
+          "ED-6",
           "ED-9"
         ]
       }
@@ -540,6 +591,7 @@
       "origin": {
         "options": [
           "ED-1",
+          "ED-2",
           "ED-4",
           "ED-6"
         ]
@@ -666,7 +718,10 @@
     },
     "FAI|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
         "options": [
@@ -777,7 +832,10 @@
         "auto": "TR-1"
       },
       "origin": {
-        "auto": "FAI-1"
+        "options": [
+          "FAI-1",
+          "FAI-2"
+        ]
       }
     },
     "MB|Avenger": {
@@ -849,7 +907,11 @@
     },
     "MB|Self-Reliant": {
       "coping": {
-        "auto": "SR-1"
+        "options": [
+          "SR-1",
+          "SR-2",
+          "SR-4"
+        ]
       },
       "origin": {
         "options": [
@@ -942,7 +1004,8 @@
       "coping": {
         "options": [
           "DP-1",
-          "DP-2"
+          "DP-2",
+          "DP-3"
         ]
       },
       "origin": {
@@ -1078,7 +1141,10 @@
         "auto": "SS-2"
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-8"
+        ]
       }
     },
     "VC|Thrill-Seeker": {
@@ -1100,12 +1166,9 @@
   },
   "redirect": {
     "ABN|Caretaker": "ABN|Pleaser",
-    "ABN|Catastrophizer": "ABN|Watcher",
     "ABN|Concealer": "ABN|Avoider",
-    "ABN|Doomer": "ABN|Ruminator",
-    "ABN|Performer": "ABN|Avenger",
     "ABN|Self-Punisher": "ABN|Ruminator",
-    "ABN|Sovereign": "ABN|Avenger",
+    "ABN|Sovereign": "ABN|Performer",
     "ABN|Striker": "ABN|Wall-of-Anger",
     "ALN|Avenger": "ALN|Wall-of-Anger",
     "ALN|Catastrophizer": "ALN|Ritualist",
@@ -1120,10 +1183,9 @@
     "DEF|Clinger": "DEF|Pleaser",
     "DEF|Detacher": "DEF|Self-Soother",
     "DEF|Resigned": "DEF|Self-Punisher",
-    "DEF|Striker": "DEF|Avenger",
     "DEF|Thrill-Seeker": "DEF|Self-Soother",
     "DEF|Trickster": "DEF|Avenger",
-    "DEF|Wall-of-Anger": "DEF|Avenger",
+    "DEF|Wall-of-Anger": "DEF|Striker",
     "ED|Catastrophizer": "ED|Watcher",
     "ED|Clinger": "ED|Caretaker",
     "ED|Depender": "ED|Caretaker",

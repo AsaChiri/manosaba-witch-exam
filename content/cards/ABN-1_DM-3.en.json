@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Doomer",
+  "tag": "ABN-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew {WITCH_NAME}'s Magic: once, when a prisoner went missing, she pointed toward the lake, and the others found the girl there.",
+          "Her roommate had taken to sitting alone every evening under a tree in the courtyard, where the leaves hid her from the second-floor hall. One evening after dark, a prisoner crossing the courtyard found her dead on the far side of the tree from her usual seat, her head crushed by a dead branch. Above her the tree had a freshly broken stub, and the girls believed the dead branch had snapped off and fallen on her.",
+          "At the trial, one prisoner said she had seen grey moss from the branch smeared on the outer side of the upper railing, a little along from the stub, right above where the roommate died. So the branch had not fallen from the tree but had been pushed over the railing there. In the dark under the leaves, no one could have seen the roommate or guessed she had moved, so whoever dropped it knew where she was by a Magic like {WITCH_NAME}'s.",
+          "{WITCH_NAME} had leaned out over the railing, snapped off the dead branch and pushed it over onto her roommate's head.",
+          "Years before, as a little girl, she used to play hide-and-seek with her best friend, and she was always the one who did the seeking. One evening she searched until it grew dark, and only then did her friend's mother tell her that her friend had gone home long before. After that, her friend played with other girls and never said a word to her. From then on, she dropped every friend before the friend could drop her. In the prison she let only her roommate close, because roommates were never parted.",
+          "On the evening of the death, {WITCH_NAME} followed her roommate down to the tree and asked why she sat there alone. The roommate said only, \"Don't come looking for me.\" Shut out with no reason by the one girl she could not drop, {WITCH_NAME} made up her mind to be rid of her roommate.",
+          "The roommate had grown up on a fever ward, where the sick were kept away from the healthy. One night a dark mark had appeared on her arm, and every evening since, she had sat apart under the tree with her sleeve pulled down over it."
+        ],
+        "epitaph": "She could always find where they had gone, but never why.",
+        "epithet": "The Seeker Left in the Dark",
+        "execution": [
+          "A ring of tall iron cupboards rose from the floor of the trial court, and in the middle stood an iron figure holding a long spear. She was locked inside one of the cupboards, in the dark. The figure turned from cupboard to cupboard and drove its spear through each door, one after another. Then the spear came through her door and into her chest."
+        ],
+        "magic": {
+          "name": "Finder's Sense",
+          "text": "She always knows exactly where anyone is, even when they are out of sight."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

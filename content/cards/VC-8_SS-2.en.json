@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Self-Soother",
+  "tag": "VC-8_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The other prisoners were used to seeing {WITCH_NAME} wrap herself in pitch darkness with her Magic whenever she wanted to sleep. Her roommate spent every afternoon sitting alone under an old tree in the forest.",
+          "One night a storm left dead branches under the trees. The next afternoon, a prisoner found the roommate dead under the old tree, a thick dead branch by her head. Everyone believed a branch from the storm had fallen on her as she sat there.",
+          "At the trial, the girl who found her said that around the body the little leaves that grow in threes had been folded shut, while those a few steps off were open. Those leaves fold shut in the dark, and only {WITCH_NAME} could make it dark in the middle of the afternoon.",
+          "That afternoon she had picked up a thick dead branch by the old tree and made the place pitch dark. In the dark her roommate began again to tell her which way to run, and {WITCH_NAME} hit her on the head with the branch, right where the voice was coming from. Then she sat beside her in the dark for a long while.",
+          "Long before the prison, when she was small, her father would turn off her light each night and make her say how she would get out if an earthquake brought the house down. One night she asked him to tell her instead that nothing would happen. He said he couldn't promise that, and made her say it again. No earthquake ever came, and she learned to go numb in the dark until she fell asleep.",
+          "In the prison, her roommate told her every night that nothing would happen and that she should sleep. After the roommate looked at pictures of girls turning into witches, she told {WITCH_NAME} each night which way to run if she herself ever turned into one. When {WITCH_NAME} asked for the old words back, the roommate said she couldn't promise that. Every night after that, even when {WITCH_NAME} had made it dark, the roommate kept telling her the way so that she would remember it."
+        ],
+        "epitaph": "All she wanted was one voice in the dark to say nothing would happen.",
+        "epithet": "The Bedtime Without a Promise",
+        "execution": [
+          "An iron bed rises from the execution stand. She is laid on it, and iron bands close over her wrists and ankles. Above her, a quilt of lead sheets comes down on chains and settles over her from her feet to her chin; it presses her chest flat and tucks her in for good."
+        ],
+        "magic": {
+          "name": "Nightfall",
+          "text": "She can wrap the space around her in pitch darkness, like a sudden night."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
