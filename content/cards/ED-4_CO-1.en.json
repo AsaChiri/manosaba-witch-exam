@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Concealer",
+  "tag": "ED-4_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME} got up from her seat, she used her Magic to leave a copy of herself sitting in it to keep her place, and by the time she was out the door the copy was gone. She told the others that her copy couldn't last once she left the room, so no one ever asked her to leave one behind as a cover. Every evening in the library, another girl read a book aloud to her, and she sat still and listened.",
+          "One evening the girl who read to her went down to her own cell to fetch the book they were reading. Whenever the girls reading in the library looked up that evening, they saw {WITCH_NAME} in her usual seat. Later that night, a prisoner on her way down to bed found the reader dead at the foot of the basement stairs, with the book lying beside her. Everyone believed she had slipped on the stairs and fallen on her own.",
+          "At the trial, a prisoner opened the dead girl's clenched hand and found a glass bead in it. Beads just like it were sewn all over {WITCH_NAME}'s sleeves, and one was missing from a cuff. The reader had grabbed at that sleeve as she fell, so {WITCH_NAME} had been on the stairs with her, and the girl in the library chair had been only her copy, still sitting there long after she had gone. That evening she had waited at the top of the stairs, and when the reader came up with the book in her arms, {WITCH_NAME} pushed her down.",
+          "When she was eight, she had sat through her father's funeral without a tear, though she wanted to scream. Afterward her aunts hugged her, told her how calm and good she had been, and asked her nothing.",
+          "A few evenings before the fall, the reader came to a chapter in which a girl's father dies. {WITCH_NAME} slipped behind a shelf to cry where the reader wouldn't see, and left her copy in her seat. The reader looked up at the copy, smiled, and said, \"You never cry at sad parts. I like that about you.\""
+        ],
+        "epitaph": "She left a copy of herself in every room, hoping someone would one day miss the girl who had gone.",
+        "epithet": "Her Own Stand-In",
+        "execution": [
+          "A ring of eight chairs rises from the execution stand. Porcelain dolls in beaded dresses like hers sit in seven of them, and {WITCH_NAME} is strapped into the eighth. At the center of the ring, a long blade begins to swing round at the height of their necks. It takes off the dolls' heads one after another, then comes round to the eighth chair and cuts into her neck."
+        ],
+        "magic": {
+          "name": "Body Double",
+          "text": "When she walks away, she can leave a still, lifelike double of herself where she was."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

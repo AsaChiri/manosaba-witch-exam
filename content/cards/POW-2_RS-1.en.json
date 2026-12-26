@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Resigned",
+  "copingSub": "RS-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Resigned",
+  "tag": "POW-2_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night, afraid she might turn into a witch in the dark, {WITCH_NAME} lay down on the lower bunk of her cell and used her Magic to fall into a sleep where nothing could hurt her, and every morning her roommate woke her. Once, a heavy book slipped from her roommate's hands on the upper bunk and landed on her sleeping face. It left no mark, and she never stirred. Her roommate told everyone about it.",
+          "Then one morning a girl stopped by the cell and found the roommate dead on the stone floor, tangled in her blanket, her head broken open. {WITCH_NAME} slept on under her own blanket until the girl shook her awake. Everyone believed the roommate had rolled off the upper bunk in her sleep while {WITCH_NAME} slept safely through it.",
+          "At the trial, the girl who had woken her said that the roommate's blood had spotted {WITCH_NAME}'s sheet under her blanket, but not the blanket itself. The blood could only have reached the sheet if the blanket was thrown back when the roommate fell.",
+          "In the night, {WITCH_NAME} had got up and pulled her sleeping roommate head first off the upper bunk onto the floor, then lain back down, pulled her blanket over herself and put herself to sleep.",
+          "Long before the prison, her father had decided everything she did, and he always said it was to keep her safe. When she was twelve, she climbed a pear tree for the first time, and the next day he cut it down so that she would never fall.",
+          "The evening before the roommate died, she told the other girls she would swim with them in the lake in the morning. Her roommate let her sleep, and she woke only when the swimmers came back with wet hair. When she asked to be woken next time, her roommate said, \"I will wake you when it is safe for you.\"",
+          "Her roommate had let her sleep because {WITCH_NAME} had once told her she could not swim."
+        ],
+        "epitaph": "Just once, she wanted to wake when she chose.",
+        "epithet": "The Sleeper Who Waited to Be Woken",
+        "execution": [
+          "A bed rose from the execution stand with her lying on it and a blade hanging above her. The blade began to swing back and forth over her, a little lower with each pass. The straps on her wrists hung loose, but she lay still, her eyes on the door of the court. Then the blade swept across her chest."
+        ],
+        "magic": {
+          "name": "Safe Sleep",
+          "text": "She can fall into a sleep where nothing can hurt her, until someone wakes her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

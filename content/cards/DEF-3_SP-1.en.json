@@ -1,0 +1,57 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Punisher",
+  "tag": "DEF-3_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening after dinner, {WITCH_NAME} took a hard green apple from her roommate and turned it ripe and sweet in her hand while the others watched.",
+          "Then the apples stopped. Her roommate went out alone each evening to water a seed at the foot of a tree in the courtyard, and one night at dinner the roommate slipped a hard green apple into her own pocket.",
+          "After dinner came a crash. The others ran into the courtyard and found the roommate dead under the fallen tree. Its trunk had snapped at a black, rotten patch about waist-high, and they took it for an old tree that had rotted through.",
+          "At the trial, a girl who had pulled the roommate from under the tree showed the court the apple from the dead girl's hand, now soft and ripe. It had been hard and green at dinner, and only {WITCH_NAME}'s touch was known to ripen one. And wood rots up from wet ground, yet the trunk was sound from its soaked foot up to the rot, which sat just where a hand would rest. Rot is only ripening that keeps going.",
+          "That night, while her roommate knelt at the foot of the tree, {WITCH_NAME} had stood behind it where the roommate could not see her and rotted the trunk through until it came down on the roommate. Then she took the green apple from the dead girl's pocket, ripened it and closed the dead girl's hand around it.",
+          "Long before the prison, {WITCH_NAME} had been raised by her older sister, and every night they slept holding hands. A man came courting her sister every evening, and when {WITCH_NAME} was nine, she told her sister, \"I hope he falls in the river.\" Her sister said, \"I won't sleep beside a girl who wishes a man dead,\" and for a month slept with her back to her.",
+          "In the prison, when she and her roommate were alone, {WITCH_NAME} told her, \"My touch doesn't ripen things. It rots them. I just stop early.\" Her roommate took her bare hand. Then the roommate planted an apple seed on their windowsill and watered it morning and evening. One evening the roommate stayed with the sprout instead of going to dinner, and {WITCH_NAME} said, \"I wish that thing would die,\" then, \"I'm a wicked girl.\" A week later the sprout lay black and soft at the root, though {WITCH_NAME} had never touched it, and her roommate said, \"You rotted it,\" and pulled her hand away."
+        ],
+        "epitaph": "Every ripe thing is only rot that someone stopped in time.",
+        "epithet": "The Ripener Whose Touch Was Rot",
+        "execution": [
+          "A clay flowerpot taller than a girl rose from the execution stand, full of black earth, and {WITCH_NAME} stood in it, buried to her chest. An iron watering can as big as a cart tipped over the pot and began to pour. The earth around her turned to mud, and the water rose over her mouth and nose. The can kept pouring long after the pot overflowed."
+        ],
+        "magic": {
+          "name": "Rotting Touch",
+          "text": "Anything she touches, from fruit to wood, softens and rots under her hand."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, a lighthouse keeper's daughter, had knotted old towels into a rope, hung it from the tallest tree, and climbed it every evening to watch the lake. She had never grown anything, so she saved the pips from her apple. She also asked to see {WITCH_NAME}'s Magic. {WITCH_NAME} glared at the core, and in front of the other girls it went black and soft.",
+          "The roommate planted the pips in cups of earth in their cell and watered them every morning and night, until one morning the seedlings lay black and rotten at the stem. {WITCH_NAME} said she hadn't used her Magic on them, but her roommate hugged her in front of the other girls and said, \"You were only cross. I forgive you.\"",
+          "One evening the girls found the roommate dead under the tree, her rope torn at the top knot. It had hung there through weeks of rain, and they believed it had simply worn through.",
+          "At the trial, one girl looked closely at the torn knot and found it black and soft, while the rest of the rope was only grey and worn. The girls believed that only {WITCH_NAME}'s glare could rot something like that, as it had rotted the apple. Besides, her roommate had already forgiven her for the seedlings. Before anyone could accuse her, she said she had wished the rope would break and had rotted it. She never showed anyone the message her roommate had sent her from the top of the rope.",
+          "Years before, when she was nine, she scowled at her little sister while her father, a photographer, took the family portrait. He believed a cross look harmed whoever it fell on, so he made her beg her sister's pardon in front of the whole family. After that, whenever she felt cross, she was the first to tell everyone that she was a bad girl.",
+          "In the prison, whenever she frowned and called herself a horrid girl, her roommate laughed and told her she was the kindest girl there. Then one night her roommate spilled a cup of water over {WITCH_NAME}'s sketchbook, and {WITCH_NAME} frowned at the cups of earth. By the next morning, the seedlings had rotted from too much water.",
+          "On that last evening, she read her roommate's message and wrote in her sketchbook, \"I hope it breaks.\" The message said, \"The top knot has gone black with mildew, not your glare this time, so I'm coming down to retie it.\""
+        ],
+        "epitaph": "No one ever told her that a scowl is only a face.",
+        "epithet": "Her Own First Accuser",
+        "execution": [
+          "A great wooden box camera on three tall legs rose from the execution stand, its lens turned on her and a black cloth hanging from its back. Iron clamps held her standing before the lens, the way a girl stands for her portrait. The black cloth slid off the back of the camera and fell over her head, and a cord sewn into its edge drew tighter and tighter around her neck. The shutter clicked once."
+        ],
+        "magic": {
+          "name": "Rotting Glare",
+          "text": "Whatever she glares at starts to rot, turning black and soft right before your eyes."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
