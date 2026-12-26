@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Striker",
+  "tag": "DEF-3_ST-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl told {WITCH_NAME} to say sorry for saying a rude word, and {WITCH_NAME} became a huge fanged monster and roared until the girl ran away. From then on every girl feared her except her roommate, the eldest of seven children, who braided {WITCH_NAME}'s hair each morning.",
+          "After a night of rain, she told the girls her roommate had not come back. They found her dead in the forest, one foot caught under a root and her head on a stone, and believed she had tripped.",
+          "At the trial, a girl showed everyone a photo she had taken of a puddle behind the body. It was shaped like a clawed foot too big for any girl, and they had all seen {WITCH_NAME} become such a monster.",
+          "As that monster, she had struck her roommate on the head. Then, in the dusk, she changed back, laid the dead girl's head against the stone, pushed the girl's foot under the root and brushed earth over the footprints.",
+          "Years before, at the age of eight, she had laughed when the little girl next door got her kite caught in a tree, and her mother had made her say sorry, telling the children watching that her daughter had a wicked heart. After that she grew so fierce that no child dared cross her.",
+          "At supper on the evening of the death, {WITCH_NAME} told a girl who took the last apple that she hoped it would choke her, and the girl cried. Her roommate told her in front of everyone that she had hurt the girl and must say sorry.",
+          "That evening she followed her roommate into the forest and turned into the monster to make her take back what she had said. Her roommate looked up at it and told it again, as she would a little sister, to say sorry."
+        ],
+        "epitaph": "No one ever told her a girl can be cross and still be good.",
+        "epithet": "The Monster Who Would Not Say Sorry",
+        "execution": [
+          "A small iron cage, just big enough for a girl, rose with {WITCH_NAME} locked inside. As the spectators crowded to the bars, she became the monster and roared at them. She tried to change back, but her Magic did not answer. Her body swelled against the bars, which did not bend, and they sank deeper and deeper into her chest."
+        ],
+        "magic": {
+          "name": "Monster Within",
+          "text": "She can turn herself into a huge, fearsome monster and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

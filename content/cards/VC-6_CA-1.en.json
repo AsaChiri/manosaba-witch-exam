@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-6",
+  "style": "Catastrophizer",
+  "tag": "VC-6_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who had once walked the tightrope in a circus with no net. One afternoon the tightrope walker was balancing on the upper railing when {WITCH_NAME} pictured her falling. A moment later the tightrope walker slipped and dropped into the courtyard, but she stood up without a scratch. {WITCH_NAME} told the girls who had watched that her Magic kept safe anyone she pictured getting hurt.",
+          "A few weeks later the prisoners heard a crash from the lounge. They ran in and found that a heavy metal shield that had hung on the wall was lying by a sofa, with the tightrope walker dead beside it and {WITCH_NAME} sitting next to her without a mark. Everyone believed the shield had come down by itself and struck only the tightrope walker.",
+          "At the trial, one prisoner found strands of {WITCH_NAME}'s hair caught in a dent on the shield's rim. The shield had hit her head too and left no bruise, so she must have pictured a weight falling on her.",
+          "The two girls had been sitting close together on the sofa under the shield when its hook broke, and the shield came down on both their heads. A notebook in their cell could have cleared her, but she kept it from the court. Seeing her unhurt beside a dead girl, the court decided she had foreseen the shield's fall and pulled it down onto the tightrope walker.",
+          "It had all begun years earlier, when she was a little girl. One night an earthquake brought a roof beam down onto the bed she shared with her twin sister, and the beam killed her sister but left her untouched. Afterwards she slept on her sister's side, and every morning from then on she wrote down in a notebook every harm she could picture coming to herself or to whoever shared her room.",
+          "After the fall from the railing, the tightrope walker came to her and said, \"I've never had a net, and I'm not getting one now. Stop picturing me getting hurt.\" She had no friend but the tightrope walker. The next morning she opened the notebook and crossed out every line about her roommate."
+        ],
+        "epitaph": "Twice the weight fell on the girl at her side; the last time, she did not step out from under it.",
+        "epithet": "The Twin the Beam Missed",
+        "execution": [
+          "A tall glass column rises from the execution stand around {WITCH_NAME}. Sand starts to pour in from the top. It climbs past her knees, her waist and her chest while she watches it come. It covers her mouth, then her nose, then the top of her head, and the column stands full and still."
+        ],
+        "magic": {
+          "name": "Pictured Harm",
+          "text": "Anyone she pictures getting hurt comes through unharmed when that harm actually comes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

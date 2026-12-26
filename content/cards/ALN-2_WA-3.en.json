@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-2_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when some girls in the prison mocked {WITCH_NAME}, she turned into fire and drove them off, and her clothes burned away.",
+          "Every Monday after lunch, a barber's daughter cut her four friends' hair in the shower room while {WITCH_NAME} sat by the door. One Monday, {WITCH_NAME} and the four left the barber's daughter there sweeping up the hair. That evening the girls found the scissors by the garbage chute and the barber's daughter's burned body in the incinerator. They believed she had slipped down the chute while pushing the hair in, and burned when the incinerator ran that afternoon.",
+          "At the trial, a girl shone her phone light into the chute and saw singed hair stuck inside it. Something burning had passed through the chute itself, and only {WITCH_NAME} had ever been seen to turn into fire.",
+          "After the four had gone, she had pushed the barber's daughter down the chute, taken off her own clothes and followed her down as fire. In the incinerator she burned the dazed girl, then rose back up the chute, thinking it would be blackened anyway when the incinerator ran that afternoon.",
+          "Years before the prison, she and her mother had joined a travelling theatre troupe whose families had toured together for a long time. For three years the troupe's children ate supper around one campfire, and they fell silent whenever she sat down.",
+          "In the prison she snapped at everyone. Only the barber's daughter, used to grumbling men in her mother's shop, kept sitting with her at meals.",
+          "Then, on the Monday before she died, the barber's daughter gave each of the four a ribbon but gave none to {WITCH_NAME}, who watched from the door as they tied them on.",
+          "Where {WITCH_NAME} could not hear, the barber's daughter had already told the four why: anything they put on {WITCH_NAME} would only burn."
+        ],
+        "epitaph": "She burned so no one could come close, and never forgave them for staying away.",
+        "epithet": "The Fire Outside the Circle",
+        "execution": [
+          "A narrow glass bell rises on a chain above {WITCH_NAME}. It drops over her, and its rim strikes the floor around her feet, the glass pressing against her shoulders and her back. She turns into fire and beats on the glass. Her flame fills the bell, shrinks to a small blue glow, and goes out."
+        ],
+        "magic": {
+          "name": "Living Flame",
+          "text": "She can turn her whole body into living fire, and then back into herself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
