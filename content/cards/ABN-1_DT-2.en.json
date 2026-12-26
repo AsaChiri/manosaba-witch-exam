@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Detacher",
+  "copingSub": "DT-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Detacher",
+  "tag": "ABN-1_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, a cup thrown in a quarrel flew at {WITCH_NAME} and curved around her while she went on eating without looking up.",
+          "One evening in heavy rain, the girl who grew seedlings in the flower field left the lounge to cover them. Soon after, {WITCH_NAME} left too, saying she was going to the medical room, and later she walked back in clean and dry.",
+          "The next morning, two girls found the seedling girl drowned face down in a flooded furrow beside her plants, her hands caked with mud. Everyone believed she had slipped in alone, since no one could have gone out in that rain and come back dry.",
+          "At the trial, a girl spotted streaks of dried mud left by fingers on the back of {WITCH_NAME}'s black coat. Only the dead girl's hands had been in that mud, so she must have grabbed {WITCH_NAME} out in the rain. Yet {WITCH_NAME} had come back dry, so the rain must have passed her by, just as the cup had.",
+          "Out in the field, {WITCH_NAME} had asked the girl once more what she herself had done wrong. When the girl turned away without a word, {WITCH_NAME}, untouched by rain or mud, pushed the girl's face into the flooded furrow and held it there while the girl's hand clutched at the back of {WITCH_NAME}'s coat.",
+          "Years before, as a child, she knocked on her bedroom wall every night, and the girl next door always knocked back. Then one night no knock came. She kept knocking every night for a month, until she heard the girl tell someone she had moved her bed away from that wall long before.",
+          "In the prison, she and the seedling girl chatted on their phones every night until they fell asleep. Then one night her friend stopped answering, and after that she turned away whenever {WITCH_NAME} came near. When {WITCH_NAME} asked what she had done, her friend said, \"Nothing,\" and walked off. For days {WITCH_NAME} tried not to look at her, and couldn't.",
+          "She never knew that on the morning it began, her friend had found a mark on her own arm and written in her notebook that if she was turning into a witch, she would stay away from {WITCH_NAME} so as not to hurt her."
+        ],
+        "epitaph": "Nothing in the world could touch her, except the one girl she was always listening for.",
+        "epithet": "The Girl Nothing Could Reach",
+        "execution": [
+          "A huge iron umbrella rose and opened, with a sharp point at the end of every rib. She stood chained beneath it, the shaft ending just above her head. Water poured from its rim in a ring all around her, and none of it touched her. Then the umbrella snapped shut, and its points drove down into her shoulders and chest."
+        ],
+        "magic": {
+          "name": "Out of Mind",
+          "text": "Anything she chooses to ignore can't touch her; it just passes her by."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
