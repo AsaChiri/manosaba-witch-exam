@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Soother",
+  "tag": "FAI-1_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} turned the plays she had once watched into moving pictures on her cell wall, and other girls came to watch. Her friend came most often; she loved pictures and often climbed the library shelves to reach the picture books.",
+          "One evening, the two of them went up to the library before dinner, as they often did. {WITCH_NAME} came down alone and sat with the girls to eat. During the meal her phone showed a call from her friend, and she answered it and told the girls her friend was staying on in the library.",
+          "After dinner, while she was still at the table, a girl went up and found the friend dead under a fallen bookcase. The girls believed the friend had climbed it after making her call and pulled it down on herself.",
+          "At the trial, a girl looked through both their phones and found no call on either one that evening. A call neither phone had kept could only have been a picture on {WITCH_NAME}'s screen. While the others ate, she had pushed the tall bookcase over onto her friend as her friend climbed it, then come down and made her own phone show the call.",
+          "Long before the prison, when she was a little girl, her father put on shadow-puppet shows. Once, while he lay sick, she made up a play and performed it alone. The crowd cheered, and her father told the townspeople she had only been lucky to have his puppets. She never made up another play, and when anyone praised her, she said it was only luck.",
+          "In the prison, since she had never held a phone, her friend taught her to answer calls and then called her often. The evening before the death, her friend lent her a sketchbook and begged her to make up a story of her own from it. She could not say no, and played one on her cell wall. When the girls praised it, her friend told them, \"She was only lucky to have my drawings.\"",
+          "She sat before her own story and said nothing.",
+          "Knowing that {WITCH_NAME} always turned praise away, her friend had turned it away for her so that {WITCH_NAME} would not have to, and then had leaned back to watch the rest."
+        ],
+        "epitaph": "This time, the one who called her lucky had been saying it for her.",
+        "epithet": "The Puppeteer's Daughter Who Only Got Lucky",
+        "execution": [
+          "A shadow-puppet stage rises from the execution stand, with a white screen at its front and a great oil lamp burning behind it. Iron rods take {WITCH_NAME} by her wrists and ankles and hold her up between the lamp and the screen. The rods jerk her arms and legs, and her shadow dances across the screen. The great lamp swings forward until its flame presses against her back. Her clothes catch, the fire spreads over her, and on the screen her shadow burns away into light."
+        ],
+        "magic": {
+          "name": "Daydream Screen",
+          "text": "She can turn any surface into a screen that plays whatever she imagines."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

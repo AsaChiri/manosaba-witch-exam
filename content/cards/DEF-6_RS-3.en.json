@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Resigned",
+  "copingSub": "RS-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Resigned",
+  "tag": "DEF-6_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was shivering at dinner when a girl handed her an apple, and in her hands it became a woollen shawl that she wore every day after. Her roommate saved her a seat at every meal, talked with her every night, and gave every girl a paper bird on her birthday.",
+          "On {WITCH_NAME}'s birthday, while she wasn't looking, her roommate showed the girls an ink bird on the back of that shawl and put a finger to her lips.",
+          "That evening, a girl found the roommate dead on the dining hall floor, blood on the corner of the table and spilled tea under her shoes. Everyone believed she had slipped and hit her head.",
+          "At the trial, a girl noticed the bird was gone from {WITCH_NAME}'s shawl, with no stain where it had been. Ink doesn't wash out of wool, so the shawl she wore was new. Her shawls had only ever come from her Magic. The girls checked the incinerator and found the old one, bloody, the ink bird still on it. No one but the roommate had bled that evening, so {WITCH_NAME} had been with her as she bled and had thrown the shawl away to hide that.",
+          "After dinner, she had struck her roommate's head against the corner of the table and poured tea on the floor under her shoes. She pushed the bloody shawl down the garbage chute in the shower room, and when a girl heard her shivering and passed her a towel, it became a new shawl.",
+          "For years, when she was small, her mother brought sweets for every child in the village but her. When she asked why, her mother said nothing, and she never asked anyone for anything again.",
+          "On her birthday in the prison, her roommate gave her no bird and said nothing about the day. After dinner, {WITCH_NAME} found her alone in the dining hall, folding a paper bird for another girl.",
+          "The night before, while she slept, her roommate had drawn that ink bird on her shawl for her to find, since a paper bird in her hands might have turned into something else."
+        ],
+        "epitaph": "The one gift meant only for her was the one she could not see.",
+        "epithet": "Hands That Never Asked",
+        "execution": [
+          "A tall wooden figure rises from the execution stand beside a heap of boxes tied with ribbon. {WITCH_NAME} lies on her back on a table in front of it, her wrists bound. One by one, the figure lifts the boxes and sets each on her chest, every box heavier than the last, until the pile presses her chest flat."
+        ],
+        "magic": {
+          "name": "Open Hands",
+          "text": "Anything someone gives her turns into whatever she needs most at that moment."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

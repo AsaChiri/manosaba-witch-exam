@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Self-Reliant",
+  "tag": "MB-10_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a roofer's daughter who climbed the courtyard trees every day. Once, in the library, her roommate offered to climb up for a book on a high shelf, but {WITCH_NAME} stretched her arm up and took it herself, in front of the other girls.",
+          "Later, a girl found the roommate dead on the library floor under the unwilting cherry tree, with a tin caught in the branches above her. The girls believed she had fallen while putting the tin back.",
+          "Before the trial, a girl climbed out to the branch the roommate had fallen from. From there she saw a clean line in the dust on top of three bookcases, running straight from the back corner of the library to the branch. No one ever walked on the bookcases, so something long had lain across them. The girls remembered {WITCH_NAME}'s arm reaching the high shelf, and the court turned on her.",
+          "On the day the roommate died, she had climbed the tree with the tin and sat on a branch above the bookcases, while {WITCH_NAME} sewed behind them in the back corner. When her roommate turned to face the trunk, {WITCH_NAME} stretched her arm across the bookcase tops, caught her roommate's ankle and pulled her off.",
+          "Years before she came to the prison, she had sewn dolls at home and kept them in a loft no one else climbed to. Once, sick with a fever, she asked for her blanket from the loft, and her father sent her brothers up. They found dolls of the whole family and brought them all down to show everyone. After that she fetched everything herself.",
+          "In the prison she sewed dolls of the other girls behind those bookcases, then stretched her arm to hide them in a tin high in the cherry tree. Days before the roommate died, she climbed up, found the tin and opened it, and the girls passed the dolls round.",
+          "The roommate had opened it only to find out whose it was. When no one claimed it, she closed the lid and said, \"I'll put it back up there for whoever it belongs to.\""
+        ],
+        "epitaph": "She sewed everyone she loved, and kept them where no hand but hers could reach.",
+        "epithet": "The Doll-Maker of High Places",
+        "execution": [
+          "A tall iron frame rose from the execution stand, with a bar across its top and a bed of iron spikes beneath. She hung from the bar by her hands. An iron ladder came down beside her, close enough to grab with one hand. She kept both hands on the bar until her fingers slipped off it one by one, and she fell onto the spikes, which went through her."
+        ],
+        "magic": {
+          "name": "Long Reach",
+          "text": "She can stretch her arms as far as she wants and grab things far out of reach."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

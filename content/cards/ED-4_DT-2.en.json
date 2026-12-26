@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Detacher",
+  "tag": "ED-4_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, when a girl cut her hand on the sword in the lounge and cried, {WITCH_NAME} made the blade harmless, drew it across her own arm and only shrugged.",
+          "Her roommate, a laundress's daughter, washed other girls' clothes every evening in a tub in the shower room. One evening a girl who had given the roommate her dress sat in the lounge waiting for it, watched the roommate carry it into the shower room, and saw no one come out. When she went in, she found the roommate face down in the tub, dead, with a bruise on her forehead. The prisoners believed the roommate had slipped while alone, hit her head on the tub and drowned.",
+          "At the trial, a girl shone her phone light down the garbage chute and saw a scrap of cloth caught on its side that matched a tear in the hem of {WITCH_NAME}'s dress. The chute drops onto the iron floor of the incinerator, a fall that would hurt any girl, yet {WITCH_NAME} was unhurt.",
+          "On the evening of the death, she had waited in the shower room, struck her roommate's head against the tub and held it under the water. Through the door she saw the girl waiting in the lounge, so she made the incinerator floor harmless, slid down the chute and climbed out through the incinerator lid.",
+          "Long before the prison, when she was ten, she had whispered to her grandmother that she felt like a stranger in her own family, and at supper her grandmother repeated it to the whole table, and everyone laughed fondly.",
+          "In the prison she told her roommate, and only her, that she cried in bed every night. A few evenings before the death, she reached the doorway of the dining hall just as her roommate was telling the table exactly that, and all the girls smiled fondly at {WITCH_NAME}. She hadn't heard what came first: a girl had called her heartless, and her roommate had said, \"She isn't.\""
+        ],
+        "epitaph": "She could make anything harmless, except a secret told again with love.",
+        "epithet": "The Shrug Over Nightly Tears",
+        "execution": [
+          "A giant wooden cider press rises from the execution stand, its tub heaped with apples. {WITCH_NAME} lies bound on her back among them. Above her, the heavy wooden plate of the press turns on its great screw and comes down. The apples beneath it burst, and juice runs out of the tub. The plate reaches her chest and keeps turning."
+        ],
+        "magic": {
+          "name": "No Harm",
+          "text": "She can make anything harmless, so that it can't hurt anyone at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
