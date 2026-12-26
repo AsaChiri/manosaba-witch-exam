@@ -33,6 +33,29 @@
     {
       "fields": {
         "crime": [
+          "A girl from a faraway island spoke only the language of her island. By her Magic, {WITCH_NAME} spoke it too, and the island girl answered her gladly. {WITCH_NAME} told her about the Magic, said that she herself belonged on that island, and taught her a little of the common language. The island girl recorded their talks on her phone each day so she could study them.",
+          "One evening, a girl found the island girl dead in the flower field, with an empty bottle of sleeping drug beside her and a sheet of paper in her hand that said, in her own clumsy handwriting, \"I cannot bear it here. Let me sleep forever.\" Everyone believed she had killed herself out of homesickness.",
+          "At the trial, a girl played the last recording on the dead girl's phone. In it, {WITCH_NAME} said the words on the sheet one at a time, and the island girl repeated them after her, laughing. No one laughs while saying her own goodbye, so the island girl had not known what the words meant, and only someone who spoke her language could have told her they meant something else. Only {WITCH_NAME} spoke it.",
+          "On the day the island girl died, {WITCH_NAME} had told her that the sentence was a thank-you to the others, had her copy it out, and kept the sheet. That afternoon, she brought tea with sleeping drug in it to the island girl, who lay in the flower field every afternoon. Once the girl was asleep, {WITCH_NAME} put the sheet in her hand and the empty bottle beside her, and took the cups away.",
+          "Long before {WITCH_NAME} came to the prison, a family had adopted her as a baby, though the grandmother did not want her. The grandmother gave each grandchild a family ring but told {WITCH_NAME} that hers would come from her own people. The little girl drew a faraway shore in her sketchbook and said she was waiting for them.",
+          "The day before the island girl died, a girl asked her if she and {WITCH_NAME} came from the same island. The island girl smiled and said, \"No. Not one of us.\"",
+          "That night, {WITCH_NAME} tore the drawing of the faraway shore out of her sketchbook."
+        ],
+        "epitaph": "Every language in the world was hers, but no people ever was.",
+        "epithet": "The Foundling Waiting for Her Own People",
+        "execution": [
+          "A tall hourglass rises from the execution stand with {WITCH_NAME} shut inside its empty lower half. Its upper half is full of sand, and \"welcome\" is written across it in many languages. She reads every one as easily as her own language. Then the sand pours down onto her and rises over her head."
+        ],
+        "magic": {
+          "name": "Native Tongue",
+          "text": "She speaks and understands any language as if she had grown up speaking it."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "At breakfast, {WITCH_NAME}'s roommate, who teased everyone, asked {WITCH_NAME} to make her a stranger as a joke on the others, and {WITCH_NAME} did.",
           "After lunch the others saw {WITCH_NAME} walk toward the lake with a girl none of them knew and come back alone. Soon it began to rain, and girls in the library took a stranger in the roommate's clothes for the roommate.",
           "After the rain, girls found the roommate by the lake, no longer a stranger, dead on the grass with her head against a wet stone. Everyone believed she had gone back and slipped on the wet stones.",

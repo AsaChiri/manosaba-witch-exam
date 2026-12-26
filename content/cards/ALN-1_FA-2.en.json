@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Fantasist",
+  "tag": "ALN-1_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the lounge, {WITCH_NAME} held two girls' hands, and one said aloud the number the other was thinking. An opera understudy who wanted to be known as herself let {WITCH_NAME} keep their minds linked, and the others saw the two of them answer each other's thoughts.",
+          "Then some girls found the understudy dead and alone at the foot of the stairs.",
+          "At the trial, a girl played a recording that had been left running on the understudy's phone: in it, the understudy stopped singing, said, \"All right, I'm coming,\" though no one had spoken and nothing had rung, and ran out. The others reasoned that the understudy had answered a voice in her mind, and since only {WITCH_NAME}'s Magic linked minds, they decided {WITCH_NAME} had called her away and pushed her down the stairs.",
+          "In truth, {WITCH_NAME} had begged the understudy through their link to come and talk, and the understudy had run down the stairs, slipped and fallen. Only {WITCH_NAME} heard it, through the understudy's thoughts. She told no one, and never offered to link minds with the others.",
+          "Long before the prison, her mother brushed {WITCH_NAME}'s long hair every night, until she grew too ill to brush it and wept over it, so {WITCH_NAME} cut it short. Her mother said, \"So you don't need me anymore,\" and took every kind word after that for pity. {WITCH_NAME} never understood why, and she began to wait for the day she would find a faraway place where people understood her.",
+          "On the understudy's last afternoon, {WITCH_NAME} heard her think that the others could no longer tell the two of them apart, and broke their link. \"So you were tired of me,\" the understudy said, and when {WITCH_NAME} took her hand again to show her why, the understudy said, \"You only think what you want me to hear.\" {WITCH_NAME} left the link open, but the understudy answered none of her thoughts."
+        ],
+        "epitaph": "Somewhere, she still believed, people were waiting to hear her just as she meant.",
+        "epithet": "The Open Mind Heard Wrong",
+        "execution": [
+          "A tall wig stand with a huge wig of long hair on top rose from the execution stand, and she was tied to a chair beneath it. The hair slid off the stand and fell over her head, wound around it, and drew tight over her mouth and nose, strand after strand, until no gap was left."
+        ],
+        "magic": {
+          "name": "Mind Link",
+          "text": "She links the minds of anyone she touches, so they all hear each other's thoughts."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

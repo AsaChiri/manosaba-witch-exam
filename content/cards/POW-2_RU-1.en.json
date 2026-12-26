@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Ruminator",
+  "copingSub": "RU-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Ruminator",
+  "tag": "POW-2_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} took ages each morning to pick her apple, and her shadow often trotted beside her as the dog she'd left at home. On film nights she sat behind the projector, and her roommate, who hated being scared, came late to sit with her and ran out at the first scream to wait at the upper railing.",
+          "One night, as the prisoners went up for a film, rain was falling on the dark courtyard. At the first scream, a shadow with the roommate's apron and two braids ran across the screen to the door. Afterward a girl looked down from the railing and found the roommate dead on the path, and everyone believed the roommate had slipped off the wet railing.",
+          "But when they lifted her, the stones under her were dry though the path was wet, so she had lain there since before the rain and the film. The shadow wasn't hers, and making a shadow take other shapes was {WITCH_NAME}'s Magic. Before the film, alone in the hall with her roommate, she had pushed her off the railing. At the scream, her shadow took the roommate's shape as she crossed the projector's light to the door behind the others, and then she ducked back under the light.",
+          "Back home, her parents and grandmother voted each night at supper, by a show of hands, on what she'd wear, eat and do the next day. When she raised her own hand, her father said a child's hand didn't count, and after that she kept her hands in her lap.",
+          "In the prison, her roommate washed both their clothes together, then began picking her apple and her clothes for her. \"I want to choose for myself,\" she said. \"You don't have to,\" the roommate said. One evening on the railing, the roommate told her, \"Choosing is hard for you, so from now on I'll decide everything for you, like I did for my little sisters.\""
+        ],
+        "epitaph": "Her first choice of her own was the one no one could take back.",
+        "epithet": "The Uncounted Hand",
+        "execution": [
+          "A long wooden supper table rose from the execution stand with {WITCH_NAME} tied flat on top and her hands strapped to the wood, and three huge wooden arms were raised high along its side. One by one, the arms swung down and struck her chest with their fists."
+        ],
+        "magic": {
+          "name": "Remembered Shadow",
+          "text": "She can make her shadow take the shape and moves of anything she remembers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

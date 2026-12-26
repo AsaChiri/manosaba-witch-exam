@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Detacher",
+  "copingSub": "DT-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Detacher",
+  "tag": "FAI-1_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, one prisoner ran card games for apples in the reception room. Once she won {WITCH_NAME}'s whole pile and asked to see her Magic, so {WITCH_NAME} shrugged, and the apples shrank to the size of pebbles in front of everyone.",
+          "One night the others left, and the card girl stayed to put the cards away, as she always did. Later a girl found her dead among scattered cards, with blood on the corner of the table and her hand clenched shut. Everyone believed she had slipped on her cards and hit her head.",
+          "By the time of the trial, the hand had opened, and a girl saw the print of a flower-shaped button pressed deep into the palm. Only something made tiny, like those apples, could have left that shut hand. {WITCH_NAME}'s coat had flower-shaped buttons of green glass, and one was missing.",
+          "That night {WITCH_NAME} had gone back alone, and the card girl, gathering up the cards, said, \"You were lucky.\" {WITCH_NAME} grabbed her and slammed her head into the corner of the table. As the girl fell, she tore a button off the coat, and her fist closed tight around it. {WITCH_NAME} didn't want to touch the dead hand, so she shrugged at it, and the button shrank and slipped free, and she pocketed it.",
+          "Long before the prison, she practised for a whole winter at her mother's glass furnace. When a buyer praised her first clear lamp, her mother said, \"That was just luck. The glass happened to cool right.\"",
+          "Here, the card girl had told her, \"You've got quick hands,\" and after that she practised every night. That last evening she beat the girl in front of everyone, and the girl hugged her and cried, \"She's the luckiest girl I've ever met!\"",
+          "The card girl had grown up in her father's gaming house, where the whole room cheered whoever was luckiest at the table."
+        ],
+        "epitaph": "She could shrink anything with a shrug, except one small word.",
+        "epithet": "The Glassblower Called Lucky",
+        "execution": [
+          "A green glass lamp as tall as two girls rises from the execution stand, with a flame burning in its wide base beside {WITCH_NAME}. Its glass chimney comes down over her and settles on the base. She shrugs at the flame. It does not shrink. It climbs until it fills the chimney."
+        ],
+        "magic": {
+          "name": "Shrug Off",
+          "text": "She can shrink anything to a tiny size just by shrugging at it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

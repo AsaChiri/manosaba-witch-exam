@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Punisher",
+  "tag": "ED-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} once cracked a pool cue, said \"My fault,\" and mended it with her Magic, and the same split opened across her palm while the other girls watched.",
+          "A mountain guide's daughter played pool alone in the recreation room every evening. One evening a girl walked in and found her dead on the floor by the pool table, her head bleeding. Blood and hair clung to the table's dark wooden corner, a ball lay by her foot, and all the pale yellow cues hung whole in their rack. The prisoners believed she had stepped on the ball, fallen and hit her head on the corner.",
+          "At the trial, a girl parted the dead girl's hair at the wound and found small splinters of pale yellow wood. The corner was unbroken, so the splinters must have come from a cue someone had hit her with. Yet every cue hung whole, so that cue must have been mended. Everyone had seen who could do that, so the court named {WITCH_NAME}.",
+          "That evening {WITCH_NAME} had taken a cue from the rack and hit the mountain guide's daughter on the head. The cue split and shed splinters, and the girl fell against the corner. {WITCH_NAME} mended the cue as the split opened across her own palm, then picked up the splinters, set a ball by the girl's foot, hung the cue back up and left.",
+          "Long before the prison, she was a beekeeper's daughter, and whenever a bee stung her she ran to her mother, who said each time, \"Not you again, you're always under my feet,\" and went back to the hives. After that, whenever she got hurt, she called it her own fault before anyone else could speak.",
+          "In the prison she mended every cup or cue that cracked near her, and each evening the mountain guide's daughter, who had once bandaged hurt climbers, bandaged {WITCH_NAME}'s split palms. On that girl's last three evenings, {WITCH_NAME} came to the recreation room holding out a bleeding palm, and each time the girl said, \"Not again,\" and went back to her shot.",
+          "One night before those evenings, the mountain guide's daughter had written in her notebook, \"If no one bandages her, maybe she will stop doing this to herself.\""
+        ],
+        "epitaph": "She could take any break into her own body, but not the words \"Not again.\"",
+        "epithet": "The Beekeeper's Daughter Who Apologized for Bleeding",
+        "execution": [
+          "A straw beehive taller than a girl rises from the execution stand, and she stands strapped inside its open front. Bees pour out of the straw walls and cover her arms and face, stinging. She holds up her swelling arm toward the spectators, and no one moves. The bees crawl into her mouth and sting until her throat swells shut."
+        ],
+        "magic": {
+          "name": "Taking the Break",
+          "text": "She can mend anything broken by taking the same damage onto her own body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

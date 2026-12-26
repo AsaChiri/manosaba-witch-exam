@@ -29,6 +29,30 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} kept the prisoners laughing by squashing them flat, always with a grin, so that they blew about on the wind like paper until she popped them back. One girl laughed the loudest and sat beside her every evening. But in the weeks before that girl died, she went alone to the forest every afternoon to climb the pines, and stopped sitting beside {WITCH_NAME}.",
+          "One evening her friend missed supper. The others went looking and found her dead under a tall pine, with broken branches above her, and they believed she had climbed it and fallen.",
+          "At the trial, a girl pointed out that the dead girl's palms were clean, though they were always sticky with pine resin after a climb. So she had never gripped the trunk, yet the broken branches showed she had fallen from the top. Only a girl squashed as flat and light as paper could have got up there, and only one girl squashed the others that way.",
+          "On the afternoon her friend died, {WITCH_NAME} had squashed her flat at the foot of the pine, a gust had blown her high into its branches, and up there {WITCH_NAME} had popped her back. Her friend fell through the branches to the ground, and {WITCH_NAME} walked back alone.",
+          "Years before she came to the prison, {WITCH_NAME} was raised by her grandmother, who held her hand every Sunday as they crossed the river bridge. One Sunday on the bridge, {WITCH_NAME} said she hoped a boy who teased her would fall in the river, and her grandmother, who believed that a hand that wishes harm will do it, let go of her hand and never took it again.",
+          "Then one evening in the prison, her friend took the last apple just as {WITCH_NAME} reached for it, and {WITCH_NAME} squashed her friend flat, looking cross instead of grinning.",
+          "On that last afternoon she followed her friend into the forest and pulled a funny face, and her friend only said, \"Leave me be for a while,\" and walked toward the tall pine.",
+          "Back home, her friend had always climbed a tree whenever someone was cross with her, and stayed up in it until they were no longer cross."
+        ],
+        "epitaph": "All she wanted was to be cross for a moment and still have her hand held.",
+        "epithet": "The Clown Who Hid Her Temper",
+        "execution": [
+          "A tall iron pole rose from the execution stand, with a giant iron hand at its top. The hand reached down and took {WITCH_NAME} by the hand, and the pole rose until she hung far above the floor. She pulled a funny face down at the spectators. Then the iron hand opened and let go, and she fell onto the stone floor."
+        ],
+        "magic": {
+          "name": "Flat as Paper",
+          "text": "She can squash anything flat as paper without hurting it, then pop it back whenever she likes."
+        }
+      },
+      "variant": 2
     }
   ]
 }

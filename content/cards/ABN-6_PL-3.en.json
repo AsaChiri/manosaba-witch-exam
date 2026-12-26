@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Pleaser",
+  "tag": "ABN-6_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} said yes to every request, and split into copies of herself to run everyone's errands at once. Each morning one copy sat with a prisoner who had grown up the eldest of eight children sharing one bed. Since her roommate died, that girl had slept alone, and only the sleeping drug could put her to sleep.",
+          "One morning the copy came to her cell and found her dead. The prisoners believed she had taken too much of her drug, alone in her locked cell.",
+          "At the trial, a prisoner searched the dead girl's phone for a goodbye message and found a photo taken after lockup: {WITCH_NAME}, asleep on the girl's upper bunk. She had never said she was in that cell.",
+          "That night at lockup she had stayed in her own cell and sent a copy, and the guards locked it in with the girl. The copy fell asleep on the upper bunk, and the girl took its picture before she took her drug. Later the copy woke, held a pillow over the girl's face until she stopped breathing, and left her pill bottle open, with pills spilled beside her hand. Then {WITCH_NAME} called the copy back into herself, and it vanished from the locked cell.",
+          "Long before, when she was a child, she had picked wildflowers from a ditch for her mother, who some evenings put them on the table and hugged her, and other evenings threw them away without looking at her. Once her mother kept them on the table until they dried, and when she brought those same flowers the next evening, her mother threw them away without a word.",
+          "In the prison, the girl was the only one who asked her for nothing, and saved her an apple every morning. But on mornings when {WITCH_NAME} looked worn out, the girl sent the copy away, and when asked why, said only that she did not need her that day. {WITCH_NAME} said yes to even more of the others' requests to make up for it, and was sent away more often. On the girl's last evening, after {WITCH_NAME} had slept all afternoon, the girl smiled at her and asked her to spend the night in her cell. She said yes, meaning to kill the girl that night while she was still kind to her.",
+          "The girl had only been sending her to bed, the way she once sent her little sisters."
+        ],
+        "epitaph": "Every door that closed on her was only asking her to rest.",
+        "epithet": "Everyone's Yes",
+        "execution": [
+          "An iron frame holding a tall iron door rises from the execution stand, and the door stands wide open. She kneels chained in the doorway, her neck against the post the door closes on, holding out a handful of wildflowers. The heavy door swings shut, and its edge slams her neck against the post. The flowers scatter across the floor."
+        ],
+        "magic": {
+          "name": "Self-Duplication",
+          "text": "She can split into as many copies of herself as she likes, then merge back into one."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

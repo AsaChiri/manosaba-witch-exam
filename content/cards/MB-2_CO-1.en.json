@@ -26,6 +26,30 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "Every evening, one prisoner went up to the library and climbed the step ladder to pick a book from the top shelf, and each time she left a note on her roommate's bunk saying where she had gone and who she would be with. {WITCH_NAME} always wore a close-fitting cap, and that roommate liked to tug at it for fun.",
+          "One night the girls played a game of telling secrets, and {WITCH_NAME} used her Magic to tell a small one. The roommate laughed and tried to repeat it, but her mouth opened with no sound, and when she tried to write it down, her pen stopped and pressed a spot of ink into the paper.",
+          "Some days later, just before lockup, the roommate read the note on her bunk, \"Gone to the library,\" went up there, and found her friend dead on the floor beside the fallen ladder. Everyone believed she had fallen while she was alone.",
+          "At the trial, the roommate noticed a small spot of ink pressed into the note, right where her friend always wrote who she would be with. It looked just like the spot her own pen had left: {WITCH_NAME}'s Magic had kept her friend from writing the name.",
+          "On the morning of the killing, {WITCH_NAME} had used her Magic to tell the girl, \"I'll come to you after supper.\" After supper, in the empty library, while the girl stood on the ladder at the top shelf, {WITCH_NAME} pulled it over, and the girl fell and struck her head on the floor.",
+          "Years before, when {WITCH_NAME} was thirteen, a fever had left her bald, and she showed only her best friend what was under her cap and asked her to tell no one. Then the school photographer told the girls to take off their hats, and her friend told him in front of the whole class that she was bald.",
+          "In the prison, the girl from the library told {WITCH_NAME} a secret of her own and asked for nothing in return, so {WITCH_NAME} told her, without using her Magic, that she was bald and asked her to tell no one. The day before the killing, at supper, the roommate told {WITCH_NAME} in front of the other girls that she was sorry about her hair and wouldn't touch her cap again.",
+          "The day before that supper, when the roommate wouldn't stop tugging at the cap, the girl had taken her aside and said, \"Leave her cap alone. She's bald under it.\""
+        ],
+        "epitaph": "She sealed every word she ever spoke, except the one she gave in trust.",
+        "epithet": "The Secret Under the Cap",
+        "execution": [
+          "As she stood chained upright, a giant wooden box camera on three legs rose in front of her, holding a tray of flash powder high above her. An iron hand reached out from the camera and lifted the cap off her head. Then the tray tipped, and the powder burst into white fire and poured down over her head and shoulders."
+        ],
+        "magic": {
+          "name": "Sealed Lips",
+          "text": "Whatever she tells someone stays locked inside them, and they can never pass it on."
+        }
+      },
+      "variant": 2
     }
   ]
 }

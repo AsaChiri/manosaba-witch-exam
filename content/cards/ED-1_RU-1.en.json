@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Ruminator",
+  "tag": "ED-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate often read in the lounge until her tea went cold, so {WITCH_NAME} would stop time for the cup, and the other prisoners had watched the steam stand still above it.",
+          "One evening she ate supper in the dining hall with everyone, and her roommate never came. After supper a prisoner walked into the lounge and found the roommate dead on the sofa, stabbed through the chest, her blood still wet and dripping. They all believed she had been stabbed only minutes earlier, while {WITCH_NAME} was at supper.",
+          "At the trial, a prisoner said she had found a patch of blood under the sofa that had already dried dark, with fresh red drops on top of it. Blood takes a long time to dry dark, yet the blood on the body was still wet, so time had stopped for the body while the blood beneath it kept drying, and they had all seen who could do that.",
+          "Before supper, {WITCH_NAME} had taken the sword off the lounge wall and stabbed her roommate where she sat reading. She stopped time for the body, wiped the sword clean and hung it back up. All through supper she kept her roommate in mind, and when supper ended she stopped thinking of her, and time started again for the body.",
+          "It had started long before the prison. Whenever she lay sick upstairs and asked her mother to bring up her supper, her mother said, \"I will,\" went down to her shop, and came up late at night saying, \"Oh, I forgot you were up here.\"",
+          "In her first week in the prison she fell sick, and her roommate sat by her bunk for three nights and fed her soup. Weeks later she fell sick again and asked her roommate to bring her supper. Her roommate said, \"I will,\" went off to the lounge with a book, and at lockup climbed into her bunk without a word about supper. The next evening she found her roommate reading on the sofa and said, \"You forgot my supper last night.\" Her roommate said, \"Did I? Sorry,\" and didn't look up."
+        ],
+        "epitaph": "She never forgot anyone, and only wished someone had once remembered her.",
+        "epithet": "The Daughter Left Upstairs",
+        "execution": [
+          "A giant hourglass rises from the execution stand, with her strapped upright at the bottom of its lower bulb. Sand pours down onto her head and shoulders. She stares at the falling sand, and it keeps falling. It rises over her chest and closes over her face. The last grains run out of the upper bulb, and the lower bulb stands full."
+        ],
+        "magic": {
+          "name": "Time Stop",
+          "text": "She can stop time for any person or thing she thinks of, freezing it in place."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
