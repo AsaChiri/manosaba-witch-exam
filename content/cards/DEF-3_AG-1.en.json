@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Avenger",
+  "copingSub": "AG-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Avenger",
+  "tag": "DEF-3_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, in a game of hide-and-seek, the prisoners had seen {WITCH_NAME} vanish in front of them and step out of the hiding girl's shadow.",
+          "One winter day snow covered the grounds, but the ground under a big pine by the forest stayed bare. After lunch, {WITCH_NAME}'s friend crossed the snow alone to the pine, while girls in the library saw {WITCH_NAME} reading under the unwilting cherry tree. Soon after, a girl followed the only footprints, the friend's, and found her dead with her head on a bloodied root. Everyone believed she had slipped on the frozen ground.",
+          "At the trial, that girl said a fresh cherry petal had lain on the snow at the edge of the bare ground. Only the library's tree bloomed in winter, and the friend had come from lunch.",
+          "From behind that tree, {WITCH_NAME} had stepped unseen out of her friend's shadow, pushed her down and struck her head against the root, then stepped back into the library out of another girl's shadow.",
+          "When she was eight, she said she hoped her crying baby nephew would be taken away, and the elder sisters who raised her made her rock him all night, because they believed that wishing harm on someone must be paid for like any other harm. In the prison she smiled at every girl, but she kept a cord with a knot for each girl who hurt her, and she untied each girl's knot once the girl had paid. She showed it to no one but her friend, who sat with her under the pine every afternoon.",
+          "A few days before the snow, a girl mocked the way she spoke, and she told her friend she hoped that girl would choke on her words. At dinner, in front of everyone, her friend led her to that girl and asked them both to say sorry: her for the wish, and that girl for the mocking. She said sorry with a smile, and tied a knot for her friend.",
+          "Her friend settled every quarrel she saw. At home, her friend had stood between her own quarrelling brothers until each one said sorry for every hard word."
+        ],
+        "epitaph": "Every knot was a word she had never been allowed to say aloud.",
+        "epithet": "Keeper of Unpaid Knots",
+        "execution": [
+          "A great iron cradle on two rockers rose from the execution stand. Knotted ropes held {WITCH_NAME}'s wrists and ankles to the floor beneath one rocker. The cradle began to rock, and the rocker rolled over her with every swing. It rocked faster and harder, each swing bringing the rocker down on her chest, until the creak of the cradle was the only sound left."
+        ],
+        "magic": {
+          "name": "Shadow Step",
+          "text": "She can step out of anyone's shadow, right behind them, however far away they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

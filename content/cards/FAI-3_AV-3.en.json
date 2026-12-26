@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Avoider",
+  "tag": "FAI-3_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On their first evening in the prison, a girl who had grown up by the sea asked to see {WITCH_NAME}'s Magic. {WITCH_NAME} blinded her. The girl's eyes clouded over, and she rubbed them until her sight came back.",
+          "The girl swam in the lake every afternoon. When the water grew too cold for the others, she kept swimming, and {WITCH_NAME} held her towel on the shore.",
+          "One afternoon {WITCH_NAME} ran into the lounge, shouting that the swimmer had gone under in the middle of the lake. The prisoners pulled her body out. They believed that the cold had given her a cramp and she had drowned, and that {WITCH_NAME}, who couldn't swim, could only run for help.",
+          "At the trial, a prisoner pointed out fresh fingernail scratches on the dead girl's eyelids. Lake water doesn't make a swimmer claw at her eyes; the girl had clawed at them because she couldn't see, the way she had rubbed them that first evening.",
+          "That afternoon at the lake, {WITCH_NAME} had blinded her. The swimmer cried out that everything had gone dark. {WITCH_NAME} didn't answer, and the swimmer swam in circles until she tired and went under. Then {WITCH_NAME} gave her sight back.",
+          "Back when the lake was still warm, the swimmer had asked {WITCH_NAME} to learn to swim, and for weeks {WITCH_NAME} sat on the shore and said she would start tomorrow. At last the swimmer led her by the hand into the water. {WITCH_NAME} slipped under, and the swimmer pulled her out. Then the swimmer said, \"You're not a swimmer. You can mind my towel.\" When {WITCH_NAME} asked to try again, the swimmer said no.",
+          "It had happened once before. Long before the prison, a lady had picked {WITCH_NAME} as her maid. On her first day, {WITCH_NAME} spilled tea on a guest, and the lady sent her down to the scullery and never let her upstairs again.",
+          "The swimmer had never told anyone that back home, her little sister had drowned in the sea."
+        ],
+        "epitaph": "She blinded the only eyes that were ever waiting for her to begin.",
+        "epithet": "Tomorrow's Swimmer",
+        "execution": [
+          "A tall wooden dumbwaiter shaft rises from the execution stand, with a small wooden box at its foot and a pulley at its top. {WITCH_NAME} is folded into the box with her knees against her chest, and its little door shuts on her. A rope runs over the pulley, and the box climbs the shaft past where it should stop, until it is pressed flat against the top."
+        ],
+        "magic": {
+          "name": "Stolen Sight",
+          "text": "She can strike anyone blind and give them back their sight whenever she likes."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
