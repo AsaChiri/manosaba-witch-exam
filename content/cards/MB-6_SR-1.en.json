@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Self-Reliant",
+  "tag": "MB-6_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never let anyone help her. When a book sat on a high library shelf, she grew white wings and flew up to get it. Her only friend was a girl who never offered her help and who folded paper birds for everyone.",
+          "One evening, the prisoners hung paper birds from the recreation room ceiling. Before lockup, her friend stayed to hang the last ones, standing on a chair set on the pool table, while the others went down and waited at the foot of the stairs. No one came down past them. Then they heard a crash above, ran back up, and found her friend dead beside the pool table, under the fallen chair and a string of paper birds. They believed she had fallen from the chair alone.",
+          "At the trial, the prisoner who had lifted the birds off the body said a white feather had been lying on top of them, so it must have come down after the fall. No bird ever came indoors, and the only white feathers anyone had seen inside came from {WITCH_NAME}'s wings.",
+          "That evening she had flown up from the courtyard over the upper railing to see what they were hiding. When her friend, up on the chair, waved her away, she pushed the chair over and flew back down.",
+          "Years before, as a little girl, she had sat still while her older sister plaited her hair for the village harvest dance. Her sister had promised her a crown of wheat but plaited in a straw donkey's tail instead. The whole village had heard about it beforehand, and they laughed all through her dance.",
+          "Earlier on the evening of the fall, her friend told her, \"I lost my hair ribbon in the forest,\" and she flew off to look for it. When she came back without it, the ribbon was hanging from her friend's pocket. The prisoners in the recreation room laughed, and her friend shut the door on her, saying, \"You can't come in.\"",
+          "Behind that door, they were hanging white paper birds from the ceiling, a gift for her the next morning."
+        ],
+        "epitaph": "She could grow anything she needed except a way to ask for help.",
+        "epithet": "White Wings That Needed No One",
+        "execution": [
+          "A paper bird folded from iron, twice a girl's height, rises from the execution stand. Iron ribbons bind {WITCH_NAME} upright in front of it, with her back to the bird. The bird lifts its head, draws back its pointed beak, and drives it down between her shoulder blades."
+        ],
+        "magic": {
+          "name": "Whatever I Need",
+          "text": "She can grow any body part she needs on herself, and keep it until she lets it go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Detacher",
+  "copingSub": "DT-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Detacher",
+  "tag": "DEF-3_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME} got angry, she sent her spirit out, and her body sat still until she came back. When the girls doubted her, she told them what was said in a room she had never entered, and the girls there said it was true. One girl always sat by her empty body so no one would disturb it, and each morning brought flowers from the flower field to the dining table.",
+          "One morning that girl did not come with the flowers. {WITCH_NAME} sent her spirit out, then said she had just seen her trip alone on a path in the flower field and hit her head on a stone. The girls found her dead beside a stone on that path, in the rain that had been falling since lockup.",
+          "At the trial, a girl who had helped lift the body said the ground under it was dry. So the body had lain there since before the rain, and {WITCH_NAME} had not seen her fall that morning. The night before, just before lockup, she had asked the girl to come to the flower field to say sorry, struck her head with a stone, left her on the path and thrown the girl's notebook into the lake.",
+          "Long before the prison, when {WITCH_NAME} was nine, she told the other children she wished the new girl next door would go away. Her father, a postman, heard her and made her say in front of them all that she was a wicked girl.",
+          "In the prison, the evening before the killing, her spirit found the girl laughing with other girls. When the girl came back, {WITCH_NAME} told her, \"Go and laugh with them, then. I wish you had never sat beside me.\" Next morning she began to say sorry, but the girl said, \"Not now,\" and walked away. That evening her spirit watched the girl write in her notebook: \"Tomorrow at breakfast I will tell the others what she said to me.\"",
+          "When the spirit had gone, the girl wrote under it: \"And I will ask them how I hurt her first.\""
+        ],
+        "epitaph": "She always stepped away from her anger, so she never heard the words that came after.",
+        "epithet": "The Body Left Behind in Anger",
+        "execution": [
+          "A red iron postbox twice as tall as a girl, with a narrow slot in its front, rose from the execution stand. Two iron arms lifted her and held her head to the slot. She tried to send her spirit out, and it would not go. The arms pushed her in head first and kept pushing as the iron edges of the slot crushed her shoulders and chest."
+        ],
+        "magic": {
+          "name": "Spirit Walking",
+          "text": "She can leave her body and roam about as an unseen spirit."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
