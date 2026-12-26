@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avoider",
+  "tag": "ALN-5_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the flower field she pressed flowers into her sketchbook and wrote each one's name beneath it, and no girl who came toward her there got any nearer. One girl ran at her to test it, and the girl's feet kept striking the same spot. Only one girl sat down where she was stopped and asked the names of the flowers, and after some weeks {WITCH_NAME} let that girl sit beside her.",
+          "One afternoon her friend watered the flowers along the path and soaked part of it. The next morning a prisoner found her friend dead on the still-wet path with a bloody stone by her head, and the prisoners believed she had slipped and hit her head on it.",
+          "At the trial a prisoner pointed to a wet patch beside the body where her friend's shoe prints lay one on top of another, all pointing up the path. Like the girl who had tested her, her friend had run on one spot and come no nearer, so she had been running toward {WITCH_NAME}. {WITCH_NAME} had asked her friend to meet her there at dusk that day and had waited on the grass beside the path. As her friend ran toward her, {WITCH_NAME} kept her from coming any nearer and threw a heavy stone at her head, and when her friend fell, {WITCH_NAME} walked away across the grass without going near her.",
+          "Long before, as a child, {WITCH_NAME} pressed wildflowers in a ledger while her mother, a midwife, was called out at all hours. Each time she brought it to her mother, her mother said, \"I'll look when I get back,\" then came home too tired to look and fell asleep. The night she filled the last page, her mother said it again and went out, and {WITCH_NAME} put the ledger under her bed and never showed it to anyone again.",
+          "When the sketchbook's last page was full, her friend, who had promised to look through all of it then, said \"Later\" three evenings running, the last of them the night before she died.",
+          "On those evenings, out of {WITCH_NAME}'s sight, her friend had been sewing a cover for the sketchbook, embroidering its flowers onto the cloth one by one."
+        ],
+        "epitaph": "All her life she waited to hear \"now,\" and she could not wait three more evenings.",
+        "epithet": "Keeper of the Flowers No One Looked At",
+        "execution": [
+          "A ledger as long as a bed rises from the execution stand, open, its pages full of pressed flowers. She is laid on its last page among them. Its heavy iron-bound cover lifts and swings over her. She raises her hands toward it, and it keeps coming nearer until it comes down and shuts the ledger."
+        ],
+        "magic": {
+          "name": "No Nearer",
+          "text": "She can stop anything coming toward her, so it gets no nearer than it already is."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

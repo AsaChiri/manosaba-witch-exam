@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Sovereign",
+  "tag": "DEF-3_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, when a girl wouldn't give {WITCH_NAME} the last apple, {WITCH_NAME} glared at it, and it melted and ran down the girl's fingers like wax. After that, the other girls stepped aside for her.",
+          "Every day after lunch, her roommate napped on a lounge sofa beneath a heavy shield that hung on an iron hook. One afternoon a girl walked into the lounge and found the roommate dead on the sofa under the shield, with the hook above bent down. The girls believed the hook had bent under the weight and dropped the shield on her by accident.",
+          "But when they lifted the shield off her, one girl found a small drop of iron on the cushion, set hard and round like candle wax. A hook that bends under weight doesn't drip iron, so this one had melted. Only one glare had ever made anything run like wax, so the girls named {WITCH_NAME}.",
+          "{WITCH_NAME} and her roommate would share a cell for good, and {WITCH_NAME} had decided to get rid of her. That afternoon she had stood in the lounge doorway and glared at the hook, and it sagged like soft wax until the shield slid off onto her roommate's head.",
+          "Years before, when she was eight and a rich merchant's only child, a maid spilled milk on her dress. She only scowled at the maid. Her mother believed that a cross look struck like a slap, so she told the whole household that her daughter had hurt the maid, and made her kneel and beg the maid's pardon. After that, the servants gave her whatever she wanted before she could frown.",
+          "In the prison, only her roommate never stepped aside, and {WITCH_NAME} never frowned at her. Every morning the roommate plaited {WITCH_NAME}'s hair. Then one evening the roommate beat her at pool, and {WITCH_NAME} frowned. The roommate threw up her arms in front of the other girls and cried, \"Don't melt me!\" and {WITCH_NAME} begged her pardon.",
+          "The next morning the roommate didn't plait {WITCH_NAME}'s hair, and at the cell door she stepped aside to let {WITCH_NAME} pass, like everyone else."
+        ],
+        "epitaph": "It was only ever a look, until the ones she loved flinched from it.",
+        "epithet": "The Girl Everyone Stepped Aside For",
+        "execution": [
+          "An iron candlestick twice as tall as a girl rose from the execution stand, holding a lit candle as thick as a barrel above {WITCH_NAME}'s head. Iron bands held her standing beneath it, her face turned up. She glared up at the candle, and nothing happened. The candle burned down, and hot wax spilled over its rim onto her head and face. Layer on layer, it ran over her eyes, her nose and her mouth, and set there."
+        ],
+        "magic": {
+          "name": "Melting Glare",
+          "text": "She can melt anything she glares at, so it softens and runs like wax."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

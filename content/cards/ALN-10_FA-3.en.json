@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Fantasist",
+  "tag": "ALN-10_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}, the smallest girl in the prison, shared a cell with a tall girl. Every afternoon her roommate climbed a tall tree in the forest with their notebook, while she, who could not climb, sat at its foot. In the notebook they wrote a story about sisters, and she, who hardly spoke to anyone else, wrote herself in as the youngest. Some evenings she turned her roommate into her small double so they could sit at dinner as sisters, and afterward she turned her roommate back. Her roommate wore her own mother's ring, which would no longer come off her finger.",
+          "One afternoon {WITCH_NAME} ran back for the other girls, and they found her roommate dead at the foot of the tree with the notebook open beside her. They believed she had slipped from a high branch with the notebook in one hand while {WITCH_NAME} sat below.",
+          "Then a girl searching the fallen leaves under the tree found the ring. The ring could not come off, so her roommate's finger must have been smaller when she fell, and they had all seen {WITCH_NAME}'s Magic give her roommate the hands of the smallest girl in the prison.",
+          "Up on that branch, with one hand on the branch above, her roommate had been reading aloud when {WITCH_NAME} turned her into her own small double. The little hand slipped off the branch, and she fell. The moment she hit the ground, {WITCH_NAME} let her be herself again.",
+          "{WITCH_NAME} grew up among beekeepers whose bees never stung her parents or her brothers but always stung her. Her father told visitors that the bees could tell she was not one of the family.",
+          "That afternoon in the tree, her roommate read out a new page, where the eldest sister said of the youngest, \"She is not like any of us.\" The next line, the one she never got to, said that was why the eldest loved the youngest best."
+        ],
+        "epitaph": "The next line had already made her one of the family.",
+        "epithet": "The Stranger's Child",
+        "execution": [
+          "A tall straw beehive rose from the execution stand and closed over {WITCH_NAME}. Bees poured out of its straw walls by the thousand, covered her face and her hands, and stung her, and went on stinging her."
+        ],
+        "magic": {
+          "name": "One Face",
+          "text": "She can turn anyone else into her exact double, down to her small body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

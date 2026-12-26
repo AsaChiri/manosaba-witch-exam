@@ -33,6 +33,14 @@
       "ABN-7|CL-2": 0
     }
   },
+  "ABN|Concealer": {
+    "table": {
+      "ABN-1|CO-1": "ABN-1_CO-1"
+    },
+    "tiers": {
+      "ABN-1|CO-1": 0
+    }
+  },
   "ABN|Depender": {
     "table": {
       "ABN-1|DP-2": "ABN-1_DP-2"
@@ -51,10 +59,16 @@
   },
   "ABN|Fantasist": {
     "table": {
-      "ABN-3|FA-1": "ABN-3_FA-1"
+      "ABN-1|FA-1": "ABN-1_FA-4",
+      "ABN-1|FA-4": "ABN-1_FA-4",
+      "ABN-3|FA-1": "ABN-3_FA-1",
+      "ABN-3|FA-4": "ABN-3_FA-1"
     },
     "tiers": {
-      "ABN-3|FA-1": 0
+      "ABN-1|FA-1": 1,
+      "ABN-1|FA-4": 0,
+      "ABN-3|FA-1": 0,
+      "ABN-3|FA-4": 1
     }
   },
   "ABN|Perfectionist": {
@@ -99,12 +113,16 @@
     "table": {
       "ABN-10|RU-1": "ABN-10_RU-1",
       "ABN-10|RU-4": "ABN-10_RU-1",
+      "ABN-1|RU-1": "ABN-1_RU-1",
+      "ABN-1|RU-4": "ABN-1_RU-1",
       "ABN-6|RU-1": "ABN-6_RU-4",
       "ABN-6|RU-4": "ABN-6_RU-4"
     },
     "tiers": {
       "ABN-10|RU-1": 0,
       "ABN-10|RU-4": 1,
+      "ABN-1|RU-1": 0,
+      "ABN-1|RU-4": 1,
       "ABN-6|RU-1": 1,
       "ABN-6|RU-4": 0
     }
@@ -164,13 +182,17 @@
       "ALN-10|AV-1": "ALN-10_AV-2",
       "ALN-10|AV-2": "ALN-10_AV-2",
       "ALN-1|AV-1": "ALN-1_AV-1",
-      "ALN-1|AV-2": "ALN-1_AV-2"
+      "ALN-1|AV-2": "ALN-1_AV-2",
+      "ALN-5|AV-1": "ALN-5_AV-1",
+      "ALN-5|AV-2": "ALN-5_AV-1"
     },
     "tiers": {
       "ALN-10|AV-1": 1,
       "ALN-10|AV-2": 0,
       "ALN-1|AV-1": 0,
-      "ALN-1|AV-2": 0
+      "ALN-1|AV-2": 0,
+      "ALN-5|AV-1": 0,
+      "ALN-5|AV-2": 1
     }
   },
   "ALN|Caretaker": {
@@ -229,10 +251,12 @@
   },
   "ALN|Fantasist": {
     "table": {
-      "ALN-10|FA-2": "ALN-10_FA-2"
+      "ALN-10|FA-2": "ALN-10_FA-2",
+      "ALN-10|FA-3": "ALN-10_FA-3"
     },
     "tiers": {
-      "ALN-10|FA-2": 0
+      "ALN-10|FA-2": 0,
+      "ALN-10|FA-3": 0
     }
   },
   "ALN|Performer": {
@@ -303,10 +327,12 @@
   },
   "ALN|Wall-of-Anger": {
     "table": {
-      "ALN-1|WA-1": "ALN-1_WA-1"
+      "ALN-1|WA-1": "ALN-1_WA-1",
+      "ALN-1|WA-3": "ALN-1_WA-3"
     },
     "tiers": {
-      "ALN-1|WA-1": 0
+      "ALN-1|WA-1": 0,
+      "ALN-1|WA-3": 0
     }
   },
   "DEF|Avenger": {
@@ -425,12 +451,16 @@
     "table": {
       "DEF-3|P-1": "DEF-3_P-2",
       "DEF-3|P-2": "DEF-3_P-2",
+      "DEF-6|P-1": "DEF-6_P-2",
+      "DEF-6|P-2": "DEF-6_P-2",
       "DEF-7|P-1": "DEF-7_P-1",
       "DEF-7|P-2": "DEF-7_P-1"
     },
     "tiers": {
       "DEF-3|P-1": 1,
       "DEF-3|P-2": 0,
+      "DEF-6|P-1": 1,
+      "DEF-6|P-2": 0,
       "DEF-7|P-1": 0,
       "DEF-7|P-2": 1
     }
@@ -487,10 +517,20 @@
   },
   "DEF|Sovereign": {
     "table": {
+      "DEF-3|SV-1": "DEF-3_SV-1",
       "DEF-6|SV-1": "DEF-6_SV-1"
     },
     "tiers": {
+      "DEF-3|SV-1": 0,
       "DEF-6|SV-1": 0
+    }
+  },
+  "DEF|Trickster": {
+    "table": {
+      "DEF-3|TR-1": "DEF-3_TR-1"
+    },
+    "tiers": {
+      "DEF-3|TR-1": 0
     }
   },
   "DEF|Watcher": {
@@ -635,6 +675,14 @@
       "ED-4|P-2": 1
     }
   },
+  "ED|Ruminator": {
+    "table": {
+      "ED-4|RU-1": "ED-4_RU-1"
+    },
+    "tiers": {
+      "ED-4|RU-1": 0
+    }
+  },
   "ED|Self-Punisher": {
     "table": {
       "ED-3|SP-1": "ED-3_SP-1",
@@ -647,9 +695,11 @@
   },
   "ED|Self-Reliant": {
     "table": {
+      "ED-1|SR-1": "ED-1_SR-1",
       "ED-4|SR-1": "ED-4_SR-1"
     },
     "tiers": {
+      "ED-1|SR-1": 0,
       "ED-4|SR-1": 0
     }
   },
@@ -728,13 +778,13 @@
   "FAI|Concealer": {
     "table": {
       "FAI-1|CO-1": "FAI-1_CO-1",
-      "FAI-1|CO-2": "FAI-1_CO-1",
+      "FAI-1|CO-2": "FAI-1_CO-2",
       "FAI-3|CO-1": "FAI-3_CO-1",
       "FAI-3|CO-2": "FAI-3_CO-2"
     },
     "tiers": {
       "FAI-1|CO-1": 0,
-      "FAI-1|CO-2": 1,
+      "FAI-1|CO-2": 0,
       "FAI-3|CO-1": 0,
       "FAI-3|CO-2": 0
     }
@@ -833,12 +883,16 @@
   },
   "MB|Avenger": {
     "table": {
+      "MB-10|AG-1": "MB-10_AG-1",
+      "MB-10|AG-3": "MB-10_AG-1",
       "MB-2|AG-1": "MB-2_AG-1",
       "MB-2|AG-3": "MB-2_AG-1",
       "MB-6|AG-1": "MB-6_AG-3",
       "MB-6|AG-3": "MB-6_AG-3"
     },
     "tiers": {
+      "MB-10|AG-1": 0,
+      "MB-10|AG-3": 1,
       "MB-2|AG-1": 0,
       "MB-2|AG-3": 1,
       "MB-6|AG-1": 1,
@@ -1029,6 +1083,14 @@
     },
     "tiers": {
       "POW-2|SR-3": 0
+    }
+  },
+  "POW|Trickster": {
+    "table": {
+      "POW-2|TR-1": "POW-2_TR-1"
+    },
+    "tiers": {
+      "POW-2|TR-1": 0
     }
   },
   "POW|Watcher": {

@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Ruminator",
+  "tag": "ED-4_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was always with her friend, a cheerful girl who said she had nursed her sick brother for years. One day at supper, her friend asked what {WITCH_NAME}'s home smelled like, so {WITCH_NAME} filled the dining hall with the smell of hay from her family's farm, and everyone there smelled it.",
+          "Every evening, her friend showered last and crushed a lavender sprig in the water, as she had for her brother, and the smell drifted into the lounge.",
+          "One evening, after the others had showered, {WITCH_NAME} came into the lounge from the entrance hall and sat with the girls there. Later they smelled lavender and said her friend was washing. Just before lockup they went to call her and found her dead on the shower room floor, with marks on her neck where she had been strangled. They believed someone had strangled her after they smelled her lavender, while {WITCH_NAME} sat with them.",
+          "Before the trial, a girl found a whole lavender sprig under the clothes in the dead girl's shower basket. The dead girl had no other lavender, so no real lavender had made the smell in the lounge, and {WITCH_NAME}, the only one known to fill the air with a smell, had been sitting right where they smelled it.",
+          "That evening, {WITCH_NAME} had followed her friend into the shower room, strangled her with a towel and left the shower running over her, and later, in the lounge, she had filled the air around her with lavender.",
+          "When she was eleven and ill in a sanatorium, she had written to her parents that she was frightened and lonely and cried every night. They wrote back a long, loving letter about the apple harvest on the farm and never mentioned her fear.",
+          "The night before the killing, for the first time since then, she told someone how she felt: in a chat message to her friend, she wrote that she was frightened here and cried every night. Her friend wrote back a long, happy message about a picnic and never mentioned her fear. That was how she had nursed her brother all those years: he never heard one sad word from her."
+        ],
+        "epitaph": "She could fill any room with the smell of home, but never with an answer.",
+        "epithet": "The Frightened Letter Home",
+        "execution": [
+          "A tall red post box rose from the execution stand, with {WITCH_NAME} chained to the floor at its foot. Its slot opened, and letters poured out onto her head and shoulders and kept pouring, over her mouth and nose, until they heaped up over her head."
+        ],
+        "magic": {
+          "name": "Scent of Memory",
+          "text": "She can fill the air around her with any smell she remembers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

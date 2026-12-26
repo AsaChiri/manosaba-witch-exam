@@ -33,6 +33,29 @@
     {
       "fields": {
         "crime": [
+          "At her first dinner in the prison, {WITCH_NAME} put her Magic on herself and said she was a princess, and her nose grew. She told the others she would keep it on so her word could always be trusted.",
+          "Her roommate, her only friend, went into the forest every evening at dusk to gather pine cones for the fireplace. One evening she did not come to dinner, and the prisoners went looking and found her dead, her bloodied head beside a stone. They believed she had slipped and struck her head on it. When a girl asked {WITCH_NAME} where she had been, she said she had not gone into the forest that day, and her nose did not grow.",
+          "At the trial, a girl who had helped carry the body opened the dead girl's closed hand and found a black button. It matched the buttons on {WITCH_NAME}'s dress, and her left cuff was missing one. She had been in the forest, so she had lied, and her nose had stayed the same because she had taken her Magic off herself before she answered.",
+          "At dusk that day she had followed her roommate into the forest, struck her on the head with a stone and left the stone beside her. In the failing light a loose button had dropped from her own left cuff without her noticing, and the dying girl's fingers had closed around it.",
+          "Long before the prison, when {WITCH_NAME}, the ropemaker's daughter, was thirteen, she had told only her best friend that she was afraid of the dark and had made her swear to tell no one. At the midsummer bonfire the other girls asked why she always went home before sunset, and her friend told them.",
+          "Two nights before the death, she showed only her roommate a dark mark on her shoulder that she feared was a witch's sign. She put her Magic on her roommate and asked her to promise to tell no one. The roommate promised, and her nose did not grow.",
+          "The next evening, when {WITCH_NAME} came into the dining hall from the shower room, every girl there looked at her shoulder. While she was in the shower, her roommate had told them about the mark and asked, \"Does anyone know how to make it go away?\""
+        ],
+        "epitaph": "A promise is true only on the day it is made.",
+        "epithet": "The Face That Kept Her Word",
+        "execution": [
+          "A great wooden ropemaker's wheel rises from the execution stand. She is chained upright to an iron post, and three hemp strands run from the wheel to her and are knotted together around her neck. The wheel turns, and the three strands twist into one rope that grows shorter and tighter around her neck. The wheel keeps turning, and with each turn the rope pulls her head closer to it."
+        ],
+        "magic": {
+          "name": "Liar's Nose",
+          "text": "She can make anyone's nose grow longer every time they tell a lie."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "In the dining hall one day, {WITCH_NAME} used her Magic on the girl who had torn pages from her sketchbook, and the girl blurted out that she had done it, then clapped both hands over her mouth.",
           "Every afternoon her roommate dived from a rock in the lake, and she set her phone on the rock to film herself so she could time how long she stayed under. One afternoon {WITCH_NAME} sat on the low shore across from the rock while her roommate dived, and saw only sunlight on the water. Then she ran to the mansion calling for help, and the girls found her roommate dead under the water. The phone, still filming, showed the dive with no one near and {WITCH_NAME} on the shore until she ran for help. Everyone believed her roommate had got a cramp in the cold water and drowned alone.",
           "At the trial, a prisoner watched the video, shot from high on the rock, and saw through the clear water that {WITCH_NAME}'s roommate clapped both hands over her mouth just after diving, as her air burst out. A girl who timed every day how long she could hold her breath would not lose all her air a moment after going under, and a cramp makes a girl grab her leg, not her mouth. The girl in the dining hall had covered her mouth just like that.",
