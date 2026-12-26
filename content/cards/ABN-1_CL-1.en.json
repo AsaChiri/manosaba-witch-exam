@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Clinger",
+  "tag": "ABN-1_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} and her roommate talked from bunk to bunk every night until they fell asleep. Once, when a girl hid {WITCH_NAME}'s sketchbook, {WITCH_NAME} used her Magic to ask who had done it, and the girl said, \"I did,\" and clapped a hand over her mouth.",
+          "Her roommate never promised anyone anything, because her father had lost their home over a promise he couldn't keep. Her roommate couldn't sleep, so every evening {WITCH_NAME} poured her tea, and the roommate stirred her own sleeping drug into it.",
+          "One evening the prisoners watched a horror film in the recreation room, while a girl from the back row crouched by the screen filming their frightened faces. In the dark, {WITCH_NAME}'s roommate said, \"Yes, I took it myself,\" and fell asleep on her shoulder. When the lights came on, her roommate was dead beside her empty teacup, and the others believed she had taken too much of her own sleeping drug.",
+          "At the trial, the girl from the back row played her video. In it, right after saying, \"Yes, I took it myself,\" the dead girl clapped a hand over her mouth, just like the girl who had hidden the sketchbook. So {WITCH_NAME} had used her Magic to ask her, while she was still well, whether she had taken the drug herself. Only someone who knew that tea would kill her would ask such a thing, and {WITCH_NAME} was the one who had poured it.",
+          "Before the film, she had stirred extra sleeping drug into that tea, and under the noise of the film she had whispered, using her Magic, \"Did you take the sleeping drug yourself tonight?\"",
+          "Years before, as a child, she had worked in a loud weaving mill beside her cousin, and all day the two of them talked across their looms by reading each other's lips. Then her cousin moved to a loom that faced away from her, and never spoke to her across the floor again, or said why.",
+          "In the week before the night of the film, she had watched her roommate spend every afternoon with another girl. So one evening she had used her Magic to ask her roommate, \"Will you always stay close to me?\" Her roommate answered, \"I don't know,\" covered her mouth and turned to the wall.",
+          "That night, lying awake in the quiet cell, she decided to kill her roommate while she was still hers."
+        ],
+        "epitaph": "She could make anyone tell her the truth, but no one could promise her forever.",
+        "epithet": "The Lip-Reader Facing a Turned Back",
+        "execution": [
+          "A tall iron loom rises from the execution stand, strung with taut iron threads. {WITCH_NAME} stands chained among them, where the cloth is woven. Behind the loom, an iron girl works it with her back to {WITCH_NAME}. An iron shuttle shoots back and forth through the threads past {WITCH_NAME}'s waist, and after every pass a heavy iron bar on the loom swings forward and slams into her chest, faster and faster, until the cloth coming off the loom is woven red."
+        ],
+        "magic": {
+          "name": "Compelled Truth",
+          "text": "Anyone she asks a question has to answer her truthfully and out loud."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

@@ -33,10 +33,12 @@
     },
     "ABN|Clinger": {
       "authoredTags": [
+        "ABN-1_CL-1",
         "ABN-1_CL-2",
         "ABN-7_CL-2"
       ],
       "coveredCoping": [
+        "CL-1",
         "CL-2"
       ],
       "coveredOrigin": [
@@ -1649,6 +1651,19 @@
       ],
       "originSub": "ABN-1",
       "tag": "ABN-1_AV-2",
+      "variants": 1
+    },
+    "ABN-1_CL-1": {
+      "cell": "ABN|Clinger",
+      "copingSub": "CL-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ABN-1",
+      "tag": "ABN-1_CL-1",
       "variants": 1
     },
     "ABN-1_CL-2": {
