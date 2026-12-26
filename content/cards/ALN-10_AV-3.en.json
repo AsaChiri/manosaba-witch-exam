@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Avoider",
+  "tag": "ALN-10_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At supper one day, {WITCH_NAME} spilled hot tea on her roommate's hand and undid it with her Magic: the tea leapt back into the cup, but the burn stayed on the hand. The roommate, the eldest of seven at home, always jammed the shower room door shut with a broom handle while she showered.",
+          "One evening, girls who couldn't open that door yanked it hard, snapping the handle, and found her dead under the running shower. They believed she had jammed the door herself and slipped while she was alone.",
+          "At the trial, a girl saw pink streaks running down the inside of the door from where the handle had crossed it. So the handle had stood in the roommate's blood after she fell, and someone had taken it off the door. Yet it was back across the door when the girls came, just as the tea had leapt back into its cup.",
+          "Earlier that evening, {WITCH_NAME} had knocked, and the roommate let her in and jammed the door again. {WITCH_NAME} slammed the roommate's head against the tiles until she died. Then she stood the handle by the door on a dry part of the floor and checked that the corridor was empty. Meanwhile the roommate's body lay over the drain, and the water carried her blood to the handle. {WITCH_NAME} stepped out, shut the door and sent the handle back across it.",
+          "Before the prison, a family of church bell-ringers had kept her on after her mother, their housekeeper, died. When she missed her first stroke, the father took her rope and gave it to his son. \"A bell wants one of our own hands,\" he said.",
+          "In the prison, the roommate took her along to play pool with the other girls each evening, but {WITCH_NAME} only watched, saying \"Next time.\" After a while the roommate stopped taking her along. Then one evening she came to play at last, and at the door she heard the roommate tell a girl who was holding out a cue: \"Leave her. She isn't like us; she likes to watch.\" The girl put the cue back."
+        ],
+        "epitaph": "She could take back anything she did, but never what they said she was.",
+        "epithet": "The Unrung Bell",
+        "execution": [
+          "A wooden frame rises from the execution stand, with a great bronze bell hanging from its beam. She stands chained in the bell's path, its rope lying at her feet. The bell swings back, high on its beam, then comes down, and its bronze rim strikes her head. The bell rings once, deep and long."
+        ],
+        "magic": {
+          "name": "Undo",
+          "text": "She can take back anything she has done, sending things back to where they were."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

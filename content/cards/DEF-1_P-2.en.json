@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Performer",
+  "tag": "DEF-1_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever one of {WITCH_NAME}'s jokes fell flat in the lounge, she made the other prisoners burst out laughing with her Magic.",
+          "Every afternoon her roommate sat alone by the fountain in the courtyard, eating an apple and reading a picture book aloud. One afternoon a prisoner found her there dead with a bite of apple stuck in her throat, and the prisoners believed she had choked on it alone.",
+          "At the trial, a prisoner played a recording from that afternoon on the roommate's phone. \"I'm reading this one for {WITCH_NAME}, to fall asleep to,\" the roommate said, and she began to read. Partway through a sentence she burst out laughing, could not stop, and then went silent. She had been alone and the book was not funny, so this was the same helpless laughter that {WITCH_NAME}'s Magic had caused in the prisoners in the lounge. Laughing like that had pulled the bite into her throat.",
+          "From the second-floor hall above the courtyard, {WITCH_NAME} had watched her roommate bite into the apple, then made her burst out laughing.",
+          "When {WITCH_NAME} was small, she lived with her grandmother above a bakery, and at the counter she made the customers laugh. One morning she cried there, and her grandmother sent her upstairs until she could smile again. That afternoon she came down telling jokes, and her grandmother hugged her in front of everyone.",
+          "Weeks before the death, she cried one night in their cell, and her roommate, who had never asked her to be funny, sat down beside her. Then the roommate told her to stop crying and make herself laugh with her Magic. After that she told jokes in the cell too, and her roommate laughed at every one.",
+          "The roommate had told her to stop crying and make herself laugh only after studying a picture in a witch-language volume: a crying girl turning into a witch."
+        ],
+        "epitaph": "She could make anyone laugh, but not one laugh ever proved that anyone loved her.",
+        "epithet": "The Clown Behind the Counter",
+        "execution": [
+          "A small wooden stage rose from the execution stand, with a red curtain hanging above its front edge from a heavy iron bar. {WITCH_NAME}'s ankles were chained to that edge, right beneath the bar. A burst of laughter came from under the boards. Then the curtain dropped, and the iron bar came down on her head."
+        ],
+        "magic": {
+          "name": "Burst of Laughter",
+          "text": "She can make anyone suddenly burst out laughing, even when nothing at all is funny."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

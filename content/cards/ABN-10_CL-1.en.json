@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Clinger",
+  "tag": "ABN-10_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate climbed a tall tree in the forest while {WITCH_NAME} sat below, feeling her roommate's racing heart in her own chest and gasping along with it. Once, when the other prisoners asked for proof, she tapped out her roommate's heartbeat from the far end of the dining hall while a girl counted the same beat at her roommate's wrist.",
+          "One evening she came back alone and said, \"She stayed to climb.\" A short rain fell and stopped before dinner. At dinner she pressed a hand to her chest and cried, \"Her heart just stopped!\" They all ran to the tree and found her roommate dead at its foot, her clothes soaked, her head on a bloody stone. They believed her roommate had climbed the wet tree and fallen at the very moment {WITCH_NAME} cried out, while she sat among them.",
+          "At the trial, a girl who had helped lift the body said, \"The ground under her was dry.\" All the ground around the body had been wet, so her roommate had lain there since before the rain. No living girl lies still through a rain, so her roommate had been dead before it fell. {WITCH_NAME}'s Magic had been proven true, so she must have felt her roommate's heart stop before the rain, lied at dinner, and been at the tree.",
+          "There she had struck her roommate's head with a stone, felt the heart stop, and laid her down with the stone under her head.",
+          "Before she came to the prison, she had played piano duets every afternoon with a girl, side by side on the same bench. That girl came less and less often, then only sent messages, then stopped answering, though they never quarreled and the girl never said the duets were over.",
+          "In the prison, her roommate woke one night and saw her sitting up with a hand pressed to her chest, counting. After that, her roommate asked her not to feel her heartbeat at night, and later not while she climbed. On the last evening, her roommate climbed down and asked her to stop feeling her heartbeat at all. {WITCH_NAME} asked, \"Are you leaving me?\" Her roommate said only, \"No. Just stop.\""
+        ],
+        "epitaph": "She felt every beat of that heart, and never knew what it was beating for.",
+        "epithet": "Listener for the Last Beat",
+        "execution": [
+          "A huge grand piano rises from the execution stand with its lid open. Inside it, {WITCH_NAME} lies strapped face down where the strings should be, above a row of hammers. The keys begin to sink by themselves, slow as a heartbeat, and with each beat the hammers swing up and strike her chest. The beat quickens, and the hammers strike harder. Then every key sinks at once, and all the hammers strike her together."
+        ],
+        "magic": {
+          "name": "Heart Echo",
+          "text": "She can feel anyone's heartbeat in her own chest, wherever they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
