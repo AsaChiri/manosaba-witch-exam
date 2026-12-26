@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Perfectionist",
+  "copingSub": "PF-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Perfectionist",
+  "tag": "MB-10_PF-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls showed off their Magic, {WITCH_NAME} made old handprints glow on a heavy shield in the lounge, and the handprints stayed there. Her roommate liked to nap on the sofa beneath it.",
+          "One afternoon a girl found the roommate dead on that sofa under the fallen shield and ran for the others. {WITCH_NAME} told them, \"I used my Magic on it while you were crying in the entrance hall,\" and the same handprints glowed on the shield. Everyone believed that no hand had touched the shield since the day the girls showed off their Magic, and therefore that it had slipped off the wall by itself.",
+          "At the trial, the girl who found the roommate said, \"I lifted the edge of the shield.\" Yet none of that girl's handprints glowed on the shield, and if {WITCH_NAME} had really used her Magic, they would have shown. {WITCH_NAME} had only pretended to use it, to hide her own handprints.",
+          "That afternoon, while her roommate slept, she had taken the shield down, struck her roommate's head with its edge and left it lying on her.",
+          "Years before the prison, she had come home to find her father, a locksmith, reading the pages in the locked box he had given her. He had copied its key. After that she wrote nothing down and hid her secrets behind codes only she knew.",
+          "Each evening in the prison, alone, she recorded herself on her phone saying what she told no one, and kept the recordings behind a code. Her roommate, the girl she trusted, once saw her type the code. The night before the shield fell, her roommate said, \"I listened to your recordings. Whatever is wrong with you, I will always find out.\"",
+          "Her roommate had heard her crying and, afraid it meant she was turning into a witch, had typed in the code and pressed play."
+        ],
+        "epitaph": "All she wanted was one thing no one else could open.",
+        "epithet": "The Locksmith's Locked-Up Daughter",
+        "execution": [
+          "A tall iron box with a keyhole in its side rose around {WITCH_NAME} and shut. A giant iron key slid into the keyhole and turned, and a thick bolt shot across through her chest."
+        ],
+        "magic": {
+          "name": "Glowing Touch",
+          "text": "She can make the prints of every touch a thing has ever received glow on it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

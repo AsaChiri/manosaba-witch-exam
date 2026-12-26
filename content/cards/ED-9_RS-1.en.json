@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Resigned",
+  "copingSub": "RS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Resigned",
+  "tag": "ED-9_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening a night-blind girl went out to the flower field to watch the flowers, and {WITCH_NAME} raised her pillar of light by the mansion's front door so the girl could walk back to it. When one prisoner asked her to leave the light up and come inside, she answered, \"It only shines while I stand under it.\" She wanted the girls to need her, not just her light.",
+          "One evening the girls inside saw her light standing over the door from dusk until the cells were locked. The next morning a prisoner found the night-blind girl dead in the flower field, her clothes covered in yellow pollen. Everyone believed someone had strangled her out there while {WITCH_NAME} stood under her light at the door.",
+          "At the trial, a girl standing behind {WITCH_NAME} spotted the same yellow pollen caught in the ribbon at the back of her dress. \"Those flowers only give off that pollen after they open at dusk,\" the girl said. \"She was in the field after dark. Her light stood over the door without her. She left it there with her Magic so we'd think she never moved.\"",
+          "That evening she had raised her light by the door, left it standing, and walked through the dark to the flower field. There she strangled the night-blind girl with the girl's own scarf, then walked back and stood under her light until lockup.",
+          "Years before, as a child, she lit the road lamps every evening for her father's inn, and he called her his little lamplighter. One evening she fell and lay hurt in the road. Her father came out only when the lamps stayed dark, and he lit them for the coach that was on its way before he carried her in.",
+          "The evening before the killing, she twisted her ankle in the forest, raised her light over herself and waited there for the night-blind girl to come without being called, then limped back alone.",
+          "The next day the night-blind girl found her and said, \"I saw your light last night. Who was it for?\" Then she asked, \"Will you light my way back from the flower field this evening?\""
+        ],
+        "epitaph": "Anyone can see a light from far away, and still no one has to come to it.",
+        "epithet": "The Lamplighter No One Came For",
+        "execution": [
+          "A giant white candle rises from the execution stand with {WITCH_NAME} bound upright on top of it, where the wick should be. A giant brass candle snuffer swings out over her. Its bell-shaped cap comes down over her and closes around the top of the candle. The cap stays down."
+        ],
+        "magic": {
+          "name": "Pillar of Light",
+          "text": "She can raise a tall pillar of light over the spot where she stands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

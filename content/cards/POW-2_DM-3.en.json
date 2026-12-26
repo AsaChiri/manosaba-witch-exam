@@ -1,0 +1,36 @@
+{
+  "cell": "POW|Doomer",
+  "copingSub": "DM-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Doomer",
+  "tag": "POW-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once {WITCH_NAME} looked with her Magic at an apple her roommate was saving and said it would rot in three days, and three days later the other prisoners saw that it had.",
+          "Later, for a week, her roommate went alone into the forest every afternoon.",
+          "Then one afternoon snow fell, and that evening the other prisoners found her dead in the forest under the fallen trunk of an old tree. They believed the snow had brought the tree down on her as she walked.",
+          "At the trial, a girl who had helped pull her out said there had been snow under the trunk but bare earth where the body lay. So the body had been there before the snow began, and the tree fell on it later. No one lies still in the snow for hours, so someone had laid her there knowing where the tree would fall, and only {WITCH_NAME} was known to see ahead.",
+          "On the morning of the snow, she had looked at the old tree with her Magic and seen it lying fallen that afternoon. At lunch she put the sleeping drug in her roommate's tea and followed her into the forest, and when the drug put her roommate to sleep, she laid her where the trunk would lie and went back to the library.",
+          "Long before the prison, in the town where she grew up, her grandmother decided everything she did each day. Each evening, when {WITCH_NAME} asked what she would do the next day, her grandmother always answered, \"You will see in the morning,\" and {WITCH_NAME} lay awake guessing the worst.",
+          "In the prison, her roommate asked her every evening what she wanted to do the next day, and they did it together.",
+          "Then, that week, her roommate sent her to the library each afternoon and made her promise not to use her Magic to look into her roommate's future. On the evening before the snow, {WITCH_NAME} asked to come to the forest, and her roommate said, \"No. You will see in the morning.\" That night she lay awake.",
+          "All that week in the forest, her roommate had been secretly making her a present, to give her in the morning."
+        ],
+        "epitaph": "She foresaw every tomorrow but the one being made for her.",
+        "epithet": "The Seer Kept in the Dark",
+        "execution": [
+          "A great clock face rose at the center of the court, with {WITCH_NAME}'s head held out through a hole at its twelve. Its minute hand, a long iron blade, stood at one and crept round the face past every number, until its edge came round to the twelve and her neck."
+        ],
+        "magic": {
+          "name": "Foresight",
+          "text": "She can look at anything and foresee how it will be at any later time."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

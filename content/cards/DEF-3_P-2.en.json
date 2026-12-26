@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} made cream pies appear out of thin air and threw them in the girls' faces as jokes, and the girls laughed. Every evening she tried out the next day's jokes on her closest friend, who always laughed first. Her friend had grown up in an orchard, and every evening she climbed the tallest tree in the forest to watch the sun go down from the top.",
+          "One morning a girl walking in the forest found {WITCH_NAME}'s friend dead at the foot of that tree. The girls believed she had slipped in the dusk and fallen.",
+          "Before the trial, a girl climbed up to the branch where the dead girl always sat, to see how she had fallen, and found cream and crumbs of pie crust spattered over the leaves around it. The only cream pies in the prison were the ones {WITCH_NAME} threw.",
+          "The evening before the body was found, {WITCH_NAME} had stood under the tree and thrown a cream pie up into the face of her friend at the top, and her friend had fallen. In the dusk she wiped the cream from the dead girl's face and carried the crust away.",
+          "Years before, when she was eight, a guest at her mother's inn sent his soup back, and she pulled a face behind his back. Her mother scrubbed her face raw while the guests watched, and told the guest she was sorry for what her daughter had done to him. After that {WITCH_NAME} never let herself look cross, and made the guests laugh every night instead.",
+          "Then, at supper the night before her friend died, a girl said the punchline of one of {WITCH_NAME}'s jokes before she could, and {WITCH_NAME} threw a cream pie in the girl's face. The girl cried. In front of everyone, {WITCH_NAME}'s friend wiped the girl's face and told her she was sorry for what {WITCH_NAME} had done to her.",
+          "The next day her friend told {WITCH_NAME} she had been cruel, and when {WITCH_NAME} told her jokes, her friend did not laugh."
+        ],
+        "epitaph": "It was only a cross face, and no one ever told her it could be forgiven.",
+        "epithet": "The Clown Who Never Frowned",
+        "execution": [
+          "A wooden pillory rose from the execution stand, and beside it an iron arm holding an iron pie dish as wide as a cart wheel. The pillory closed on her neck and wrists. The arm swung the dish full into her face, then swung back and struck again and again, harder each time, until nothing in the pillory moved but the dish."
+        ],
+        "magic": {
+          "name": "Cream Pie",
+          "text": "She can make a cream pie appear out of thin air and throw it in anyone's face."
+        }
+      },
+      "variant": 3
     }
   ]
 }

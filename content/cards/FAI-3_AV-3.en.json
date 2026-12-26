@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Avoider",
+  "tag": "FAI-3_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the lounge, {WITCH_NAME} was knitting a scarf for a friend, and when the friend reached for it, {WITCH_NAME} turned it back into yarn with her Magic, because she never let anyone see a piece of her knitting before it was done. As it came apart, her friend drew {WITCH_NAME}'s frowning face in charcoal and told the girls it was the truest face in her sketchbook. Later, in front of them all, {WITCH_NAME} turned that page back into blank paper and a little black dust.",
+          "One evening, when the cells opened, her friend went up to the second-floor hall to draw the sunset on a new page, as she did every evening. {WITCH_NAME} sat knitting in the lounge with other girls until after dark. That night a girl found {WITCH_NAME}'s friend strangled in the library, with the sketchbook open beside her at the blank page that followed the previous evening's sunset. The girls believed she had been killed before she could draw that evening's sunset, while {WITCH_NAME} was in the lounge.",
+          "At the trial, a girl saw, on the back of the last sunset page, a faint grey print of a sunset unlike any in the book. Since charcoal leaves a print on the page that is shut over it, that evening's sunset had been drawn, and her friend had lived past sundown. And the blank page was as clean as the portrait page had been, with no smudges from rubbing anything out.",
+          "After dark, {WITCH_NAME} had slipped from the lounge to the library, where her friend sat with her sketchbook shut, and strangled her. Then she turned that evening's sunset into blank paper and dust and tipped the dust into her friend's tin of charcoal. {WITCH_NAME} had never drawn a thing in her life.",
+          "It all began when she was eight and knitted for the first time, in the one week a year her father came home, and the piece came apart in her hands while he watched. He laughed and called her his little tangle, and though she learned to knit well, every letter he sent for years began \"My little tangle.\"",
+          "In the prison, when she asked to be drawn again, her friend said she drew each face only once, as her mother had taught her. After the page turned to dust, her friend smiled and said she didn't need a page; she would always see {WITCH_NAME} as {WITCH_NAME} had looked that day."
+        ],
+        "epitaph": "She could undo anything ever made, except the way one girl looked at her.",
+        "epithet": "The Knitter Who Never Finishes",
+        "execution": [
+          "A sketchbook taller than a person rises from the execution stand, upright and open; its covers are thick wooden boards, and its pages are blank and white. Its long ribbon marker winds round her and holds her flat against the right-hand page. The left-hand cover swings over and slams shut on her."
+        ],
+        "magic": {
+          "name": "Unmaking",
+          "text": "She can turn anything that was made back into what it was made from."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
