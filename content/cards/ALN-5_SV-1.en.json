@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Sovereign",
+  "tag": "ALN-5_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whatever stood in {WITCH_NAME}'s way moved aside for her, the other prisoners included, and puddles parted before her feet and closed behind her. Every evening she put on shadow plays in the light of the projector, and no one stayed to watch. Every evening, too, while the others ate dinner, a girl who had once been a housemaid washed the floor and stairs of the entrance hall.",
+          "One evening the prisoners came back from dinner and found the maid dead at the foot of the stairs, her head cut on the edge of the bottom step. The floor was puddled and the stairs still damp, and the only wet footprints leading onto dry floor were their own. They believed she had slipped on her wet floor, alone.",
+          "At the trial, a photo taken when they found the maid showed dry, shoe-shaped patches on the damp steps above the body. Only Magic moves water from under a shoe, the way puddles parted for {WITCH_NAME}, and a damp step doesn't fill back in the way a puddle does. She had walked up the stairs from the body.",
+          "During dinner she had crossed the puddled floor to the kneeling maid, the water moving aside, and struck the maid's head against the edge of the bottom step. Then she went up the damp stairs the same way and never looked back.",
+          "Long before the prison, she was a mill owner's only daughter who made shadow plays with paper puppets and a lamp. Whenever she asked, her father had the drawing room cleared and the lamp lit, and her family and the servants went out and left her playing to empty chairs.",
+          "Some weeks before the death, the maid stayed one evening to watch, then came every evening and asked about each puppet. {WITCH_NAME} told her that at home the servants had cleared the drawing room for her plays. From then on the maid called her \"miss,\" set out the projector and one chair for her each evening, and went out. When {WITCH_NAME} asked her to stay, the maid smiled and said, \"It isn't a maid's place to sit with a young lady, miss,\" and closed the door behind her."
+        ],
+        "epitaph": "The whole world made way for her, and all she wanted was one person who wouldn't.",
+        "epithet": "The Young Lady of the Empty Chairs",
+        "execution": [
+          "A narrow iron passage rose from the execution stand with {WITCH_NAME} inside it, a lamp burning at its far end. She walked toward the lamp, and the iron walls did not move aside for her. They slid toward each other and pressed against her shoulders, then against her chest, and the lamp went on burning."
+        ],
+        "magic": {
+          "name": "Make Way",
+          "text": "Anything in her way, even people and water, moves aside to let her pass."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

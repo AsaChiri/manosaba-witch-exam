@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-4",
+  "style": "Wall-of-Anger",
+  "tag": "VC-4_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} kept her things packed in a bag and snapped at anyone who was kind to her. She shared a cell with a shepherd's daughter who had slept outdoors with her flock and who opened the window every night for the air. After rain came in one night, {WITCH_NAME} banished the water from the cell, and the other prisoners saw it stop at the door each time it flowed back toward the cell.",
+          "Weeks later, she hung her soaked things over the upper railing in the second-floor hall. Her roommate came up the stairs with her own wet bedding in her arms, and a prisoner in the entrance hall saw her fall backward down the stairs to her death while {WITCH_NAME} stood at the railing, away from the stairs. Everyone believed it was an accident.",
+          "At the trial, a prisoner said she had taken a library picture book from the dead girl's coat pocket to return it, and that the book had stopped at the top step as if it had hit a wall. Like the water at the cell door, the book had been banished, and so had the girl who carried it: as the roommate stepped up into the hall, {WITCH_NAME} banished her from the hall and sent her falling back down the stairs.",
+          "Before {WITCH_NAME} came to the prison, a river flooded her home every spring, and each time the water went down, her mother unpacked their things and told her it was over.",
+          "In the prison, her roommate promised to keep the window shut and told her it was over. The window stayed shut for weeks, and {WITCH_NAME} at last unpacked her bag and laid her things out on her bunk. Then one hot night, the roommate opened the window and fell asleep, and rain soaked both bunks and everything laid out on them.",
+          "The next morning, at the top of the stairs, her roommate said, \"I'm sorry. It won't come in again. It's over now.\""
+        ],
+        "epitaph": "This time, it really is over.",
+        "epithet": "The Girl Who Never Unpacked",
+        "execution": [
+          "A narrow glass booth with a barred door rises from the execution stand, with {WITCH_NAME} standing inside. Water pours down on her from a pipe at the top. She banishes it out through the bars, and it stops just outside them. More keeps pouring in, and she banishes it again and again, until the water rises faster than she can send it away and covers her mouth."
+        ],
+        "magic": {
+          "name": "Banish",
+          "text": "She can banish anything from where she is, and it can never get back in."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
