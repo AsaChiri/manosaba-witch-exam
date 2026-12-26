@@ -10,6 +10,29 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME} let no girl speak for her. She answered everyone with moving pictures of things they could go and check, and the others believed the pictures showed what she had seen.",
+          "One girl, raised on a ship and proud of her balance, stood on the fountain rim every evening to photograph the stars with her phone, and she alone waited for {WITCH_NAME} to finish speaking.",
+          "One night {WITCH_NAME} ran into the lounge and showed the girls a picture, seen from the second-floor hall: that girl on the rim, phone held up, slipping and falling headfirst into the water. The girls ran to the courtyard and pulled her out dead.",
+          "At the trial, one girl said the phone had been buttoned inside the dead girl's coat pocket when they pulled her out, so the fall in the picture had never happened.",
+          "That evening in the dark, {WITCH_NAME} had pushed her in from behind. The girl struck her head and lay face down, and {WITCH_NAME} watched until she drowned, then went round by the side corridor to the entrance hall as if she had come down the stairs.",
+          "{WITCH_NAME} had stammered since she was small, and people always finished her sentences for her and got them wrong. At eleven she tried to tell her sick mother, \"I'm afraid you'll die.\" Her mother finished it as \"afraid you'll have to nurse me\" and cried, and {WITCH_NAME} never knew why her mother cried.",
+          "Earlier that evening at the fountain, she had shown the girl a picture of her slipping off the wet rim. \"So you think a sailor's girl can't keep her feet,\" the girl said, and she saw the next picture, of {WITCH_NAME} catching her, as more mockery. When {WITCH_NAME} began to speak, for once the girl did not wait. \"Your pictures can't lie,\" she said. She told her to go, said she would tell everyone she had been mocked, and turned her back."
+        ],
+        "epitaph": "She was only ever afraid of losing someone, and no one let her finish saying so.",
+        "epithet": "The Unfinished Sentence",
+        "execution": [
+          "A glass speech balloon, taller than a girl, rose in the middle of the trial court with her shut inside. Black ink poured into it from a giant pen nib above. The ink rose over her chest and shoulders. A picture appeared in the air beside her, and the ink covered it. She opened her mouth to speak, and the ink closed over her head."
+        ],
+        "magic": {
+          "name": "Thought Pictures",
+          "text": "She can show her thoughts as moving pictures in the air beside her."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "The prisoners often watched {WITCH_NAME} carry tables alone, the far end rising by itself as she lifted hers. To everyone who offered a hand, she said, \"I don't need help.\"",
           "Another girl often saved the others the work by dragging the library tables herself, even the heavy one, and each table left a line of scratches behind it.",
           "One evening before lockup, a prisoner found the other girl dead in the library. She lay beneath the tall shelf, beside the heavy table, and a chair stood on top of the table. The prisoners believed she had dragged the table there, climbed onto the chair to reach the top shelf and fallen onto the table's edge.",

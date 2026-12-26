@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Doomer",
+  "copingSub": "DM-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Doomer",
+  "tag": "VC-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once at the dining table, {WITCH_NAME} silently asked if a girl minded her sitting there, and the girl's head shook.",
+          "On Saturday afternoon her roommate, who was holding a song evening in the lounge that night, stuffed cotton in her ears and napped on a sofa there while the other girls practiced. That evening the girls found her too drowsy to speak, with a sleeping-drug bottle in her pocket. {WITCH_NAME} asked quietly, \"Did someone give this to you?\" Her roommate's head shook, eyes still closed, and soon she died. The girls believed she had taken it herself.",
+          "Before the trial, a girl brushing the dead girl's hair found cotton deep in both ears. With cotton in her ears, a drugged girl could not have heard a quiet question, so her head must have answered an unspoken one. {WITCH_NAME} had told them, \"My Magic only answers questions I don't say aloud,\" and she had been the one asking, so the girls turned to her.",
+          "At lunch that Saturday she had emptied a bottle of sleeping drug into her roommate's tea and slipped the empty bottle into her roommate's pocket. That evening, as she spoke, she had silently asked whether her roommate knew who had done this.",
+          "Before she came to the prison, she had sung the church solo every Sunday, until one Sunday her voice stopped and no sound came from her open mouth. She never asked to sing again.",
+          "In the prison, her roommate heard her humming and said, \"You have a lovely voice,\" then told everyone, \"{WITCH_NAME} will sing alone on Saturday!\" That night her roommate asked her to sing one line, and no sound came out. She silently asked whether her roommate would let her off, and her roommate's head shook."
+        ],
+        "epitaph": "She could ask anyone anything without a word, and never again asked to sing.",
+        "epithet": "The Voice That Never Asked",
+        "execution": [
+          "A tall organ pipe rises, and the guards lower her in until only her head shows at its mouth. Sand pours in from above. She opens her mouth to call out, but no sound comes before the sand covers her mouth, then her head."
+        ],
+        "magic": {
+          "name": "Silent Question",
+          "text": "She silently asks anyone a question, and their head nods or shakes with the truth."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening after supper, one girl ran a card game in the lounge, and each game began with a dare: whoever drew the lowest card went alone down to the incinerator room to lift the furnace lid and look inside. Early on, {WITCH_NAME} pointed at another girl and told the others, \"I'm taking her luck,\" and that evening she won the draw while the other girl lost every game.",
+          "After one last evening at the game, {WITCH_NAME} stopped coming. Three evenings later, the girl who ran it drew the lowest card but stayed on the sofa first, playing cards on her phone and saying, \"I'll go down when my luck turns.\" When she didn't come back, the others went down and found her slumped dead over the furnace with the heavy iron lid down on her head. They believed the lid had fallen on her as she looked inside.",
+          "At the trial, a girl opened the card game on the dead girl's phone, and it showed twenty hands lost in a row after the draw. No one loses twenty hands in a row by chance, so her luck had been taken that evening, and the lowest card that sent her down alone was no accident either. {WITCH_NAME} had taken her luck as supper ended, then waited out of sight in the incinerator room and, as the girl leant into the furnace, brought the iron lid down on her head.",
+          "Long before the prison, on her father's sheep farm, she had trained a sheepdog every morning for a year, and it won a herding trial, but her father told the other farmers, \"She was lucky to get such a clever pup.\"",
+          "In the prison, for weeks she never played. She sat beside the girl who ran the game and told her which cards to play, and the girl told everyone, \"She's the cleverest girl here.\" Then, three evenings before the death, she played once, without her Magic, and won. The girl laughed and told the others, \"She just got lucky.\""
+        ],
+        "epitaph": "She won once with no luck at all, and no one could tell.",
+        "epithet": "The Shepherd's Lucky Daughter",
+        "execution": [
+          "A huge lottery drum made of iron bars and half full of heavy iron balls rises from the execution stand. The guards shut her inside, and the drum begins to turn, faster and faster, the iron balls tumbling over and over onto her until the drum slows and only the balls are still rolling."
+        ],
+        "magic": {
+          "name": "Steal Luck",
+          "text": "She can take anyone's luck for herself, leaving them with none at all."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

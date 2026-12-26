@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Fantasist",
+  "copingSub": "FA-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Fantasist",
+  "tag": "DEF-3_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore her long hair loose. The only girl who ever sat with her loved games and asked to try her Magic, and after that the two swapped bodies most afternoons. Her friend had short hair, and whenever she was in {WITCH_NAME}'s body she twisted its hair up with a pen, so the girls could tell who was inside.",
+          "One evening {WITCH_NAME} sat alone at supper with her hair loose and ate nothing. In the morning, two girls found her body in the solo cell beside an empty bottle and her notebook, open at the words \"The bad girl dies tonight.\" The prisoners believed she had taken her own life.",
+          "At the trial, one of those girls said the body's hair had been twisted up with a pen. Yet {WITCH_NAME} had worn it loose at supper and had been locked in the solo cell all night, and only her friend ever put it up like that. So her friend had been in that body in the night, and the girl in the friend's body was {WITCH_NAME}. That morning she had wept at the cell door and would not go in to see her own body.",
+          "After supper she had taken a bottle of sleeping drug. Locked in that night, she drank all of it, and as her eyes were closing, at an hour when her friend was always asleep, she swapped bodies with her, so that her own body would die with her friend inside. But her friend had lain awake, and finding herself in that body as it sank into sleep, she twisted its hair up with a pen, as she always did.",
+          "Long before the prison, when she was eight, she spent every day in her father's workshop, until she told him she did not like his new apprentice. Her father believed that unkind words hurt like blows. He said she had been unfair to the boy, and he kept her out of the workshop, and after that she lived another girl's life in her head.",
+          "On the afternoon before her body was found, she and her friend swapped back, and she found the pen knotted painfully into her hair. She tore it out and snapped, \"Keep your hands off my hair.\" Her friend's eyes filled with tears, and she said they should not swap for a while."
+        ],
+        "epitaph": "She gave her body away to be rid of the bad girl in it, never knowing there had been none.",
+        "epithet": "Runaway from Her Own Body",
+        "execution": [
+          "An iron figure in the shape of {WITCH_NAME}'s old body rose from the execution stand, with long iron hair falling down its back. Its front swung open like a door, and inside it was hollow and lined with iron spikes. The guards put her inside, still in her friend's body. She tried to swap bodies, and nothing happened. The front swung shut on her, and the spikes drove into her from head to foot."
+        ],
+        "magic": {
+          "name": "Body Swap",
+          "text": "She can swap bodies with anyone, and each goes on living in the other's body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
