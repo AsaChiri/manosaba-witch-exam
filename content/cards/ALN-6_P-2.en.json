@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Performer",
+  "tag": "ALN-6_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners split into two groups, one wanting films each evening and the other the pool table. {WITCH_NAME} put her Magic into a laugh to draw both groups around her, and one girl walked straight through the fountain to reach her.",
+          "Her closest friend, a girl from the film group, sat on a stone every afternoon and sketched the lake. In early winter the lake froze, and girls slid on the ice near the shore. One afternoon a girl found a hole in the ice and the friend's sketchbook on the stone. The girls pulled the friend out dead and believed she had gone out on the ice and fallen through by accident.",
+          "At the trial, the girl who had found the sketchbook said the friend's footprints ran straight through the snowy brambles between the stone and the ice, and that thorns had torn the friend's stockings. No girl pushes through thorns with open ground beside her, but a girl called by {WITCH_NAME}'s laugh walks straight to her through anything.",
+          "That afternoon she had stood on the far bank and laughed, and her friend rose from the stone and walked straight toward her across the thin ice until it broke.",
+          "Long before the prison, her mother's family and her father's family ran rival circuses. Whenever she came into either tent, the performers stopped rehearsing their new act until she left, so she could not carry it to the other.",
+          "Before the lake froze, her friend saw her at the pool table, making the pool group laugh. The next time she came into the recreation room, the film group went quiet, and her friend said, \"Not in front of her; she takes everything to the others.\""
+        ],
+        "epitaph": "She only wanted one friend to come to her without being called.",
+        "epithet": "Clown of Two Tents",
+        "execution": [
+          "A circus ring rises from the execution stand, lined with wooden clowns on wheels, all facing {WITCH_NAME} at its center. They roll inward from every side until they stand shoulder to shoulder around her, and still they keep pressing closer, until her chest gives way between their painted bodies."
+        ],
+        "magic": {
+          "name": "Gathering Laugh",
+          "text": "When she laughs, everyone who hears it walks straight to her and crowds close."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

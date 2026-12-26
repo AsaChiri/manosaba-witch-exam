@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-7",
+  "style": "Avenger",
+  "tag": "MB-7_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate had stopped sleeping at night and lay down on the medical room bed in the afternoons instead. Once she knocked her head on that bed and put a plaster on the spot, under her hair.",
+          "One afternoon a girl found her dead on the floor beside that bed, with dried blood running from under her hair down her temple. The prisoners believed she had got up dizzy, fallen and struck her head on the bed frame.",
+          "At the trial, a girl parted the dead girl's hair. The dark streak ran under a clean plaster and began on unbroken skin above it. Blood running down would have stained the plaster, so the streak had been put onto the skin itself, just as {WITCH_NAME} had branded the word \"thief\" on the cheek of the girl who had laughed as she passed {WITCH_NAME}'s sketchbook round the lounge. That word was still there.",
+          "That afternoon, {WITCH_NAME} had come in from outside through the medical room's second door and smothered her sleeping roommate with a pillow. She laid the body by the bed and branded a streak like dried blood running from under the dead girl's hair down her temple.",
+          "Years before, when she was ten, a shopkeeper asked whether she had taken a ribbon missing from his stall, where she had stood holding her mother's hand. Her mother, who bought on credit at his shop, told him her daughter must have taken it, and paid for it.",
+          "In the prison, her roommate was the only girl who sat with her at meals. After the branding, {WITCH_NAME} turned to her in front of the other girls and asked her to say who had taken the sketchbook. Her roommate said, \"You were wrong. Lift it.\" {WITCH_NAME} walked out with the mark still on the branded girl's cheek and never spoke to her roommate again.",
+          "She never knew that while she was away, the girls had gone to her roommate, who had grown up calming quarrels in her father's inn, and told her they would all stop speaking to {WITCH_NAME} unless the mark came off."
+        ],
+        "epitaph": "She marked every betrayal so it could never be forgotten, and never knew the last one was kindness.",
+        "epithet": "The Hand That Brands Betrayal",
+        "execution": [
+          "An iron post rises from the execution stand with {WITCH_NAME} chained upright to it. Beside her rises an iron girl, which takes her hand in its own. Its other hand ends in a branding iron, glowing red. The figure turns to face her and drives the iron into her chest."
+        ],
+        "magic": {
+          "name": "Lasting Brand",
+          "text": "She can brand a dark mark onto anyone's skin, and it stays until she lifts it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

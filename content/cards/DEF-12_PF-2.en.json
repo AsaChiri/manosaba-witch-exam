@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-12",
+  "style": "Perfectionist",
+  "tag": "DEF-12_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who could not sleep and took the sleeping drug every night. Once, the wind blew her roommate's sketchbook into the lake, and {WITCH_NAME} walked in after it. While other prisoners watched, her Magic changed her body so she could stay under without air until she came back up with the sketchbook.",
+          "One evening at dinner, the prisoners watched her drink two cups from the pot of bitter tea her roommate had brewed for herself. Her roommate fell asleep at the table. When dinner ended, the girl beside her roommate shook the roommate and found her dead, with an empty packet of the sleeping drug in her pocket. Everyone believed she had stirred her own drug into her cup and taken too much.",
+          "Before the trial, a prisoner tipped out the tea left in {WITCH_NAME}'s cup and found white grains at the bottom. The drug had been in the pot itself, and she had drunk it too. No girl could drink that much and stay awake unless her body changed to meet it, as hers had in the lake.",
+          "Before dinner, she had emptied her roommate's whole supply into the teapot and slipped one empty packet into her roommate's pocket. At the table her body adapted to the drug, so she never grew sleepy.",
+          "Long before the prison, her older sister had raised her. One day {WITCH_NAME} left a window open, and rain spoiled her sister's wedding dress. Her sister told her, \"You spoil everything you touch. Who could ever want you?\"",
+          "Weeks before that dinner, her roommate hugged her and said, \"I'm glad I have you.\" Afraid her roommate might one night take too much, {WITCH_NAME} began giving her half doses in secret. Her roommate found out. \"You lied to me,\" she said. \"No one could want a friend like you.\" After that, she pushed every cup across the table and waited for {WITCH_NAME} to drink first."
+        ],
+        "epitaph": "Her body could get used to any poison, but never to being called unwanted.",
+        "epithet": "Proof Against Everything",
+        "execution": [
+          "A white wedding dress on a tall iron frame rises from the execution stand, its cloth spotted with rain. Guards lift {WITCH_NAME} into it and leave her standing there. The laces down its back pull tight by themselves, one row after another, and the bodice closes around her ribs. It keeps squeezing until her chest can no longer rise."
+        ],
+        "magic": {
+          "name": "Always Ready",
+          "text": "Her body adapts at once to whatever it meets, even deep water or poison."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

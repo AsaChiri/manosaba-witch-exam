@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Punisher",
+  "tag": "ED-1_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when her roommate twisted an ankle, {WITCH_NAME} carried the girl's call for help into every ear in the mansion, and every girl came running.",
+          "Later, one evening, the two of them went off together, and soon {WITCH_NAME} came alone to the recreation room for a horror film, saying her roommate had gone down to their cell. During the film, everyone heard a girl scream. A girl who was filming herself singing in the dining hall ran out and found the roommate dead at the foot of the stairs down to the cells. The prisoners believed the roommate had screamed as she fell, while {WITCH_NAME} sat watching the film.",
+          "At the trial, the singing girl's video showed her stop and turn to the door at the scream, yet only her song could be heard on it, and no scream. A real scream outside that door would have been caught along with her singing, so this one had gone straight into everyone's ears, the way the voices {WITCH_NAME} carried did. She had pushed her roommate down the stairs before the singing girl came, then screamed softly under the screams in the film and sent that scream into every ear.",
+          "Before the prison, sick with fever all one winter, she had called up the stairs each night for her father to bring her another blanket. He never answered, and after that she stopped calling and slept with no blanket at all.",
+          "In the prison, after the day of the twisted ankle, her roommate told her, \"Wake me if you ever need anything,\" and each night laid a blanket over her as she slept.",
+          "Two days before the fall, sick with fever, she called her roommate's name softly, without her Magic, and no answer came.",
+          "Her roommate had grown up above a dance hall and could not sleep in silence. Every night she put in earphones and played music, and that night the music was playing in her ears."
+        ],
+        "epitaph": "She carried every girl's voice to every ear, but asked for herself only in a whisper.",
+        "epithet": "The Herald of Every Voice but Her Own",
+        "execution": [
+          "A brass ear trumpet taller than two girls rose from the execution stand, its wide bell turned toward {WITCH_NAME}, who lay strapped to a board on rails before it. The board rolled forward and carried her head first into the bell. She cried out, and the trumpet carried her cry out of its narrow end into the silent court. The board pushed on into the narrowing horn until the brass closed tight around her shoulders and head, and the cry stopped."
+        ],
+        "magic": {
+          "name": "Every Ear",
+          "text": "She can send anyone's voice straight into the ears of everyone in the place at once."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Sovereign",
+  "copingSub": "SV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Sovereign",
+  "tag": "FAI-2_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} competed with every girl she met at running or climbing, and thanks to her Magic she always came out a little ahead. A girl who had grown up picking apples in her family's orchard taught her to climb the tall tree by the lake. Every morning {WITCH_NAME} climbed to one branch above the orchard girl, up in the treetop, where no other girl had ever reached.",
+          "One morning white flowers opened in the treetop for the first time. That same morning, a girl walking on the lakeshore saw the orchard girl climb the tree alone and fall from her branch onto the rocks. Later, {WITCH_NAME} came from the library to join the others and said she had been reading there all morning.",
+          "At the trial, a girl saw a white petal caught in {WITCH_NAME}'s hair. The tree's only flowers grew in the treetop and had opened that morning, and no girl but her had ever climbed past the orchard girl's branch.",
+          "That morning she had reached the tree first and used her Magic to climb up into the treetop, among the new flowers. When the orchard girl sat down on her branch, {WITCH_NAME} pushed her off with one foot. Then she stayed hidden in the flowers until the others had carried the girl away, and only then climbed down and went to the library.",
+          "Long before the prison, she had grown up in her uncle's carpentry shop alongside his apprentice, a girl he was always praising. The day she finished her first chair alone, he set it beside the apprentice's chair, said only, \"Hers is steadier,\" and pushed her chair into a corner.",
+          "The morning before the fall, she climbed the tree without her Magic to see how high she could get on her own, and called to the orchard girl to look. The orchard girl said only, \"You're two branches below mine,\" and went on climbing.",
+          "{WITCH_NAME} climbed down without a word."
+        ],
+        "epitaph": "She was always a little better than someone, and never once learned how good she was on her own.",
+        "epithet": "One Branch Above Someone",
+        "execution": [
+          "A wooden chair twice a girl's height rises from the execution stand, and beside it a small plain chair. The guards strap {WITCH_NAME} into the small chair. The tall chair slowly leans over her until its shadow covers her, and then it falls."
+        ],
+        "magic": {
+          "name": "One Step Ahead",
+          "text": "She is always a little better at anything than whoever she measures herself against."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

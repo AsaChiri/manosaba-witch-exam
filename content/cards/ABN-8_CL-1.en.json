@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-8",
+  "style": "Clinger",
+  "tag": "ABN-8_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At a movie night in the recreation room, {WITCH_NAME} made her closest friend's heartbeat thud out loud for the whole room to hear, so she could tell whether it quickened when she took her friend's hand. Her friend laughed and told everyone that a doctor had given her heart a year to live.",
+          "From then on, every night after lockup, {WITCH_NAME} made the heartbeat of her friend, who slept in the single cell at the end of the corridor, sound from that cell so that it beat beside {WITCH_NAME}'s own heart, and her friend said it helped her sleep.",
+          "One night the girls in the nearby cells heard the heartbeat as always, while snow fell past their windows and then stopped. Past midnight they heard it race, and then it stopped too.",
+          "In the morning, a girl went to wake {WITCH_NAME}'s friend for breakfast and found her dead in bed. The prisoners believed her heart had given out past midnight while she lay alone behind her locked door.",
+          "At the trial, the girl who had found her pointed to the snow still lying unmelted on the dead girl's hand, which rested under the window above the bed, a window with no glass. A living hand would have melted it, so the dead girl had already gone cold while the snow was still falling and the heartbeat could still be heard, yet only {WITCH_NAME}'s Magic could make a heartbeat heard.",
+          "On the evening of the death, before lockup, {WITCH_NAME} had pressed a pillow over her dozing friend's face until she stopped moving, then gone back to her own cell. After lockup, she made her own heartbeat sound from the same single cell at the end of the corridor, and past midnight she ran in place until it raced, then let it fall silent.",
+          "Years before, in a children's home, she had shared a room for three years with an older girl who had to leave on her eighteenth birthday, and she had crossed off every day until then on a calendar.",
+          "In the prison, at meals, her friend laughed and joked about how many days she had left, and {WITCH_NAME} covered her ears."
+        ],
+        "epitaph": "For once, she chose the day it ended.",
+        "epithet": "Keeper of the Crossed-Off Days",
+        "execution": [
+          "A chair with {WITCH_NAME} strapped into it rose from the execution stand beneath a hanging iron weight, facing a tall calendar thick with pages. Her own heartbeat began to thud out loud. A metal arm tore one page off the calendar at each beat, and the faster her heart raced, the faster the pages fell. When the last page fluttered down, the weight dropped."
+        ],
+        "magic": {
+          "name": "Heartsound",
+          "text": "She can make anyone's heartbeat thud out loud for everyone nearby to hear."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

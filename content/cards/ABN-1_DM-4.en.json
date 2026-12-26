@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Doomer",
+  "tag": "ABN-1_DM-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at sunset, a girl was taking photos of the flower field from the path when she saw the flowers move and called out. Far off, the face of {WITCH_NAME}'s closest friend rose above the flowers, and the photo caught it.",
+          "The next morning, another girl found that friend dead in the field with her head on a bloody stone. The prisoners believed the friend had been alone there after sunset and had fallen and hit her head.",
+          "At the trial, the girl with the photo enlarged it, and the face in it had no neck or body under it. A face hangs in the air like that only when Magic floats it above someone's head. So no one had seen the friend alive at sunset, and {WITCH_NAME} had been crouching in the flowers beside her.",
+          "That evening at sunset, {WITCH_NAME} hit her friend on the head with a stone, meaning to kill her, and left her head lying on it. When the girl on the path called out, {WITCH_NAME} crouched by the body and used her Magic on herself, and only her friend's face rose above her head.",
+          "Back when she was small, she sat for her mother every evening while her mother painted a picture of her face. Then one evening her mother painted a stranger instead, and after that painted only strangers and never said why.",
+          "In the prison, {WITCH_NAME} used her Magic on her friend every morning and saw her own face floating above her friend's head. Then one evening her friend went off alone to pick flowers, and went back every evening after that without saying why. {WITCH_NAME} stopped looking, sure her face would be gone, since nothing had ever turned out well for anyone.",
+          "Each night in her own cell, her friend pressed those flowers flat beside her drawings of {WITCH_NAME}'s face to make a gift for {WITCH_NAME}."
+        ],
+        "epitaph": "She never looked again, so sure her face was already gone.",
+        "epithet": "Keeper of a Single Face",
+        "execution": [
+          "A tall iron easel rises from the execution stand, and {WITCH_NAME} is chained to it where the canvas should be. Long iron arms swing out on both sides, each holding a wide brush, and they spread thick white paint over her dress, her neck and her face. The paint covers her mouth and nose, and the brushes keep painting until her face can no longer be seen."
+        ],
+        "magic": {
+          "name": "Held Dear",
+          "text": "She can make the faces of everyone a person holds dear float above that person's head."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
