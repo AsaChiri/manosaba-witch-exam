@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Watcher",
+  "tag": "VC-1_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning a prisoner found {WITCH_NAME}'s roommate dead under the tall medicine cabinet in the medical room. Broken bottles and white powder covered the floor around her, and her phone lay smashed beneath the cabinet. The others believed she had reached for the top shelf and pulled the cabinet down on herself.",
+          "At the trial, a prisoner pointed to footprints in the powder leading from the cabinet to the door; they showed that someone had walked out after the falling cabinet smashed the phone. The prints passed between glass splinters so small that the girls found them only on their knees, and only {WITCH_NAME} could have walked like that. That morning she had followed her roommate and pulled the cabinet over onto her. In the dark her Magic warned her of each shard, and she stepped between them without noticing the powder under her feet.",
+          "When she was a child, her father sang to her one ordinary evening, and by morning a sickness had taken his memory. From then on he looked at her as he would at a stranger.",
+          "In the prison she warned the others a moment before anything fell or broke on them, and every day she watched the face of her roommate, her closest friend, for any change. Then her roommate began to keep one sleeve pulled down and to slip out each morning while {WITCH_NAME} lay as if asleep. When she asked to see the arm, her roommate covered it and said, \"It's a mark on my skin. Stop watching.\" She took the hidden arm for a sign that her friend was turning into a witch who would not know her, and decided to kill her first.",
+          "Under the sleeve was only a burn. While {WITCH_NAME} had been in the library, scalding water from the shower had caught her roommate's forearm, and her roommate had bandaged it and kept it covered so her friend would not worry. Each morning she changed the bandage in the medical room by her phone's light, and she was holding that light over a fresh bandage when the cabinet came down."
+        ],
+        "epitaph": "All her life she watched for the sign, and the one she got wrong was a kindness.",
+        "epithet": "The Lookout for the Changing Face",
+        "execution": [
+          "A tall wooden figure with a kind painted face rose from the execution stand, its wooden hands held open. She stood chained at its feet, facing it, and watched the painted face. The face did not change. The wooden hands closed around her throat, and the painted face stayed kind."
+        ],
+        "magic": {
+          "name": "Danger Sense",
+          "text": "She can feel any danger coming, a moment before it strikes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

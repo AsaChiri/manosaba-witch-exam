@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Concealer",
+  "tag": "DEF-3_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners showed one another their Magic, {WITCH_NAME} clapped once, and they all saw her roommate, who was out of the room, clap instead. Embarrassed, she told them it lasted no longer than one clap.",
+          "One day, girls in the second-floor hall saw a girl in a black leather jacket walk up to {WITCH_NAME}'s roommate by the fountain below, stab her with a sword and run into the mansion. They hurried down and found the roommate dead by the fountain, the sword beside her. The girl in the leather jacket said she had been alone in her cell, but they all believed she had done it.",
+          "At the trial, a girl found a pink wool thread caught in the sword's guard. Only {WITCH_NAME} wore pink wool, a knitted cardigan, while the girl in the leather jacket wore leather. {WITCH_NAME} had walked up to her roommate and stabbed her herself, and her Magic had shown them the other girl doing it, just as it had once shown them the roommate clapping in her place. As she struck, a thread from her cardigan snagged on the guard, and she never felt it.",
+          "Years before, when {WITCH_NAME} was eight, her mother was a wet nurse, and one day {WITCH_NAME} scowled at a baby her mother was nursing. Her mother believed a cross look could make a baby ill, and from then on tied a cloth over her daughter's eyes whenever she came near the baby.",
+          "In the prison {WITCH_NAME} wore a sweet smile and sat beside her roommate at every meal. Then one evening at supper, the girl in the leather jacket took {WITCH_NAME}'s seat, and {WITCH_NAME} glared. The roommate led that girl to the far end of the table, saying, \"Keep away from her when she looks like that.\" Watching them go, angry at them both, {WITCH_NAME} decided her roommate would die and the girl in the leather jacket would be seen killing her."
+        ],
+        "epitaph": "She gave every cross look to another girl's face, so no one would see hers and leave.",
+        "epithet": "The Smile Over the Blindfold",
+        "execution": [
+          "A tall folding screen of iron, three panels wide, rose from the execution stand, each panel painted with a smiling girl's face. Iron bands clamped {WITCH_NAME}'s ankles to the floor in front of the middle panel. The two side panels swung inward and struck her from both sides, again and again, until all three lay flat together with her between them."
+        ],
+        "magic": {
+          "name": "Stand-In",
+          "text": "Anyone who sees her do something sees another person of her choosing do it instead."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

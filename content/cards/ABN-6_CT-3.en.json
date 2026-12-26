@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Caretaker",
+  "copingSub": "CT-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Caretaker",
+  "tag": "ABN-6_CT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME} heard that a girl had lost something, she summoned it into her hand and kept it in her cell until its owner came for it. One girl lost something nearly every day, so every evening, on her way back from the flower field, she came by to fetch it and stayed to talk.",
+          "After a night of rain, the prisoners found her in the morning on her back on the muddy path through the flower field, the back of her head on a bloody stone. They believed she had slipped on her way back and hit her head.",
+          "But when they lifted her, they found in the mud under her back the print of a ring patterned like the dining-hall spoons, though the ring was not there. No one had moved her before then, so the ring had gone from under her without anyone lifting it out. Then a girl noticed that {WITCH_NAME} wore a ring with the same pattern, bent from a dining-hall spoon; only her Magic could have taken that ring from under the body.",
+          "The evening before, {WITCH_NAME} had pushed the girl down on the path and struck her head against the stone until she lay still. Later she found the ring gone from her hand, and she summoned it back, covered in mud.",
+          "As a child, she had waited every day for her mother, who came some days at noon and some days after dark. One day her mother came at noon and stayed all afternoon; the next she came after dark, and when asked why, she laughed and said, \"I come when I feel like it.\"",
+          "On that last evening, after the rain, the girl had taken {WITCH_NAME} out to the flower field and put into her hand a ring that the girl had bent from a dining-hall spoon. Then she showed her a phone and a pen tied to a cord around her own neck and said, \"Now I won't lose anything or trouble you; I'll just come when I feel like it.\"",
+          "{WITCH_NAME} pulled at the cord. The girl laughed, just as {WITCH_NAME}'s mother had, and tugged it back; she had tied her things on only so that she would no longer be a bother and could come with nothing to fetch."
+        ],
+        "epitaph": "Every lost thing came back to her hand, but she never learned that a friend could come back without losing anything.",
+        "epithet": "The Keeper of Lost Things",
+        "execution": [
+          "Wooden shelves four times a girl's height rose from the execution stand, crowded with lost things, each with a paper tag hanging from it. On the top shelf, she sat tied inside an open box, a tag on her wrist that read \"Waiting to be fetched.\" No one came for her. Slowly the shelves tipped forward, until the box slid off the edge and she fell headfirst to the floor."
+        ],
+        "magic": {
+          "name": "Finders Keepers",
+          "text": "She can summon anything someone has lost straight into her hand, wherever it is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

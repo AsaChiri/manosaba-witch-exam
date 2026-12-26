@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Ruminator",
+  "copingSub": "RU-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Ruminator",
+  "tag": "FAI-1_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME}'s roommate played pool alone in the recreation room; {WITCH_NAME} never played. Weeks before, one cue had bent so that it wobbled when rolled across the table, and the girls had stopped using it.",
+          "One evening a girl found the roommate dead beside the pool table, with blood on one corner of the table, the roommate's own cue on the floor and every other cue whole on the rack. The girls believed she had slipped and hit her head.",
+          "At the trial, a girl who played pool rolled every cue from the rack across the table, and not one wobbled. No girl could straighten a bent cue by hand, but they had all watched {WITCH_NAME} knock a teapot to the floor and make it whole again with her Magic, so that even the old chip on its spout was gone. She never played pool, so she had no reason to fix a cue unless it had broken in her own hands, across her roommate's head.",
+          "On the evening of the death, she had hit her roommate on the back of the head with the bent cue, and it snapped as the roommate fell onto the table's corner. By her Magic she made the cue whole and straight, and hung it back on the rack.",
+          "Long before the prison, as a girl in her mother's dye works, she had spent a month of evenings at the vats matching the blue of a sample the mayor's wife had brought. When the cloth matched, her mother told the mayor's wife the vat had come out right by luck.",
+          "In the prison, her roommate asked her to use her Magic to make a faded red ribbon from home right again. She dyed it by hand instead, wanting it to be her own work, and told her roommate so. At dinner the evening before the death, the roommate held up the ribbon and said to the girls at the table, \"Her Magic made this right.\"",
+          "\"I dyed it by hand,\" {WITCH_NAME} said.",
+          "The roommate had grown up calling out her father's wares in a market and still told everyone what each girl was good at. She laughed, held the ribbon higher, and said, \"Nobody could get that red back by hand.\""
+        ],
+        "epitaph": "She made every color right with her own hands, and no one ever believed it.",
+        "epithet": "The Unbelieved Hand",
+        "execution": [
+          "A wooden dye vat taller than two girls rises from the execution stand, full to the brim with red dye. A long wooden dyeing pole swings out over it with {WITCH_NAME} tied to its end. The pole dips her into the red and holds her under. Each time it lifts her out, red running off her, it dips her again before she can draw a breath. At last the pole stays down."
+        ],
+        "magic": {
+          "name": "Made Right",
+          "text": "She can make anything that has broken or gone wrong come out right again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

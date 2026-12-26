@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Resigned",
+  "copingSub": "RS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Resigned",
+  "tag": "ED-1_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening a girl sat on the upper railing of the second-floor hall. Whenever {WITCH_NAME} fell in the courtyard, she lay there and waited, and the girl reached down, her arm stretching across the courtyard to {WITCH_NAME} while the others watched.",
+          "One evening, some girls heard a cry and ran at once from the library and the recreation room into the second-floor hall; they found no one there, and then they saw the girl dead on the path below the railing. They believed she had fallen.",
+          "At the trial, a girl noticed that the dead girl's arm was scratched from wrist to shoulder as if by twigs, though she had been lying on open stone well clear of the courtyard tree. The tree's outer twigs were freshly broken in a line from the railing toward the far side of the courtyard. Her arm had stretched that far, and arms had only ever stretched like that for {WITCH_NAME}.",
+          "That evening after dark, {WITCH_NAME} had called up from the far side, \"I walked here myself; give me your hand.\" The girl reached toward the voice, and her arm stretched across; {WITCH_NAME} seized her wrist and pulled her off the railing.",
+          "Long before she came to the prison, while {WITCH_NAME}'s broken leg was mending, she called for her mother each night. The doctor had said she must walk on the leg, so her mother stood in the doorway with open arms and said, \"Come to me.\" When she couldn't get up, her mother went back to bed, and she learned to lie still and wait for morning.",
+          "Nine days before the death, she slipped on the courtyard path one morning and lay there an hour waiting for a hand, until the girl from the railing found her shaking with cold and told her, \"I won't reach for you again until you get up and walk by yourself.\" A week later she twisted her ankle on the path and called up for a hand. The girl on the railing folded her arms and said, \"Come to me.\"",
+          "She couldn't stand. She lay on the stone until she could crawl indoors, and all that time the girl stood waiting for her at the top of the stairs."
+        ],
+        "epitaph": "She had learned to wait for every hand, and never to hold one out.",
+        "epithet": "Still on the Stone, Waiting for a Hand",
+        "execution": [
+          "A tall iron post rose from the execution stand with {WITCH_NAME} strapped upright against it, and in front of her stood an iron arm holding out an open hand. The arm stretched toward her, one section sliding out of another, and she waited for it. The open hand reached her chest and kept pushing until her chest lay flat against the post."
+        ],
+        "magic": {
+          "name": "Long Reach",
+          "text": "When someone reaches out a hand to her, their arm stretches across any distance to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

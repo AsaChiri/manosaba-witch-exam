@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Thrill-Seeker",
+  "tag": "DEF-3_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Before supper, a girl came up to the recreation room to play pool and found the one girl {WITCH_NAME} ever talked to dead beside the pool table. There was blood on its edge, a ball by her foot and four whole cues in the rack. The prisoners believed she had slipped on the ball while playing alone and hit her head on the edge.",
+          "At the trial, a girl spotted a tiny drop of blood on the dark wood of one cue, and the same drop, in the same place and of the same shape, on another. Two drops never fall alike, so one cue had been copied from the other after the blood was on it. The prisoners knew only one Magic that made perfect twins: at meals {WITCH_NAME} bet her apple and got two, alike down to every bruise.",
+          "She had struck the girl on the head with a cue, and it broke. She laid the girl by the table with her head against its edge, set a ball by her foot, and bet the broken pieces again and again until they were gone for good. Then she doubled one of the three cues left in the rack, not knowing her blow had flecked it with blood.",
+          "When she was nine, she laughed out loud at the market when no one would bid on a poor girl's lamb. Her uncle, the auctioneer who raised her, stopped the sale, stood her on the auction block and made her beg the girl's pardon before the whole market.",
+          "In the prison, the girl who died, a village headman's daughter, sat beside her at every meal. At lunch that last day, a younger girl kept asking {WITCH_NAME} to bet things for her, and {WITCH_NAME} loudly told her to go pester someone else, and the younger girl cried in front of everyone.",
+          "That afternoon in the recreation room, the headman's daughter told her she must say sorry to the younger girl before everyone at supper, since in her village a girl who hurt someone said sorry before everyone, and then all was forgiven. {WITCH_NAME} begged to do it in private, and the headman's daughter said, \"She cried in front of everyone, so you will say it in front of everyone, or I will say it for you.\""
+        ],
+        "epitaph": "One sorry would have cost her less than everything she staked to keep from saying it.",
+        "epithet": "The Gambler Who Would Never Stake a Sorry",
+        "execution": [
+          "A wooden auction block rose from the execution stand with {WITCH_NAME} standing on it in chains, and above her, on an iron arm, hung a wooden gavel as big as a girl. The gavel knocked on the block once beside her feet, then a second time. The third time, it came down on her head."
+        ],
+        "magic": {
+          "name": "Double or Nothing",
+          "text": "She bets anything she holds, and it either turns into two or vanishes forever."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
