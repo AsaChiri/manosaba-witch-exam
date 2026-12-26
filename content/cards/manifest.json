@@ -822,6 +822,19 @@
       "family": "ED",
       "style": "Fantasist"
     },
+    "ED|Perfectionist": {
+      "authoredTags": [
+        "ED-9_PF-1"
+      ],
+      "coveredCoping": [
+        "PF-1"
+      ],
+      "coveredOrigin": [
+        "ED-9"
+      ],
+      "family": "ED",
+      "style": "Perfectionist"
+    },
     "ED|Performer": {
       "authoredTags": [
         "ED-1_P-1",
@@ -2830,6 +2843,19 @@
       ],
       "originSub": "ED-9",
       "tag": "ED-9_FA-4",
+      "variants": 1
+    },
+    "ED-9_PF-1": {
+      "cell": "ED|Perfectionist",
+      "copingSub": "PF-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-9",
+      "tag": "ED-9_PF-1",
       "variants": 1
     },
     "ED-9_SS-1": {

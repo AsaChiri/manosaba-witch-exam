@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Perfectionist",
+  "tag": "ED-9_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "After {WITCH_NAME} mended the broken projector in the recreation room, nothing happened when any other girl pressed its switch.",
+          "One morning a girl found the girl who loved films dead on the recreation room floor, with the projector on her head, its back panel open and a fork in her hand. Everyone believed she had wanted one film on the big screen without asking {WITCH_NAME} again, so she had pried the projector open with a fork and pulled it onto her head.",
+          "At the trial, a girl found a melted hair clip hidden in the dead girl's hair, where the projector's lamp cover had lain. That cover gets hot only while the projector runs, so it had been running when it fell, which meant {WITCH_NAME} had been in the room.",
+          "The night before, as a film ended, she had pushed the heavy, still-running projector off its table onto the girl's head. Then she switched it off, took out the film, opened the back panel with a fork and put the fork in the girl's hand.",
+          "Back when she was a child, she mended locks at her father's bench, and her father, a locksmith, sat beside her only while she worked. The evening she mended the last broken lock, she stayed on at the bench, and he said, \"Nothing left to mend; go to bed,\" and went out.",
+          "In the prison, the girl who loved films came every evening to ask her to start one, and they watched it together, and after each film {WITCH_NAME} checked every part of the projector again and again. Then one day the girl told {WITCH_NAME} that she would watch films on her phone now, so {WITCH_NAME} didn't need to start them for her anymore. She stayed away for three evenings. On the fourth, the girl came when {WITCH_NAME} asked, lay on the floor beside the projector table to watch as always, and said this film would be the last.",
+          "The evening before the girl told her about the phone, {WITCH_NAME} had fallen asleep during a film, and the girl had let her sleep until it ended."
+        ],
+        "epitaph": "She never learned that someone might come to her with nothing to mend.",
+        "epithet": "The Mender No One Came to See",
+        "execution": [
+          "A tall iron door rose in its frame, with a giant key standing in its lock. She was chained upright against the frame, over the hole where the door's bolt goes in. The key turned by itself, and a thick iron bolt slid out of the door's edge and drove into her chest."
+        ],
+        "magic": {
+          "name": "Mine Alone",
+          "text": "Anything she touches, she can make work for her and for no one else."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
