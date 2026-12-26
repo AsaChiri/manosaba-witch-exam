@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Concealer",
+  "tag": "DEF-3_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening, her roommate braided her hair and tied a red ribbon at the back in a double bow.",
+          "One evening in the lounge, she eased her roommate's stiff shoulders just by stroking the roommate's shawl. Then she stroked each girl's handkerchief, and each girl felt it on her own skin. \"My Magic only passes on gentle touches,\" she said, and they believed her.",
+          "One evening soon after, once the bow was tied, her roommate carried an armful of picture books up the entrance hall stairs, while {WITCH_NAME} sat in the lounge facing the open door. The girls there saw the roommate fall backward from close to the top with no one near her, and they found her dead on her back at the foot of the stairs, her head on the floor.",
+          "But a girl found the roommate's hand under her head, its fingers clenched in her own hair. A falling girl does not grip her own hair unless it is pulled, and the ribbon on {WITCH_NAME}'s braid was the roommate's own. As her roommate neared the top, {WITCH_NAME} had yanked that ribbon hard backward, and through her Magic the roommate felt her hair jerked back.",
+          "Years before, when she was eight, she had said of the pupil with the neatest handwriting, \"I hope she spills ink on her copybook.\" Her mother, the schoolmistress, made her write \"I hurt her\" on the blackboard and left it there for the class to read. After that, she let no one see her cross.",
+          "At dinner on the day of the fall, a girl spilled tea on her skirt, and {WITCH_NAME} muttered, \"I hope she scalds herself.\" The girl hadn't heard it, but the roommate made {WITCH_NAME} stand before the whole dining hall and apologize to the girl. Red-faced, she said, \"I'm sorry.\"",
+          "Her roommate had been the eldest girl at an orphanage, and there she had ended every quarrel that way, by having the hard words taken back out loud."
+        ],
+        "epitaph": "The bow was tied as gently as on every other evening, and she never once saw it.",
+        "epithet": "The Girl Who Was Never Cross",
+        "execution": [
+          "A tall iron post rose from the execution stand, a long red ribbon hanging from its top. Iron bands closed around her wrists and held them to the post behind her. The ribbon wound once around her neck and tied itself at the back of her head in a double bow. Then the top of the post drew in both ends, and the bow pulled tighter and tighter."
+        ],
+        "magic": {
+          "name": "Owner's Touch",
+          "text": "Whatever she does to something a person owns, that person feels on their own body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

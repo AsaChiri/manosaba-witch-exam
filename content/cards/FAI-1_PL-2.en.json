@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Pleaser",
+  "copingSub": "PL-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Pleaser",
+  "tag": "FAI-1_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once in the dining hall, one girl shouted at another, and {WITCH_NAME} closed her fist, so no one heard the shout. When the girl asked why, {WITCH_NAME} opened her hand, and the shout rang out from it.",
+          "Every evening another girl played draughts on the rim of the courtyard fountain, and she had never lost. She taught {WITCH_NAME} the game, and {WITCH_NAME} practised alone at night; each evening the player told her that she had a real head for it.",
+          "One evening, soon after {WITCH_NAME} had come in alone from the courtyard, it began to rain, and she and a girl from the lounge went to the courtyard doorway to call the player in. {WITCH_NAME} stepped out into the dark rain and called, and the player's voice answered, \"In a minute!\" When the rain stopped and she still hadn't come in, the girl from the lounge went out and found her dead by the fountain, the back of her head broken on its stone rim. Everyone believed she had slipped on the wet stones and hit her head.",
+          "But when the girls lifted her, the stones under her were dry, though the rest of the courtyard was wet. She had been lying there since before the rain, dead before her voice answered. Words from a dead girl had to be words that someone had caught earlier and let out later, as they had all seen {WITCH_NAME} do, and she had been the one out in the rain.",
+          "Before the rain, she had told the player to come in, caught her answer in her fist, and pushed her, and the player's head struck the rim.",
+          "Long before the prison, she had learned every knot at her father's ferry landing. When a storm tore the ferry loose while he slept, she tied it fast again, and he told the passengers the rope had caught by luck.",
+          "Some evenings before the rain, she beat the player at the fountain while other girls watched, and the player laughed and told them it had been a lucky game. She said nothing back."
+        ],
+        "epitaph": "She could catch any word in her fist, except \"luck.\"",
+        "epithet": "The Lucky One",
+        "execution": [
+          "An iron hand taller than two girls rises from the execution stand, palm up. {WITCH_NAME} is set down in its palm. The iron fingers close over her into a fist, squeeze tight, and never open again."
+        ],
+        "magic": {
+          "name": "Fistful of Words",
+          "text": "She can catch spoken words in her fist, unheard, and let them sound when she opens it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
