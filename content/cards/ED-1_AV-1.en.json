@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Avoider",
+  "tag": "ED-1_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl reached for her, {WITCH_NAME} burst into a flock of small birds that gathered again out of reach, often on the upper railing.",
+          "One girl kept coming to breakfast tired. \"The warm nights keep me awake,\" she said. One spring morning a girl found her dead on the floor beneath her upper bunk, her head bleeding, and everyone believed she had fallen in her restless sleep, alone in her locked cell.",
+          "But before the trial a girl climbed onto that bunk. The window beside it had stood open to the spring night, and the dust on the sill showed the tracks of many tiny bird feet going in and out. No girl could fit through it, and the owls, which kept away from the building, had far bigger feet, so small birds had been inside the locked cell. No flock but {WITCH_NAME}'s ever came so close to the girls.",
+          "That night she had flown as a flock from her cell window along the wall and in through the dead girl's window, turned back into herself, pulled the sleeping girl headfirst off the upper bunk, and flown back.",
+          "Long before the prison, she had spent a summer alone at a mountain hut, with pigeons to carry messages down to the farm. When she was hurt or sick, she sent one with a note asking her father to come. Busy with the harvest, he never came, and at summer's end she found every note, opened, in his coat pocket.",
+          "In the prison, the dead girl, who had grown up among her father's hawks, never reached for {WITCH_NAME} but sat a little way off on the railing each evening, and hers was the only friend request {WITCH_NAME} accepted. The winter before the girl died, {WITCH_NAME} lay sick for three days. Each morning she messaged the girl \"I have a fever\" and watched her own cell door until lockup, and each morning the answer was \"Get well soon.\" Once well, she unfriended the girl and flew off whenever the girl came near, yet still looked up each time the girl came into the dining hall.",
+          "All those mornings, the girl had written \"Get well soon\" and stayed away, remembering how {WITCH_NAME} flew away from every hand that reached for her."
+        ],
+        "epitaph": "She flew from every hand, yet all her life she waited for one to come.",
+        "epithet": "The Bird Who Watched the Door",
+        "execution": [
+          "A tall falconer's post rose from the execution stand, with {WITCH_NAME} tied at its foot and a huge iron hawk perched on top. She tried to burst into birds but stayed as she was. The iron hawk spread its wings and dropped from the post straight onto her, and its iron talons closed around her chest and sank in."
+        ],
+        "magic": {
+          "name": "Scattering Wings",
+          "text": "She can burst into a flock of birds and gather back into herself."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

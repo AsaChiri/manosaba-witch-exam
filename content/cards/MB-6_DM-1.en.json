@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Doomer",
+  "copingSub": "DM-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Doomer",
+  "tag": "MB-6_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners all knew the girl who liked to sit on the upper railing with her legs hanging over the courtyard. She often had the others tell stories to {WITCH_NAME}, and {WITCH_NAME} used her Magic to point out every lie in them.",
+          "One evening the prisoners heard a cry and ran out. They found {WITCH_NAME} alone at the railing, and the girl lying dead in the courtyard below.",
+          "At the trial, a prisoner noticed that {WITCH_NAME} was holding a strip torn from the dead girl's sleeve, so the court decided the sleeve had torn while {WITCH_NAME} pushed the girl over.",
+          "In truth, the girl had swung her legs back over the railing to follow {WITCH_NAME}, slipped and fallen backward. {WITCH_NAME} grabbed her sleeve, but it tore.",
+          "Years before, as a child, {WITCH_NAME} had washed dishes all summer at the inn her aunt ran, because the aunt, who had raised her, had promised her a ride to the autumn fair. On the morning of the fair, the cart left with her cousins and without her, and they called back, \"Everyone at the inn knew all along you weren't going.\"",
+          "In the prison she asked no one for anything, and only that girl sat with her at meals. One day the girl said, \"I have something for you in the recreation room tomorrow evening,\" and {WITCH_NAME} could hear that it was true. Later, outside the recreation room door, she heard the others laughing and the girl saying, \"She won't guess. I've only told her true things.\"",
+          "The next evening she stood at the railing. The girl came out, sat on it and said, \"Everyone is waiting. Please come.\" {WITCH_NAME} turned away without a word.",
+          "All along, in the recreation room, the girl and the others had been making paper flowers for {WITCH_NAME}'s birthday. At the trial, when a prisoner told her this, she could hear that it was true, and she asked no one to believe she had grabbed the sleeve to catch the girl."
+        ],
+        "epitaph": "She heard every lie, and still could not believe the truth.",
+        "epithet": "The Dishwasher Who Asked for Nothing",
+        "execution": [
+          "From the execution stand, a tower of heavy iron dinner plates rose up beside her, three times her height. At the foot of the tower, an iron ring in the floor snapped shut around her ankle. Slowly the tower leaned out over her, and the whole stack came crashing down."
+        ],
+        "magic": {
+          "name": "Ear for Lies",
+          "text": "She can hear a lie in anything anyone says, the moment they say it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Performer",
+  "tag": "ALN-4_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At dinner one day, {WITCH_NAME} stretched her arm across the dining hall for an apple, and the prisoners laughed. The girl in the next cell laughed hardest, and the two became friends. Every night after lockup, {WITCH_NAME} made her laugh with funny voices through the bars. The girl had written plays at school, and soon she wrote one with herself as the heroine and {WITCH_NAME} as a clown who stretches and falls over.",
+          "One morning, the girl was found dead on the floor below her upper bunk. She had been alone in her locked cell, so the prisoners believed she had fallen in her sleep.",
+          "At the trial, a prisoner played a recording from the dead girl's phone, which she had left on to record the voices at night. Those voices came faintly from the next cell, but after a thud, {WITCH_NAME} whispered the dead girl's name, and the whisper sounded as loud as if {WITCH_NAME} were right beside the phone. Her own cell had been locked, and only her body, stretched as it had been in the dining hall, could reach that far.",
+          "On the night before the body was found, she had stretched her neck and arm through her bars into the next cell and pulled the sheet from under the sleeping girl, who rolled off the upper bunk and hit the floor head first.",
+          "Long before the prison, back home, she had made funny faces between her sisters' songs. Once she sang a song she had practiced in secret, and her sisters laughed, thinking it was a new joke. After that, she went back to making faces.",
+          "In the prison, she learned the heroine's farewell speech by heart, again in secret. Earlier on that last night, she recited it through the bars, and the girl next door laughed and asked her to do it again in a funny voice."
+        ],
+        "epitaph": "Just once, she wanted her words to make someone cry instead of laugh.",
+        "epithet": "The Clown No One Took Seriously",
+        "execution": [
+          "Two winches rose, one on each side of {WITCH_NAME}, and iron cuffs on their ropes closed around her wrists and ankles. The winches began to wind in their ropes, and her body turned to rubber and stretched toward them. The spectators laughed as she grew thinner than a string, until she snapped in the middle like a rubber band."
+        ],
+        "magic": {
+          "name": "Rubber Body",
+          "text": "She can turn her body into rubber and stretch it far, then turn it back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

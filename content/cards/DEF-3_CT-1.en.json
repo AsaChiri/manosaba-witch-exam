@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Caretaker",
+  "copingSub": "CT-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Caretaker",
+  "tag": "DEF-3_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever any girl lacked something, {WITCH_NAME} held out her empty hands and it appeared in them.",
+          "One evening she walked out to the flower field with a gardener's daughter and came back alone before dinner, saying the girl had stayed to pick flowers. When it started to rain during dinner, she held out her hands for the missing girl, and an umbrella appeared. She took it outside with two girls, and they found the gardener's daughter dead in the rain, her head on a bloody stone. They believed the gardener's daughter had still been alive when the umbrella appeared and had then slipped on the wet grass and hit the stone.",
+          "At the trial, the girl who had lifted the gardener's daughter said the grass beneath her had been dry. The gardener's daughter had been lying there since before the rain, before the umbrella appeared, and a girl lying still needs no umbrella. The Magic had brought it for {WITCH_NAME} herself.",
+          "In the field, the gardener's daughter would not let {WITCH_NAME} carry her flowers, and {WITCH_NAME} struck her on the head with a stone.",
+          "Long before she came to the prison, she was an abandoned child raised in a convent, and she carried soup to the sick. Once she wished aloud that a sick old woman who grumbled at every bowl would go without. The nun who raised her said soup from a spiteful hand would make the sick worse, and would not let her carry anything to anyone after that.",
+          "In the prison, the gardener's daughter was the only girl who gave her something back, a field flower each evening. One evening, after girls had been asking her for things all day, the gardener's daughter asked too, and {WITCH_NAME} snapped, \"Can't you ever do anything yourself?\" The next morning, the day she died, the gardener's daughter said those words had hurt a little and that she would take nothing from {WITCH_NAME}'s hands any more.",
+          "The night before, the gardener's daughter had told the other girls to stop asking {WITCH_NAME} for things, because {WITCH_NAME} was worn out."
+        ],
+        "epitaph": "Her hands held whatever anyone needed, and never once what she felt.",
+        "epithet": "Empty Hands That Gave Before Asking",
+        "execution": [
+          "A great iron soup pot stood on a tall iron frame, high above her. Iron cuffs held her wrists out in front of her, her empty hands open beneath it. The soup boiled, and steam poured over the rim. Then the pot tipped, and the boiling soup poured into her open hands and down over her head and body."
+        ],
+        "magic": {
+          "name": "Before You Ask",
+          "text": "Whatever someone needs right then appears in her empty hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

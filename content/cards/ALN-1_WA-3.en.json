@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-1_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shouted at every girl who spoke to her. Once a girl accused {WITCH_NAME} of spilling tea on her on purpose, so {WITCH_NAME} laid a palm on the girl's forehead. The girl stood still with empty eyes, then said she remembered an elbow bumping hers from behind, just as the girls nearby had seen.",
+          "One evening a girl found {WITCH_NAME}'s roommate dead in the recreation room beside a toppled chair, the projector fallen from its shelf onto her chest, and {WITCH_NAME} kneeling over her.",
+          "At the trial, a girl noticed a smudge of blue pool-cue chalk on the dead girl's forehead, and blue chalk on {WITCH_NAME}'s fingers. So the court decided that {WITCH_NAME} had laid her palm there to use her Magic while her roommate stood on the chair, and that her roommate had gone still with empty eyes and fallen.",
+          "In truth, her roommate had slipped from the chair by herself. As her roommate lay dying, {WITCH_NAME}, her fingers chalky from her pool cue, laid a palm on the dying girl's forehead and made her live through the evening she had first laughed at {WITCH_NAME}'s shouting.",
+          "When a girl asked her to use her Magic to show everyone what had happened, she hid her hands behind her back and shouted at them to believe what they liked.",
+          "Long before she came to the prison, she had grown up with her father, a pawnbroker who called tears the oldest trick his customers used. When she was ten, she fell and broke her wrist and cried to him, \"It hurts,\" and he said, \"Save your tears for the customers.\" From then on she showed everyone only anger, which no one took for a trick.",
+          "In the prison, only her roommate, raised by a loud, doting dockworker, laughed at her shouting and kept sitting with her. The night before her roommate died, the girl asked {WITCH_NAME} why she was always angry, and {WITCH_NAME} laid a palm on the girl's forehead and made her live through the day of the broken wrist. Her roommate wiped her eyes and said, \"No father would say that to a hurt child; you must remember it wrong.\""
+        ],
+        "epitaph": "If anyone had once believed her tears, she would never have had to lend them.",
+        "epithet": "The Pawnbroker's Daughter Who Cried Through Other Eyes",
+        "execution": [
+          "A tall wooden pawnshop counter rose from the execution stand with {WITCH_NAME} strapped on her back across its top and a giant iron hand hanging palm down above her. The hand came down, laid its palm on her forehead and pressed with all its weight, pinning her head to the wood. It pressed on, and her tears ran out from under its fingers onto the counter."
+        ],
+        "magic": {
+          "name": "Borrowed Tears",
+          "text": "With a touch, she makes someone relive a moment of her past as their own memory."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

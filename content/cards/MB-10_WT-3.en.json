@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Watcher",
+  "tag": "MB-10_WT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dining hall she once made a wall see-through so she could see who was coming, and the others watched it stay clear until she stopped.",
+          "One evening after dinner, her roommate went out first to the stairs down to the cells, and the others heard a crash. {WITCH_NAME} ran out ahead of them, and they found the roommate dead at the foot of the stairs. Every girl had been at the table, so they believed the roommate had lost her footing.",
+          "At the trial, a girl found a sliver as clear as glass in the roommate's stocking, just below the knee. It bent instead of snapping, so it had to be wood that had been made see-through, and only {WITCH_NAME} had been seen doing that.",
+          "That evening she had taken the handle off a broom and made it see-through, and during dinner she slipped out and wedged it across the top of the stairs at shin height. Running out first, she pulled it free and left it, still see-through, in a corner.",
+          "Before she came to the prison, she lived with her grandmother, who fetched the post. One morning {WITCH_NAME} found a letter from her only friend lying open under her grandmother's reading glasses. After that she met the postman herself and kept watch over the whole house.",
+          "In the prison she told only her roommate about that friend, and hid under her pillow the letters she wrote back. The roommate, a nurse's daughter, asked why she cried over them and warned that strain could turn a girl into a witch. {WITCH_NAME} said nothing.",
+          "Days later, coming back to their cell, {WITCH_NAME} looked through the wall and saw the roommate reading her letters, trying to find out why she cried."
+        ],
+        "epitaph": "She saw through every wall, but not the kindness on the other side.",
+        "epithet": "The Watcher Through Every Wall",
+        "execution": [
+          "A tall glass tank rose around her. Water poured in and closed over her head as she pressed her hands flat against the glass, in plain sight of everyone."
+        ],
+        "magic": {
+          "name": "Clear Through",
+          "text": "She can make anything, even a stone wall, as see-through as glass."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
