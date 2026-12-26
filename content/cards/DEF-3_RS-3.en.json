@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Resigned",
+  "copingSub": "RS-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Resigned",
+  "tag": "DEF-3_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, a girl who had grown up in a house where no one ever raised a voice braided {WITCH_NAME}'s hair and tied it with {WITCH_NAME}'s red ribbon. Every evening the two of them showered together, and whenever the other girl slipped on the wet floor, she slowed in the air and settled softly into {WITCH_NAME}'s hands.",
+          "Then one day the other girl told the prisoners that {WITCH_NAME} had hurt her with cruel words, and that evening she went to the shower room alone. Later, a girl who came in to shower found her dead on the wet floor with a wound on the back of her head, and the prisoners believed she had slipped and struck her head.",
+          "At the trial, the girl who had found her said that the red ribbon had been in the dead girl's hand. So the prisoners decided that {WITCH_NAME} had pushed her because of those cruel words, and that the other girl had grabbed the ribbon from {WITCH_NAME}'s hand as she fell. {WITCH_NAME} never told them that the other girl had walked out with the ribbon that morning. The other girl had slipped alone, holding the ribbon, with no one there to catch her.",
+          "Years before, when {WITCH_NAME} was eight and living with her aunt, she said at her cousin's birthday party that she hoped her cousin's new dress would tear. Her aunt told the guests that {WITCH_NAME} had ruined her cousin's birthday, and made her apologize to her cousin in front of them all. After that, she hid every unkind feeling and took whatever she was given without a word.",
+          "On the morning of the death, the other girl pulled so hard on a knot in {WITCH_NAME}'s hair that it hurt, and {WITCH_NAME} snapped, \"You're so clumsy.\" The other girl began to cry, said, \"That hurt me,\" and walked out with the red ribbon in her pocket."
+        ],
+        "epitaph": "She caught everything that ever came toward her, but not the one word she let go.",
+        "epithet": "The Niece Who Never Let It Show",
+        "execution": [
+          "A tall iron chute rose from the execution stand, sloping down toward {WITCH_NAME}, with a row of iron balls waiting at its top. The first ball rolled down, slowed, and settled into her open hands. Ball after ball followed, each one larger than the last, and she held them all as her arms sank lower and lower. The last ball, as large as a girl, rolled down and settled onto her chest, and she sank to the floor beneath it."
+        ],
+        "magic": {
+          "name": "Open Hands",
+          "text": "Anything coming toward her slows down and lands gently in her open hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

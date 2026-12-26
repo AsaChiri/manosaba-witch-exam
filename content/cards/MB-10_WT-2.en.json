@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Watcher",
+  "tag": "MB-10_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At her first meal, {WITCH_NAME} used her Magic on her roommate, who had asked to see it, and the roommate said out loud in front of everyone, \"I want to be her friend.\" After that, she was the only girl {WITCH_NAME} talked to. The roommate had grown up in her father's radio shop, and she recorded birdsong and any other sound she liked on her phone.",
+          "One evening, the roommate played the prisoners a recording of {WITCH_NAME} singing, right in front of her, and said a voice like that should not be hidden.",
+          "The next afternoon, a prisoner found the roommate dead, alone on the edge of the fountain, with a piece of apple stuck in her throat and the bitten apple still in her hand.",
+          "Before the trial, a prisoner found the roommate's phone up in the leaves of the tree above the fountain, still recording. After birdsong and the crunch of a bite, the roommate said with her mouth full, \"I hope she sings again. Why am I saying this aloud?\" Then she choked. She had spoken out loud just as she had at the dining table.",
+          "{WITCH_NAME} had stood at the upper railing of the second-floor hall, seen that her roommate held nothing but an apple, used her Magic on her just as the roommate bit into it, and then watched her choke.",
+          "Long before the prison, a teacher she looked up to had found a poem she had written only for herself and read it to the whole class, calling it the best in the school. After that, she showed no one anything she made, and sang only where she was sure no one could hear.",
+          "In the prison, she sang her poems in the shower room each evening, once the others had gone. The evening before the playback, her roommate had walked in, heard her, and recorded her in secret.",
+          "On the night of the playback, {WITCH_NAME} asked her to delete it. Her roommate smiled and said she would record her again, so everyone could hear more."
+        ],
+        "epitaph": "Everyone praised her song, but no one ever asked if she wanted it heard.",
+        "epithet": "The Songbird of the Soundproof Room",
+        "execution": [
+          "A huge iron gramophone rose from the execution stand, with {WITCH_NAME} chained flat on its turntable. The turntable began to turn, carrying her round and round. The heavy iron arm swung over her and lowered its long iron needle into her chest, and the turntable kept on turning."
+        ],
+        "magic": {
+          "name": "Spoken Heart",
+          "text": "She can make anyone say out loud whatever they are thinking."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}

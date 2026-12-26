@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Perfectionist",
+  "tag": "DEF-3_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} healed every cut the girls brought her and checked each one twice. After lunch, her roommate always poured tea for them both, then slept on her bunk until free time ended.",
+          "One day her roommate poured two cups from the blue teapot, and {WITCH_NAME} drank hers in front of the others, then healed girls all afternoon. When free time ended, she found her roommate dead on her bunk, with an empty packet of sleeping drug by the pillow. Everyone believed her roommate had taken too much of it on her own.",
+          "At supper, a girl drank from that teapot and fell asleep. Its spout was crusted white. So the drug had been in {WITCH_NAME}'s tea too, yet she had stayed awake, even though only healing could undo it.",
+          "At the table she had secretly emptied a packet into the pot, then healed herself right after drinking. She rinsed the pot, but powder stayed caught in the spout, and she left the empty packet by her roommate's pillow before calling the others.",
+          "Years before, when she was eight, she had told her big brother, who had eaten her plums, that she hoped he would choke on them. Her mother, sure that a spiteful wish did harm, made her beg his forgiveness in front of the family as if she had hurt him.",
+          "The day before the tea, she told her roommate, the only one she grumbled to, that she wished a girl who kept coming with scraped knees would stay hurt. Her roommate said feelings like that turned girls here into witches, and that at supper the next day she would tell everyone, so they would keep that girl away. {WITCH_NAME} begged, and her roommate would not change her mind."
+        ],
+        "epitaph": "She could close any wound but the one a cross word had left in her.",
+        "epithet": "The Healer Who Believed She Was the Harm",
+        "execution": [
+          "A great iron bramble, taller than a girl, rose around her. Its thorny branches closed in, and she healed each scratch as it came. They pressed harder, and the thorns went in faster than she could heal herself. She let her hands fall, and the thorns drove through her chest."
+        ],
+        "magic": {
+          "name": "Healing Touch",
+          "text": "She can heal anyone with her hands, leaving them whole and well again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

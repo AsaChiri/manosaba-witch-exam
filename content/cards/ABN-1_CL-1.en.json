@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Clinger",
+  "tag": "ABN-1_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Before supper, a girl left {WITCH_NAME}'s roommate in the medical room bandaging a twisted ankle.",
+          "Later that evening, ringing steps climbed the stairs and crossed the second-floor hall, and the girl sitting beside {WITCH_NAME} in the lounge recorded them to tease {WITCH_NAME}'s roommate. When a girl later found {WITCH_NAME}'s roommate strangled on the recreation room floor, everyone believed the roommate had gone up alive and been killed by someone outside the lounge.",
+          "At the trial the recording played, and the steps were even, but {WITCH_NAME}'s roommate had been limping. Someone else's steps had been made to ring, and only {WITCH_NAME}'s Magic could do that. She had strangled her roommate after supper, then from the lounge made a guard's steps ring up the stairs.",
+          "Years before, as a child, she danced her village's clog dance every week beside her best friend, until one week her friend danced beside another girl and never came back or said why.",
+          "In the prison she taught her roommate those steps and made her roommate's footsteps ring so she could always hear where her roommate was, and her roommate laughed and let her. One morning her roommate asked her to stop the ringing and wouldn't say why, and she stopped. After supper she found her roommate on the recreation room floor, and her roommate hid her phone and said, \"Go back down, I'll come later.\"",
+          "That afternoon her roommate had been alone in there, filming herself learning the village dance to surprise her."
+        ],
+        "epitaph": "She listened for every step that might leave her, and missed the ones learning their way to her.",
+        "epithet": "The Dancer Who Listens for Leaving",
+        "execution": [
+          "A round iron dance floor rises, ringed by iron dancers in iron clogs. {WITCH_NAME} lies chained on her back at its center. The dancers start to dance, each clog ringing like a bell as their circle closes in, until the iron clogs stamp down on her chest and head, again and again."
+        ],
+        "magic": {
+          "name": "Bell Steps",
+          "text": "She can make anyone's footsteps ring out like bells for everyone to hear."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
