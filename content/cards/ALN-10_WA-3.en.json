@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-10_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} snapped at every girl who came near her, but a kite maker's daughter kept sitting beside her anyway. When the kite maker's daughter asked her to, {WITCH_NAME} wrapped herself in her whirlwind, and it lifted kites high over the courtyard. After that the two of them flew kites there every day.",
+          "One day the other girls crowded around to watch, and she raised her whirlwind to drive them back. It tore the kites and flung one up into a tree.",
+          "Some time later, a girl going down to the cells after dinner found the kite maker's daughter dead at the foot of the stairs, with her new kites scattered on the steps. The girls believed she had tripped while carrying a stack of kites up the stairs, because the kites hid the steps from her.",
+          "At the trial, a girl pointed to the tail of one of the new kites, caught on a light above the top of the stairs. Kites carried by a falling girl would fall down with her, so only a strong wind at the top of the stairs could have lifted the tail up there, and the girls had all seen {WITCH_NAME}'s whirlwind fling a kite into a tree.",
+          "{WITCH_NAME} had waited at the top of the stairs. When the kite maker's daughter came up the stairs with the kites and was just below her, {WITCH_NAME} raised her whirlwind and threw her down the stairs. Then she gathered up the scattered kites, laid them on the steps, and left, never once looking up at the torn tail on the light.",
+          "Years before, as a child, she had been sent from the city to live with her grandmother and her cousins in a village. They spoke the village language among themselves and only the city language to her, so she learned theirs in secret. One evening, talking to the others, her grandmother called her \"the guest from the city,\" and she understood.",
+          "In the prison, a few days before the kite maker's daughter died, the girls planned to fly their new kites together, and the kite maker's daughter asked {WITCH_NAME} to stay away that day. It was as if {WITCH_NAME} heard her grandmother calling her the guest again. The kite maker's daughter had asked only because the other girls were afraid of the whirlwind, and as she said it, she was holding the kite the two of them had flown together every day."
+        ],
+        "epitaph": "She raised a wind to keep everyone out, when all she wanted was to be called in.",
+        "epithet": "The Guest in the Whirlwind",
+        "execution": [
+          "A tall iron wind chime rises from the execution stand, with heavy iron tubes hanging in a circle from its top. She hangs by her chained wrists at the center of the tubes. A wind blows up from below, and the tubes swing in toward her. She wraps herself in her whirlwind to drive them back, but her wind only swings them harder, and they strike her head again and again. The chime rings on and on until her wind falls still."
+        ],
+        "magic": {
+          "name": "Howling Gale",
+          "text": "She can wrap herself in a roaring whirlwind that blows away anything near her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

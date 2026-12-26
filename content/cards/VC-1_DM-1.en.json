@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Doomer",
+  "copingSub": "DM-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Doomer",
+  "tag": "VC-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon {WITCH_NAME} sat under the unwilting cherry tree in the library, looking up at its blossoms. The other girls had once watched her look away from the last apple in the dining hall, and seen it roll across the table into her hand.",
+          "One afternoon, some girls in the library heard something fall. They found a girl dead under the tree, and {WITCH_NAME} a few steps away, holding a sprig of blossom.",
+          "At the trial, a girl pointed to a scratch on the floor that ran from the dead girl's hand to where {WITCH_NAME} had stood. She also pointed to a broken twig in that hand. The sprig had slid to {WITCH_NAME} by itself, just like the apple. Because of the twig, the court decided that the dead girl had been up in the tree, clinging to the sprig as it was pulled away, and had been dragged down with it.",
+          "In truth, the dead girl had broken off the sprig, slipped, and died when she hit the floor, still gripping it. Then {WITCH_NAME} turned away and gave up on the sprig, and it tore from the dead hand and slid across the floor to her. Sure the answer would be no, she never asked the court to believe the girl had slipped first.",
+          "Years before, when she was a child, she had been promised that her family's apple harvest would pay for her schooling. On the morning of the picking, hail fell from a clear sky and stripped every tree, and she never went to school. After that she never asked for anything she wanted.",
+          "On the day the apple rolled to her, the dead girl had put it back in the bowl. She had grown up at a market stall, and she told {WITCH_NAME} to ask for the apple out loud. She promised to give {WITCH_NAME} anything {WITCH_NAME} asked for, and after that she gave her every small thing she asked for.",
+          "Then one afternoon under the cherry tree, {WITCH_NAME} pointed up at the highest blossoms and asked her for a sprig."
+        ],
+        "epitaph": "She asked for one thing at last, and it still came to her only once she let it go.",
+        "epithet": "The Hand That Never Asked",
+        "execution": [
+          "An iron apple tree rises from the execution stand, its branches heavy with iron apples, and she stands chained to its trunk. For a long moment nothing happens. Then, without warning, every apple drops onto her head at once."
+        ],
+        "magic": {
+          "name": "Letting Go",
+          "text": "Anything she gives up on comes to her on its own, straight into her hand."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

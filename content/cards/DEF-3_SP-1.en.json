@@ -1,0 +1,36 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Punisher",
+  "tag": "DEF-3_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who sang in the lounge every evening, the only girl who ever sat with her.",
+          "Once, in the dining hall, she spilled tea over another girl's sketchbook. When the girl shouted, {WITCH_NAME} called herself a clumsy, bad girl before the girl could say more, and used her Magic to make the girl forgive her. Still holding the ruined sketchbook, the girl smiled and said she no longer minded and couldn't think why.",
+          "One evening, after her roommate had sung her dead mother's song for an hour, {WITCH_NAME} snapped, \"Be quiet for once.\" Her roommate said in front of everyone, \"That was cruel. You hurt me,\" and ran out crying.",
+          "When the cells were unlocked in the morning, the others found her roommate dead on the upper bunk without a mark on her, and {WITCH_NAME} sitting on the floor below. The two had quarrelled and then been locked in alone together all night, so the others believed she had done something to her roommate in the dark.",
+          "At the trial, a girl held up an empty bottle of sleeping drug she had found under the lower bunk. The court reasoned that the roommate would never have put it there, so {WITCH_NAME} must have given her the drug in the night and hidden the bottle. When the court asked her to answer, she said, \"I hurt her,\" before anyone else could speak. She kept in her pocket a note that would have cleared her but would also have told everyone that her cruel words had made her roommate cry until the roommate took the sleeping drug.",
+          "In truth, her roommate had taken the sleeping drug herself, and the empty bottle had fallen from the upper bunk and rolled under the lower bunk.",
+          "Long before the prison, she had grown up with her grandparents, who kept a bathhouse. Once, when a girl splashed her, she said she hoped the girl would slip on the wet stones, and her grandparents made her kneel in front of all the bathers and wash that girl's feet to make up for the harm.",
+          "In the prison, after the sketchbook was ruined, her roommate had made {WITCH_NAME} promise never to use her Magic on her, because the roommate wanted to forgive her friends by herself.",
+          "On the morning her roommate was found, before the cells were unlocked, {WITCH_NAME} had discovered the note on her pillow, written in her roommate's handwriting: \"I took the sleeping medicine until I stopped crying. I forgive you, by myself.\""
+        ],
+        "epitaph": "She could make anyone forgive her, but never believed the one girl who forgave her freely.",
+        "epithet": "Her Own First Accuser",
+        "execution": [
+          "A great wooden bathtub rose from the execution stand, with her sitting chained inside it and an iron pump handle beside her hand. No one touched the pump. She took the handle and began to work it herself, and cold water poured in, rising over her knees, then over her chest. She pushed the handle down once more, and the water closed over her mouth and nose."
+        ],
+        "magic": {
+          "name": "Absolution",
+          "text": "She can make anyone forgive any wrong done to them, however great it was."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
