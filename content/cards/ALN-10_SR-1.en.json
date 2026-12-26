@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Self-Reliant",
+  "tag": "ALN-10_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter day, {WITCH_NAME} dove into the lake after a hairpin her roommate had dropped there, and came up an hour later with the pin and long weed from the lake bottom in her hair, while girls watched from the shore.",
+          "Every afternoon her roommate gathered dead branches in the forest for the fire she lit each evening in the lounge fireplace, where the girls sat to keep warm.",
+          "One afternoon, after her roommate went into the forest, {WITCH_NAME} asked two girls on the shore to time how long she could stay under, and went into the lake. An hour later they saw her come up in the same spot. That same afternoon a girl found {WITCH_NAME}'s roommate dead under a tree at the edge of the forest, far out of sight of the two girls, with a broken dead branch in her hand. Everyone believed the branch had snapped while she pulled on it, and she had fallen.",
+          "At the trial, a girl spotted a wet strand of that long lake weed caught on the hem of the dead girl's coat. So someone had come out of the lake to reach her that afternoon, and {WITCH_NAME} could stay under for an hour, long enough to swim underwater to the forest's edge and back while the two girls watched the spot where she went down.",
+          "She had asked them to watch so they would swear she never left the water. She swam underwater to the forest's edge, dragged her roommate down from the tree by the hem of her coat, and swam back.",
+          "Long before the prison, she had been a foundling raised by a charcoal burner's family. In the coldest weeks the family slept together around the stove, and the mother sent her up to the cold loft, saying, \"The stove is for my own children.\"",
+          "In the prison her roommate, the eldest of many brothers and sisters, called her \"little sister\" and sat with her at every meal. She never felt the cold, but every evening she sat beside her roommate at the fire.",
+          "Then, on the evening before her roommate died, every chair was taken, and a girl stood shivering by the fire. Her roommate turned to {WITCH_NAME} and said, \"Give her your chair. The fire is for the girls who get cold.\""
+        ],
+        "epitaph": "Any place could become her home, but no one ever made room for her.",
+        "epithet": "The Foundling in the Cold Loft",
+        "execution": [
+          "A great black iron stove rose from the execution stand, its iron door hanging open. Iron arms lifted {WITCH_NAME} inside, and the door swung shut behind her. Fire rose from the floor of the stove and filled it around her, until the iron glowed red."
+        ],
+        "magic": {
+          "name": "At Home Anywhere",
+          "text": "Her body adapts to any place, so she stays comfortable and unharmed wherever she is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
