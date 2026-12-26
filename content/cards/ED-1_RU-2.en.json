@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Ruminator",
+  "tag": "ED-1_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon in the recreation room, {WITCH_NAME} missed a shot at pool and used her Magic to make the shot happen again, and every girl around the table was back where she had been standing.",
+          "She had a friend who went out alone to the lake every evening. One morning the girls found her friend's footprints leading from the entrance hall door across the snow, which had stopped falling at supper the night before. They followed the footprints to the lake and found her friend drowned under the ice at its edge. One girl took a photo of the line of footprints with her phone. Only one set of footprints went out and none came back, so the girls believed her friend had walked to the lake alone and fallen through.",
+          "At the trial, the girl who had taken the photo found the tread of a different shoe at the bottom of several footprints. Someone had walked out to the lake inside those footprints, and none of that person's footprints came back. That person had never walked back; she had been put back where she started, the way every girl at the pool table had been put back in her place, so the girls suspected {WITCH_NAME}.",
+          "The evening before, after the snow stopped, she had followed her friend out of the entrance hall door, stepping inside her friend's footprints all the way to the lake, and at its edge she pushed her friend through the ice. Then she used her Magic to make her own step out of the door happen again, and that time she went down to her cell.",
+          "Before she came to the prison, she lay sick with fever through one winter, and each night she asked her father, in a whisper, in a shout, in a letter, in tears, to sit with her, and each night he kept working at his bench. After that winter she lay awake going over every way she had asked, looking for the one that would have worked.",
+          "In the prison, the first time she lay sick with fever, her friend sat by her bunk bed every day until the fever broke. On the day her friend died, {WITCH_NAME} was sick with fever again, and she went to her friend's cell and asked her friend to sit with her. Her friend lay with her back to the door and did not answer. With her Magic she made the moment she asked happen again and again, asking each time in a new way, and each time her friend remembered and still did not answer.",
+          "After that first fever, her friend had found a mark on her own arm and had written in her notebook: \"I'm afraid I'm turning into a witch. I have to keep away from {WITCH_NAME} so I don't hurt her.\""
+        ],
+        "epitaph": "She had asked the right way every time; the silence was how she was loved.",
+        "epithet": "The Daughter Who Asked Again",
+        "execution": [
+          "A pool table rises from the execution stand, and she lies on its cloth, tied and curled up, where the white ball should be. A cue as long as the table draws back behind her and strikes her, and she rolls across the cloth into the far cushion. Two wooden hands set her back where she began. The cue strikes her again and again, harder each time, until it drives her head into the corner of the table."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can rewind any moment and make it happen again, with everyone remembering the first time."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

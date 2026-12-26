@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Trickster",
+  "copingSub": "TR-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-11",
+  "style": "Trickster",
+  "tag": "ALN-11_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "She once reached into a wild bees' nest in a tree by the flower field, and the bees crawled over her arms without stinging while she broke off honeycomb for the girls watching. Later a bee stung another girl in the field and her throat swelled shut, and {WITCH_NAME} carried her to the medical room in time. That girl never went back to the field.",
+          "The girl she had saved lived alone in a cell and kept its window open. One morning a prisoner found her dead in her bunk, her neck swollen and a dead bee by her pillow, and everyone believed a bee had flown in and stung her in the night.",
+          "At the trial, the prisoner who had found her said that when she lifted the girl's blanket, she found a crumb of honeycomb in one of its folds. No bee carries comb, and the girl never went near the nest. Anyone who broke comb from it got stung, and only {WITCH_NAME} had been seen doing it, while the bees that crawled on her never stung her.",
+          "The evening before the girl was found, while she was in the shower, {WITCH_NAME} carried a piece of comb into the girl's cell, its bees still riding on it, and shook them into her folded blanket. She took the comb away, but a crumb had broken off and stayed in one of the folds.",
+          "Long before the prison, she had travelled from town to town with her father's beehives. One summer some children let her into their hideout, where each of them had carved their name into a beam. But when she took out a knife to carve hers, one girl told her there was no need, since she'd be gone with the bees by autumn.",
+          "In the prison, she had sat every afternoon in the library while the girl painted her, and she learned the names of all her paints. Then, the day before she was found, the girl hung a painting in the dining hall: all the prisoners at the long table, and {WITCH_NAME} alone in the flower field at the edge of the picture, with bees around her.",
+          "On its back, turned to the wall, the girl had written: \"The only place I have seen her laugh.\""
+        ],
+        "epitaph": "Everyone let her in, but only the bees ever made her one of them.",
+        "epithet": "The Guest at Every Table",
+        "execution": [
+          "A wall of giant honeycomb rises, every cell carved with a prisoner's name but one. Guards lift her into the blank cell, and it fits her exactly. A wax lid slides shut over it, and her name appears carved there. Honey runs down into the cell and rises from her feet until it closes over her mouth and nose."
+        ],
+        "magic": {
+          "name": "Kindred",
+          "text": "Any animal takes her for one of its own kind and treats her like family."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
