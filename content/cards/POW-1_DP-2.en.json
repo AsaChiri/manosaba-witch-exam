@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-1",
+  "style": "Depender",
+  "tag": "POW-1_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls asked, {WITCH_NAME} held up her hand mirror, and each girl who looked into it saw what she wanted most, and so did everyone beside her. Once they made her look into it herself, and the mirror showed the flower field in sunshine, with a white flower pressed in her open sketchbook on the grass.",
+          "One morning, just after a short rain, a girl found her roommate dead on the wet shower room floor, the back of her head broken against a basin. On the dead girl's phone was the photo of the flowers that {WITCH_NAME} sent her every morning; that morning's had been taken a few minutes before she was found. Everyone believed she had slipped while washing alone, with {WITCH_NAME} out in the field.",
+          "At the trial, a girl noticed that the photo had been taken while the rain was still falling, yet it showed dry flowers in sunshine around an open sketchbook. It was the wish the mirror had shown {WITCH_NAME} herself. {WITCH_NAME} had waited in the shower room and shoved her roommate, whose head struck a basin, then photographed her own wish in the mirror there and sent it.",
+          "Years before, when {WITCH_NAME} was small, her mother trimmed every hat she made for her with red ribbon, saying, \"Red is our colour.\" When a classmate asked her what her favourite colour was, she said red, and then could not tell if it was true.",
+          "Her roommate, the eldest of seven children at home, chose their seats, their films and their games, and {WITCH_NAME} always agreed. But every morning {WITCH_NAME} went alone to the flower field, picked one flower herself and pressed it in her sketchbook. Then her roommate told her, \"Send me a photo of the flowers each morning and I'll choose which one you press; you always like what I like.\"",
+          "After days of pressing only the flowers her roommate chose, she looked into her mirror alone, and it showed the sketchbook with a red flower lying in it, one that her roommate had picked."
+        ],
+        "epitaph": "She killed for one wish of her own, and never knew if it was hers.",
+        "epithet": "Borrowed Wishes",
+        "execution": [
+          "A frame rose from the execution stand, with a heavy mirror hanging edge-down at its top. {WITCH_NAME} was strapped on her back to a board beneath it, her face toward the glass. By her own Magic, the mirror showed her an open sketchbook with nothing pressed in it. Then it dropped, and its lower edge came down across her throat."
+        ],
+        "magic": {
+          "name": "Wishing Glass",
+          "text": "She can make any mirror show what the person looking into it wants most, for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
