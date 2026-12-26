@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Striker",
+  "tag": "DEF-3_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One girl was too scared to watch the horror films. She spent each one in the library, writing a funny story in green ink about something from that day, and she read it to the girls afterward to make them laugh.",
+          "When a girl drew back a pool cue near {WITCH_NAME}'s face, {WITCH_NAME} knocked it away in a blur, and the girls started to avoid her. Only the storyteller sat with her. \"Anyone will lash out when they're frightened,\" the storyteller said, and she wrote {WITCH_NAME} into a story as the swift girl who saved everyone, to win the girls back to her.",
+          "On a film night, {WITCH_NAME} came in a clean white nightdress and sat among the girls. Light from the hall fell across the screen whenever someone opened the door, but none fell on it during the whole film. Afterward the girls went to get the story and found the storyteller dead under a fallen library ladder. Since no one had left, they believed she had fallen.",
+          "At the trial, a girl said that when the lights came on, she had seen fresh green ink on the back of {WITCH_NAME}'s sleeve. Only the storyteller used green ink.",
+          "During the film, {WITCH_NAME} had dashed to the library in that same blur and knocked the ladder from under the storyteller. The falling pen streaked {WITCH_NAME}'s sleeve, and she was back in her seat before anyone could see her move.",
+          "Years before, when she was eight, her cousin beat her in a race and she glared at him. Her father told the family, \"A girl who looks at someone like that has as good as hit him,\" and made her sleep in the woodshed.",
+          "Before that night's film, the storyteller beat her at pool, and {WITCH_NAME} glared across the table. The storyteller laughed and said, \"That look nearly knocked me over!\" When {WITCH_NAME} asked her to leave it out of the story, the storyteller said, \"Once they laugh, they won't be scared of you,\" and went to write the story. {WITCH_NAME} watched her go and decided the storyteller would not live to read it."
+        ],
+        "epitaph": "She outran every eye in the prison, but never the one look she was punished for.",
+        "epithet": "The Girl Whose Glare Was a Blow",
+        "execution": [
+          "A great iron clock face rose with {WITCH_NAME} standing on it, and its single hand was an iron blade taller than she was. The hand began to sweep round, and she ran ahead of it in a blur. Lap after lap the hand swept faster and she ran faster, until it caught her from behind and its edge swept across her back."
+        ],
+        "magic": {
+          "name": "Super Speed",
+          "text": "She can run with super speed, too fast for any eye to follow."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

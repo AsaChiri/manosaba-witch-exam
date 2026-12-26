@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Ritualist",
+  "tag": "VC-8_RI-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} checked her cup again and again, and she had also used her Magic to make it unbreakable, so when a girl knocked it to the floor, it bounced up whole.",
+          "Every evening her roommate showed a film in the recreation room. {WITCH_NAME} never watched, but the girls who did knew the roommate had to mind the projector, because a film left alone snapped within minutes, and they had once seen a stuck film burn up at once in front of the lamp.",
+          "One evening the roommate showed a film the others had already seen, so they read in the library with {WITCH_NAME} instead and heard it play for about an hour. Before lockup, a girl went into the dark recreation room and found the roommate dead by the pool table with a wound on her head. They all believed she had been alone in the dark and had tripped and hit her head on the edge of the table.",
+          "At the trial, a girl who had watched films with the roommate said the film had stuck and the lamp had shone on the same picture until the body was found, but that the film had never burned. A film the lamp could not burn could not snap either, so it could have played on by itself after the roommate was dead, and only {WITCH_NAME} was known to make things unbreakable.",
+          "Right after dinner, she had followed the roommate upstairs and, in the dark, slammed the roommate's head against the edge of the pool table. Then she touched the running film and made it unbreakable, so it would play on with no one to mind it.",
+          "Long before the prison, her grandmother had made her sleep in her clothes, saying the hillside above their house could slide down any night, though it never did. Once she fell asleep in her nightgown, and her grandmother woke her and made her stand by the door until morning, saying it would come the night she stopped watching.",
+          "In the prison she checked their cell door all night, until her roommate began checking it for her. \"I've checked. You can sleep,\" the roommate said, and she slept.",
+          "Then one night she woke shouting that something was at the door. From then on, the roommate woke her every night to watch the door with her, and nothing ever came. When she begged to be allowed to sleep, the roommate held her by the arm. \"You check everything, so you know it can come,\" she said. \"Stay ready.\""
+        ],
+        "epitaph": "All she ever wanted was one night with nothing left to watch.",
+        "epithet": "The Lookout Never Let Sleep",
+        "execution": [
+          "A wooden door in its frame rose from the execution stand, and behind it a heavy iron ram hung on chains. {WITCH_NAME} sat chained to a chair facing the door. She watched it for a long time, and it stayed shut. At last her head dropped as she fell asleep. The ram swung, burst through the door and struck her in the chest."
+        ],
+        "magic": {
+          "name": "Unbreakable Touch",
+          "text": "Anything she touches, she can make unbreakable, so nothing can ever damage it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Watcher",
+  "copingSub": "WT-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Watcher",
+  "tag": "ABN-6_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at dinner, a baker's daughter who smiled at everyone suddenly lost her smile. She wept, covered her face and ran out, and later that evening a girl found her hanging by a towel from a pipe in the shower room. Everyone believed {WITCH_NAME} had to hold a face in her hands to use her Magic, and she had sat at the far end of the table, so they took it for suicide.",
+          "At the trial, a girl found a message to {WITCH_NAME} on the dead girl's phone, typed but never sent: \"Please stop doing this to my face again.\" At dinner the baker's daughter had felt her smile pulled away without anyone touching her. {WITCH_NAME} had done it from where she sat, so that the girl would hide alone in the shower room as she had once before. Then {WITCH_NAME} followed her there, strangled her from behind with a towel and hung her by it from the pipe.",
+          "Long before, as a child, {WITCH_NAME} lived alone with her father, who some days carried her on his shoulders and some days would not speak to her. She wrote down everything about each good day to find out what caused them, until one morning she did everything she had done on a good day again and he walked past her without a word. After that she watched his face every morning instead.",
+          "In the prison, the baker's daughter, taught to smile at every customer whatever she felt, sat beside her at breakfast. One evening in the lounge, wanting to know if the girl really liked her, {WITCH_NAME} held the girl's face in her hands, and in front of the others the polite smile gave way to plain fondness. The girl hid alone in the shower room until her face was her own again. Afterward, so that no girl would be afraid to sit near her, {WITCH_NAME} told everyone her Magic only worked when she held a face in her hands.",
+          "The day before that dinner, the girl told her at breakfast to keep away that day. The next morning the girl sat beside {WITCH_NAME} again, smiling, and when {WITCH_NAME} asked why she had kept her away, the girl said it was nothing. {WITCH_NAME} decided to kill her that same day, while the fondness was still real.",
+          "The girl had kept away because it was the day her little sister died, and she had told no one."
+        ],
+        "epitaph": "All she ever wanted was a warmth that would still be there tomorrow.",
+        "epithet": "Checker of Smiles",
+        "execution": [
+          "A tall wooden frame rises from the execution stand, with a huge painted stone face hanging from its top, smiling kindly down. {WITCH_NAME} lies strapped on her back on the floor beneath it, face to face with the smile. She watches it closely, and it does not change. Then, without any warning, the stone smile breaks away from the face and drops straight down onto her chest."
+        ],
+        "magic": {
+          "name": "Bare Face",
+          "text": "She can make anyone's face show what they truly feel, however hard they try to hide it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
