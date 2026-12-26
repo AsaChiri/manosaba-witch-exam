@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Catastrophizer",
+  "tag": "FAI-5_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day in the dining hall a cup knocked off the table flew at {WITCH_NAME}, and the prisoners watched it stop short and hang in the air until she took it. The youngest prisoner, whose father had thrown things at her at home, stayed at {WITCH_NAME}'s side from then on and told every prisoner that nothing could ever get past her, and {WITCH_NAME} kept her a seat at every meal.",
+          "Every morning the girl read picture books alone at a library table under a high shelf of heavy old volumes, and one morning a prisoner found her dead in her chair, a volume from that shelf beside her broken head.",
+          "But when the prisoners moved the chair, they found a loose page from that volume pinned under one leg. It had dropped out as the book left the shelf, before she sat down, and the book had hung above her chair until she was in it. The only girl they had seen make a thing hang in the air was {WITCH_NAME}.",
+          "That morning, before the girl came, she had stood on the chair and tipped the volume at her own head, and it stopped half over the edge of the shelf. She got down and hid behind a shelf, and when the girl sat down and bent over a picture book, {WITCH_NAME} let it fall.",
+          "Long before the prison, as a small girl, she had kept goal for her older brothers' football team and stopped shots from boys twice her age, and her brothers bragged about her. At fourteen she let in as many goals as any other keeper, and they put a neighbor's boy in goal and sent her to fetch the ball.",
+          "In the prison, one day in the lounge, the heavy shield slipped off the wall toward the youngest prisoner as she sat beside {WITCH_NAME}, and it did not stop short, so another prisoner pulled her out of its way. After that the youngest prisoner sat beside that girl, and {WITCH_NAME} heard her tell her, \"Her Magic only keeps herself safe.\" {WITCH_NAME} could picture her saying it to everyone for as long as they lived side by side."
+        ],
+        "epitaph": "She was ready for anything but being just like everyone else.",
+        "epithet": "The Keeper Nothing Got Past",
+        "execution": [
+          "An iron post rises at the center of the trial court, with {WITCH_NAME} chained to it, facing a wall of iron spikes. The wall begins to move toward her, slowly enough for her to watch every spike come. She keeps her eyes on the spikes the whole way. The wall does not stop short of her, and the spikes go into her body."
+        ],
+        "magic": {
+          "name": "Not Yet",
+          "text": "Anything coming at her stops short and hangs in the air until she is ready for it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

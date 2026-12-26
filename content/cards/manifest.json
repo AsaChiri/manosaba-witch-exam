@@ -978,14 +978,16 @@
     "FAI|Catastrophizer": {
       "authoredTags": [
         "FAI-1_CA-1",
-        "FAI-3_CA-1"
+        "FAI-3_CA-1",
+        "FAI-5_CA-1"
       ],
       "coveredCoping": [
         "CA-1"
       ],
       "coveredOrigin": [
         "FAI-1",
-        "FAI-3"
+        "FAI-3",
+        "FAI-5"
       ],
       "family": "FAI",
       "style": "Catastrophizer"
@@ -3064,6 +3066,19 @@
       ],
       "originSub": "FAI-5",
       "tag": "FAI-5_AV-2",
+      "variants": 1
+    },
+    "FAI-5_CA-1": {
+      "cell": "FAI|Catastrophizer",
+      "copingSub": "CA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-5",
+      "tag": "FAI-5_CA-1",
       "variants": 1
     },
     "FAI-5_FA-1": {
