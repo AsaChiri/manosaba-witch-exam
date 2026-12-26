@@ -28,6 +28,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "Her friend, a fencing master's daughter, asked to see her Magic, so {WITCH_NAME} made her lucky, watched her call twenty coin tosses correctly, right in front of the others, and then put her luck back to normal.",
+          "The fencer practised with the sword in the courtyard every evening, and when she cut her hand on it, {WITCH_NAME} cleaned and bandaged the cut every day for a month.",
+          "One day the fencer tripped on the stairs, broke two cups at breakfast and tore her sleeve on a door. That evening a group of card players were one short, so they had her draw for high card with them and noted every round in a notebook. Before lockup a girl found her face down by the fountain with the sword's point through her chest, and everyone believed she had tripped while practising and fallen on her own blade.",
+          "At the trial a card player read from the notebook that the fencer had drawn the lowest card in all thirty rounds. No girl is that unlucky by chance, and they had all seen whose Magic could change her luck.",
+          "On the fencer's last morning, {WITCH_NAME} had made her unlucky so that everyone would see her stumble all day. That evening she found the fencer resting on the fountain's edge, stabbed her through the chest with the sword and laid her face down on the blade.",
+          "As a girl in the port town where she grew up, she had spent a whole year on the docks learning the foreign sailors' language. But when she sold her mother's catch to a foreign captain in his own language, her mother told the neighbours it was just luck that the captain had been generous.",
+          "In the prison she carried bandages everywhere so that she left nothing to luck, and the fencer said she was \"ready for anything.\" Then the cut healed clean, and the fencer thanked {WITCH_NAME} in front of everyone for the luck that had healed it, luck that {WITCH_NAME} had never given her."
+        ],
+        "epitaph": "She was ready for anything, except at last being believed.",
+        "epithet": "Hard Work Called Luck",
+        "execution": [
+          "An iron travelling trunk, taller than two girls, rose with its lid standing open. She stood at the bottom of it while packed bags, lanterns and iron pans poured down from above and piled up over her, until the heavy lid slammed shut and pressed her down under the heap."
+        ],
+        "magic": {
+          "name": "Turn of Fortune",
+          "text": "She can make anyone lucky or unlucky, so chance goes their way or against them."
+        }
+      },
+      "variant": 3
     }
   ]
 }

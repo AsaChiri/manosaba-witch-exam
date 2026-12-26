@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Trickster",
+  "copingSub": "TR-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Trickster",
+  "tag": "POW-2_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} said no to whatever any girl asked of her. When a girl at the pool table kept asking her to play, {WITCH_NAME} said, \"She'll drop her cue and walk out,\" and the girl did, saying she just felt like it. She told the others that her Magic showed her what a girl would do next, and she always said it aloud before the girl did it.",
+          "The only girl she talked with was her roommate, the eldest of seven children at home, who was knitting a scarf for {WITCH_NAME} with another girl. One evening that girl found the roommate dead in the medical room, holding an empty bottle of sleeping drug, and the others believed she had taken it herself.",
+          "At the trial, that same girl saw that stitches on the scarf in the roommate's basket had slipped off the needle and run down. Knitting only runs like that when it's dropped mid-row, so the roommate had dropped it and left at once, just like the girls whose moves {WITCH_NAME} had announced. She had never seen those moves coming. She had made the girls want to make them.",
+          "On the afternoon of the death, while her roommate was knitting in their cell, {WITCH_NAME} gave her a sudden urge to swallow all the sleeping drug in the medical room. The roommate dropped the scarf and went out smiling, and {WITCH_NAME}, who had never knitted, put it in the basket.",
+          "Long before the prison, her father asked her again and again whether she wouldn't rather do as he wished, until she said yes. Once he kept asking until she agreed to have her hair cut short, and when she cried, he told the neighbors, \"She chose it herself.\"",
+          "In the prison, her roommate asked her to supper every evening until she said yes and came. The evening before the death, {WITCH_NAME} heard her roommate, smiling over the scarf the two girls were knitting for {WITCH_NAME}, tell the other girl, \"Nobody made her come; she chose it herself.\""
+        ],
+        "epitaph": "All she wanted was one choice truly her own, and she made it by taking someone else's.",
+        "epithet": "The Girl Who Only Said No",
+        "execution": [
+          "A tall, narrow iron booth rose with her inside, chained by the ankles under a ceiling of iron spikes. Beside her hand hung a red cord with a card that read, \"Do not pull.\" She pulled it, and the spiked ceiling dropped."
+        ],
+        "magic": {
+          "name": "Someone Else's Whim",
+          "text": "She can make anyone suddenly want to do what she wants, and they're sure it was their own idea."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

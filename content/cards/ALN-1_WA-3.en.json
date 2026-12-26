@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-1_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shouted at every girl before any of them could turn away from her, so they all kept their distance. When one of them threw a cup at her, the cup stopped in the air and dropped, blocked by an invisible wall she had raised. Only one girl laughed at her shouting and played pool with her every evening.",
+          "One evening the girls in the lounge, {WITCH_NAME} among them, heard a fall and found that girl dead at the foot of the stairs with a wound on her head. They believed she had slipped.",
+          "At the trial, one girl found dried blood on the top step, and the edge of the blood facing down the stairs was straight. So the dead girl must have lain bleeding there, held by something flat that no one could see, and the only such thing anyone knew of was the wall that had stopped the cup.",
+          "{WITCH_NAME} had struck the other girl's head against the upper railing and raised a wall on the top step to hold her slumped there. Then she went down to the lounge and let the wall vanish.",
+          "Years before she came to the prison, she had grown up alone with her mother, who never said what was wrong and expected her to guess. At ten she asked what she had done wrong, and her mother said, \"If you have to ask, you don't care.\" Each time she asked again, her mother turned away.",
+          "On the evening of the fall, the other girl had gone quiet after pool, and at the top of the stairs {WITCH_NAME} shouted, \"What did I do wrong?\" The other girl only laughed, harder each time {WITCH_NAME} shouted the question.",
+          "The other girl had grown up running a ghost train with her father, and she had laughed at every scare on it, just as she laughed at the top of the stairs."
+        ],
+        "epitaph": "She walled out the world and never knew the laugh was meant to keep her safe.",
+        "epithet": "The Shouted Question",
+        "execution": [
+          "A tall iron question mark rose, and she stood on its dot. She shouted up at it, \"What do you want from me?\" Its hook bent down over her head and closed around her neck, then rose and lifted her off the dot."
+        ],
+        "magic": {
+          "name": "Invisible Wall",
+          "text": "She can raise an invisible wall anywhere in the air, and nothing gets through it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cell": "ED|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Reliant",
+  "tag": "ED-1_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} let no one help her. In the library, her hands ran up the shelves on their fingertips to fetch her books.",
+          "Her roommate had worked nights as a telephone operator before the prison and woke at the slightest sound. She napped every afternoon in the armchair under the tallest bookcase, and she often stood on the armchair to push old volumes back onto the top shelf, where they sat half over its edge.",
+          "One afternoon, a prisoner found her dead in the armchair, with a wound on her head and the heaviest of the old volumes beside her. The prisoners believed it had slid off the shelf onto her as she slept.",
+          "At the trial, a prisoner stood on the armchair and found a line of fingertip marks in the dust on top of the bookcase, leading to the gap where the volume had been. A girl reaching up leaves a smear, but a hand walking on its fingertips leaves a line, and only {WITCH_NAME}'s hands were known to walk by themselves.",
+          "That afternoon, she had sat in the dining hall and sent her hands up to the library. Her sleeping roommate neither saw nor felt them as they climbed the bookcase and pushed the volume down onto her head.",
+          "Long before the prison, {WITCH_NAME}'s mother kept accounts at night beside her daughter's bed. One winter, when {WITCH_NAME} lay sick with fever, she would take her mother's hand, and each time her mother put the girl's hand back on the blanket without looking up.",
+          "In the prison, {WITCH_NAME} once cut her knee, and when her roommate found {WITCH_NAME}'s hands bandaging it, the roommate tied the bandage herself and said, \"Next time, come to me, whatever the hour.\"",
+          "Weeks later, {WITCH_NAME} lay feverish at night, too weak to get up and too hoarse to speak, and sent one hand up to shake her roommate's shoulder. Three nights running, her roommate pushed it away without looking and turned to the wall, and when the fever passed, {WITCH_NAME} decided to kill her.",
+          "She never knew her roommate had begun taking the sleeping drug and had pushed that hand away without ever waking."
+        ],
+        "epitaph": "Her hands could do anything for her but be someone else's to hold.",
+        "epithet": "Her Own Hand to Hold",
+        "execution": [
+          "A tall, narrow glass bell jar rose from the execution stand, with {WITCH_NAME} strapped upright beneath it. Her two hands, off her wrists, stood on their fingertips on the floor outside. The jar came down over her, its glass pressing against her shoulders, and sealed against the floor. A pump on top began drawing the air out. Her hands beat on the glass from outside, while inside she gasped with her mouth open against it."
+        ],
+        "magic": {
+          "name": "Hands of Her Own",
+          "text": "She can send her hands off her wrists to work by themselves, anywhere."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
