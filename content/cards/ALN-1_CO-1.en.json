@@ -10,6 +10,29 @@
     {
       "fields": {
         "crime": [
+          "When the prisoners first showed one another their Magic, {WITCH_NAME} turned into a shadow on the wall for a moment, just so they would stop asking. After that she dressed plainly and talked only with her roommate and with a girl whose cell had an empty bunk.",
+          "One evening she said she had quarrelled with her roommate and asked that girl for the spare bunk, and the girl lent her a nightdress. At lockup the guards locked her in there, and locked her roommate alone in the cell the two of them shared.",
+          "In the morning, when the guards unlocked the cells, a girl walking past saw the roommate dead on the stone floor under her upper bunk, her skull broken. Everyone believed she had fallen from her bunk in her sleep.",
+          "At the trial, a girl opened the dead girl's hand and found a button, and the girl who had lent the nightdress recognized it as a button from the nightdress. Whoever wore that nightdress had been inside the locked cell, and {WITCH_NAME} had worn it all night. Only a girl who could become a shadow could slip between the bars of a locked door.",
+          "That night she had turned into a shadow, slid between the bars, along the cell corridor and into her own cell, and turned back. She pulled her roommate headfirst off the bunk, and in the dark the falling girl clutched at the nightdress.",
+          "Years before, when she was ten, her uncle was a ferryman, and she let the rope of his ferry slip and ran to tell him. His last helper had owned up to small losses while stealing fares, so he told her, \"You only own up so I won't look further,\" and from then on he checked everything she touched. She never learned why.",
+          "Earlier on the evening she asked for the spare bunk, her roommate saw a shadow with no one to cast it slide down the library wall and become {WITCH_NAME}. {WITCH_NAME} told her she only did it so that no one would look at her. Her roommate, who had grown up in her own father's pawnshop, said, \"Nobody hides a thing like that unless she uses it,\" and told {WITCH_NAME} she would tell everyone at breakfast so they could all watch her."
+        ],
+        "epitaph": "All she ever wanted was for someone to look at her once, and believe her.",
+        "epithet": "The Shadow No One Believed",
+        "execution": [
+          "A giant magnifying glass on an iron stand rose from the floor, a bright lamp burning behind it. She was chained to an iron post in front of the glass. She tried to turn into a shadow and could not. The glass gathered the lamp's light into one small white point on her chest, and the point burned through her clothes into her chest and stayed there."
+        ],
+        "magic": {
+          "name": "Living Shadow",
+          "text": "She can turn herself into a living shadow and back again whenever she likes."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "During a horror film, the girls beside {WITCH_NAME} once watched her wipe the fear off her own face with her Magic. An artist who had drawn strangers for coins in the street drew every prisoner and snapped at anyone who spoke while she drew.",
           "One evening, while {WITCH_NAME} sat in the lounge, the artist's roommate looked into the library, saw the artist bent over her sketchbook in an armchair, her face calm, and left her alone. Near lockup the roommate touched her shoulder, and the artist slid from the chair, blood on the back of her head. Everyone believed someone had struck her after the roommate had walked past.",
           "At the trial, a prisoner rubbed a pencil over the page under one that had been torn from the sketchbook, and the words pressed into it showed up: 'What did you do to my face? Undo it!' Only {WITCH_NAME}'s Magic had been seen to still a face, and a stilled face stays calm whether its owner is alive or dead.",

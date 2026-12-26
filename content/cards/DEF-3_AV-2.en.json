@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "Each evening {WITCH_NAME} sat alone by the courtyard fountain, drawing. When her roommate caught a fever, she healed her, and the other girls watched the roommate's red, hot face cool at once. After that, the roommate, a roofer's daughter, sat on the upper railing each evening and called down to her, and she called back.",
+          "One evening the girls in the courtyard saw the roommate fall from the railing. No one was in the hall behind her, and {WITCH_NAME} was sitting at the fountain beside them, drawing. The roommate hit the path head first and died. Everyone took it for a slip.",
+          "At the trial, the girl who had reached the roommate first said the roommate's cheeks had been red and her forehead burning hot. A girl who had been calling out a moment before could not have caught a fever that fast, so a Magic had made her sick. And they had all seen whose Magic took such fevers away.",
+          "From the fountain, {WITCH_NAME} had given the roommate a fever that made her faint. As the others ran to her, she tried to heal her, but the roommate was already dead, and the fever stayed.",
+          "Years before, when she was nine, she had said out loud that she hoped the singer at a feast would lose her voice. The singer lost it to a cold. Her grandfather, who raised her, believed ill wishes did harm, and he made her beg the singer's pardon in front of everyone at the feast.",
+          "One night in the prison, the roommate talked on and on, and {WITCH_NAME} snapped that she wished the girl would be quiet for once. The next morning the roommate woke with a fever and a cough. In front of the others, the roommate told her, \"I know you were cross with me, and I forgive you for making me sick.\" {WITCH_NAME} said she hadn't done it, but the roommate only asked to be made well, and {WITCH_NAME} healed her. Then she asked the warden to put her in another cell, and the warden answered that no prisoner changes cells.",
+          "The roommate had not been angry at all. She only wanted her to know they were still friends, and that evening she was back on the railing, calling down to her at the fountain."
+        ],
+        "epitaph": "She could heal anyone but the one girl who had already forgiven her.",
+        "epithet": "The Ill-Wisher",
+        "execution": [
+          "A white iron sickbed rose from the execution stand, and iron straps held her down on it. Above the bed, on a chain, hung a copper warming pan as wide as the bed and full of glowing coals. The pan was lowered on its chain onto her chest. Then the chain went slack, and the whole weight of the copper and its coals lay on her."
+        ],
+        "magic": {
+          "name": "Fever and Mend",
+          "text": "She can make anyone fall sick with a fever, then heal them again."
+        }
+      },
+      "variant": 2
     }
   ]
 }

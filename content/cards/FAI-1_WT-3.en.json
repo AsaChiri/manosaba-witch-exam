@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Watcher",
+  "copingSub": "WT-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Watcher",
+  "tag": "FAI-1_WT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} looked through the other girls' eyes every day to know what was going on around her. When they tested her, she told them correctly what a girl behind a closed door was seeing. A card player had drawn every card of her own deck and had beaten every prisoner at her game, yet she chose {WITCH_NAME} to play against every evening, saying {WITCH_NAME} was the only one with a head for cards. The card player also watched a horror film on the projector every evening after dinner, and {WITCH_NAME} never watched those films.",
+          "One evening, girls gathered in the lounge after dinner to watch the two of them play, and {WITCH_NAME} came in after them. Much later, when the card player still hadn't come, a girl asked her to look through the card player's eyes. {WITCH_NAME} cried out that on the screen in the recreation room the card player was watching a bride climb out of a well, and that someone had just struck the card player from behind and everything had gone dark. The girls ran upstairs and found the card player dead on the floor in front of the projector, with a pool cue beside her. They believed she had been struck at that very moment.",
+          "At the trial, a girl said that the film had already ended when they ran in. They all knew that film: the bride climbs out of the well in its first minutes.",
+          "In truth, right after dinner {WITCH_NAME} had looked through the card player's eyes and seen that the card player was alone in front of the film. She went up and struck her on the back of the head with a pool cue as the bride climbed out. Then she came down after the others, and when they asked, she described that moment as if it were happening right then.",
+          "It had begun the evening before. After weeks of losing, she remembered every card as it was played and beat the card player all evening. At dinner the next day, the card player laughed and told everyone that {WITCH_NAME} had looked through her eyes to see her cards, since no one had ever beaten her deck. When {WITCH_NAME} said she hadn't, the card player said they would play again in the lounge that evening with everyone watching, and that if {WITCH_NAME} wouldn't play, everyone would know why.",
+          "Years before, as a little girl, she had named all thirty things hidden in a memory game. Her father made her play again in front of the neighbours, and when she missed one thing, he told them the first time had been luck."
+        ],
+        "epitaph": "She looked out through every pair of eyes in the prison, and none of them ever saw what she could do.",
+        "epithet": "The Girl Who Only Got Lucky",
+        "execution": [
+          "A huge iron eye, twice as tall as a girl and with a glass lens for its pupil, rose from the stand. She was strapped upright to an iron post facing it. A white light blazed up inside the eye, behind the lens, and the lens gathered it into one bright, burning point on her chest. Her clothes began to smoke where the point rested, and the point did not move."
+        ],
+        "magic": {
+          "name": "Borrowed Eyes",
+          "text": "She can look through anyone else's eyes and see exactly what they are seeing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
