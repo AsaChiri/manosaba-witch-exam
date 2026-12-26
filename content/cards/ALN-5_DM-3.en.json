@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Doomer",
+  "tag": "ALN-5_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, prisoners found a girl dead at the edge of the forest. She lay under a branch that had fallen from an oak beside a bed of seedlings. The branch was rotten through and crumbled in their hands, and they believed it had broken off by itself.",
+          "At the trial, a prisoner pointed out the girl's red ribbon, still tied to the branch, grey and falling to threads. The girl had worn it in her hair the day before, and no ribbon rots overnight. Like the dead seedling {WITCH_NAME} had once fast-forwarded in front of them, it had aged years in moments. So the branch must have aged too, and the prisoners accused her.",
+          "At dusk the evening before, {WITCH_NAME} had stood among the dark trees and stared only at the dead branch over the girl. She fast-forwarded it until it rotted and fell on the girl's head, then left without going near her.",
+          "Years earlier, as a child, she had grown beans in teacups. Her cousin planted beans in cups beside hers and watered them with her each morning. After three weeks the cousin said nothing ever happened with them and quit, and she watered every cup alone.",
+          "In the prison she dug that seedling bed. The other girl, who never sat still, began watering it with her each evening and then resting against the oak, under its dead branch. On that last evening the girl said, \"Nothing ever happens with these; make them bloom now.\" {WITCH_NAME} said, \"You'll quit soon anyway,\" and walked off.",
+          "Once {WITCH_NAME} had gone, the girl climbed the oak and tied her red ribbon to the top of the dead branch to keep the birds off the seedlings, but {WITCH_NAME} never saw it."
+        ],
+        "epitaph": "She never waited long enough to learn that they would have stayed.",
+        "epithet": "The Last Page, Read First",
+        "execution": [
+          "A tall clock rises from the execution stand, and {WITCH_NAME} lies strapped on her back across its base, under a pendulum that ends in a blade. The blade swings over her, a little lower each time. She stares up at the clock face, and the clock starts to race. The blade sweeps across her chest with every swing, faster and faster."
+        ],
+        "magic": {
+          "name": "Fast-Forward",
+          "text": "Whatever she watches fast-forwards, living through years of change in a few moments."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
