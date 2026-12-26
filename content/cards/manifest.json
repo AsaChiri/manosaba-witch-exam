@@ -328,10 +328,12 @@
     },
     "ALN|Fantasist": {
       "authoredTags": [
-        "ALN-10_FA-2"
+        "ALN-10_FA-2",
+        "ALN-10_FA-4"
       ],
       "coveredCoping": [
-        "FA-2"
+        "FA-2",
+        "FA-4"
       ],
       "coveredOrigin": [
         "ALN-10"
@@ -1884,6 +1886,19 @@
       "originSub": "ALN-10",
       "tag": "ALN-10_FA-2",
       "variants": 2
+    },
+    "ALN-10_FA-4": {
+      "cell": "ALN|Fantasist",
+      "copingSub": "FA-4",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-10",
+      "tag": "ALN-10_FA-4",
+      "variants": 1
     },
     "ALN-11_CO-1": {
       "cell": "ALN|Concealer",
