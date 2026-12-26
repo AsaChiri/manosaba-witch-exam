@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Concealer",
+  "copingSub": "CO-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-1",
+  "style": "Concealer",
+  "tag": "POW-1_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When anyone asked {WITCH_NAME} to choose, she smiled and said, \"Anything you like is fine.\" When a girl kept turning off her horror films, {WITCH_NAME} used her Magic to make the girl like whatever she herself liked, and after that the girl watched the films gladly.",
+          "Her closest friend, who had raised her own little brothers, stirred sugar into {WITCH_NAME}'s bitter tea every day, saying, \"You like it sweet, like me.\" The friend covered her ears at the old, slow song {WITCH_NAME} played every evening. Each night the friend took one bitter pill from a bottle of sleeping drug by her bunk, and one evening she told the others, \"One isn't enough anymore.\"",
+          "One evening {WITCH_NAME} had tea in her friend's cell until lockup. The next morning she found her friend dead on her bunk, beside the empty bottle. The others believed the friend had swallowed every pill alone in her locked cell, trying to sleep.",
+          "At the trial a girl learned from the dead girl's phone that the dead girl had played that slow song over and over after lockup. Someone had made her like it, and only {WITCH_NAME}'s Magic had ever been seen to do that. A girl made to like what {WITCH_NAME} liked would gladly drink bitter tea with the bitter drug stirred in, and {WITCH_NAME} had had tea with her friend that evening.",
+          "On her friend's last afternoon, she had crushed the pills. Just before lockup she used her Magic to make her friend like whatever she herself liked, gave her bitter tea with the pills stirred in, and left the empty bottle by the bunk.",
+          "Years before, when she was thirteen, a bookbinder asked her whether she wanted to learn his trade, and the older sister who had raised her answered first: \"She'll come to the dye works with me. She likes what I like.\" She smiled and went with her sister.",
+          "Two evenings before the death, her friend turned off that song and put on her own favourite, saying, \"You never know what you like. You like what I like.\" {WITCH_NAME} said, \"I like my song.\" Her friend laughed, said, \"You always say what you think I want to hear,\" and played her favourite again."
+        ],
+        "epitaph": "The only girl who ever loved her song had to be made to.",
+        "epithet": "The Girl Who Was Never Asked",
+        "execution": [
+          "A wooden vat of deep blue dye rose from the execution stand, with a beam above it. She hung by her tied wrists from a rope on the beam, over the vat. The rope lowered her into the dye feet first, and the blue rose over her smiling face and closed over her head. Then the rope stopped, and the dye went still."
+        ],
+        "magic": {
+          "name": "Shared Taste",
+          "text": "She can make anyone like whatever she likes, as if they had always shared her taste."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

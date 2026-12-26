@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Caretaker",
+  "copingSub": "CT-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Caretaker",
+  "tag": "ED-1_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the new girl's first week, {WITCH_NAME} saw how pale and tired she was and used her Magic on her, and the whole dining hall heard the new girl's own voice say, \"I can't sleep unless someone reads to me.\" Before the prison, the new girl's nanny had read her to sleep every night. When the girls had {WITCH_NAME} do it again on others while one of them filmed it on her phone, none of the voices they had heard were on the video.",
+          "From then on she read the new girl to sleep every evening in the cell the new girl had to herself, then went back to her own cell next door before lockup.",
+          "One night after lockup, the girls in the nearby cells heard the new girl calling \"Help me\" from her cell, again and again until near dawn. The girl in the cell on her other side could do nothing else, so she recorded it on her phone. When the cells opened in the morning, they found the new girl dead in her bunk, with blood on the back of her head and on the bunk's iron frame. So they believed she had hit her head after lockup, alone in her locked cell, and died there calling for help.",
+          "At the trial, that girl played her recording of the night. It ran for hours, and there was no voice on it at all.",
+          "The evening before, {WITCH_NAME} had shoved the new girl hard, and the back of her head struck the bunk's iron frame, and she lay on the floor and did not get up. {WITCH_NAME} laid her in the lower bunk as if asleep and went back to her own cell before lockup. All night her Magic made the new girl's need heard, again and again, until there was no need left.",
+          "Long before the prison, she was the eldest, and whenever she fell sick and asked her mother to look after her, her mother said, \"Who will mind the little ones if you lie down?\"",
+          "On that last evening, hiding a fever from everyone, she sat down in the new girl's cell and asked, \"Could you look after me tonight, for once?\" The new girl had never once seen her need anything. She laughed, said, \"Who'll read me to sleep if you lie down?\" and handed her the book."
+        ],
+        "epitaph": "She let the whole prison hear every need but her own.",
+        "epithet": "The Big Sister No One Looked After",
+        "execution": [
+          "A huge wooden cradle on two curved rockers rises from the execution stand, and she lies strapped to the floor on her back beneath the end of one rocker. The cradle begins to rock gently, as if a small child lay asleep inside, and each time it rocks, the rocker rolls down onto her chest and off again. It rocks harder and harder, until the rocker comes down on her chest and stays there."
+        ],
+        "magic": {
+          "name": "Unspoken Needs",
+          "text": "She can make everyone nearby hear what someone needs but has not said."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

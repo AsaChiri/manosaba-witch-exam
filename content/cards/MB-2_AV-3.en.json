@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Avoider",
+  "copingSub": "AV-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Avoider",
+  "tag": "MB-2_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, before pouring boiling tea, {WITCH_NAME} made a small copy of her cup and poured the tea into that first, and the other girls watched the copy crack.",
+          "Each evening, while the others showered, a girl who loved to sing practised alone in the lounge, eyes shut, facing the fireplace. Then she sang to them, ending every song by slapping the heavy shield that hung above the fireplace, which made it jump and rattle on its hook.",
+          "One evening they came back to find her dead on the hearth, her head bleeding, the shield beside her and its hook bare, and they believed her slap had shaken it down onto her.",
+          "At the trial, a girl showed the others a shield the size of a palm that she had found under the sofa; in every detail it was exactly like the lounge shield. Nobody could make one so small and exact by hand, and everyone remembered the cup.",
+          "Earlier that evening, in the empty lounge, {WITCH_NAME} had made copies of the shield, dropped them from the height of its hook onto the hearth to see how it would land, and gathered them up, all but one. Later, while the singer practised with her eyes shut, {WITCH_NAME} came in behind her, lifted the shield off its hook, brought it down on her head, and laid it on the hearth the way the copies had landed.",
+          "Before the prison, she had secretly sat an exam and failed. She told only her sister and asked her to tell no one, but at the village fair her sister asked the village families for money so that {WITCH_NAME} could try again, and then the whole village knew.",
+          "In the prison, the singer sat with her at every meal and kept asking her to sing too, and {WITCH_NAME} always said, \"Not yet.\" Alone, she sang into her phone again and again, her voice breaking on the high notes, and sent the best take only to the singer, asking her to let no one hear it. Soon a girl told her they had all heard her song, and from then on she ate alone.",
+          "The singer had played it to them herself, telling them, \"Once she knows we liked it, she'll start singing.\""
+        ],
+        "epitaph": "She tested everything on a copy first, except trust.",
+        "epithet": "The Singer Who Said \"Not Yet\"",
+        "execution": [
+          "A giant pistol, like the ones used to start races, rises from the execution stand, its muzzle turned toward her as she stands chained to a post. Its hammer falls, and it clicks empty. The hammer falls again, and it clicks empty. On the third fall, a lead ball the size of a fist strikes her chest."
+        ],
+        "magic": {
+          "name": "Dry Run",
+          "text": "She can make a small copy of anything, and the copy reacts just as the real thing would."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

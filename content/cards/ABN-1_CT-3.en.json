@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Caretaker",
+  "copingSub": "CT-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Caretaker",
+  "tag": "ABN-1_CT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} set out tea and apples in the dining hall, and the girls who ate what she gave them watched their cuts heal and their fevers go away. One girl, who had grown up alone and never spoke of her own troubles, sat beside her there every evening.",
+          "Then that girl stopped coming. She ate alone in the hall after the others had left, and she never said why.",
+          "One evening a prisoner walked in and found her dead on the dining hall floor with a piece of apple in her mouth. The girls believed she had choked on it alone.",
+          "At the trial, a girl saw dried blood deep under one of the dead girl's nails, though the dead girl had no cut. The girls checked one another's arms, hands and necks, and no one had a scratch. So the dead girl had clawed someone until that person bled, and the scratches had healed in less than a day. Only one girl's food healed wounds.",
+          "On the evening the girl died, {WITCH_NAME} had pressed her hand over the girl's mouth and nose while the girl clawed her arm bloody. When the girl went still, she wiped the girl's nails clean and ate an apple, and the scratches on her arm closed.",
+          "As a child, she had cooked at her mother's noodle stall, and every evening a girl from the bathhouse ate supper at her counter. One evening the bathhouse girl sent her brother to carry the bowl home instead, and from then on she ate behind the bathhouse door and never said why.",
+          "Years later, on the evening of the killing, she had come back to the empty hall and asked the girl why she no longer came. The girl went on eating without a word.",
+          "The night before the girl first stayed away, she had found a black mark on her wrist. She was afraid that at the table in the dining hall, where every cut closed, the girls would see that the mark stayed and know she was turning into a witch. She sat on her bunk and wound a bandage over it."
+        ],
+        "epitaph": "Her food could heal anyone, but it could never make anyone stay.",
+        "epithet": "The Cook Who Kept an Empty Place Set",
+        "execution": [
+          "A giant iron noodle pot full of water rises from the execution stand, a fire burning beneath it. {WITCH_NAME} stands chained inside, the water up to her shoulders. An iron ladle full of soup hangs in front of her face, just too far for her lips to reach. The water begins to steam, and then to boil. She strains to reach the ladle with her mouth, but it stays just out of reach."
+        ],
+        "magic": {
+          "name": "Healing Table",
+          "text": "Anyone who eats the food she gives them is healed of any wound or sickness."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
