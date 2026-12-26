@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Self-Soother",
+  "tag": "ED-4_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "She had grown up with music every night, and in the quiet prison she kept a sea she had drawn roaring beside her in whatever room she was in, until she left that room. She often brought the library's picture books to life for the other girls.",
+          "One morning her roommate sent the other girls a photo of a drawing she had made of her little siblings standing in a row; she meant the drawing as a surprise for {WITCH_NAME} to wake. That afternoon a girl in the recreation room heard the sea from the library the whole time. After free time, a girl found the roommate dead in the flower field, the back of her head on a stone and her sketchbook open beside her. {WITCH_NAME} said she had sat in the library all afternoon, and the girls believed her roommate had tripped alone and hit her head.",
+          "At the trial, a girl held the drawing up beside the photo from that morning and saw that the two smallest children had swapped places. Only in a picture {WITCH_NAME} had woken could the children move and then stay in their new places, so she must have woken it beside her roommate while her sea roared on in the library without her.",
+          "She had left it roaring there to be heard and gone out to the flower field. Her roommate showed her the drawing and asked her to wake it, and while the roommate watched her little siblings run and laugh, {WITCH_NAME} struck her on the back of the head with a stone. Having seen the drawing for only a moment, she let it go still once the children stood in a row, and went back to the library.",
+          "When she was nine, she had run into her parents' dance hall to tell them something was wrong. They could not hear her over the band and thought she wanted to dance, so they laughed, hugged her and danced with her.",
+          "The night before her roommate died, she let her sea go still, something she did for no one else, and tried through tears to tell her roommate what she felt. Her roommate, the eldest of seven children, held her and hummed to her as she had always hummed to a little sister who was crying, and said, \"Wake your sea, and you'll feel better.\""
+        ],
+        "epitaph": "She gave every picture a voice, but no one ever heard her own.",
+        "epithet": "The Dance Hall Daughter Who Could Not Bear the Quiet",
+        "execution": [
+          "A huge gold picture frame holding a blank white canvas rises upright from the execution stand. Guards strap her flat against the canvas, facing out. A heavy pane of glass slides down into the frame over her face and body and presses her flat until her chest can no longer rise."
+        ],
+        "magic": {
+          "name": "Living Pictures",
+          "text": "She can bring any picture to life, so it moves and makes its sounds."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

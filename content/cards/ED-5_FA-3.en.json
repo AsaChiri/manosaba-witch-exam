@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-5",
+  "style": "Fantasist",
+  "tag": "ED-5_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners asked about her Magic, {WITCH_NAME} turned herself into a little girl right in front of them.",
+          "One afternoon they saw her go into the forest with her roommate. Then heavy rain fell, and she came back alone. After the rain stopped, a prisoner saw the roommate go outdoors by herself. When the roommate missed dinner, the prisoners searched and found her dead under a tree in the forest. They believed she had climbed the wet tree and slipped.",
+          "At the trial, the prisoner who had lifted the body said the ground under it had been dry, though all around it the ground was soaked. So the roommate had fallen before the rain, and the girl seen going out was someone who had taken her shape. Only {WITCH_NAME} was known to be able to turn into girls, and she had gone into the forest with the roommate.",
+          "Before the rain, the two of them had climbed that tree, and she had pushed her roommate off a high branch onto its roots. Once the rain stopped, she turned into her roommate, put on the roommate's spare dress and went out where someone would see her.",
+          "Years earlier, when she was twelve, she had pulled a guest's little girl out of the broken ice on the pond by her grandfather's lodge, then climbed out herself. Her grandfather carried the little girl inside. When she asked him to help her too, he said, \"You always manage,\" and left her to walk back alone.",
+          "In the prison, she became that little girl every night, and her roommate, a village nurse's daughter, tucked her in and told her stories. One night she found a dark mark on her arm and was afraid she was turning into a witch. In her own shape, without saying why, she asked her roommate to stay awake with her. Her roommate smiled and said, \"You're the strong one. Turn into the little girl and I'll look after her,\" and then went to sleep."
+        ],
+        "epitaph": "Every girl she became got to be held, except the girl she really was.",
+        "epithet": "The Rescuer Who Walked Home Alone",
+        "execution": [
+          "An iron cradle the length of a girl rises from the execution stand, with {WITCH_NAME} lying inside it under a lid of iron bars. The cradle begins to rock, and its iron sides slowly close in. She turns herself into the little girl to fit the space, but the sides keep closing until they press against her. The cradle goes on rocking, and no one lifts her out."
+        ],
+        "magic": {
+          "name": "Shapeshifting",
+          "text": "She can shapeshift her body into anything she can picture herself being."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Performer",
+  "tag": "ALN-4_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On the evening before her roommate's play, {WITCH_NAME} was playing pool with two girls in the recreation room. Its door stood open onto the top of the stairs, where her roommate was practicing her lines alone in a long cloak.",
+          "When her roommate cried out, the two girls looked up and saw her fall down the stairs with no one behind her. They found her dead at the bottom, lying on her back with the cloak wound around her legs. The prisoners believed she had tripped on it.",
+          "At the trial, a girl turned the cloak over and found the print of a knitted glove on its back, in blue chalk from the pool table. {WITCH_NAME} had worn her gloves to chalk the cues all evening, and she had never left the table. While the two girls bent over a shot, she had made her hand appear in the air behind her roommate and pushed her down the stairs.",
+          "Long before she came to the prison, {WITCH_NAME} had run messages for her friends, because she was the fastest runner. On the morning of their picnic, she carried invitations to every girl, and none of them was for her.",
+          "In the prison, her gloved hand came out of the air to pass things to girls, until they started calling for it to fetch things for them. Only her roommate sat beside her at meals instead of calling for her hand. Then her roommate wrote a play with parts for herself and three other girls, and asked her to send her hand onto the stage from behind a curtain. She asked for a part, and her roommate said, \"The play needs your hand more.\"",
+          "Her roommate had grown up in her father's puppet theater, standing beside him behind a cloth where no one could see his hands, and she had loved watching them make the puppets move more than anything on the stage."
+        ],
+        "epitaph": "Her hand could reach every girl in the prison, but she never saw the one reaching for her.",
+        "epithet": "The Uninvited Hand",
+        "execution": [
+          "A giant iron hand rose from the execution stand, palm up, with its fingers spread. She lay strapped across its palm. The hand lifted her high, as if holding her up for everyone to see. Then, slowly, its fingers closed into a fist around her."
+        ],
+        "magic": {
+          "name": "Far Hand",
+          "text": "She can make her hand appear out of thin air anywhere, while the rest of her stays put."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

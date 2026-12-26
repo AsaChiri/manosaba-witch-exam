@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Self-Reliant",
+  "tag": "ALN-6_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once grew into a giant, dress and all, to lift a fallen branch off a courtyard path.",
+          "When a quarrel split the prisoners in two, her roommate led one side, while she still played pool with the other. Some on her roommate's side said she was telling the other side what they talked about, but her roommate said, \"She's one of us.\"",
+          "One evening she took the spare bunk in the cell of a girl from the other side and was locked in with her. In the morning, when the cells were unlocked, she went back to her own cell and found her roommate dead on the floor below the upper bunk. Everyone believed the dead girl, alone behind a locked door, had fallen in her sleep and hit her head.",
+          "Then a girl from her roommate's side saw something glint in the blanket that had fallen to the floor and zoomed in on it with her phone: it was a star-shaped button the size of a seed. At the trial it matched the buttons on {WITCH_NAME}'s dress, which was missing one, and only a dress that shrank with her could have a button that small.",
+          "On the night of the death, once the girl from the other side was asleep, {WITCH_NAME} shrank, slipped through the barred cell door and crept unseen to her own cell. There she grew back to her normal size, pulled her sleeping roommate headfirst off the upper bunk and shrank again. In the dark a button fell into the blanket, and she went back the same way.",
+          "Long before the prison, she grew up in a village across the river from the town where she went to school. Village children called her the town girl; town children called her the village girl. When word of the village's plan to dam the river reached the town, the villagers said she had told the town about it, and her father believed them.",
+          "In the prison, her roommate's side began meeting without her. On the evening she left for the other cell, she asked where they were meeting, and her roommate said, \"It's better you don't know.\"",
+          "At those meetings her roommate had told them, \"If she knows nothing of our plans, the other side can never call her a spy.\""
+        ],
+        "epitaph": "She could grow or shrink to any size, but never into one that fit on just one bank.",
+        "epithet": "Daughter of Neither Bank",
+        "execution": [
+          "A glass tank rises, split down the middle by a dam: water fills one side, and she stands on the empty side. Water starts to spurt through cracks in the dam. She presses her back against it and holds it together alone, while the water on her side climbs past her waist. Then the dam bursts, and the water closes over her head."
+        ],
+        "magic": {
+          "name": "Grow and Shrink",
+          "text": "She can grow as big as a giant or shrink as small as a bug."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
