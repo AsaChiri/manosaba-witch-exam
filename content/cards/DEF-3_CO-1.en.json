@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Concealer",
+  "tag": "DEF-3_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "To make her roommate laugh, {WITCH_NAME} once made a broom look like roses, and in her roommate's hand it was a broom again.",
+          "One evening she came in from the courtyard and sat in her corner by the lounge doorway, and whenever the girls at the fireplace looked round, she was there. When a girl found {WITCH_NAME}'s roommate strangled with a towel in the shower room, the girls at the fireplace all believed {WITCH_NAME} had never left that corner.",
+          "At the trial, a girl saw a leaf caught in {WITCH_NAME}'s hair above her ear. In a photo another girl took at the fireplace that evening, she sat in her corner with no leaf. No tree grows in the lounge, so the leaf had been in her hair since the courtyard. The girl in the photo was not her but something made to look like her the way she pictured herself.",
+          "While backs were turned, she had made a sofa cushion look like herself reading and slipped out. She strangled her roommate, came back and took the cushion into her lap, where it was a cushion again.",
+          "When she was nine, she wrote on the frosted kitchen window that she hated her older sister. Her sister saw the words before the frost melted and cried. Their father told her the words had hurt her sister as much as a slap, and that she was a bad girl. In the prison, she spent a long time every morning at her mirror, making her face look calm.",
+          "Two days before the killing, thinking she was alone in the shower room, she said she wished her roommate would stop humming in bed at night. Her roommate heard, burst into tears and said, \"I thought you were the kindest girl in the prison.\" When her roommate had gone two days without saying a word to her, {WITCH_NAME} decided to kill her."
+        ],
+        "epitaph": "One unkind wish, heard and forgiven, might have taught her she was never bad.",
+        "epithet": "The Kindest Girl No One Looked at Twice",
+        "execution": [
+          "A brass magnifying glass twice as tall as a girl rose from the execution stand, with a lamp as bright as the sun behind it. Iron bands held her upright in front of the glass. The lamp's light passed through the glass and gathered into one bright spot on her chest. The spot shrank and grew brighter until her dress began to smoke, then caught fire."
+        ],
+        "magic": {
+          "name": "Rose Veil",
+          "text": "She can cast an illusion on anything, making it look like whatever she pictures."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

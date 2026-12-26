@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Clinger",
+  "copingSub": "CL-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Clinger",
+  "tag": "POW-3_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once showed the prisoners her Magic by tying her wrist to her friend's with a fine thread, and when she stepped back, it pulled her friend a step toward her. A prisoner hacked at the thread with the sword from the lounge but couldn't cut it, and it went away only when {WITCH_NAME} took it away herself.",
+          "Every evening her friend brought books down the stairs in the entrance hall to read with her in the lounge. One evening a prisoner found her friend dead at the foot of the stairs, with her books scattered on the steps. The prisoners believed her friend had tripped, with the books in one arm and her bandaged hand unable to hold the rail.",
+          "At the trial, a prisoner noticed a fresh, narrow groove in the corner of the lounge's doorframe, on the side facing the hall, cut by something thin pulled hard from inside the lounge toward the stairs. No thread was found there, and the only thread anyone had seen vanish was {WITCH_NAME}'s.",
+          "On the evening of the fall, as her friend reached the top of the stairs with books in her good arm, {WITCH_NAME} stood in the lounge doorway and tied herself to her. She stepped back into the lounge, to one side of the doorway, and the thread pulled her friend headlong down the stairs. Then she took the thread away and sat down.",
+          "When {WITCH_NAME} was a child, long before the prison, the grandmother who raised her said, \"That's wrong,\" to everything {WITCH_NAME} did alone, even the bandage she tied on her cousin's cut knee, and then did it over herself. In the prison she did nothing alone. She stayed close to her friend, who had raised her own brothers and sisters, and asked again and again if they were still friends.",
+          "On the afternoon before the fall, her friend cut her palm, and {WITCH_NAME} bandaged it. It was the first thing she had done alone in the prison. When blood soaked through, her friend unwound the bandage, said, \"You did it wrong,\" and bound her hand again herself."
+        ],
+        "epitaph": "The only thing she ever finished alone was the one thing no one could do over.",
+        "epithet": "The Knot Someone Always Retied",
+        "execution": [
+          "A tall iron frame rises around her, with a heavy iron block hanging from its top above her head. The rope holding the block runs over the frame and down into her two hands, and no one else holds it. Her arms begin to shake. The rope slides through her hands, and the block drops."
+        ],
+        "magic": {
+          "name": "Unbroken Thread",
+          "text": "She can tie any two people together with a thread that nothing can break."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

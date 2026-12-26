@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Pleaser",
+  "copingSub": "PL-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Pleaser",
+  "tag": "ED-1_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter morning, a girl found {WITCH_NAME}'s roommate dead at the lounge fireplace, her head on the bloody edge of the hearth. The poker hung clean, and the prisoners believed she had fallen while banking the fire.",
+          "At the trial, another girl held up a blackened screw from the ashes, the kind that joins the two halves of a pool cue. Every cue still had its own screw, so another cue had burned there, and only {WITCH_NAME}'s Magic could have made it.",
+          "The evening before, she had copied a pool cue, struck her roommate's head with it at the hearth, and burned the copy.",
+          "Before the prison, she was raised by a grandmother who talked all day and listened to no one; one winter she had a fever the whole winter long, and each time she said she was sick, her grandmother talked on.",
+          "In the prison, she made a copy of anything a girl asked for and gave it to her. Her roommate had walked her father's lamp-lighting rounds every night back home, and in their first weeks the two of them talked the nights away.",
+          "That winter she fell ill with fever and told everyone by day that she was fine. Three nights running she called up to her roommate to stay awake with her and got no answer; on the third night she climbed up and shook her, and her roommate turned to the wall and slept on.",
+          "Since their second month, her roommate had banked the lounge fire each evening and then, out of {WITCH_NAME}'s sight, taken the sleeping drug, because she still woke for the lamp-lighting rounds; that was why she never felt the hands that shook her."
+        ],
+        "epitaph": "She could make two of anything, but never one answer.",
+        "epithet": "The Giver No One Answered",
+        "execution": [
+          "An iron printing press rose from the execution stand, with her strapped on her back across its bed. An ink roller as wide as the bed rolled from her feet to her face and left her black. Then a heavy iron plate came down and pressed her flat."
+        ],
+        "magic": {
+          "name": "Duplication",
+          "text": "She can make an exact copy of any object appear in her hand."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

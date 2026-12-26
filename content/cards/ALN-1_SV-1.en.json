@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Sovereign",
+  "tag": "ALN-1_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} said, \"I'm first,\" and walked past the line into the shower room. One evening after dinner she talked to the girls in the lounge instead, without stopping, until lockup. The next morning a girl who had once been a housemaid was found dead on the reception room floor, with blood on the table edge by her head. Everyone believed she had slipped while alone and died at once.",
+          "The dead girl had never learned to read or write, so she kept voice notes on her phone. At the trial a girl played an unsent one from that evening: weak breathing, {WITCH_NAME}'s voice far off, and in each pause the hurt girl starting to call out, then falling silent as the voice went on.",
+          "After dinner {WITCH_NAME} had led her into the reception room and said, \"Say no to me, just once.\" The girl said, \"Yes, miss.\" {WITCH_NAME} shoved her, the girl's head struck the table edge, and while she lay there breathing, {WITCH_NAME} went to the lounge and talked until lockup.",
+          "Years before, when she was ten, she had told her father, a judge, \"No one in this house listens to me,\" wanting him to sit and talk with her. He told the servants to do whatever she said, and from then on they answered her every word with \"Yes, miss.\" She never understood how he could have heard her that way.",
+          "In the prison, the first time she walked past the line, the housemaid called after her, \"Wait your turn like the rest of us,\" and after that the two argued and laughed together every day. Then one evening {WITCH_NAME} told her, smiling, \"Everyone here does what I say, except you.\" The housemaid lowered her head. \"I'm sorry, miss. I'll do as you say.\" After that she carried {WITCH_NAME}'s things and never argued again, and whatever {WITCH_NAME} asked her, even when she asked why, she only answered, \"Yes, miss.\""
+        ],
+        "epitaph": "Every voice fell silent for her, and all she ever wanted was one that would answer.",
+        "epithet": "The Little Mistress Everyone Obeyed",
+        "execution": [
+          "A giant open book of laws rose from the execution stand, with her tied flat across its pages. One by one, the heavy pages began to turn over onto her. She began to speak, and the pages kept turning. Then the thick leather cover swung over and slammed the book shut."
+        ],
+        "magic": {
+          "name": "Hushing Voice",
+          "text": "Whenever she speaks, everyone who can hear her falls silent and listens to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

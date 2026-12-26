@@ -30,6 +30,30 @@
         }
       },
       "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "In her first week, the other prisoners asked {WITCH_NAME} to show them her Magic, and she opened a hole with smooth, straight sides through a stone.",
+          "Her roommate had raised her own younger brothers and sisters, and she looked after every girl in the prison. Each winter morning the roommate walked alone to the middle of the frozen lake, where no one asked her for anything.",
+          "One night snow fell, and in the morning the roommate didn't come to breakfast. In the snow the prisoners found a single line of her footprints, which ended at a hole in the middle of the lake where the thin ice had broken, and she lay drowned under the ice beside it. They believed she had stepped on a thin place and fallen through.",
+          "Before the trial, one prisoner cleared the slush out of the hole. Its sides were broken rough, except for one corner, which was smooth and straight. Ice that gives way under a girl breaks raggedly, so her fall had not made that corner, and it matched the hole {WITCH_NAME} had opened in the stone.",
+          "The evening before the roommate died, {WITCH_NAME} had gone out to the spot where her roommate stood each morning, opened a hole in the ice, and broken its sides rough with a stone, working by feel in the dark.",
+          "It all went back to when she was ten. She was fetching potatoes from her family's cellar when the house fell in above her without warning, and she lay pinned in the dark for two days.",
+          "In the prison, she lay awake every night until morning, telling her roommate how a fire could start or a wall could fall in the dark. She wouldn't take the sleeping drug, so her roommate began slipping it into her evening tea.",
+          "One night she woke in the dark of the locked cell, so heavy from the drug that she couldn't move her arms or legs. She found the drug among her roommate's things and asked about it. Her roommate pulled the blanket up to {WITCH_NAME}'s chin and said, \"You will sleep every night now, whatever you do.\""
+        ],
+        "epitaph": "She could make a hole through any wall, but none that led out of the cellar dark.",
+        "epithet": "Night Watch Under the Fallen House",
+        "execution": [
+          "A box of thick glass with no door in any wall rises from the execution stand with her inside it. She opens a hole through one glass wall, and another wall stands just behind it. All the walls slide one step inward. She opens a hole again and again; each time a new wall stands behind the last, and the walls slide closer, until the glass lies flat against her chest and her back."
+        ],
+        "magic": {
+          "name": "Passwall",
+          "text": "She can open a hole straight through anything solid, whether stone, wood or ice."
+        }
+      },
+      "variant": 3
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Sovereign",
+  "copingSub": "SV-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-5",
+  "style": "Sovereign",
+  "tag": "MB-5_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl once took an apple from {WITCH_NAME}'s plate, and it fell to dust in her hand.",
+          "One evening, a girl found {WITCH_NAME}'s roommate dead beside the dining table, lying in spilled tea, with a broken teapot by her hand.",
+          "At the trial, a girl who had helped lift the body said the dry floor under it had been dusty. Tea and a teapot leave no dust, so the dust was there before the dead girl fell. Only things taken from {WITCH_NAME} had ever turned to dust, so someone had taken something from her on that spot just before the death, which meant {WITCH_NAME} had been with the dead girl.",
+          "In truth, she had struck her roommate on the head with the teapot, swept up the dust around the body, broken the teapot beside the dead girl's hand and poured the tea beside the body.",
+          "Long before, as a child, she made up stories, and her older sister sent them to a magazine under her own name, kept the money it paid, and said she had done it so no one would laugh at her little sister.",
+          "Years later, in the prison, she took the lower bunk without asking, and her roommate let her. On nights her roommate lay awake, afraid of turning into a witch, she read to her from the notebook where she wrote her stories.",
+          "One day, from the lounge doorway, she heard some girls thank her roommate for one of the stories she had written.",
+          "That evening, in the empty dining hall, her roommate picked up the notebook. A girl had cried in the lounge from the same fear, and {WITCH_NAME}'s roommate had told her one of those stories; now the girls wanted another. \"Can I borrow it?\" her roommate asked, and the notebook crumbled to dust in her hands."
+        ],
+        "epitaph": "Her roommate died without ever telling anyone the stories were hers.",
+        "epithet": "The Storyteller Who Kept Every Story",
+        "execution": [
+          "A tall iron arm rose from the execution stand, opening into an iron hand as long as a bed. The guards laid {WITCH_NAME} in its palm. She ordered the hand to let her go, and it did not. The fingers curled over her and slowly closed into a fist."
+        ],
+        "magic": {
+          "name": "Dust to the Taker",
+          "text": "Anything someone takes from her crumbles to dust as soon as it is in their hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

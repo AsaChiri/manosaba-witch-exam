@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Watcher",
+  "tag": "MB-6_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her friend took the sleeping drug every night. Every evening after supper, while the other prisoners watched, {WITCH_NAME} used her Magic to say which of two cups of tea her friend would pick.",
+          "One evening she poured both cups from the same pot, and her friend picked one and drank it at once while {WITCH_NAME} drank the other. Later the prisoners found her friend dead on a sofa in the lounge, where she had fallen asleep, and believed she had taken too much of her sleeping drug by mistake.",
+          "At the trial, a prisoner noticed that a dried drop of tea on her friend's sleeve had left a rim of white powder. Her friend had drunk at once, so the drug was already in her cup when she picked it, and it was not in the pot, because {WITCH_NAME} had drunk from it unharmed. Whoever drugged that cup knew which one her friend would pick, and she had always known. She had put sugar in both cups, and she had stirred the sleeping drug into the one she saw her friend's hand about to reach for.",
+          "Long before the prison, when she was a child, she moved to a town whose language she could not yet speak. Her cousin taught her the words for buying bread, and when she said them to the baker, the whole queue laughed along with her cousin, because the words were rude. After that she watched every face for the change that comes before someone acts, but she watched her friend only in their games.",
+          "Earlier on the day of that last tea, she walked into the lounge, and the other prisoners stopped talking and looked at one another. Her friend told her to come to the library the next afternoon and not ask why. After that hush, she watched her friend with her Magic and saw her about to wink at the others, and she decided to kill her.",
+          "Up in the library, her friend and the others had been making paper flowers for her in secret, and the next afternoon the flowers lay there waiting."
+        ],
+        "epitaph": "She saw every hand before it moved, and never once saw what it was holding out to her.",
+        "epithet": "Watcher of Every Face but One",
+        "execution": [
+          "A ring of wooden figures as tall as a girl rose around her, each holding an iron bar, while iron rings closed over her feet and held them to the floor. One after another, the figures in front of {WITCH_NAME} raised their bars at her and stopped short. Then the figure behind her swung its bar into the back of her head."
+        ],
+        "magic": {
+          "name": "One Step Ahead",
+          "text": "She sees what anyone she watches is about to do, just before they do it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

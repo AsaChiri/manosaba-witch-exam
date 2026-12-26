@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Concealer",
+  "tag": "ALN-5_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "For weeks, a girl who had a cell to herself had laughed to the others that the empty upper bunk above her swayed and creaked. One morning, soon after the cells were unlocked, {WITCH_NAME} cried out in the doorway of that girl's cell, and the others came running and found the girl dead under the fallen upper bunk. They believed the swaying bunk had finally given way in the night and fallen on her while she slept alone in her locked cell.",
+          "Before the trial, one of the prisoners lifted the mattress of the fallen bunk and found its iron slats pressed into a deep square dent. Only something very heavy with a square base could have made it, yet nothing like that was in the cell, and no one could have carried such a thing in or out through a locked door. Then the girls remembered the day they had first shown one another their Magic, when {WITCH_NAME} had turned herself into a teacup and back.",
+          "On the evening before the death, while that girl was in the shower, {WITCH_NAME} had slipped into her cell and turned herself into a folded blanket on the empty upper bunk. In the night, while the girl slept below, {WITCH_NAME} turned into a heavy iron anvil, and the bunk broke under the weight and fell onto the girl. {WITCH_NAME} lay in the wreck as the folded blanket until the doors were unlocked and the corridor was empty, then stepped out as herself.",
+          "When {WITCH_NAME} was a child, she wrote her mother a long letter every week about the mushrooms she found in the woods. When her mother came home, she said she had been too tired to open any of them.",
+          "In the prison, {WITCH_NAME} was too shy to talk about mushrooms aloud to the girl with the creaking bunk, so she sent her a long message about them every night. On the afternoon before the death, {WITCH_NAME} saw the girl's phone lying on a table in the dining hall and found that not one of her own messages had ever been opened.",
+          "But the girl had never learned to read, and she had told no one. Every morning, she had still walked through the forest beside {WITCH_NAME}, watching her pick mushrooms."
+        ],
+        "epitaph": "All those words, and she never once said them aloud.",
+        "epithet": "The Unopened Letter",
+        "execution": [
+          "A tall wooden specimen board rises from the execution stand, with her fastened upright against it. A bright lamp swings down and shines close on her face. A long iron pin is driven through her chest and into the board, and she hangs there, perfectly still."
+        ],
+        "magic": {
+          "name": "Still Life",
+          "text": "She can turn herself into any object she likes, and then back into herself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

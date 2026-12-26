@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Ritualist",
+  "tag": "VC-8_RI-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon, snow fell from just after the cells were locked until just before they opened. After dark, a girl went out to see it and found {WITCH_NAME}'s roommate face down in the fountain with an arm over its edge; when she took the roommate by the shoulders, a cry came from the roommate.",
+          "{WITCH_NAME} ran out with the others, was the first to kneel, and picked up the scarf that had slipped from her roommate's shoulders. The prisoners carried the body in by its arms and coat, and nothing cried out. \"She went to see the snow when the cells opened,\" {WITCH_NAME} told them, and they believed she had fallen in just before the cry.",
+          "Then a girl went back and found the fountain's edge bare of snow where the arm had lain, so the roommate had been dead in the water since before the snow, long before the cry. When a prisoner took the scarf from {WITCH_NAME}'s hands, it cried out.",
+          "Near the end of free time that afternoon, on the fountain's edge in the empty courtyard, {WITCH_NAME} had given her roommate tea with the sleeping drug in it, then held the roommate's face under the water while she slept. Before going down to her cell, she had touched the scarf with her Magic, so that it would cry out at the touch of whoever found her roommate.",
+          "When she was small, her mother had her bolt every door and window each night against thieves who never came, then tried each bolt again behind her and never found one open.",
+          "Here, her roommate asked her to guard a tin of letters from home, so she touched it with her Magic, and every night the roommate's hand set it crying. When {WITCH_NAME} asked her to stop, the roommate laughed and said, \"I only want to be sure.\"",
+          "She had grown up trying every lock in her father's shop."
+        ],
+        "epitaph": "All she wanted was for one person to believe the door was shut.",
+        "epithet": "The Bolt No One Trusted",
+        "execution": [
+          "A tall iron strongbox rose, a huge key in its lock. She was shut inside, and the key turned, then again, and again, each turn pushing the iron walls in against her body. The key turned once more, and the walls closed on her."
+        ],
+        "magic": {
+          "name": "Crying Guard",
+          "text": "Anything she touches with her Magic cries out whenever anyone else lays a hand on it."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
