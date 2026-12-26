@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ABN-1_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} snapped at every girl who came near her, and only her roommate laughed at her temper and stayed by her side. One night at supper a girl laughed at her, and she froze that girl's cup of tea solid in front of everyone.",
+          "That summer her roommate went out alone every evening after supper and told no one where she went, not even {WITCH_NAME}.",
+          "One morning a girl walking in the flower field found the roommate lying dead among the flowers, with an empty bottle of sleeping drug in her hand. The prisoners believed she had swallowed the drug herself.",
+          "At the trial, a girl opened the bag at the roommate's side and found a crown of flowers inside, every flower black and limp. Fresh flowers only go like that after they freeze, yet it was summer, and the flowers all around her were fresh. So the bag had been frozen where it lay, and the roommate with it, and the only girl who could freeze things was {WITCH_NAME}.",
+          "The evening before, she had frozen her roommate solid where she stood and left her in the ice until she died. Then she took the sleeping drug from the medical room, emptied the bottle and pressed it into her roommate's hand.",
+          "Long before the prison, when she was little, she had shared a bed with her older sister, who told her everything. Then one night she found a year of letters from a boy under her sister's pillow, and her sister had never once mentioned him. From then on her sister spent every evening out with him and never said a word to her about him.",
+          "On that last evening, she followed her roommate out to the flower field. Her roommate stood up and said, \"It's nothing. Go back, and I'll come soon.\"",
+          "Every evening that summer, her roommate had sat in the field weaving a crown of flowers for {WITCH_NAME}'s birthday, and had kept it hidden in her bag."
+        ],
+        "epitaph": "The one secret her roommate ever kept from her was a gift.",
+        "epithet": "The Little Sister Who Would Not Be Left",
+        "execution": [
+          "A tall iron frame rose from the execution stand, hung along its top with huge, sharp icicles, and she stood chained beneath it. The icicles began to drip and crack. She lifted her hands to freeze them still, but they kept dripping. The largest one broke loose and fell point first into her chest."
+        ],
+        "magic": {
+          "name": "Keeping Ice",
+          "text": "She can freeze anything in solid ice and keep it frozen until she lets it thaw."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

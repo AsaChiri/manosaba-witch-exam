@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Doomer",
+  "copingSub": "DM-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Doomer",
+  "tag": "DEF-8_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} always wore a shawl. On film nights, to show off her Magic, she let out each scream in the dark recreation room at the same moment as the girl who screamed it, while her friend, who loved the trick, sewed in the lounge and listened in on a call on her phone.",
+          "One such night, the girls heard {WITCH_NAME}'s voice come from her seat with every scream, then found her friend dead in the lounge with her head split open on the fireplace and sewing cloth around her feet, and believed the friend had tripped while {WITCH_NAME} sat watching.",
+          "At the trial, a girl played a video taken midway through the film, in which {WITCH_NAME}'s voice came a moment after each scream. That voice had come over the call from the lounge, and only she could have screamed along with the girls. She had struck her friend's head against the fireplace, wound the cloth around the friend's feet, and screamed into the phone along with each scream she heard coming.",
+          "When she was twelve, a hump grew between her shoulders, and every morning her mother said it hardly showed. One evening she heard her mother tell a neighbour she could not bear to look at her daughter's back.",
+          "In the prison, her friend told her that her back was nothing to hide. One day she found a dress drawn in her friend's sketchbook beside the words \"The cape must cover her back completely.\" She asked about it, and heard the answer coming: \"You weren't meant to see that.\" She chose the next film night to kill her friend.",
+          "Her friend had seen her clutch her shawl whenever anyone passed behind her, and was secretly sewing her that dress."
+        ],
+        "epitaph": "She heard every word coming but the one sewn for her.",
+        "epithet": "The Shawl That Heard Too Soon",
+        "execution": [
+          "A tall iron frame rises, a huge blade hanging from its top. Chained with her back to it, she is stripped of her shawl. Silently, the blade swings back and cuts deep into her back."
+        ],
+        "magic": {
+          "name": "Heartbeat Ahead",
+          "text": "She hears what anyone, anywhere, is about to say."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

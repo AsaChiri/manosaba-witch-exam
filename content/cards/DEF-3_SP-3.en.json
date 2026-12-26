@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Punisher",
+  "tag": "DEF-3_SP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day, without being asked, {WITCH_NAME} used her Magic to clean the other prisoners' muddy clothes. Her roommate, a careless girl, told everyone that {WITCH_NAME} was the kindest girl there, and each morning {WITCH_NAME} cleaned the roommate's things first.",
+          "One afternoon in the library, the roommate's pen leaked inside her right cuff, and she turned the cuff back to show a girl the blue stain. Later that afternoon, a girl found her dead on the hearth in the lounge, lying on her right side, with blood from her head on the stone edge of the fireplace. Everyone believed she had tripped and hit her head.",
+          "At the trial, the girl from the library turned back the right cuff, which had lain under the body, and its inside was spotless. Ink does not wash out quickly, so someone had cleaned the roommate's blouse in an instant after the library, and only {WITCH_NAME} could do that.",
+          "After the library, the roommate had come into the lounge and told {WITCH_NAME} she would speak to everyone at supper. {WITCH_NAME}, her hands black from polishing her roommate's boots, shoved her against the stone edge. Then she saw two black handprints on the blouse, made it spotless with her Magic and left.",
+          "Long before the prison, {WITCH_NAME} grew up with her grandmother, a washerwoman who believed that a heart full of hate harms others. Once {WITCH_NAME} shouted that she hated the rich girl whose dresses they washed, and her grandmother asked the local families to keep their children away from her granddaughter until her heart was washed clean.",
+          "The evening before the death, {WITCH_NAME} had just cleaned every girl's clothes when her roommate dropped her muddy boots on the clean pile, and {WITCH_NAME} said, \"I wish you were dead.\" The next morning she read in the roommate's open notebook: \"At supper I will ask everyone to keep away from her for a while. After what she said, I am afraid of what she may become.\"",
+          "That afternoon in the library, the roommate wrote more under that entry, and {WITCH_NAME} never saw it: \"She works for everyone and never rests, and strain is what turns a girl. If no one brings her anything, she can rest.\""
+        ],
+        "epitaph": "She could wash any stain from anyone, and never once believed she was clean.",
+        "epithet": "Washer of Every Stain but Her Own",
+        "execution": [
+          "In the trial court, a washing line hung with white sheets ran high between two iron posts. A wooden clothes peg as tall as a girl slid along the line and clamped shut around {WITCH_NAME}'s chest. It lifted her onto the line among the sheets, and its jaws pressed tighter and tighter until she hung as still as the white cloth beside her."
+        ],
+        "magic": {
+          "name": "Spotless",
+          "text": "She can make anything perfectly clean in an instant, wiping away every stain and speck of dirt."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

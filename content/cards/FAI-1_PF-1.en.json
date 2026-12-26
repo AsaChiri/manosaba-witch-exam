@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Perfectionist",
+  "tag": "FAI-1_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME}'s friend told the girls in the lounge she had dropped her phone down the garbage chute, and went down to the incinerator room. Then the girls saw only {WITCH_NAME} go into the shower room and come out with wet hair; the room's other way out was a chute that no girl could climb.",
+          "Her friend's roommate went down and found the friend dead by the open incinerator, with a wound on her head and her phone out of reach in the middle of the ash. Because the phone was the only thing in the ash, the girls believed she had slipped and hit her head on the rim.",
+          "Before the trial, a girl shone a light up the chute from the incinerator and saw faint grey handprints, fingers up, higher than anyone standing inside could reach: someone with ashy hands had climbed toward the shower room. Only {WITCH_NAME} had been in there, and her Magic let her climb anything the others believed she could.",
+          "She had slid down the chute and climbed out of the incinerator before her friend came in. When her friend leaned in for the phone, {WITCH_NAME} slammed the friend's head against the rim. Standing on the rim, she smoothed away her footprints in the ash, wiped her hands, and climbed back up with her Magic.",
+          "Years before the prison, she had practised in goal every evening for a year, and when she saved the last kick in the final, the two big brothers she followed everywhere told everyone the kicker had slipped.",
+          "In the prison, her friend told her she could do anything she tried. When her friend's ribbon blew into a treetop, her friend and the girls with her told {WITCH_NAME} she could climb anything, and she climbed up with her Magic. After that, she practised pool alone each morning without her Magic. Then she beat her friend in front of the others, and her friend told them, \"She won because I believed she could.\"",
+          "\"I practised every morning,\" {WITCH_NAME} said, and her friend laughed. \"Then my believing must have made the practice work.\""
+        ],
+        "epitaph": "All she ever wanted was one win that was hers alone.",
+        "epithet": "The Keeper Whose Wins Belonged to Others",
+        "execution": [
+          "A football goal rises from the execution stand, with {WITCH_NAME} standing alone between its posts. An iron ball as tall as a girl rolls slowly toward the goal. She spreads her arms to stop it and looks up at the spectators, but none of them calls out that she can. The ball rolls over her and into the back of the net."
+        ],
+        "magic": {
+          "name": "Borrowed Faith",
+          "text": "She can do anything at all, as long as someone believes she can do it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-5",
+  "style": "Avenger",
+  "tag": "MB-5_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning {WITCH_NAME} picked flowers in the flower field and set them on the dining hall table. When a girl knocked them over, {WITCH_NAME} set a ghost beside her that knocked them down again and again, until the girl said sorry in front of everyone. After that, the girls threw the flowers away whenever they found them. Only one girl still sat with {WITCH_NAME} at meals. She had grown up walking the tightrope in a circus, and she liked to walk along the rim of the courtyard fountain.",
+          "One morning a girl came into the courtyard and found the circus girl lying dead in the fountain with a cut. When that girl asked {WITCH_NAME} to show what had happened, {WITCH_NAME} set beside the body a ghost of the circus girl slipping off the rim and falling in on her back. \"This is how she fell,\" {WITCH_NAME} said, and everyone believed the circus girl had slipped at last.",
+          "At the trial, a girl pointed out that the cut was on the dead girl's forehead, but the ghost had fallen in on its back. The ghost had shown a real fall, just not this one. It was an old slip the circus girl had once told {WITCH_NAME} about, laughing. On the morning she died, {WITCH_NAME} had pushed her into the fountain from behind and held her face under the water until she stopped moving.",
+          "Years before the prison, {WITCH_NAME} had grown roses at home, and they won her town's flower show. The prize was a trip, and her mother went on it herself, saying she was keeping her daughter safe at home.",
+          "Back in the prison, on the morning before her death, the circus girl took the flowers off the table and told the girls she had picked them. They kept the flowers and thanked her, and {WITCH_NAME} stood by and watched. Afterwards the circus girl sat down beside her and said, \"It's better for you this way.\"",
+          "The circus girl had loved those flowers, and that was why she still sat with {WITCH_NAME} at meals; that day, for the first time, the flowers stayed on the table until the evening meal."
+        ],
+        "epitaph": "She could make anyone's past walk again, but never saw the kindness she took for theft.",
+        "epithet": "The Unthanked Gardener",
+        "execution": [
+          "An arm rose from the execution stand, holding a tall glass dome above a large clay flowerpot. The guards stood her in the pot and packed soil around her legs up to her knees. The dome came down over her until its rim sank into the soil and its top rested on her hair. Her breath fogged the inside of the glass, thicker and thicker, until the dome was white."
+        ],
+        "magic": {
+          "name": "Lingering Ghost",
+          "text": "She can set a see-through ghost beside anyone, acting out something they once did, over and over."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
