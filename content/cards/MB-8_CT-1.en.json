@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Caretaker",
+  "copingSub": "CT-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-8",
+  "style": "Caretaker",
+  "tag": "MB-8_CT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, whenever {WITCH_NAME} saw what a girl needed, she picked it up and, by her Magic, swapped it into the girl's hand for whatever the girl was holding. Every evening she drew in charcoal with another girl beside her, and her fingertips were always gray. That girl slept badly and stirred the sleeping drug into her tea each night, and recently she had told the others that one dose no longer worked, so she was taking two.",
+          "One evening the girl made her tea and carried it from the dining hall to her cell, while {WITCH_NAME} sat across the hall holding her own cup. The next morning the girl's roommate found her dead on her bunk, the empty cup beside her. The prisoners believed she had taken too much of her sleeping drug.",
+          "At the trial, a girl turning that cup in her hands saw a faint gray fingerprint on its white handle. The gray was charcoal, and only {WITCH_NAME} drew with charcoal, yet she had never gone near that cup, so it could only have reached her hand across the dining hall by her Magic.",
+          "On the evening the girl died, {WITCH_NAME} had scrubbed her hands, stirred many doses of the sleeping drug into her own tea, and swapped the two cups as the other girl walked out.",
+          "Long before the prison, when she was ten, her aunt paid for her schooling without being asked and told her she owed nothing. Then the aunt had her come and read aloud every evening, and whenever she asked to stop, the aunt said, \"After all I paid for you,\" and she kept reading.",
+          "In the prison, when her sketchbook filled up, the other girl left her a blank one of her own without being asked. {WITCH_NAME} held out a pen to swap for it, but the girl kept her hands empty. \"You owe me nothing,\" she said, and smiled. \"Just promise to sit with me every evening.\""
+        ],
+        "epitaph": "She never learned that some gifts ask nothing back.",
+        "epithet": "The Girl Who Paid for Everything",
+        "execution": [
+          "An iron arm rises beside a chair, holding a wrapped gift box. Guards strap her into the chair with her hands held out, palms up. The arm sets the box on her palms. She tries to swap it away, and nothing happens. The arm sets another box on top, then another, each heavier than the last, until her arms fold back against her chest under the pile, and still it keeps stacking them."
+        ],
+        "magic": {
+          "name": "Fair Exchange",
+          "text": "She can swap whatever she's holding for whatever someone else is holding, in a blink."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

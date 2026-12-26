@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Depender",
+  "tag": "POW-3_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, one girl looked after {WITCH_NAME} and told her what to do each day, and {WITCH_NAME} did it. In her first week she could not tie her shoes, so ghostly hands showed her how, and she tied them herself while the others watched. Her bows stood along her shoes, not across, and they often came undone.",
+          "Each morning the girl who looked after her climbed the stairs to draw in the second-floor hall. So when a prisoner found the girl dead at the foot of the stairs one morning, with a wound on her head, the others believed she had fallen on her way up.",
+          "At the trial the prisoners laid the dead girl's legs straight, and one of them saw that her left bow stood along the shoe and her right one across. Every girl's bows stood across except {WITCH_NAME}'s.",
+          "That morning the girl had knelt in the lounge to tie {WITCH_NAME}'s shoes, and {WITCH_NAME} hit her on the head with the fireplace poker. She dragged the girl to the foot of the stairs, and on the way the girl's left shoe came off and her right foot slid under her skirt. She put the shoe back on and tied it as the ghostly hands showed her.",
+          "Years before, back home, her father was a potter who did every task for her. When she was twelve, she made her first bowl on his wheel while he was out. He came home, said its walls were wrong, pressed it flat and made one himself.",
+          "One day in the prison she tripped on a loose lace, and the girl who looked after her knelt and retied the bow. \"Yours always come undone,\" the girl said, \"so I'll tie them for you every morning.\""
+        ],
+        "epitaph": "All she ever wanted was to be allowed to get it wrong by herself.",
+        "epithet": "The Potter's Daughter, Never Allowed to Try",
+        "execution": [
+          "A tall iron post stood in front of her, with a rope hanging from its top and a pair of iron hands level with her face. Jointed iron arms closed cuffs around her wrists. The iron hands tied a noose in the air, step by step, and the arms moved her hands to copy them, tying the rope into a noose around her own neck. Then the rope drew up into the post and lifted her off the floor."
+        ],
+        "magic": {
+          "name": "Guiding Hands",
+          "text": "Ghostly hands appear and show her, step by step, how to do any task."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
