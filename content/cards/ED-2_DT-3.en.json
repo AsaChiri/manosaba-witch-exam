@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Detacher",
+  "tag": "ED-2_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Any girl who asked could have {WITCH_NAME} tell her exactly what had caused one of her feelings, and each girl admitted she was right. Any girl who told the carpenter's daughter about a problem got something made or mended for it.",
+          "One day at dinner, the carpenter's daughter said the medicine cabinet wobbled and she would fix its leg that evening. After the evening film, a girl went into the medical room and found the carpenter's daughter dead under the fallen cabinet, her tools beside her. Asked where she had been, {WITCH_NAME} said she had sat behind one girl at the film and seen a moth frighten her, and that girl admitted a moth had made her scream, though she had told no one. Everyone believed the cabinet had fallen while the carpenter's daughter worked alone, and that {WITCH_NAME} had been at the film.",
+          "At the trial, the girl who had sat beside the screaming girl showed a flash photo she had taken of her just after the scream. The seat behind her was empty.",
+          "During the film, {WITCH_NAME} had pulled the cabinet down onto the carpenter's daughter as she mended its leg. Then she went up to the recreation room, saw from the door a girl shaking in her seat as the lights came up, and used her Magic to follow that fright back to the moth.",
+          "When {WITCH_NAME} was nine, she had told her father, a clockmaker, that she cried every night and didn't know why. The next evening he put up a lamp above her bed, and he never asked her about it.",
+          "In the prison, the carpenter's daughter sat with her in the library every evening. One evening {WITCH_NAME} told her she was afraid all the time, and that knowing why didn't stop it. At dinner the next day, before she mentioned the cabinet, the carpenter's daughter handed her a fork she had bent into a stand to hold up a phone with its light on, and said, \"Now you won't be afraid at night.\""
+        ],
+        "epitaph": "She could tell anyone why they hurt; she only wanted someone to ask her.",
+        "epithet": "The Clockmaker's Unasked Daughter",
+        "execution": [
+          "A giant oil lamp rose from the execution stand, its glass chimney taller than a girl. She was shut inside the glass, standing on the brass burner around the wick. She called out, but no sound came through the glass. The wick at her feet caught, and the flame climbed up her clothes. Then the glass filled with a steady light."
+        ],
+        "magic": {
+          "name": "Thread of Why",
+          "text": "She can follow anyone's feeling back to the exact thing that caused it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

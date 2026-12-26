@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Catastrophizer",
+  "tag": "POW-2_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her first friend in the prison was her roommate, a girl who had once minded children at her mother's nursery. Every afternoon the roommate stood on the bottom shelf at one end of the wide bookcase in the library to reach the picture books at the top.",
+          "One afternoon a prisoner walked into the library and found the roommate dead under the fallen bookcase, a picture book still in her hand. The others believed she had pulled it over onto herself while climbing.",
+          "But when they lifted the bookcase, they found a deep, fresh dent across the front at the other end, as long and straight as the back of a chair. A falling bookcase would have smashed any chair, yet every chair in the library stood whole. Then they remembered the day a cue ball flew at {WITCH_NAME}, when she ducked behind a thin chair and the ball stopped dead against it without leaving a mark. So she had crouched under the falling bookcase, at the far end, where only the one who pulled it could stand.",
+          "Earlier that afternoon she had set a chair behind her at that end, pulled a shelf toward her and crouched behind the chair. The bookcase fell forward onto her roommate, and her own Magic stopped the end above her dead against the back of the chair. She dragged the bookcase backward until that end dropped face down, put the chair back and walked out.",
+          "Long before the prison, she had grown up on her father's barge, where every morning he called out what she would wear, eat and do that day. Once, when she put on a coat she had picked herself instead of the one he had called out, he sent her below to change and called out her whole day again.",
+          "In the prison, her roommate began choosing what {WITCH_NAME} ate each day, when she showered and which film she watched. She told her roommate she would choose for herself. Yet on the morning of the day the roommate died, she stood before the breakfast plates again without taking one, just as the roommate had first seen her stand there. The roommate put a plate in her hands and said, \"Don't worry, from now on I'll choose everything for you.\""
+        ],
+        "epitaph": "Nothing could get through to her but kindness.",
+        "epithet": "The Daughter Who Waited for Orders",
+        "execution": [
+          "The wooden deck of a barge rises from the execution stand, with a short mast, a thin chair in front of it, and a huge iron anchor hanging from the top of the mast. A brass speaking tube on the mast calls out, \"Behind the chair,\" and {WITCH_NAME} crouches behind the chair. The tube calls out, \"Stay down,\" and she bows her head. The anchor drops straight down onto her bowed head and back."
+        ],
+        "magic": {
+          "name": "Unbreakable Shelter",
+          "text": "Whatever she takes cover behind becomes a shield that nothing can break through."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

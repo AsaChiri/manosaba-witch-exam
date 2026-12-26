@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Resigned",
+  "copingSub": "RS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Resigned",
+  "tag": "ED-1_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day {WITCH_NAME} dropped her sketchbook over the upper railing, stepped over after it, and floated down to land on her feet in the courtyard while the other prisoners watched. A midwife's daughter ran to her and felt her arms and legs for breaks. From then on, {WITCH_NAME} sat beside her every day as she tended the others' cuts and fevers. Every afternoon the midwife's daughter wiped the railing with brown disinfectant and hung her washed bandages over it to dry.",
+          "One afternoon a girl sitting on the bottom step of the stairs watched the midwife's daughter go up with her bandages and disinfectant, and saw no one else go up or come down. Then she heard a thud and breaking glass. She ran up and found the midwife's daughter dead against the railing, her head bleeding, among broken glass and spilled disinfectant. The second-floor hall, the library and the recreation room were empty. Everyone believed she had slipped on water dripping from her bandages and hit her head.",
+          "At the trial, a girl standing behind {WITCH_NAME} saw brown spots of disinfectant on the backs of her stockings. Only a bottle breaking behind her could have put them there, so she must have been in the hall. With no one on the stairs, there was only one way she could have left.",
+          "She had gone up to the library before the girl sat down on the stairs. When the midwife's daughter began wiping the railing, {WITCH_NAME} shoved her so that her head struck it, and the bottle flew from her hand and smashed behind {WITCH_NAME}. Then she stepped over the railing and floated down into the courtyard.",
+          "Long before the prison, she slid off a barn roof and landed hard on her ankle. For a week she showed her father the swollen ankle every morning, and every morning he said, \"You always land on your feet,\" and climbed back onto the roof. After that, she stopped catching herself whenever she fell.",
+          "Later, in the prison, she caught a fever and went to the midwife's daughter three days running. Each time the midwife's daughter was bandaging another girl's sprained ankle. The midwife's daughter smiled up at {WITCH_NAME} and said, \"Nothing can hurt you; you'll be fine by morning,\" and went on winding the bandage."
+        ],
+        "epitaph": "Only one girl ever ran to her when she fell, and that was before anyone knew she couldn't be hurt.",
+        "epithet": "The Thatcher's Daughter Who Always Lands on Her Feet",
+        "execution": [
+          "A steep thatched roof rises from the execution stand, with {WITCH_NAME} standing on its ridge, her hands bound. The roof tilts, and she slides down the thatch, drops off the edge and lands on her feet. Then the whole thatch slides off after her and comes down over her in a heavy heap, and the straw settles until it presses down over her face."
+        ],
+        "magic": {
+          "name": "Soft Landing",
+          "text": "Whatever pushes, throws or drops her, she floats down gently and lands on her feet unhurt."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

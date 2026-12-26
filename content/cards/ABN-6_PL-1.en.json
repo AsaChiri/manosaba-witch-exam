@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Pleaser",
+  "tag": "ABN-6_PL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s friend liked to sit on the upper railing in the second-floor hall and lean back over the courtyard. {WITCH_NAME} shut her eyes whenever she was up high, but she held her friend there by the hand, wearing a red wool glove, and the other girls watched her friend laugh and tug at that grip but never get free. {WITCH_NAME} also drank her tea without sugar and watched films with her friend, because her friend liked those things.",
+          "Later the two stopped holding hands, and every evening her friend sat on the railing gripping it with her own hands, then wiped the rust off her palms.",
+          "One evening, while most of the girls were in the shower room, a girl found {WITCH_NAME}'s friend dead on the stone path below. Everyone believed she had slipped while sitting up there alone, holding on.",
+          "At the trial, a girl spotted red wool fluff caught between the dead girl's fingers. The dead girl had fallen gripping {WITCH_NAME}'s gloved hand, not the railing, and she had only ever leaned back without holding the railing when {WITCH_NAME}'s Magic held her.",
+          "That evening, {WITCH_NAME} had asked to hold her on the railing once more, because she wanted to. Her friend let go of the railing and leaned back, her hand stuck fast in {WITCH_NAME}'s, until {WITCH_NAME} let go; then her friend fell backward and struck her head on the stone path.",
+          "As a child, {WITCH_NAME} had gone with her mother to the town markets. On some days her mother held her hand through the crowd all day, and on others she shook it off and walked ahead without a word. One morning her mother held her hand, laughing, then dropped it, never took it again that day, and never said why.",
+          "So when her friend told her to stop holding her, she decided that this time she would be the one to let go first.",
+          "Her friend had said it one evening, after seeing her shut her eyes at the railing again: \"Stop doing things just because I like them, and stop holding me with your Magic. I'll hold your hand when I want to.\""
+        ],
+        "epitaph": "All she wanted was one hand that would never choose to let go of her.",
+        "epithet": "The Hand That Let Go First",
+        "execution": [
+          "A tall wooden pole rises from the execution stand, and at its top a huge carved wooden hand holds {WITCH_NAME} by the hand, high above the floor. She tries her Magic on it, and nothing happens. Slowly, one at a time, the wooden fingers open. She clings on with both hands until the last finger lifts away, and she drops headfirst toward the stone floor."
+        ],
+        "magic": {
+          "name": "Unbreakable Grip",
+          "text": "Anyone whose hand she takes can't let go of it until she lets go first."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

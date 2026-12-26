@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-10",
+  "style": "Avoider",
+  "tag": "FAI-10_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day {WITCH_NAME} dropped a cup, and the other prisoners watched the pieces fly back together under her finger.",
+          "One girl always ran down the stairs to the basement cells two steps at a time. One evening before lockup, some girls on their way down found her dead at the foot of the stairs, and everyone believed she had slipped and struck her head.",
+          "At the trial, a girl parted the dead girl's hair and found many fine cuts on the back of her head, like those from broken china, but no chips in her hair or on the stairs. China that breaks on a head leaves more chips than anyone can pick out, so something had broken there and then been made whole. The girls remembered the cup and named {WITCH_NAME}.",
+          "Earlier that evening, {WITCH_NAME} had tipped the apples out of the bowl on the dining-hall table and followed the girl to the stairs with the bowl. She struck the girl on the back of the head, the bowl shattered, and the girl fell down the stairs. At once {WITCH_NAME} touched the pieces, every chip flew back into place, and she set the bowl back on the table and put the apples back in it.",
+          "Years before, her uncle, a carpenter, had promised to teach her his trade, but for three years he only said \"later\", so she taught herself. Then a customer came, and her uncle had her fit a drawer. When it stuck, he laughed and told the customer she could not even fit a drawer.",
+          "A month before the death, the girl offered to teach her pool, but whenever {WITCH_NAME} was slow to aim, the girl took the cue and played the shot herself, saying, \"Watch.\" So {WITCH_NAME} played only when alone, and with a touch she sent each missed ball back where it had been.",
+          "That afternoon the girl handed her the cue in front of some friends, so she could not say no. She missed every shot, and the girl laughed and told them, \"A month of my lessons, and she still can't hold a cue.\"",
+          "The girl had learned the game just by watching her father play, and whenever her own shots missed, she laughed just as loudly."
+        ],
+        "epitaph": "She could undo anything just done, but never what had been done to her years before.",
+        "epithet": "The Apprentice No One Taught",
+        "execution": [
+          "A tall glass hourglass rose from the execution stand with {WITCH_NAME} sitting in its lower half and sand filling the top. The sand poured down onto her head and shoulders and piled up around her. She touched the falling sand, but it kept falling, and the pile rose over her chest, then over her mouth and nose."
+        ],
+        "magic": {
+          "name": "Undoing Touch",
+          "text": "With a touch, she can undo whatever has just happened to anything, putting it back as it was."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

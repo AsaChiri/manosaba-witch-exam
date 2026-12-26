@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-11",
+  "style": "Perfectionist",
+  "tag": "DEF-11_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore a dress that reached the floor, buttoned to the throat, and carried a heavy bag packed with everything she might need. At supper one evening she used her Magic so tea could not stain her notebook, and the girls poured tea over it and the page stayed dry.",
+          "Her roommate had helped run her own family's inn. The roommate checked the lock with {WITCH_NAME} three times every night, and every evening she fetched fir sprigs from the edge of the forest for their cell.",
+          "One afternoon heavy snow fell and stopped before evening. That evening the roommate went out for her fir and did not come back. A girl went looking and found her dead under a fallen branch, with only her own footprints leading there. The girls photographed the spot, and they believed a branch heavy with snow had broken and fallen on her.",
+          "At the trial, a girl pointed out a thin line in the photo, scratched from under the trees to the branch, with no footprints beside it. A falling branch would not leave a line like that, so someone had dragged it there without leaving a footprint, and the only thing anyone had ever seen stop a mark from being left was {WITCH_NAME}'s Magic.",
+          "On the evening of the snow, she had used her Magic so her shoes would leave no footprints, and had followed her roommate to the forest edge. There she struck her roommate on the head with a fallen branch dragged out from under the trees, and left it lying across her.",
+          "It had started when she was a child. At supper every evening her father told her one thing to fix about herself, and when she asked what he liked about her, he said he would tell her once she stopped slouching.",
+          "A few days before the snow, she found her roommate's notebook lying open and read under her own name: dress too long, bag too heavy, sleeps too little. That night she checked the lock alone and would not let her roommate help.",
+          "Her roommate had written the list meaning to help. She noted what each girl struggled with, as she once had for guests at the inn, where a note like that meant an extra blanket carried up before night."
+        ],
+        "epitaph": "She could keep any mishap from happening, except the one she believed she was.",
+        "epithet": "The Daughter Still Waiting to Be Fixed",
+        "execution": [
+          "A giant sheet of lined paper rose upright, with {WITCH_NAME} strapped against it in her long dress. A fountain pen as tall as a girl rose in front of her, its nib wet with red ink. She pictured the pen missing her, and nothing changed. The nib pressed into her chest and drew one straight red line across her."
+        ],
+        "magic": {
+          "name": "Nothing Goes Wrong",
+          "text": "Any mishap she pictures in her mind becomes impossible, so it can never happen."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
