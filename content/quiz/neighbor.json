@@ -716,11 +716,13 @@
   "FAI|Catastrophizer": {
     "table": {
       "FAI-1|CA-1": "FAI-1_CA-1",
-      "FAI-3|CA-1": "FAI-3_CA-1"
+      "FAI-3|CA-1": "FAI-3_CA-1",
+      "FAI-5|CA-1": "FAI-5_CA-1"
     },
     "tiers": {
       "FAI-1|CA-1": 0,
-      "FAI-3|CA-1": 0
+      "FAI-3|CA-1": 0,
+      "FAI-5|CA-1": 0
     }
   },
   "FAI|Concealer": {
