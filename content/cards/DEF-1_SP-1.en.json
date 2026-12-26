@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Self-Punisher",
+  "tag": "DEF-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "To make the other prisoners laugh, {WITCH_NAME} would show them the old burn scar on her palm, then pick a burning log out of the lounge fireplace with that same hand and hold it without getting a new mark. Every evening her roommate brewed tea in the blue teapot in the dining hall and poured it for the two of them. The others also knew that {WITCH_NAME} had once taken sleeping tablets on a sleepless night and lain sick all the next day, and that lately her roommate had been dropping one of her own tablets into her own tea each evening so she could sleep.",
+          "One evening, girls at the next table watched the roommate brew the tea, drop her tablet into her own cup, and pour two cups for herself and two for {WITCH_NAME}. {WITCH_NAME} stayed lively until the cells were locked for the night.",
+          "When the cells opened in the morning, {WITCH_NAME} called the others in, and they found her roommate dead in her bunk with her empty bottle of sleeping tablets in her pocket. They believed the roommate had swallowed the rest of her own tablets.",
+          "At the trial, one prisoner looked inside the spout of the blue teapot and found white grit like crushed sleeping tablets caught in its strainer. So the tablets had been in the pot, and {WITCH_NAME} had drunk two cups from it and stayed lively only because sleeping tablets had made her sick once before.",
+          "While her roommate went for the cups that evening, {WITCH_NAME} had stirred crushed tablets into the pot, and after tea she rinsed it out. That night, while her roommate slept, she swallowed the tablets left in her roommate's bottle and slipped the empty bottle into her roommate's pocket.",
+          "Years before the prison, her aunt and uncle had raised her and called her the cheerful one. One evening she sat crying on the stairs, and they stepped past her and did not speak to her for three days, until she came down smiling and they hugged her again.",
+          "A few weeks before the death, she cried under her blanket all night. In the morning her roommate left her a note saying she could not sleep next to someone crying like that and would keep away from her. For days after, the roommate sat apart and did not speak to her.",
+          "When she smiled again, her roommate hugged her and said, \"I'm glad to have you back.\""
+        ],
+        "epitaph": "Nothing could hurt her twice, but she never once let anyone love her in tears.",
+        "epithet": "The Cheerful One Who Could Not Cry",
+        "execution": [
+          "A large bed with a thick quilt rose from the execution stand. Guards laid her on it, and the quilt fell over her head and body. Ropes at its four corners pulled the quilt down tight against the bed, and the shape under it stopped moving."
+        ],
+        "magic": {
+          "name": "Hurt Only Once",
+          "text": "Anything that has ever hurt her once can never hurt her a second time."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
