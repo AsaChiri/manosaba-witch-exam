@@ -25,6 +25,14 @@
         ]
       }
     },
+    "ABN|Caretaker": {
+      "coping": {
+        "auto": "CT-3"
+      },
+      "origin": {
+        "auto": "ABN-2"
+      }
+    },
     "ABN|Clinger": {
       "coping": {
         "auto": "CL-2"
@@ -32,6 +40,7 @@
       "origin": {
         "options": [
           "ABN-1",
+          "ABN-5",
           "ABN-7"
         ]
       }
@@ -102,6 +111,7 @@
       "coping": {
         "options": [
           "RU-1",
+          "RU-2",
           "RU-4"
         ]
       },
@@ -173,6 +183,7 @@
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-4",
           "ALN-10"
         ]
       }
@@ -211,7 +222,10 @@
     },
     "ALN|Detacher": {
       "coping": {
-        "auto": "DT-2"
+        "options": [
+          "DT-2",
+          "DT-3"
+        ]
       },
       "origin": {
         "auto": "ALN-1"
@@ -235,7 +249,10 @@
     },
     "ALN|Performer": {
       "coping": {
-        "auto": "P-2"
+        "options": [
+          "P-1",
+          "P-2"
+        ]
       },
       "origin": {
         "auto": "ALN-1"
@@ -362,6 +379,14 @@
         "auto": "DEF-4"
       }
     },
+    "DEF|Detacher": {
+      "coping": {
+        "auto": "DT-2"
+      },
+      "origin": {
+        "auto": "DEF-8"
+      }
+    },
     "DEF|Doomer": {
       "coping": {
         "auto": "DM-1"
@@ -465,7 +490,10 @@
         "auto": "SV-1"
       },
       "origin": {
-        "auto": "DEF-6"
+        "options": [
+          "DEF-6",
+          "DEF-12"
+        ]
       }
     },
     "DEF|Watcher": {
@@ -583,6 +611,14 @@
         ]
       }
     },
+    "ED|Ruminator": {
+      "coping": {
+        "auto": "RU-1"
+      },
+      "origin": {
+        "auto": "ED-9"
+      }
+    },
     "ED|Self-Punisher": {
       "coping": {
         "auto": "SP-1"
@@ -596,7 +632,10 @@
     },
     "ED|Self-Reliant": {
       "coping": {
-        "auto": "SR-1"
+        "options": [
+          "SR-1",
+          "SR-2"
+        ]
       },
       "origin": {
         "auto": "ED-4"
@@ -604,7 +643,10 @@
     },
     "ED|Self-Soother": {
       "coping": {
-        "auto": "SS-1"
+        "options": [
+          "SS-1",
+          "SS-3"
+        ]
       },
       "origin": {
         "options": [
@@ -658,10 +700,16 @@
     },
     "FAI|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-4"
+        ]
       },
       "origin": {
-        "auto": "FAI-5"
+        "options": [
+          "FAI-1",
+          "FAI-5"
+        ]
       }
     },
     "FAI|Catastrophizer": {
@@ -790,6 +838,7 @@
       "origin": {
         "options": [
           "MB-2",
+          "MB-3",
           "MB-6"
         ]
       }
@@ -942,11 +991,13 @@
       "coping": {
         "options": [
           "DP-1",
-          "DP-2"
+          "DP-2",
+          "DP-3"
         ]
       },
       "origin": {
         "options": [
+          "POW-1",
           "POW-2",
           "POW-4"
         ]
@@ -997,10 +1048,16 @@
     },
     "VC|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-8"
+        ]
       }
     },
     "VC|Clinger": {
@@ -1099,7 +1156,6 @@
     }
   },
   "redirect": {
-    "ABN|Caretaker": "ABN|Pleaser",
     "ABN|Catastrophizer": "ABN|Watcher",
     "ABN|Concealer": "ABN|Avoider",
     "ABN|Doomer": "ABN|Ruminator",
@@ -1118,7 +1174,6 @@
     "ALN|Watcher": "ALN|Ritualist",
     "DEF|Caretaker": "DEF|Pleaser",
     "DEF|Clinger": "DEF|Pleaser",
-    "DEF|Detacher": "DEF|Self-Soother",
     "DEF|Resigned": "DEF|Self-Punisher",
     "DEF|Striker": "DEF|Avenger",
     "DEF|Thrill-Seeker": "DEF|Self-Soother",
@@ -1130,7 +1185,6 @@
     "ED|Pleaser": "ED|Caretaker",
     "ED|Resigned": "ED|Self-Punisher",
     "ED|Ritualist": "ED|Perfectionist",
-    "ED|Ruminator": "ED|Doomer",
     "ED|Trickster": "ED|Avenger",
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Caretaker": "FAI|Striker",

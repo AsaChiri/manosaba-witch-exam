@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-3",
+  "style": "Avenger",
+  "tag": "MB-3_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, playing tag, {WITCH_NAME} chased a girl across the dining hall and was beside her at once.",
+          "One winter day after lunch, a woodcutter's daughter went to the forest for firewood, as she did every day. That afternoon {WITCH_NAME} left the others in the lounge and stepped into the back corridor, and minutes later a girl by the doorway felt {WITCH_NAME}'s hand on her shoulder.",
+          "The woodcutter's daughter missed dinner, and the girls found her body in the forest under a dead branch, her head bloody. The snow around her was trampled where she had gathered wood, and only her own trail led there. They believed the branch had fallen on her as she worked.",
+          "At the trial, a girl spotted faint red finger marks on the shoulder of the white cardigan that the girl from the doorway was still wearing. Only {WITCH_NAME} had touched it; her hands had no cuts, the dead girl was the only one who had bled that day, and no one could have walked to the forest and back in those few minutes.",
+          "From the corridor, she had used her Magic to chase the woodcutter's daughter, appeared beside her in the forest and struck her on the head with a dead branch. She left the branch on the body, rubbed her hands with snow, and came back by chasing the girl at the doorway.",
+          "Long before the prison, her father, a guide, took a traveller's money to hurry him down the mountain before a storm, and left her in a hut because she was too slow. She ran after them but never caught up, and waited alone until the storm ended.",
+          "The day before the killing, the woodcutter's daughter took {WITCH_NAME}'s hand and led her onto the frozen lake, saying she knew the ice. The ice cracked, the girl let go and ran into the forest, and {WITCH_NAME} crawled off alone. That evening she saw the girl lay a long branch on the fire, and walked away when the girl tried to speak.",
+          "The girl had run to fetch that branch so she could reach {WITCH_NAME} with it, then returned to find the lake empty and carried the branch back to the mansion."
+        ],
+        "epitaph": "She caught every girl who ran from her, but never asked where the last one was running.",
+        "epithet": "The Chaser Left Behind",
+        "execution": [
+          "A tall iron post rose from the execution stand, with a huge iron hand at its top, open and reaching down. {WITCH_NAME} stepped back, and the hand swung down after her wherever she moved. Its iron fingers closed around her body and lifted her off the floor, then tightened until her ribs gave way."
+        ],
+        "magic": {
+          "name": "Never Out of Reach",
+          "text": "Whenever she runs after someone, she is instantly at their side with her hand on them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

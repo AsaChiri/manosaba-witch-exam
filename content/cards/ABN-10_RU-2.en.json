@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Ruminator",
+  "tag": "ABN-10_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "All the prisoners had watched {WITCH_NAME} turn her cracked cup back into a whole one. Lately her roommate had gone alone to the guest house each evening and come back only at lockup.",
+          "One morning {WITCH_NAME} said the roommate had not come back, and the prisoners found her dead in the guest house, an empty sleeping-drug bottle beside her and her sketchbook open at \"I want to disappear.\" They believed she had chosen to die.",
+          "At the trial, a prisoner held the sketchbook up to the light. The page beneath the one with the words showed the faint pressed lines of a drawing, yet the page with the words held only the words, with nothing rubbed out and nothing torn away. That page had been turned back to before the drawing, the way {WITCH_NAME} turned things back.",
+          "The evening before, she had brought the roommate tea with sleeping drug stirred in. As the roommate slept, {WITCH_NAME} turned the page back to before the words were rubbed out, which brought the words back and wiped away that evening's drawing, and then she left the sketchbook open beside the emptied bottle. The roommate died in the night.",
+          "Before the prison, {WITCH_NAME}'s best friend had moved away, and the two of them wrote to each other every week, but each letter was shorter than the last until none came, though neither of them ever wrote that it was over. For months she reread them, looking for the one where it had ended.",
+          "In the prison she talked with her roommate each night, but the roommate's answers shrank week by week to a goodnight. The roommate wrote \"I want to disappear\" in her sketchbook and rubbed it out, and when {WITCH_NAME} asked, \"Did I do something wrong?\" the roommate said, \"Nothing's changed.\" If {WITCH_NAME} turned the roommate back, she would only drift away again, so {WITCH_NAME} chose to lose her in one night instead of a little at a time.",
+          "But the roommate, a shepherd's daughter, had once told {WITCH_NAME} that a sick lamb is kept in a separate pen so the flock stays well. And before the roommate's answers shrank, {WITCH_NAME} had seen her look at a dark mark on her arm and pull her sleeve down over it, a mark of the kind every girl here was taught to fear."
+        ],
+        "epitaph": "She could make any broken thing whole, but she never found the night it began to break.",
+        "epithet": "The Mender Who Could Find No Break",
+        "execution": [
+          "A huge open book rises from the execution stand, and she lies across its last page. Its pages begin to turn back toward the front, one at a time, each one settling down over her. They pile onto her chest and face, the weight growing with every page, until the heavy front cover swings over and shuts the book."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can turn anything she touches back to exactly how it was at any earlier moment."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

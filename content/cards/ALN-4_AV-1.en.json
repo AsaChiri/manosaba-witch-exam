@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Avoider",
+  "tag": "ALN-4_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl reached out to pat her head, {WITCH_NAME} burst into a swarm of blue butterflies and became herself again out of reach.",
+          "When a girl fell ill with a fever, an older girl sat with her in the medical room, and each evening she threw the sick girl's sheets down the garbage chute to be burned. One evening two girls in the lounge saw the older girl carry the sheets into the shower room, and they saw no one else go in or out before lockup. The next morning a girl searching for her lifted the incinerator lid and found her dead on the sheets, her neck broken. Everyone believed she had leaned too far over the chute and fallen.",
+          "At the trial, a girl shone her phone light down the chute and saw blue dust on its walls below the opening, the shimmering dust that rubs off a butterfly's wings. No butterfly ever came that far into the mansion, and the only blue butterflies anyone had seen were {WITCH_NAME}'s.",
+          "On the evening of the death, {WITCH_NAME} had climbed into the incinerator, flown up the chute as butterflies and become herself again in the shower room. When the older girl leaned over the chute with the sheets, {WITCH_NAME} pushed her down it, then flew back down and climbed out of the incinerator.",
+          "Before she came to the prison, she was the youngest child on her family's farm, and at fifteen her family still called her the little one. When her mother and older brothers sat down at the kitchen table to decide whether to sell the farm, her mother sent her out to feed the hens.",
+          "The older girl never reached for her, and in the library she asked her opinion of every book they read together. But when the fever first took hold, and the older girls gathered at the medical room door to choose who would sit with the sick girl, it was the older girl who sent {WITCH_NAME} away: \"Not you, little one. Go and play.\"",
+          "Afterwards, out of {WITCH_NAME}'s hearing, the older girl, once a nursemaid, told one of the others that fevers spread fastest among the youngest."
+        ],
+        "epitaph": "Every hand that reached for her caught only wings, when all she wanted was a place among them.",
+        "epithet": "The Little One No Hand Could Hold",
+        "execution": [
+          "A long wooden box lined with cork rose from the execution stand, like a case for pinned butterflies. She lay on the cork inside it, and leather straps held her arms spread out to either side. Above her chest hung a steel pin as long as a broom, point down. The pin dropped through her chest and into the cork beneath her."
+        ],
+        "magic": {
+          "name": "Scattering Wings",
+          "text": "She can turn her whole body into a swarm of butterflies, then become herself again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
