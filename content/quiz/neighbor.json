@@ -25,11 +25,15 @@
   },
   "ABN|Clinger": {
     "table": {
+      "ABN-1|CL-1": "ABN-1_CL-1",
       "ABN-1|CL-2": "ABN-1_CL-2",
+      "ABN-7|CL-1": "ABN-7_CL-2",
       "ABN-7|CL-2": "ABN-7_CL-2"
     },
     "tiers": {
+      "ABN-1|CL-1": 0,
       "ABN-1|CL-2": 0,
+      "ABN-7|CL-1": 1,
       "ABN-7|CL-2": 0
     }
   },
