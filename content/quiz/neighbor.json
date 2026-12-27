@@ -723,9 +723,11 @@
   },
   "FAI|Avoider": {
     "table": {
+      "FAI-1|AV-2": "FAI-1_AV-2",
       "FAI-5|AV-2": "FAI-5_AV-2"
     },
     "tiers": {
+      "FAI-1|AV-2": 0,
       "FAI-5|AV-2": 0
     }
   },

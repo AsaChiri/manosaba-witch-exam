@@ -673,7 +673,10 @@
         "auto": "AV-2"
       },
       "origin": {
-        "auto": "FAI-5"
+        "options": [
+          "FAI-1",
+          "FAI-5"
+        ]
       }
     },
     "FAI|Caretaker": {

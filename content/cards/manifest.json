@@ -976,12 +976,14 @@
     },
     "FAI|Avoider": {
       "authoredTags": [
+        "FAI-1_AV-2",
         "FAI-5_AV-2"
       ],
       "coveredCoping": [
         "AV-2"
       ],
       "coveredOrigin": [
+        "FAI-1",
         "FAI-5"
       ],
       "family": "FAI",
@@ -3031,6 +3033,19 @@
       ],
       "originSub": "ED-9",
       "tag": "ED-9_SS-1",
+      "variants": 1
+    },
+    "FAI-1_AV-2": {
+      "cell": "FAI|Avoider",
+      "copingSub": "AV-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_AV-2",
       "variants": 1
     },
     "FAI-1_CA-1": {
