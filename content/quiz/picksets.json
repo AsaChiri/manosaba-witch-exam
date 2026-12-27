@@ -27,7 +27,10 @@
     },
     "ABN|Clinger": {
       "coping": {
-        "auto": "CL-2"
+        "options": [
+          "CL-1",
+          "CL-2"
+        ]
       },
       "origin": {
         "options": [

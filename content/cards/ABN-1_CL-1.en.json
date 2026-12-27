@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Clinger",
+  "tag": "ABN-1_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often used her Magic on the other girls, so none of them could hide anything from her.",
+          "One afternoon, a girl who went up to the library for a book found {WITCH_NAME}'s closest friend dead at the foot of the bookshelf ladder. {WITCH_NAME} used her Magic on every girl, herself last, and asked each one, \"Were you with her when she fell?\" Every girl said \"No,\" and so did she, so the prisoners believed her friend had lost her balance on the ladder and fallen alone.",
+          "At the trial, a girl said she had found a teacup on the top shelf beside the ladder, with a white crust at the bottom. Tea does not leave a white crust, so something had been added to the tea, and if it was the sleeping drug, it would have put her friend to sleep up on the ladder. Anyone who had drugged the tea earlier could truthfully answer \"No\" when asked, \"Were you with her when she fell?\" and that was the only question {WITCH_NAME} had asked.",
+          "At lunch that day, she had poured a great deal of sleeping drug into the teapot her friend carried up to the library.",
+          "Long before the prison, when she was a child, she and her best friend had herded their goats every day on the same mountain pasture. One spring, that friend moved her goats to a pasture across the valley and never came back or said why.",
+          "In the prison, her new friend spent every free hour with her, until the friend started going to the library alone every afternoon. The evening before her friend died, {WITCH_NAME} used her Magic on her and asked, \"You aren't keeping away from me, are you?\" Her friend tried to say \"No,\" but said \"Yes,\" and walked away without another word.",
+          "All those afternoons, her friend had been sitting at the top of the ladder, where no one could see what was on her page, drawing a picture of {WITCH_NAME} to give her."
+        ],
+        "epitaph": "She could make anyone tell her the truth, but she never asked why.",
+        "epithet": "Thief of Every Secret",
+        "execution": [
+          "An iron post rose from the execution stand, and beside it, on a short iron rail, stood an iron girl holding a chain. {WITCH_NAME} was chained upright to the post, and the end of the iron girl's chain was looped around her neck. The iron girl turned her back on {WITCH_NAME} and walked slowly away along the rail. The loop pulled tight around {WITCH_NAME}'s neck. The iron girl walked on and never once looked back."
+        ],
+        "magic": {
+          "name": "Plain Truth",
+          "text": "She can make anyone she chooses unable to tell a lie."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
