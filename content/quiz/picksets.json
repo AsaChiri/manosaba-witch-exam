@@ -227,7 +227,10 @@
     },
     "ALN|Fantasist": {
       "coping": {
-        "auto": "FA-2"
+        "options": [
+          "FA-2",
+          "FA-4"
+        ]
       },
       "origin": {
         "auto": "ALN-10"
