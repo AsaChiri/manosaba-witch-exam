@@ -229,10 +229,12 @@
   },
   "ALN|Fantasist": {
     "table": {
-      "ALN-10|FA-2": "ALN-10_FA-2"
+      "ALN-10|FA-2": "ALN-10_FA-2",
+      "ALN-10|FA-4": "ALN-10_FA-4"
     },
     "tiers": {
-      "ALN-10|FA-2": 0
+      "ALN-10|FA-2": 0,
+      "ALN-10|FA-4": 0
     }
   },
   "ALN|Performer": {
