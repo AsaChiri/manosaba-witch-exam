@@ -27,6 +27,28 @@
         }
       },
       "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} used her Magic on every girl who came near her. Her roommate, a pearl diver's daughter, kept talking to her anyway, and every evening at the courtyard fountain {WITCH_NAME} counted out loud while the roommate kept her face under the water a little longer each time.",
+          "Then the roommate began going to the fountain alone and timing herself with her phone. One evening a girl found her dead with her face in the water and her phone on the edge, and the prisoners believed she had held her breath too long, fainted and drowned.",
+          "At the trial, a girl found that the phone had been filming the fountain. In its last video the roommate said out loud, \"I am going to put my face in the water,\" before she did, though she had never said a word in any earlier video. A girl alone does not say what she is about to do, but {WITCH_NAME}'s Magic makes a girl do just that.",
+          "On the evening of the death, {WITCH_NAME} had stood at the upper railing above the courtyard and used her Magic on her roommate as the roommate bent over the fountain. Under the water, the roommate had to say out loud that she would lift her head before she could, and {WITCH_NAME} used her Magic on her again and again, until the roommate breathed in water.",
+          "Long before the prison, as children, {WITCH_NAME} and her twin brother had spoken a language of their own. One day at school she spoke to him in it in front of his new friends, and he looked at her as if he did not understand. He never spoke it with her again, and never told her why.",
+          "In the prison, her roommate suddenly stopped coming near her and never said why either. One day the roommate had found a mark on her arm and pulled her sleeve down over it, and she had kept away from {WITCH_NAME} so that, if she ever turned into a witch, she would not hurt the girl who counted for her."
+        ],
+        "epitaph": "She made everyone tell her what they would do, and never once asked anyone why.",
+        "epithet": "The Twin Who Had to Be Told",
+        "execution": [
+          "Two iron walls covered with spikes rose from the execution stand, facing each other, with {WITCH_NAME} standing between them. The wall in front of her moved toward her, and she stepped back from it. Then the wall behind her began to move too. The spikes of both walls pressed into her chest and her back."
+        ],
+        "magic": {
+          "name": "Forewarning",
+          "text": "She can make anyone say out loud what they are about to do, before they do it."
+        }
+      },
+      "variant": 3
     }
   ]
 }
