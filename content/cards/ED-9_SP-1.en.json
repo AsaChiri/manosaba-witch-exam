@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Self-Punisher",
+  "tag": "ED-9_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl in the prison broke something, {WITCH_NAME} said, \"It was my fault,\" and the thing became whole again. Once she mended a cup a girl had dropped, and even its old chip was gone.",
+          "One day a girl who had worked in a tea house before she came to the prison held a tea party in the dining hall. She scratched a small star inside the lid of a teapot and told her guests it was hers from then on.",
+          "Later that evening, another girl walked into the dining hall and found the tea-house girl dead on the floor, her head against the corner of the table, with spilled tea and her broken cup at her feet. Everyone believed she had slipped on her tea and struck her head.",
+          "At the trial, a guest who wanted to keep that teapot looked inside the lid of the one on the table and found no star, and there was none on any other teapot the girls could find. Old marks vanished only when {WITCH_NAME} mended something, just as the chip had vanished, so the teapot had been broken and made whole again. Since no piece of it lay by the body, it had broken right there.",
+          "{WITCH_NAME} had hit the girl on the head with the full teapot. It broke, and the girl fell against the corner of the table and never moved again. Then {WITCH_NAME} said, \"It was my fault,\" and the pieces flew back from the floor and out of the girl's hair. {WITCH_NAME} set the whole teapot on the table and went back to her cell.",
+          "Long before she came to the prison, when she was a child, she hid in a hayloft during a game of hide-and-seek with her brothers. No one came looking for her all day, until at dusk her mother called her name to have her carry water.",
+          "On the day of the party, the tea-house girl had invited the others at lunch while {WITCH_NAME} was in her cell. When a guest dropped a cup, the tea-house girl ran down to the cell and said, \"I forgot to ask you! A cup broke!\"",
+          "That evening, after mending the cup, {WITCH_NAME} found her making tea alone in the dining hall, and the girl thanked her for saving the party. She was making the cup of tea she carried down to the cell every evening, even on days when nothing had broken."
+        ],
+        "epitaph": "She took the blame for every broken thing so someone would look her way, and hid the one fault that was truly hers.",
+        "epithet": "The Mender No One Missed",
+        "execution": [
+          "A giant white teacup rose from the execution stand with her standing inside it, its smooth walls taller than she was. Hot tea welled up from the bottom around her feet. It climbed past her waist, then her shoulders, while she reached for the high, smooth rim. Then the tea closed over her head, and its surface went still."
+        ],
+        "magic": {
+          "name": "My Fault",
+          "text": "When she says something was her fault, it is mended as if it had never broken."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Doomer",
+  "copingSub": "DM-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Doomer",
+  "tag": "VC-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each morning at breakfast, {WITCH_NAME} used her Magic to say one small bad thing that would happen to her that day, and the others watched it happen.",
+          "Every afternoon, her roommate dozed sitting up on the lounge sofa, below a heavy metal shield that hung on the wall. One afternoon, a girl reading across the lounge heard a crash and looked up to see that the shield had fallen on the roommate's head; no one else was in the room. The roommate was dead, and the others believed the old shield had slipped from its hook.",
+          "At the trial, a girl saw that the sofa's feet stood a step out from their old dents in the floor, so a shield slipping from its hook would have dropped behind the sofa. No hand had touched it, and {WITCH_NAME}'s Magic made bad things happen just as she named them.",
+          "On the morning of the death, alone in their cell, she had used her Magic to say that the shield would fall on her roommate's head as the roommate dozed that afternoon, so that she would not be left waiting for a day she would never be told about. That afternoon, before dozing, the roommate pulled the sofa a step out into the light from the window, and the Magic carried the shield onto her head anyway.",
+          "Long before the prison, when {WITCH_NAME} was little, her grandmother, who was raising her, died in the middle of a sentence while reading aloud to her one ordinary evening. After that, every morning, she told herself the worst thing the day could bring.",
+          "In the prison, her roommate braided her hair every morning, and they sat side by side at every meal. Once her roommate asked why she never named a good thing, and she answered, \"Any day can break a good thing. A bad thing named is already here.\"",
+          "The night before the death, her roommate told {WITCH_NAME} that one day she would end her own life rather than wait to die in the prison, and that she would tell no one which day, not even {WITCH_NAME}, so that {WITCH_NAME} would not spend her days waiting for it. {WITCH_NAME} begged her not to. Her roommate only stroked her hair and said, \"Not yet.\""
+        ],
+        "epitaph": "She could have said a good thing would come, but she only ever believed the worst.",
+        "epithet": "The Girl Who Named the Worst",
+        "execution": [
+          "A great clock face with no numbers rises from the execution stand, with {WITCH_NAME} strapped flat against it. Its one hand is a long, broad blade that creeps round toward her neck, stopping and starting with no pattern. She uses her Magic to say the blade will reach her at the next tick. At the next tick, the blade sweeps the rest of the way and cuts across her throat."
+        ],
+        "magic": {
+          "name": "Spoken Fate",
+          "text": "When she says something will happen, it comes true, just the way she said it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

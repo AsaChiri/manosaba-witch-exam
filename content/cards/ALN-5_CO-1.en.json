@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Concealer",
+  "tag": "ALN-5_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} sat in the lounge with other girls. Upstairs, a girl who read in the library every evening went into the recreation room and found {WITCH_NAME}'s roommate dead, her head by the corner of the pool table and a pool ball under her foot. That girl often complained that she could hear films and even pool balls from the library, but this time she had heard nothing. The prisoners believed the roommate had slipped on the ball and hit the table after the girl left the library, while {WITCH_NAME} sat downstairs.",
+          "Before the trial, a girl switched on the projector, and the film started twenty-five minutes in. Asked when the roommate went in, the girl from the library checked her phone and found an unread message from the roommate: \"I've started the film.\" It had come while she was still reading. So the film had played next door, and she had heard none of it. Everyone remembered a dinner when the roommate ignored a shout and answered {WITCH_NAME}'s whisper, and only her Magic was known to make a girl hear just one voice. The roommate could have died before {WITCH_NAME} ever reached the lounge.",
+          "That evening, {WITCH_NAME} had used her Magic so that the girl alone in the quiet library heard nothing. In the recreation room she struck her roommate's head against the corner of the pool table, put a ball under the roommate's foot and switched off the film. From the lounge, she ended the Magic before the girl got up.",
+          "Years before, {WITCH_NAME} was the youngest child at her family's crowded inn, and she caught the moths that came to its lantern. One evening she stood up at supper holding one, and her family talked over her until she sat down and let it go.",
+          "In the prison she spoke softly, sat at the far end of the table and skipped the film evenings. Yet every night her roommate, who had grown up in a city of stone, listened as she named the moths at the window.",
+          "The night before the death, a pale moth she had waited for all season came to the window. She began to tell her roommate, but her roommate went on laughing into her phone with the girl from the library, and {WITCH_NAME} stopped, the moth still at the glass."
+        ],
+        "epitaph": "All she ever wanted was one person who would let her finish a sentence.",
+        "epithet": "The Girl at the Far End of the Table",
+        "execution": [
+          "A glass lantern rises from the execution stand with her shut inside, next to a tall wick. Pale moths gather on the outside of the glass. The wick catches, and the flame grows until it takes her dress and her hair and fills the lantern with light."
+        ],
+        "magic": {
+          "name": "Only My Voice",
+          "text": "She can make anyone she chooses hear no sound at all but her own voice."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
