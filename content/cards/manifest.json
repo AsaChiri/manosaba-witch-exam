@@ -807,6 +807,19 @@
       "family": "ED",
       "style": "Concealer"
     },
+    "ED|Depender": {
+      "authoredTags": [
+        "ED-1_DP-2"
+      ],
+      "coveredCoping": [
+        "DP-2"
+      ],
+      "coveredOrigin": [
+        "ED-1"
+      ],
+      "family": "ED",
+      "style": "Depender"
+    },
     "ED|Detacher": {
       "authoredTags": [
         "ED-1_DT-1",
@@ -2826,6 +2839,19 @@
       "originSub": "ED-1",
       "tag": "ED-1_DM-1",
       "variants": 3
+    },
+    "ED-1_DP-2": {
+      "cell": "ED|Depender",
+      "copingSub": "DP-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-1",
+      "tag": "ED-1_DP-2",
+      "variants": 1
     },
     "ED-1_DT-1": {
       "cell": "ED|Detacher",
