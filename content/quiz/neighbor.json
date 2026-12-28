@@ -591,6 +591,14 @@
       "ED-6|CO-5": 1
     }
   },
+  "ED|Depender": {
+    "table": {
+      "ED-1|DP-2": "ED-1_DP-2"
+    },
+    "tiers": {
+      "ED-1|DP-2": 0
+    }
+  },
   "ED|Detacher": {
     "table": {
       "ED-1|DT-1": "ED-1_DT-1",

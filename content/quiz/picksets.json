@@ -555,6 +555,14 @@
         ]
       }
     },
+    "ED|Depender": {
+      "coping": {
+        "auto": "DP-2"
+      },
+      "origin": {
+        "auto": "ED-1"
+      }
+    },
     "ED|Detacher": {
       "coping": {
         "options": [
@@ -1237,8 +1245,7 @@
     "DEF|Trickster": "DEF|Avenger",
     "DEF|Wall-of-Anger": "DEF|Avenger",
     "ED|Catastrophizer": "ED|Watcher",
-    "ED|Clinger": "ED|Caretaker",
-    "ED|Depender": "ED|Caretaker",
+    "ED|Clinger": "ED|Depender",
     "ED|Pleaser": "ED|Caretaker",
     "ED|Resigned": "ED|Self-Punisher",
     "ED|Ritualist": "ED|Perfectionist",
