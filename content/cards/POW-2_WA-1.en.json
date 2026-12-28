@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Wall-of-Anger",
+  "tag": "POW-2_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} read a picture book about a girl pianist every day and hardly spoke to anyone. Her roommate went into the forest each evening to gather branches for the lounge fireplace. When the roommate asked her in the library, in front of other girls, why she read that book, {WITCH_NAME} called up a shaggy black beast, and it snarled until the roommate backed away.",
+          "One windy evening, the roommate didn't come back before the cells were locked. The next morning the girls found her dead in the forest under a dead tree that had snapped at its rotten base, with her branches scattered around her. They believed the wind had blown the tree down on her.",
+          "At the trial, a girl held up a tuft of coarse black hair she had pulled from deep in the fresh splinters of the break. Hair buried that deep must have been pressed in as the wood split, so something shaggy must have pushed the tree, and the only shaggy black animal anyone had seen in the prison was {WITCH_NAME}'s beast.",
+          "That windy evening {WITCH_NAME} had followed her roommate into the forest, and as the roommate bent down for branches, {WITCH_NAME} told the beast to snap the dead tree and push it down onto the roommate. Then she sent the beast back into thin air and walked back alone.",
+          "When she was small, her mother saw how much she loved the piano and locked its lid. After that, she got the key each evening only if she had worn, eaten and done everything her mother had chosen for her that day.",
+          "In the prison, her roommate saw her leave her meals untouched, hid the picture book, and said she could have it each evening if they had eaten together that day. For three days {WITCH_NAME} ate with her and got the book. On the third evening, the night before the windy evening, the roommate told her, \"Tomorrow you're sitting with the other girls too.\"",
+          "Back home, the roommate had once done the same with her little brothers, hiding their toys until they ate."
+        ],
+        "epitaph": "All she wanted was one thing to love that no one could hold over her.",
+        "epithet": "The Pianist on a Leash",
+        "execution": [
+          "A huge iron beast rose from the execution stand, its jaws wide open and a winding key in its back. The guards chained {WITCH_NAME} down on its tongue, between its teeth, and a guard turned the key. She shouted at the beast to stop, but the iron jaws kept closing until the teeth met through her chest."
+        ],
+        "magic": {
+          "name": "Beast Summoning",
+          "text": "She summons a huge beast out of thin air, and it does whatever she tells it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

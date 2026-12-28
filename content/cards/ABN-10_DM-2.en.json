@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Doomer",
+  "tag": "ABN-10_DM-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once told another girl the exact moment her cup would break, and it broke right then, in front of everyone.",
+          "After that, the two of them sat under the same courtyard tree every afternoon, because the other girl had never felt winter before and loved the cold.",
+          "One afternoon, {WITCH_NAME} came in from the courtyard alone and sat with the others in the lounge, and soon it began to snow. Later they heard a crash outside and found the other girl sitting under the tree with a dead branch across her head. They believed she had stayed out there alone and the branch had killed her.",
+          "At the trial, one girl said that the snow on the dead girl's eyelids had not melted. Snow melts on a living face, so she had been dead and cold before the branch fell. Someone had left her right where it would land, and only {WITCH_NAME}, who had sat there with her and had named the moment the cup would break, could have known when.",
+          "That morning, {WITCH_NAME}'s Magic had shown her the exact moment the branch would fall that afternoon. She asked the other girl to sit under the tree with her once more and gave her tea with the sleeping drug in it, and the girl fell asleep against the trunk. Then she said goodbye to the sleeping girl, pressed the girl's scarf over her nose and mouth until she stopped breathing, and left her there.",
+          "Long before {WITCH_NAME} came to the prison, the grandmother who raised her had slowly stopped recognizing her during a long illness, and {WITCH_NAME} could never say which day her grandmother had last known her. Ever since, whenever her Magic showed her that something was about to end, she said goodbye to it.",
+          "Days before the snow, {WITCH_NAME} saw a dark mark on the other girl's wrist, a mark that every prisoner had been told could mean turning into a witch, before the girl pulled her sleeve down over it. Then the other girl sat farther away and spoke to her less. When {WITCH_NAME} asked what was wrong, the girl said, \"Nothing.\"",
+          "In her notebook, which {WITCH_NAME} never read, the other girl had written that she was keeping away so her friend would not have to watch her change."
+        ],
+        "epitaph": "For once, she knew which goodbye was the last.",
+        "epithet": "The Early Goodbye",
+        "execution": [
+          "A huge clock face rises from the execution stand with {WITCH_NAME} bound across it, her neck lying in the path of its single hand. The hand is a long blade, and it moves round the face one notch at a time. Her Magic shows her exactly how long the hand will take to reach her, and she says goodbye before it comes. Then the edge of the hand reaches her throat."
+        ],
+        "magic": {
+          "name": "Last Sand",
+          "text": "She can see exactly how much time anything has left before it ends."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

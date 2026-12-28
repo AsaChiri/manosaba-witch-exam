@@ -30,6 +30,29 @@
         }
       },
       "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "When her roommate got up to leave, {WITCH_NAME} used her Magic to give herself a burning fever. \"It can make me sick, not well,\" she said. Her roommate, a nurse's daughter, cooled her forehead for three days, and after that did the same every few weeks.",
+          "Then a fever and red rash left her too weak to sit up, so the girls put her in the medical room. When she cried out, they found the roommate dead on the wet floor beside a spilled basin, her head bleeding by the iron bed frame and salve on her fingers. They believed she had slipped on the water.",
+          "At the trial, a girl noticed that the salve on {WITCH_NAME}'s face lay on clear skin, while the red spots beside it had none. Spots treated with salve minutes earlier could not have faded so fast: her Magic had cured the rash and then brought it back.",
+          "As the roommate turned to go, {WITCH_NAME} made herself well, got up and smashed the roommate's head against the bed frame, spilled the basin, lay down, made herself sick again and called for help.",
+          "Before she came to the prison, whenever she was sick and asked her mother to stay, her mother would bring her a storybook from the shop below and go back down. Alone in bed, she lived in those stories more than in her house.",
+          "That day, the roommate had dabbed on salve, laid a picture book beside her and said, \"Read this.\"",
+          "The roommate had written in her notebook that so much Magic might turn {WITCH_NAME} into a witch, so she would stop sitting with {WITCH_NAME} to make her stop using it."
+        ],
+        "epitaph": "She never learned a book by the bed could mean \"Get well.\"",
+        "epithet": "The Patient Who Wanted Company",
+        "execution": [
+          "An iron sickbed with her strapped to it rose beneath a leaning bookcase full of heavy storybooks. The bookcase tipped, its books piled onto her face and chest, and the empty case fell on the pile and pressed it flat."
+        ],
+        "magic": {
+          "name": "Storybook Sickness",
+          "text": "She can make herself sick with any illness she imagines, and well again."
+        }
+      },
+      "variant": 3
     }
   ]
 }

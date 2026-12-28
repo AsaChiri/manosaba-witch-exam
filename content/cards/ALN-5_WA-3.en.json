@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-5_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} cracked stones open and snapped at every girl. When one girl laughed at her stones, she made her fist as hard as steel and punched the wall, and her hand came away unhurt.",
+          "Her one friend liked to sit on the edge of the garbage chute in the shower room, and the girls had seen her nearly tip back into it. One morning they found her dead in the incinerator below, and they believed she had finally fallen.",
+          "Before the trial, a girl found a pouch under the dead girl's collar, and inside it was the stone {WITCH_NAME} had given her. On her chest was a bruise in the shape of the stone, ringed by knuckle marks. A fall leaves no knuckle marks, and a bare fist that strikes stone gets hurt, yet when every girl held out her hands, none had a mark. Only {WITCH_NAME}'s fist had ever struck stone unhurt.",
+          "After supper the night before, she had hardened her fist and struck her friend in the chest as her friend sat on the edge of the chute, and the girl fell backward. Through the steel, she never felt the stone.",
+          "As a child, she had shown every stone she found to the aunt who raised her, and her aunt asked about each one, until one evening she heard her aunt tell a neighbor that she only pretended to listen so the child would leave her in peace.",
+          "In the prison, only her friend sat with her in the shower room and asked about each of her stones. On that last evening by the chute, her friend's phone lit up with a message from her roommate: \"Do you still only listen to her stones so she won't be alone?\" {WITCH_NAME} read it.",
+          "At supper earlier that evening, her friend had held up the stone {WITCH_NAME} had given her, still unopened, for everyone to see."
+        ],
+        "epitaph": "She cracked open every stone but her own.",
+        "epithet": "The Unopened Stone",
+        "execution": [
+          "A great round stone rose from the execution stand and split into two hollow halves, lined inside with sharp crystals. The guards set her in one half, the other half came down over her, and the crystals in both halves drove into her from every side."
+        ],
+        "magic": {
+          "name": "Steel Skin",
+          "text": "She can make her skin as hard as steel, so even punching stone doesn't hurt her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
