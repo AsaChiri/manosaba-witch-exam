@@ -1165,7 +1165,10 @@
     },
     "VC|Ritualist": {
       "coping": {
-        "auto": "RI-2"
+        "options": [
+          "RI-1",
+          "RI-2"
+        ]
       },
       "origin": {
         "auto": "VC-8"
