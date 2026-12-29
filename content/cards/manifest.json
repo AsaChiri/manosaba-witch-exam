@@ -469,13 +469,16 @@
     },
     "ALN|Sovereign": {
       "authoredTags": [
-        "ALN-1_SV-3"
+        "ALN-1_SV-3",
+        "ALN-5_SV-1"
       ],
       "coveredCoping": [
+        "SV-1",
         "SV-3"
       ],
       "coveredOrigin": [
-        "ALN-1"
+        "ALN-1",
+        "ALN-5"
       ],
       "family": "ALN",
       "style": "Sovereign"
@@ -2572,6 +2575,19 @@
       ],
       "originSub": "ALN-5",
       "tag": "ALN-5_SR-1",
+      "variants": 1
+    },
+    "ALN-5_SV-1": {
+      "cell": "ALN|Sovereign",
+      "copingSub": "SV-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-5",
+      "tag": "ALN-5_SV-1",
       "variants": 1
     },
     "ALN-5_WA-3": {
