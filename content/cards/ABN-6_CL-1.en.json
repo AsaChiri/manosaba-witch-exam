@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Clinger",
+  "tag": "ABN-6_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, one girl sat with {WITCH_NAME} every evening, and {WITCH_NAME} watched the girl through her Magic wherever she went. In a game of hide-and-seek, she told the others where the girl was hiding and what she was holding, and they found her exactly like that.",
+          "One evening at dinner, {WITCH_NAME} stared at nothing and cried out that the girl had just slipped on the rocks by the lake and was lying still. The girls ran out and found her dead beside a bloody stone, on rocks the snow had only just turned white. They believed she had slipped and struck her head right then, while {WITCH_NAME} sat with them.",
+          "But when the girl's roommate lifted her, the rock beneath her was bare and dry, so she must have been lying there since before the snow began. {WITCH_NAME}'s Magic showed a person as they were at that moment, so she could not have seen a fall at dinner; she had said it to make the death seem to have happened while she was sitting among the other girls.",
+          "Before the snow, she had followed the girl to the lake. At the water's edge the girl said, \"Go back. Leave me alone today.\" {WITCH_NAME} said, \"I'd rather lose you once than over and over,\" and struck her on the head with a stone. She laid the stone by the girl's head, to make it look as if the girl had slipped on the icy rocks, and went in to dinner.",
+          "Years before, as a child, she had lived with her grandmother. Her mother wrote to her for some months, then did not write for months, and never said why. One spring her mother wrote every few days, saying {WITCH_NAME} was all she lived for; then she stopped, and half a year later wrote cheerfully, as if nothing had been missing.",
+          "In the prison, the girl began to spend some evenings alone by the lake, and came back cheerful the next evening. Each time {WITCH_NAME} asked her why, the girl said, \"It's nothing.\"",
+          "Once, through her Magic, {WITCH_NAME} watched the girl push up her sleeve and talk with her roommate, but she could not hear a word. The girl was saying that on days when a dark spot showed on her wrist, she kept away from {WITCH_NAME}, afraid she would turn into a witch and hurt her."
+        ],
+        "epitaph": "She could see the girl anywhere, yet never once saw why the girl stayed away.",
+        "epithet": "The Child Who Waited for the Letters",
+        "execution": [
+          "A red postbox rises from the execution stand, with {WITCH_NAME} sitting on the floor, chained beneath its slot. The slot opens, and letters fall into her lap, one by one, then in bundles. They pile over her chest and shoulders until she cannot lift her arms. Still they pour out, over her mouth and nose, until only a heap of letters is left."
+        ],
+        "magic": {
+          "name": "Unshut Eye",
+          "text": "She can see any person she chooses, wherever they are, as if standing beside them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

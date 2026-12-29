@@ -27,12 +27,16 @@
     "table": {
       "ABN-1|CL-1": "ABN-1_CL-1",
       "ABN-1|CL-2": "ABN-1_CL-2",
+      "ABN-6|CL-1": "ABN-6_CL-1",
+      "ABN-6|CL-2": "ABN-6_CL-1",
       "ABN-7|CL-1": "ABN-7_CL-2",
       "ABN-7|CL-2": "ABN-7_CL-2"
     },
     "tiers": {
       "ABN-1|CL-1": 0,
       "ABN-1|CL-2": 0,
+      "ABN-6|CL-1": 0,
+      "ABN-6|CL-2": 1,
       "ABN-7|CL-1": 1,
       "ABN-7|CL-2": 0
     }
@@ -67,10 +71,16 @@
   },
   "ABN|Fantasist": {
     "table": {
-      "ABN-3|FA-1": "ABN-3_FA-1"
+      "ABN-1|FA-1": "ABN-1_FA-3",
+      "ABN-1|FA-3": "ABN-1_FA-3",
+      "ABN-3|FA-1": "ABN-3_FA-1",
+      "ABN-3|FA-3": "ABN-3_FA-1"
     },
     "tiers": {
-      "ABN-3|FA-1": 0
+      "ABN-1|FA-1": 1,
+      "ABN-1|FA-3": 0,
+      "ABN-3|FA-1": 0,
+      "ABN-3|FA-3": 1
     }
   },
   "ABN|Perfectionist": {
@@ -501,10 +511,12 @@
   },
   "DEF|Ruminator": {
     "table": {
-      "DEF-3|RU-1": "DEF-3_RU-1"
+      "DEF-3|RU-1": "DEF-3_RU-1",
+      "DEF-3|RU-2": "DEF-3_RU-2"
     },
     "tiers": {
-      "DEF-3|RU-1": 0
+      "DEF-3|RU-1": 0,
+      "DEF-3|RU-2": 0
     }
   },
   "DEF|Self-Punisher": {
@@ -654,13 +666,19 @@
   "ED|Doomer": {
     "table": {
       "ED-1|DM-1": "ED-1_DM-1",
+      "ED-1|DM-3": "ED-1_DM-3",
       "ED-4|DM-1": "ED-4_DM-1",
-      "ED-6|DM-1": "ED-6_DM-1"
+      "ED-4|DM-3": "ED-4_DM-1",
+      "ED-6|DM-1": "ED-6_DM-1",
+      "ED-6|DM-3": "ED-6_DM-1"
     },
     "tiers": {
       "ED-1|DM-1": 0,
+      "ED-1|DM-3": 0,
       "ED-4|DM-1": 0,
-      "ED-6|DM-1": 0
+      "ED-4|DM-3": 1,
+      "ED-6|DM-1": 0,
+      "ED-6|DM-3": 1
     }
   },
   "ED|Fantasist": {
@@ -705,6 +723,14 @@
       "ED-1|P-2": 0,
       "ED-4|P-1": 0,
       "ED-4|P-2": 1
+    }
+  },
+  "ED|Resigned": {
+    "table": {
+      "ED-4|RS-1": "ED-4_RS-1"
+    },
+    "tiers": {
+      "ED-4|RS-1": 0
     }
   },
   "ED|Self-Punisher": {
@@ -839,6 +865,14 @@
       "FAI-1|DT-3": 0
     }
   },
+  "FAI|Doomer": {
+    "table": {
+      "FAI-3|DM-1": "FAI-3_DM-1"
+    },
+    "tiers": {
+      "FAI-3|DM-1": 0
+    }
+  },
   "FAI|Fantasist": {
     "table": {
       "FAI-3|FA-1": "FAI-3_FA-1",
@@ -899,6 +933,14 @@
     },
     "tiers": {
       "FAI-1|SP-1": 0
+    }
+  },
+  "FAI|Self-Reliant": {
+    "table": {
+      "FAI-1|SR-1": "FAI-1_SR-1"
+    },
+    "tiers": {
+      "FAI-1|SR-1": 0
     }
   },
   "FAI|Self-Soother": {
@@ -1317,9 +1359,11 @@
   },
   "VC|Self-Reliant": {
     "table": {
+      "VC-1|SR-2": "VC-1_SR-2",
       "VC-2|SR-2": "VC-2_SR-2"
     },
     "tiers": {
+      "VC-1|SR-2": 0,
       "VC-2|SR-2": 0
     }
   },
