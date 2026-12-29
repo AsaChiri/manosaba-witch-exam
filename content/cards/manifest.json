@@ -1696,9 +1696,11 @@
     },
     "VC|Ritualist": {
       "authoredTags": [
+        "VC-8_RI-1",
         "VC-8_RI-2"
       ],
       "coveredCoping": [
+        "RI-1",
         "RI-2"
       ],
       "coveredOrigin": [
@@ -4255,6 +4257,19 @@
       ],
       "originSub": "VC-8",
       "tag": "VC-8_CL-3",
+      "variants": 1
+    },
+    "VC-8_RI-1": {
+      "cell": "VC|Ritualist",
+      "copingSub": "RI-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-8",
+      "tag": "VC-8_RI-1",
       "variants": 1
     },
     "VC-8_RI-2": {
