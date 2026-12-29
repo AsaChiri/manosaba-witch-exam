@@ -486,6 +486,19 @@
       "family": "ALN",
       "style": "Sovereign"
     },
+    "ALN|Thrill-Seeker": {
+      "authoredTags": [
+        "ALN-1_TS-1"
+      ],
+      "coveredCoping": [
+        "TS-1"
+      ],
+      "coveredOrigin": [
+        "ALN-1"
+      ],
+      "family": "ALN",
+      "style": "Thrill-Seeker"
+    },
     "ALN|Wall-of-Anger": {
       "authoredTags": [
         "ALN-1_WA-1",
@@ -2487,6 +2500,19 @@
       ],
       "originSub": "ALN-1",
       "tag": "ALN-1_SV-3",
+      "variants": 1
+    },
+    "ALN-1_TS-1": {
+      "cell": "ALN|Thrill-Seeker",
+      "copingSub": "TS-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-1",
+      "tag": "ALN-1_TS-1",
       "variants": 1
     },
     "ALN-1_WA-1": {
