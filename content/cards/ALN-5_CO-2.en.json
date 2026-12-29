@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Concealer",
+  "tag": "ALN-5_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners asked to see her Magic, {WITCH_NAME} laid her red umbrella on the floor, and they looked straight at it and saw nothing until she let her Magic go.",
+          "One morning, when the cells were unlocked, the prisoners found a girl dead at the foot of the stair down to the cells, where her head had hit the floor. The prisoners who came down that stair last, just before lockup the night before, had seen nothing there, so they believed she had come down after them and fallen.",
+          "At the trial, one of those last girls, who had come down in muddy shoes, found a print of her own shoe in dried mud on the hem of the dead girl's skirt. She had stepped on that skirt on her way down, so the dead girl had already been lying there. They had all walked past her without seeing her as she lay at their feet, just as they had looked at the umbrella and seen nothing.",
+          "Earlier that evening, {WITCH_NAME} had pushed her down the stair, made her body go unnoticed where it lay, gone to her cell, and let her Magic go after lockup.",
+          "It all went back to her childhood, when she fed a lame crow every day. When she found it dead, she buried it, and no one at home ever asked where it had gone.",
+          "In the prison that spring, she found a fallen fledgling and kept it in a box in her cell. The girl who died showed her how to feed it and came to her cell every evening to feed it with her. One night the fledgling died, and {WITCH_NAME} buried it.",
+          "That evening, at the top of the stair down to the cells, the girl asked about the fledgling, and {WITCH_NAME}, smiling her usual calm smile, said only that it was gone. The girl laughed and said it must have flown off, as fledglings always do, and went on down the stair ahead of her, telling her about a horror film."
+        ],
+        "epitaph": "She could make the whole prison look away, and still she wished one girl would look.",
+        "epithet": "The Unnoticed Mourner",
+        "execution": [
+          "A huge, open red umbrella rises from the execution stand, with {WITCH_NAME} bound to its shaft beneath the canopy. Slowly it begins to close, and its steel ribs fold down around her until their sharpened tips drive into her chest and back. Then the closed red umbrella stands still in the middle of the trial court."
+        ],
+        "magic": {
+          "name": "Passed Over",
+          "text": "She can make anything go unnoticed, even when it lies in plain sight."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

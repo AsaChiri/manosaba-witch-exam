@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Catastrophizer",
+  "tag": "VC-2_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} went everywhere leaning on an old broom handle that was split along its length. It bent when other girls leaned on it, but under her it stayed straight. Her roommate, a bone-setter's daughter, slept on the upper bunk above her and bound {WITCH_NAME}'s knees every night.",
+          "One day after lunch, the roommate lay down on the upper bunk for her nap, as she did every day. A little later, girls in the cell corridor heard a crash and ran in. They found the roommate dead on the floor and the upper bunk tipped down at one end, with no one else in the cell. The wooden peg that held up that end had snapped. Everyone believed that the old peg had given way under the sleeping girl and that she had fallen to the floor.",
+          "At the trial, one girl showed the court the broken-off tip of the peg, grey with dust, which she had found under the lower bunk. A piece that broke that day would have been clean, so the peg had broken weeks before, and the upper bunk had still held the roommate every night since. {WITCH_NAME}'s Magic could hold up a broken bunk, and she slept right beneath it.",
+          "Weeks before the death, while her roommate was out, the upper bunk had cracked as {WITCH_NAME} pulled herself up by it, and she had counted on it ever since. That afternoon, while her roommate slept above, she sat in the library and stopped counting on it.",
+          "Before the prison, she had been dancing at a festival when her knees gave way under her without warning. She could not stand again until the next morning, and she never counted on her own legs again.",
+          "The evening before the death, her roommate dropped the broom handle down the garbage chute. \"Leaning keeps your legs weak,\" the roommate told her. \"I'll throw away anything you lean on.\" The next morning, in the recreation room, her roommate took a pool cue out of her hand, and {WITCH_NAME}'s knees gave way under her without warning."
+        ],
+        "epitaph": "Anything she trusted held, except the two legs she never dared to trust again.",
+        "epithet": "The Dancer on a Broom Handle",
+        "execution": [
+          "An iron bed rose from the execution stand, with a heavy iron weight hanging above it from a frayed rope. The guards strapped her onto the bed on her back. She turned her Magic on the rope and counted on it. Even so, strand by strand, the rope went on fraying above her, until the last strand snapped without warning and the weight fell onto her chest."
+        ],
+        "magic": {
+          "name": "Never Gives Way",
+          "text": "Anything she relies on holds firm and never fails her, for as long as she counts on it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

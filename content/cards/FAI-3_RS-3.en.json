@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Resigned",
+  "copingSub": "RS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Resigned",
+  "tag": "FAI-3_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never picked anything for herself; she took whatever she was handed. Every evening she watched a girl play pool, a girl who had grown up in her father's billiard hall. Once, while throwing out some wilted daisies, the pool player handed her one as a joke, and it became perfect in her hand as the other girls watched.",
+          "The pool player's cue was bent, as only the girls she played with knew, and she said she aimed better with it. One evening she handed {WITCH_NAME} a cue for one shot, and {WITCH_NAME}'s hands shook, and she missed.",
+          "The next morning the others found the pool player dead beside the table, with blood on its corner, a ball by her foot, and her cue, whole and clean, by her hand. They believed she had slipped on the ball and hit her head.",
+          "At the trial, a girl who had played with her rolled that cue across the table, and it ran straight. No cue in the rack was bent.",
+          "The night before the others found her, {WITCH_NAME} had struck the pool player on the head with that cue, and the pool player fell against the corner of the table. Then she made the cracked, bloody cue flawless and new, laid it by the dead girl's hand and set a ball by her foot.",
+          "Years before, as a child, she had watched her grandfather, a potter, at his wheel. To choose his apprentice, he let her and her cousin each make one bowl. Hers came out uneven and cracked in his kiln, so he chose her cousin.",
+          "On the night before the others found the pool player, after they had gone, {WITCH_NAME} had come back and asked her for one more shot. The pool player had seen her hands shake and thought pool frightened her, so she said gently, \"No. You never have to hold a cue again.\""
+        ],
+        "epitaph": "She made perfect everything she was handed, but no one ever handed her a second try.",
+        "epithet": "The Cracked Bowl",
+        "execution": [
+          "A brick kiln taller than a person rises, its iron door standing open. She is set inside on a bare shelf, and the iron door shuts on her. Fire roars up from the kiln floor and wraps around her."
+        ],
+        "magic": {
+          "name": "Perfect Touch",
+          "text": "Anything she holds becomes the finest one of its kind, flawless as new."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
