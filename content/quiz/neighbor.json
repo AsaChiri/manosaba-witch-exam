@@ -535,6 +535,14 @@
       "DEF-6|SV-1": 0
     }
   },
+  "DEF|Striker": {
+    "table": {
+      "DEF-3|ST-2": "DEF-3_ST-2"
+    },
+    "tiers": {
+      "DEF-3|ST-2": 0
+    }
+  },
   "DEF|Watcher": {
     "table": {
       "DEF-5|WT-3": "DEF-5_WT-3"

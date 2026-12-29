@@ -736,6 +736,19 @@
       "family": "DEF",
       "style": "Sovereign"
     },
+    "DEF|Striker": {
+      "authoredTags": [
+        "DEF-3_ST-2"
+      ],
+      "coveredCoping": [
+        "ST-2"
+      ],
+      "coveredOrigin": [
+        "DEF-3"
+      ],
+      "family": "DEF",
+      "style": "Striker"
+    },
     "DEF|Watcher": {
       "authoredTags": [
         "DEF-5_WT-3"
@@ -2619,6 +2632,19 @@
       ],
       "originSub": "DEF-3",
       "tag": "DEF-3_SS-1",
+      "variants": 1
+    },
+    "DEF-3_ST-2": {
+      "cell": "DEF|Striker",
+      "copingSub": "ST-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-3",
+      "tag": "DEF-3_ST-2",
       "variants": 1
     },
     "DEF-3_SV-1": {

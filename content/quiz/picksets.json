@@ -507,6 +507,14 @@
         ]
       }
     },
+    "DEF|Striker": {
+      "coping": {
+        "auto": "ST-2"
+      },
+      "origin": {
+        "auto": "DEF-3"
+      }
+    },
     "DEF|Watcher": {
       "coping": {
         "auto": "WT-3"
@@ -1243,10 +1251,9 @@
     "DEF|Clinger": "DEF|Caretaker",
     "DEF|Detacher": "DEF|Self-Soother",
     "DEF|Resigned": "DEF|Self-Punisher",
-    "DEF|Striker": "DEF|Avenger",
     "DEF|Thrill-Seeker": "DEF|Self-Soother",
     "DEF|Trickster": "DEF|Avenger",
-    "DEF|Wall-of-Anger": "DEF|Avenger",
+    "DEF|Wall-of-Anger": "DEF|Striker",
     "ED|Catastrophizer": "ED|Watcher",
     "ED|Clinger": "ED|Depender",
     "ED|Pleaser": "ED|Caretaker",

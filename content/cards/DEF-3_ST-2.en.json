@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Striker",
+  "tag": "DEF-3_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, during a game of pool, a ball jumped off the table at {WITCH_NAME}. She flicked a finger at it, and it flew across the room and dented the far wall.",
+          "Every evening one girl poured the tea, then sat beside {WITCH_NAME} at supper telling funny stories, often about how kind {WITCH_NAME} was. One evening the girls came to supper and found that girl dead in spilled tea. Pieces of the broken teapot lay around her, with the handle by her hand, and the corridor door stood open behind her. They believed she had slipped and hit her head on the table.",
+          "At the trial court, a girl found the teapot's spout stuck fast in its door. No dropped pot could send its spout all the way down the corridor, so the teapot must have flown, and everyone remembered the pool ball.",
+          "Before supper, {WITCH_NAME} had found the girl setting out cups alone and flicked a finger at the full teapot. It flew into the girl's head and broke, and {WITCH_NAME} put the handle by the girl's hand and left.",
+          "Years before, as an orphan raised by a choir mistress, she had rolled her eyes while a new girl sang flat. The mistress stopped the choir and told them all, \"Her look hurt that girl like a blow. She has a bad heart.\"",
+          "On the afternoon before that supper, in the library, the girl who poured the tea kept poking {WITCH_NAME} until {WITCH_NAME} snapped, \"You're a pest. Go away.\" The girl laughed with a hand on her heart: \"You wounded me! I'll tell everyone at supper.\" {WITCH_NAME} begged her not to, and she only laughed.",
+          "One evening before that, after {WITCH_NAME} had left supper early, the girl had told the table, \"I'll make her cross just once, so she'll stop being so careful with everyone.\""
+        ],
+        "epitaph": "All that girl wanted was to see her cross, just once.",
+        "epithet": "The Sweet Girl Who Strikes First",
+        "execution": [
+          "A great iron hand rose in front of {WITCH_NAME}, its middle finger curled back against its thumb. She flicked a finger at it, and it did not move. The iron finger snapped out, and she flew across the trial court into the far wall."
+        ],
+        "magic": {
+          "name": "Flick",
+          "text": "With one flick of her finger, she sends anything flying far away."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
