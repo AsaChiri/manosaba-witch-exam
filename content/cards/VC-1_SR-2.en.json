@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Self-Reliant",
+  "tag": "VC-1_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} did everything herself, even stitching a square patch onto the worn sole of her shoe. Everyone knew she had once opened the locked trial court with a touch, just to see it before anyone was judged there.",
+          "Another girl, who had once nursed her bedridden grandmother through many nights, slept alone in a single cell and took her sleeping drug in tea at lockup. In the morning a girl came by and found her on the floor beside her bunk bed, her head bleeding, her spilled cup by her hand. Everyone believed she had woken dazed from the drug, reached for the cup, fallen and hit her head on the bunk.",
+          "At the trial, one girl pointed to a shoe print that showed a square patch and had dried in the spilled tea. The tea had been poured at lockup and spilled when the girl fell, so the print was made after lockup. Only {WITCH_NAME}'s shoe had that patch, so that night she must have opened two locked doors, just as she had opened the trial court.",
+          "That night she had eaten nothing at dinner. After lockup, without being seen, she opened her own cell door with a touch and then the door of the single cell, and struck the sleeping girl's head against the frame of the bunk. The cup on the floor tipped over.",
+          "Years before, when she was eleven, she woke one ordinary morning unable to move her arms or legs because of an illness. For half a year, until she could move again, her mother lifted her, washed her and fed her with a spoon.",
+          "In the prison she woke at every sound in the night, and one afternoon she fainted on the stairs. Then one day she woke at noon, her arms too heavy to lift, and the other girl was holding a cup of tea to her lips. The other girl said she had put her own sleeping drug in the tea, and that she would do it every night until {WITCH_NAME} could sleep. {WITCH_NAME} threw the drug down the garbage chute, and the other girl went and fetched more."
+        ],
+        "epitaph": "Every door opened for her, and she never once let anyone in.",
+        "epithet": "Never Carried Again",
+        "execution": [
+          "A wooden stake rose from a heap of firewood, and she was chained to it. Her wrists were tied with rope behind the stake, beside the padlock that held the chains. She touched the padlock, it sprang open, and the chains dropped from her. She twisted her wrists, but her fingers could not reach the knot. Then the firewood burst into flame beneath her, and the fire climbed her legs and her dress up to her face."
+        ],
+        "magic": {
+          "name": "Unlocking Touch",
+          "text": "She can open any lock in the world just by touching it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

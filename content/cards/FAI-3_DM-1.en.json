@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Doomer",
+  "tag": "FAI-3_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Around the prison, girls often stopped what they were doing to hold out to {WITCH_NAME} things she had never mentioned. For weeks her roommate had carried her own sketchbook everywhere, eaten alone and hardly spoken.",
+          "One afternoon a girl in the lounge saw the roommate stop drawing in the middle of a line, put down her sketchbook, take a sword off the wall and carry it out. That evening, girls who came to shower found her dead on the shower room floor with the sword in her chest, and everyone believed she had taken it there to kill herself.",
+          "At the trial, the girl who had laid out the body said she had found the roommate's hand closed, with thin cuts across the insides of the fingers, and no blood on the hilt. A girl who stabs herself grips the hilt, so the roommate must have held the blade to hand the hilt to someone. Only {WITCH_NAME}'s Magic made girls stop like that to hold something out, so the court turned to her.",
+          "On the afternoon the roommate died, unwilling to live for good with what her roommate thought of her, she had waited in the empty shower room and silently wished that her roommate would bring her the sword. The roommate came and held it out by the blade without wincing, and {WITCH_NAME} took the hilt and drove the blade into the roommate's chest.",
+          "When she was eleven, she met her father's new wife at a dinner where a bad tooth kept her from speaking. The woman told {WITCH_NAME}'s father that his daughter had turned against her, and for years she spoke to the girl only when she had to. In all that time, {WITCH_NAME} never asked the woman for anything.",
+          "In the prison, her roommate drew every evening in their cell and showed her each page. Then one evening, some weeks before the death, she silently wished for the roommate's drawing of her sister, and the roommate tore it out and held it out to her. A moment later the roommate took it back and said, \"Whatever you get from me now, I'll know your Magic took it.\""
+        ],
+        "epitaph": "Everything she wished for was held out to her, except one more chance.",
+        "epithet": "The Stepdaughter Who Never Asked",
+        "execution": [
+          "A stone statue of a kneeling woman rose from the execution stand, holding its huge hands out, palms up. She was laid in its open hands. Then the stone fingers folded over her, and the palms pressed together until they met."
+        ],
+        "magic": {
+          "name": "Unasked",
+          "text": "Whatever she silently wishes someone would give her, that person holds it out to her without being asked."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

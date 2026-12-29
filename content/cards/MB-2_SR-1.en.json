@@ -10,6 +10,30 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME} asked no one in the prison for anything. To reach a high shelf, she drew a chalk ladder on the wall, and it came off the wall as a real ladder.",
+          "The only girl she let sit beside her had grown up in the inn her own mother ran. Each evening that girl stayed behind in the shower room after the others had showered, washing everyone's clothes.",
+          "One night a girl found the innkeeper's daughter face down in her tub of washing water, dead, with her soap on the tiles by her foot. Everyone believed she had slipped on the soap, hit her head and fallen in.",
+          "The next evening, steam fogged the tile wall above her tub everywhere except the clear lines of a hammer that someone had drawn there with a finger. No one knew of any hammer in the prison, but they all knew what {WITCH_NAME}'s drawings did, so they believed she had made one there.",
+          "On the evening of the death, she had drawn a hammer in the steam on that wall, and it had come out of the steam as a real hammer, but her finger had left grease on the tile. She struck the innkeeper's daughter on the head with it, pushed her face into the tub, set the soap by her foot and dropped the hammer down the garbage chute.",
+          "Long before the prison, when she was a shepherd's daughter, she told only the woman who taught her to keep sheep that her heart was weak, and asked her to tell no one. The woman told the other shepherds, and from then on they drove her flock for her.",
+          "In the prison, the innkeeper's daughter found her out of breath one day, so {WITCH_NAME} told her about her heart and asked her, too, to tell no one. On the afternoon of the death, a girl took a stack of books from her arms and said, \"Not with your heart.\"",
+          "Earlier that day, while {WITCH_NAME} was away, the innkeeper's daughter had told the other girls about the weak heart so that someone would always carry things for {WITCH_NAME}, the way her own mother used to warn the staff at the inn about a sick guest."
+        ],
+        "epitaph": "She could draw anything she was missing, except one person who would keep her secret.",
+        "epithet": "The Shepherd's Daughter Who Asked No One",
+        "execution": [
+          "A tall blackboard rises from the execution stand, and she lies chained on her back at its foot. A giant chalk hand draws a millstone on the board above her, line by line. The millstone comes off the board as real stone and drops onto her chest, and a cloud of chalk dust slowly settles over it."
+        ],
+        "magic": {
+          "name": "Drawn to Life",
+          "text": "Anything she draws turns into the real thing, solid enough to pick up and use."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "Every evening {WITCH_NAME}'s roommate read aloud to a few girls in the library, and {WITCH_NAME}, who loved stories, sat beside her, following along on the page. Everyone knew about {WITCH_NAME}'s Magic: once, when a girl kept asking about her past, {WITCH_NAME} had pulled the memory of asking out of the girl's head as a glass bead.",
           "One evening the roommate went down to their cell for more books, and one of the listeners read in her place. Before lockup, a girl found the roommate dead at the foot of the stairs among scattered books. The listener said {WITCH_NAME} had never left her side, and the others believed the roommate had fallen with her arms full of books.",
           "At the trial, a girl found a message on the roommate's phone that the listener had sent that evening: \"She is coming to fetch you.\" The listener did not remember writing it. Only a memory taken out of her head could explain that, and taking memories was {WITCH_NAME}'s Magic.",

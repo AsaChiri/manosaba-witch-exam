@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Doomer",
+  "copingSub": "DM-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Doomer",
+  "tag": "ED-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One day in the lounge, a heavy metal shield fell from the wall toward a girl who had once been a midwife's apprentice. {WITCH_NAME} stepped under it and shut her eyes, and while the other girls watched, it struck her shoulder without leaving a mark. When the apprentice reached out to look at her shoulder, {WITCH_NAME} said, \"Nothing can hurt me.\" After that the two of them read side by side in the library every evening, and the apprentice never checked her again.",
+          "One evening a girl walked into the library and found the apprentice dead under a tall bookcase, with a step stool knocked over beside her. She was grey with dust from the top of the bookcase. The others believed she had reached too far from the stool and pulled the bookcase down on herself.",
+          "At the trial, a girl standing behind {WITCH_NAME} saw grey dust in the back of her hair, the same dust that lay on the fallen bookcase. That dust had only come down when the bookcase fell, so {WITCH_NAME} had been under it too. And they had all seen that she alone could come out from under a falling weight unhurt.",
+          "On the evening the apprentice died, {WITCH_NAME} had found her up on the step stool at the bookcase. She shut her eyes and pulled the bookcase down on them both, and it did not hurt her. Then she crawled out and brushed off what dust she could see on her clothes and hair.",
+          "Before she came to the prison, she had fallen sick at boarding school and written to her father every week asking him to come for her. Every Sunday she waited at the gate, and he never came.",
+          "Two days before the bookcase fell, she lay in her cell with a fever and wrote to the apprentice, \"I'm sick. Please come.\" The apprentice wrote back, \"Nothing can hurt you, remember?\" All the next day {WITCH_NAME} stood waiting at her cell door. The apprentice had only believed her, thought little of the fever, and never came."
+        ],
+        "epitaph": "She could brace for any blow, but never for hoping someone would come.",
+        "epithet": "The Shield No One Came For",
+        "execution": [
+          "A tall frame rises from the execution stand, a huge iron weight hanging from it on a rope, and she stands strapped beneath it. She shuts her eyes and braces. The weight hangs still above her for a long time. At last she opens her eyes and looks up, and the rope slips, and the iron drops onto her upturned face."
+        ],
+        "magic": {
+          "name": "Brace for Impact",
+          "text": "When she braces herself for a blow, the blow can't hurt her at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

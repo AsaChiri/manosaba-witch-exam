@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Fantasist",
+  "tag": "ABN-1_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had once watched {WITCH_NAME} write that her roommate wore a red ribbon, and one appeared in the roommate's hair. Later the roommate stopped wearing it, turned to the wall at night, and spent each evening alone in the library with tea and her notebook, never saying why.",
+          "One evening before lockup, a prisoner found her dead there by an empty cup, the notebook open at a note in her own writing: \"I am sorry I kept away from you and never told you why. I have taken the sleeping drug.\" The prisoners believed she had taken it herself.",
+          "At the trial, a prisoner felt the page under the note and found it smooth, though every page the roommate wrote on left grooves in the next. No hand had written the note. It had appeared, like the ribbon.",
+          "Earlier that evening in the dining hall, {WITCH_NAME} had poured the sleeping drug into her roommate's tea while the roommate looked away. Then she went to her cell and wrote that her roommate's notebook held a farewell note in the roommate's own writing.",
+          "Long before the prison, a nanny raised {WITCH_NAME} and told her a story each night about a land where only the two of them lived. One morning the nanny left without a word and went to work for the neighbors, and every day after that, {WITCH_NAME} saw her out walking with their child. In the prison, {WITCH_NAME} lived in that land more than anywhere else, and her roommate begged each night to hear about it, until the roommate gave the ribbon to another prisoner and would not say why. If {WITCH_NAME} wrote her roommate back to her, the roommate would say only what {WITCH_NAME} wrote, so she killed her roommate and kept her only in her land.",
+          "She never knew that, alone one night, her roommate had found a dark mark on her skin and, afraid of turning into a witch, had pressed the ribbon into another girl's hand so {WITCH_NAME} would keep away."
+        ],
+        "epitaph": "She could make any line come true but one: a goodbye someone chose to say to her.",
+        "epithet": "Keeper of a Land for Two",
+        "execution": [
+          "A giant iron pen rose over a flat iron sheet where she lay chained. It wrote line after line across the sheet, each line closer to her, and at the end of the last line it drove its sharp nib straight down into her chest."
+        ],
+        "magic": {
+          "name": "Written True",
+          "text": "Anything she writes down comes true, exactly as she wrote it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
