@@ -327,10 +327,16 @@
     },
     "ALN|Sovereign": {
       "coping": {
-        "auto": "SV-3"
+        "options": [
+          "SV-1",
+          "SV-3"
+        ]
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-5"
+        ]
       }
     },
     "ALN|Wall-of-Anger": {
