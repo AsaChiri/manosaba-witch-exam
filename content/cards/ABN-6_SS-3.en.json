@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Self-Soother",
+  "tag": "ABN-6_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day {WITCH_NAME} called birds and cats to her with her Magic, and the other prisoners often watched them come running. One girl sat with her every evening and let the birds walk up her arms.",
+          "In the recreation room, the projector stood on the front edge of a tall cupboard behind the back row. One evening a prisoner walked in and found the girl dead in her chair under the broken projector, with a cat in the room. The prisoners believed the cat had knocked the projector off the cupboard while she slept.",
+          "At the trial, a prisoner pointed out that the cat's muddy paw prints ran straight in from the door, over the broken glass, to the dead girl's chair. So the cat had come in only after the projector fell, and it had run straight to someone standing beside her, the way animals ran to {WITCH_NAME} when she called them.",
+          "She had stood on a chair behind her sleeping friend and shoved the projector off the cupboard onto her head. Then she opened the door, called a cat in the courtyard up a tree and over the upper railing, and shut it in the room.",
+          "Long before the prison, as a child, she had travelled with a circus. Her mother sometimes let her sit in her lap while painting her own face, and sometimes pushed her off. One evening her mother painted a star on her daughter's cheek like the one on her own, and the next evening pushed her off and never said why.",
+          "One day in the prison, her friend told her to stay away. {WITCH_NAME} asked what she had done wrong, and her friend said, \"Nothing.\" A week later her friend watched a film alone with her as if nothing had happened and fell asleep on her shoulder, and {WITCH_NAME} got up before she could be turned away again.",
+          "Her friend had been hiding a dark mark on her wrist, afraid it meant she was turning into a witch, and had sent {WITCH_NAME} away so as not to hurt her. By the night of the film, the mark had faded."
+        ],
+        "epitaph": "Every animal she called came back to her; she never thought a person might too.",
+        "epithet": "The Open Hand Nothing Stays In",
+        "execution": [
+          "Two tall poles rise from the execution stand with a thin rope stretched high between them, over a bed of upright iron spikes. She stands barefoot in the middle of the rope, and at the top of one pole hangs a cage of white doves, its door open. The court falls silent, and she calls the doves to her. They settle on her outstretched arms, more and more of them, until the rope sways under their weight. She tips off the rope, and the doves scatter upward as she drops onto the spikes."
+        ],
+        "magic": {
+          "name": "Beckoning",
+          "text": "She can call any animal, wild or tame, and it comes straight to her side."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

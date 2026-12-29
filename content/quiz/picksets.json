@@ -149,10 +149,16 @@
     },
     "ABN|Self-Soother": {
       "coping": {
-        "auto": "SS-2"
+        "options": [
+          "SS-2",
+          "SS-3"
+        ]
       },
       "origin": {
-        "auto": "ABN-1"
+        "options": [
+          "ABN-1",
+          "ABN-6"
+        ]
       }
     },
     "ABN|Thrill-Seeker": {

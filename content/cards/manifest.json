@@ -197,13 +197,16 @@
     },
     "ABN|Self-Soother": {
       "authoredTags": [
-        "ABN-1_SS-2"
+        "ABN-1_SS-2",
+        "ABN-6_SS-3"
       ],
       "coveredCoping": [
-        "SS-2"
+        "SS-2",
+        "SS-3"
       ],
       "coveredOrigin": [
-        "ABN-1"
+        "ABN-1",
+        "ABN-6"
       ],
       "family": "ABN",
       "style": "Self-Soother"
@@ -2200,6 +2203,19 @@
       "tag": "ABN-6_RU-4",
       "variants": 1
     },
+    "ABN-6_SS-3": {
+      "cell": "ABN|Self-Soother",
+      "copingSub": "SS-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ABN-6",
+      "tag": "ABN-6_SS-3",
+      "variants": 1
+    },
     "ABN-6_WA-1": {
       "cell": "ABN|Wall-of-Anger",
       "copingSub": "WA-1",
@@ -2861,7 +2877,7 @@
       ],
       "originSub": "DEF-3",
       "tag": "DEF-3_SV-1",
-      "variants": 1
+      "variants": 2
     },
     "DEF-3_WT-2": {
       "cell": "DEF|Watcher",
