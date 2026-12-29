@@ -29,6 +29,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "On the first day, {WITCH_NAME} used her Magic to force every girl to kneel. So they left her the sofa by the lounge fireplace and got no thanks. Each morning a former nursemaid braided a blossom from the library's unwilting cherry tree into {WITCH_NAME}'s hair and said, \"She means no harm.\"",
+          "Before breakfast one day, a girl found the nursemaid lying dead under that tree, below the branch she picked from, with a blossom in her hand and her neck broken.",
+          "At the trial, a girl looked under the dead girl's skirt: both stockings were torn at the knees, with crushed petals caught in them. A slip wouldn't have put her on both knees; something had forced her down, as {WITCH_NAME} had forced all the girls down.",
+          "That morning {WITCH_NAME} had forced the nursemaid to kneel on that branch and had left without being seen.",
+          "Years before, when {WITCH_NAME} was the chosen child of a shrine, the villagers had made way for her. When she was eight, she frowned at an old woman who was tugging at her sleeve, and the priestess told the crowd, \"Her frown cursed this woman.\"",
+          "The evening before the death, a girl wouldn't leave that sofa. {WITCH_NAME} frowned; the girl jumped up, tripped to her knees and cried, \"She forced me down!\" \"I didn't use my Magic,\" {WITCH_NAME} said, but the nursemaid had seen the girl kneel. \"I was wrong about you,\" the nursemaid said. \"Say sorry to her at breakfast, in front of us all.\"",
+          "Even so, the next morning the nursemaid had climbed the tree, and the blossom in her hand was {WITCH_NAME}'s."
+        ],
+        "epitaph": "Taught a frown could curse, she was never taught it could be forgiven.",
+        "epithet": "The Saint Who Must Not Frown",
+        "execution": [
+          "An iron statue of a kneeling old woman rose, three times a girl's height. Chained by the ankles, {WITCH_NAME} frowned up at it. Hands pressed together, it bowed to her, lower and lower, until its forehead pinned her to the floor. It never rose."
+        ],
+        "magic": {
+          "name": "Kneel",
+          "text": "She can force anyone to kneel before her."
+        }
+      },
+      "variant": 2
     }
   ]
 }
