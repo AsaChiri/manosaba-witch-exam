@@ -1,0 +1,31 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Punisher",
+  "tag": "ED-1_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening just before lockup, a girl found {WITCH_NAME}'s roommate dead at the foot of the basement stair. Girls in the dining hall had seen her go into the trial-court corridor, where that stair starts, and no one had gone in after her, so the prisoners believed she had slipped on the stair alone.",
+          "At the trial, a girl found fresh scratches under the dead girl's jaw, and skin under the dead girl's fingernails. A fall would not make a girl claw at her own jaw, but another girl had once clawed at her own jaw in the same way. She had walked past {WITCH_NAME}, who was sitting with a turned ankle, and could not take her eyes off {WITCH_NAME} until {WITCH_NAME} let her go and said, \"I'm sorry, I'm a nuisance.\"",
+          "That evening, {WITCH_NAME} had cut her palm deep on a broken cup in their cell and climbed the stair to find her roommate. At the top, she held out her bleeding hand as her roommate came from the dining hall. Her roommate turned her face away, said, \"Go to the medical room,\" and went past her down the stair. {WITCH_NAME} used her Magic to lock her roommate's eyes on the bleeding hand and did not let go. Her roommate pulled at her own jaw, fainted and fell down the stair. {WITCH_NAME} wrapped her hand, wiped her blood off the top step and walked down past the body to their cell.",
+          "Before she came to the prison, whenever she woke coughing and went to stand by her mother's bed, her mother turned over to face the wall. In the prison, on the day she turned her ankle, her roommate helped her and sat with her all evening; later, at the top of the stair, her roommate turned away, just as her mother had. But her roommate had turned from the blood, not from her: on the day a girl cut her own finger, her roommate had fainted at the sight of the blood."
+        ],
+        "epitaph": "All she ever wanted was someone who would look at her while it hurt.",
+        "epithet": "The Daughter Who Made Her Look",
+        "execution": [
+          "A great iron eye rises from the execution stand, its glass eyeball taller than a girl and its two iron lids wide open. She is strapped flat against the glass, over the dark pupil. The two iron lids close over her and shut tight."
+        ],
+        "magic": {
+          "name": "Look at Me",
+          "text": "She can make anyone unable to look away from her until she lets them go."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

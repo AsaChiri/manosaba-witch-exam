@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Catastrophizer",
+  "tag": "VC-8_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, {WITCH_NAME} and her roommate climbed the tree by the lake to watch a nest of chicks. Her Magic showed her which branches would break under a girl, so she tied a red thread to each one she could reach, and the two of them stepped only on unmarked ones. When another girl laughed at the threads and stood on a marked branch, it snapped under her.",
+          "One evening at dinner, the roommate said, \"A chick died of the sickness that killed my family's hens. I'll pull the nest down at dawn.\"",
+          "Soon after the cells opened the next morning, the girls found her dead on the rocks under the tree, beside a branch that had broken off near the nest. They had only ever seen threads on the low branches, and the nest sat high among thick leaves, so they believed a branch no one had marked had given way by chance as she climbed.",
+          "At the trial, a girl found a faint red ring on the bark of that branch, where dye from a damp thread had run into the wood. A thread had marked it as a branch that would break, and only {WITCH_NAME} had tied those threads. She had climbed the tree after dark the night before and untied the thread.",
+          "Long before the prison, when she was little, her parents gave away the puppy she had raised. \"It'll bite you one day,\" they told her. It had never bitten anyone.",
+          "After that dinner, she told her roommate that her Magic showed no one getting sick from the nest. \"I won't take the risk,\" her roommate said. So {WITCH_NAME} used her Magic to see every way she might stop her roommate, and in all but one, the nest came down. In that one, she saw herself untie the thread from the branch beside the nest, then saw her roommate step onto that branch and fall with it onto the rocks."
+        ],
+        "epitaph": "She could see where every choice would lead, and none of them led anywhere safe for her.",
+        "epithet": "The Girl Who Saw Every Fall",
+        "execution": [
+          "A great wooden spindle wound with red thread rises from the execution stand. The guards tie the loose ends of the thread around {WITCH_NAME}'s neck. The spindle begins to turn, winding the red thread back onto itself until it pulls tight."
+        ],
+        "magic": {
+          "name": "Phantom Paths",
+          "text": "She can foresee where any choice will lead before anyone makes it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
