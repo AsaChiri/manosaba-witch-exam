@@ -1307,13 +1307,15 @@
     },
     "FAI|Self-Punisher": {
       "authoredTags": [
-        "FAI-1_SP-1"
+        "FAI-1_SP-1",
+        "FAI-3_SP-1"
       ],
       "coveredCoping": [
         "SP-1"
       ],
       "coveredOrigin": [
-        "FAI-1"
+        "FAI-1",
+        "FAI-3"
       ],
       "family": "FAI",
       "style": "Self-Punisher"
@@ -4026,6 +4028,19 @@
       ],
       "originSub": "FAI-3",
       "tag": "FAI-3_RS-3",
+      "variants": 1
+    },
+    "FAI-3_SP-1": {
+      "cell": "FAI|Self-Punisher",
+      "copingSub": "SP-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-3",
+      "tag": "FAI-3_SP-1",
       "variants": 1
     },
     "FAI-3_SS-3": {

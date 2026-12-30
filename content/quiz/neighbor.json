@@ -989,10 +989,12 @@
   },
   "FAI|Self-Punisher": {
     "table": {
-      "FAI-1|SP-1": "FAI-1_SP-1"
+      "FAI-1|SP-1": "FAI-1_SP-1",
+      "FAI-3|SP-1": "FAI-3_SP-1"
     },
     "tiers": {
-      "FAI-1|SP-1": 0
+      "FAI-1|SP-1": 0,
+      "FAI-3|SP-1": 0
     }
   },
   "FAI|Self-Reliant": {
