@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Pleaser",
+  "copingSub": "PL-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Pleaser",
+  "tag": "ALN-5_PL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At dinner one day, a girl who had run away from a marriage her father chose refused another girl the last apple. Using her Magic, {WITCH_NAME} told the runaway she should give it up, and the runaway agreed at once. Then {WITCH_NAME} told the table that her Magic made anyone agree with her.",
+          "One night, as a film began in the recreation room, the runaway messaged a girl watching it to say she was coming up, and the girl answered with a photo from her seat. Later a girl found the runaway dead at the foot of the stairs in the entrance hall. The girl from the recreation room told everyone that {WITCH_NAME} had sat beside her on the sofa before the film began, so they believed the runaway had slipped on the stairs by herself while {WITCH_NAME} was already watching the film. Before the trial they tied a cloth over {WITCH_NAME}'s mouth so her Magic could not make the court agree with her, and she let them.",
+          "At the trial, a girl looked again at the dark photo on the runaway's phone and saw that the seat beside the sender was empty. Yet the sender still swore {WITCH_NAME} had been there, even though her own photo showed she had not, which was just what {WITCH_NAME}'s Magic made people do. In truth, as the runaway came up the stairs, {WITCH_NAME} pushed her back down from the top, then went into the dark recreation room and made the girl there agree that {WITCH_NAME} had sat beside her before the film began.",
+          "Back when {WITCH_NAME} was a child, a ferryman's daughter, she learned an old board game that no one else at home would play, so every evening she played both sides by herself. In the prison she took up whatever the other girls liked, but each evening she still played both sides alone in the lounge, on a board drawn on paper. Then one evening the runaway sat down across from her and asked to learn, and after that they played every evening.",
+          "A few evenings after the apple, the runaway told her she would not play again, because she could no longer tell whether she liked the game or only liked it because of the Magic. {WITCH_NAME} said she had never used her Magic on the runaway over the game.",
+          "The runaway answered that she would agree with that too."
+        ],
+        "epitaph": "Anyone could be made to agree with her, so no one could ever be sure they had chosen to sit down and play.",
+        "epithet": "The Girl Who Played Both Sides",
+        "execution": [
+          "A small game table rises, and in the chair on its far side sits a wooden girl with a heavy iron head. {WITCH_NAME} is strapped into the near chair, her head held low over the board drawn on the table. The wooden girl begins to nod, as if agreeing with every move, and with each nod its iron head swings lower over the board, until it comes down on the top of {WITCH_NAME}'s head, again and again."
+        ],
+        "magic": {
+          "name": "Forced Agreement",
+          "text": "She can make anyone at all agree with whatever she says."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

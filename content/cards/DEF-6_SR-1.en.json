@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Reliant",
+  "tag": "DEF-6_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} mended things for the other girls with her hands turned into a hammer or a saw. Another girl, the eldest of nine children, hugged every girl and sat beside {WITCH_NAME} at every meal.",
+          "One morning a girl found the eldest girl dead beside the courtyard fountain, with a dead branch and a garland of paper flowers lying across her. The girls believed the branch had broken off and hit her head as she hung the garland from it.",
+          "At the trial, a girl pointed out fine sawdust still caught in the grass under the tree. A branch that breaks leaves no sawdust, so someone had cut it, and the only saw anyone had seen was {WITCH_NAME}'s hand.",
+          "The evening before, she had struck the eldest girl on the head with her hand turned into a hammer, and the girl fell against the rim of the fountain. Then she climbed the tree, tied the garland to a dead branch above the body and cut the branch off with her hand as a saw. In the dark she crushed the cut ends with her hammer hand so they looked broken, and swept the sawdust off the grass.",
+          "Long before she came to the prison, she had grown up travelling in a circus with her parents and two brothers. Her parents had wanted a third son. After every show they hugged her brothers and the acrobats but only nodded to her, and they never told her why.",
+          "On the afternoon before the death, she found the girls laughing over paper flowers in the courtyard and offered to cut their string with her hand turned into scissors. The eldest girl hugged the girl beside her and said, \"Not you. Go inside.\"",
+          "That evening she found the eldest girl alone by the tree with the garland and asked, \"Why not me?\" The eldest girl said, \"Go in, you'll spoil it.\"",
+          "The eldest girl had got all the other girls to make those flowers with her in secret, so they could give {WITCH_NAME} a garland on her birthday."
+        ],
+        "epitaph": "Her hands could become any tool, but none of them could find what in her was so hard to love.",
+        "epithet": "The Daughter Who Only Got a Nod",
+        "execution": [
+          "A tall wooden wheel painted like a circus target rose from the execution stand, with a wooden knife thrower standing before it. Iron cuffs locked her hands and feet to the wheel, and the wheel began to spin. The knife thrower threw its knives one after another, and every knife struck her."
+        ],
+        "magic": {
+          "name": "Tool Hands",
+          "text": "She can turn her hands into any tool she wants, like a hammer, saw or scissors."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

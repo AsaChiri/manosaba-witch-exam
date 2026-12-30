@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Self-Soother",
+  "tag": "POW-2_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} always had a puzzle on the go: she would touch a teacup, it would fall apart into jigsaw pieces, and she would fit it back together whole.",
+          "One morning, when the cells opened, a prisoner looked through a barred door and saw the girl in the cell next to {WITCH_NAME}'s lying dead on the floor below the upper bunk she slept in, her head bleeding. No one could have got into a cell locked all night, so the prisoners believed she had fallen from her bunk in her sleep.",
+          "At the trial, a prisoner brought out a small stone shaped like a jigsaw piece that she had found under that bunk bed, and pointed to a hole of the same shape right through the wall behind the bed. {WITCH_NAME}'s cell lay on the other side of that wall, and her Magic turned things into jigsaw pieces, so the wall must have been broken apart and fitted back together.",
+          "The night before the body was found, she had touched a large stone in that wall, and it fell to pieces. She crawled through and pulled the sleeping girl head first off the upper bunk. Then, in the dark, she fitted the wall back together, all but one piece, which had rolled under the bed.",
+          "Long before the prison, her mother had chosen everything she wore and did, but each morning the mother held out two closed hands and let her daughter pick one and wear the ribbon inside. Then one morning the daughter pried open the other hand too, and it held the same ribbon.",
+          "In the prison, the girl next door, a street conjurer's daughter, did card tricks for the prisoners with cards she had drawn herself. Each evening she held out two face-down cards, {WITCH_NAME} picked one, and the two of them spent the evening as it said.",
+          "On the evening before the body was found, just after {WITCH_NAME} picked, the conjurer's daughter dropped the other card face up. Both cards said \"library.\" {WITCH_NAME} went back to her cell without a word.",
+          "That afternoon, the conjurer's daughter had left a drawing of the two of them on a library table, with a note: \"For you to break into a puzzle.\""
+        ],
+        "epitaph": "The only choice ever made for her out of love waited in the library, unbroken.",
+        "epithet": "The Girl Who Was Allowed to Choose",
+        "execution": [
+          "A wide, low iron box rose from the execution stand, open at the top, with a thousand jigsaw pieces scattered across its floor. {WITCH_NAME} was set inside on her knees, and a heavy iron lid began to sink from above. She fitted the pieces together faster and faster as the lid came lower. She pressed her palm against the lid, and it stayed whole. The lid pressed her down flat onto the half-finished puzzle."
+        ],
+        "magic": {
+          "name": "Jigsaw Touch",
+          "text": "Whatever she touches falls apart into jigsaw pieces that fit back together good as new."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

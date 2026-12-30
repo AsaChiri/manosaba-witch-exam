@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Catastrophizer",
+  "tag": "ABN-1_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Another girl sparred with {WITCH_NAME} using pool cues in the recreation room, and a red mark showed on {WITCH_NAME}'s arm before each stroke, so she blocked most of them. After that the two sparred every afternoon and sat every evening on the lounge sofa under a heavy shield hung high on the wall, and the other girl threw her head back whenever she laughed.",
+          "One afternoon the other girl took the shield down, laughed as she showed the rest of the girls how to hold it, and hung it back up while {WITCH_NAME} watched from the doorway. After dinner a crash brought the others running, and they found the girl dead under the shield and {WITCH_NAME} at the fireplace, saying she had gone to warm her hands. They believed the girl had hung it badly and knocked it down on herself laughing.",
+          "But when they lifted the shield, threads torn from {WITCH_NAME}'s shawl lay pinned under its rim on the seat beside the body, and no girl sitting there could have come away unhurt without seeing the blow coming.",
+          "That day before dinner, alone in the lounge, {WITCH_NAME} had set the shield on the very tip of its hook. After dinner she told a story to make the other girl laugh, and when the laugh began, a red mark showed on her shoulder and she sprang away, the fringe of her shawl trailing. The other girl threw her head back, and the shield fell rim first onto her head.",
+          "As a child she had lived on a riverboat, and every evening a girl swam out from the bank to sit with her. One evening that girl stayed on the bank playing with other children and never swam out again or said why, and every evening after, {WITCH_NAME} watched her from the deck.",
+          "A few days before the shield fell, the other girl began to say only \"Not today\" whenever {WITCH_NAME} took down the cues, and each time {WITCH_NAME} put them back. The day before the first \"Not today\", in the shower room, the other girl had touched the bruises on {WITCH_NAME}'s arms while {WITCH_NAME} said, as always, that they didn't hurt."
+        ],
+        "epitaph": "Her skin warned her of every blow, but never of a kindness.",
+        "epithet": "The Girl Left on the Deck",
+        "execution": [
+          "{WITCH_NAME} is chained to an iron post, and a ring of iron crossbows rises around her with the post at its center, every one of them aimed at her. Red marks bloom all over her body, one for each bolt, and she looks down and counts them. Every crossbow fires at once, and each bolt lands on its mark."
+        ],
+        "magic": {
+          "name": "Bruise Before the Blow",
+          "text": "Any hurt about to reach her shows up first as a red mark on her skin."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
