@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Self-Punisher",
+  "tag": "FAI-3_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, a barber's daughter, cut the girls' hair; {WITCH_NAME} swept up beside her, and the roommate promised to teach her to cut hair. Once, when a girl stared at the scar on {WITCH_NAME}'s hand, {WITCH_NAME} said, \"I have an ugly scar,\" and it vanished. The roommate could not sleep, so each night she took a sleeping drug pill from a bottle by her pillow, and another whenever she woke.",
+          "One morning, as the cells opened, {WITCH_NAME} called the others to her cell, where the roommate lay dead in her bunk, the bottle empty. They believed she had taken too many pills, half asleep in the dark.",
+          "At the trial, a girl holding the roommate's hand found dried blood under the roommate's nails, though the roommate had no cut. Every girl showed her hands and arms, and none had a scratch. Someone's scratches had vanished, as the scar had, and only {WITCH_NAME} had been locked in with the roommate that night.",
+          "The night before the roommate was found, {WITCH_NAME} had pressed her own pillow over the sleeping roommate's face. As she died, the roommate clawed her killer's wrists; {WITCH_NAME} said, \"The scratches on my wrists,\" and they were gone. She wiped the dead girl's fingers with a handkerchief, hid the leftover pills in her shoe, and that morning threw both down the garbage chute.",
+          "Years earlier, her mother had been the village midwife. The first time she took her daughter to a birth, the girl fainted at the blood, and after that her mother took a neighbour's daughter, though {WITCH_NAME} asked again and again to go.",
+          "The day before the death, the roommate let {WITCH_NAME} cut a girl's fringe for the first time, and {WITCH_NAME}'s shaking hand cut it crooked. She said, \"My hands shake,\" and they steadied, but the roommate had already taken the scissors and finished it. The next day the roommate gave her comb to that girl and told {WITCH_NAME} she needn't help any more.",
+          "{WITCH_NAME} never heard what the roommate had told that girl: that {WITCH_NAME} had looked so frightened that the roommate would never ask her to cut again."
+        ],
+        "epitaph": "She could unsay every flaw but the one moment someone had already seen.",
+        "epithet": "Her Own First Accuser",
+        "execution": [
+          "A pair of scissors taller than a person rises from the execution stand, open, with its points upward. {WITCH_NAME} is strapped upright between the two blades. She says, \"I killed her,\" and nothing about her vanishes. The blades close across her waist with a single snip."
+        ],
+        "magic": {
+          "name": "Said Away",
+          "text": "Whatever is wrong with her disappears as soon as she says it out loud."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

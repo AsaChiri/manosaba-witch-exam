@@ -926,7 +926,10 @@
         "auto": "SP-1"
       },
       "origin": {
-        "auto": "FAI-1"
+        "options": [
+          "FAI-1",
+          "FAI-3"
+        ]
       }
     },
     "FAI|Self-Reliant": {
