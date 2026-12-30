@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Thrill-Seeker",
+  "copingSub": "TS-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Thrill-Seeker",
+  "tag": "ALN-1_TS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, a girl who had grown up gathering wild honey climbed the tallest tree in the forest. One morning, another girl found her dead at its foot, the bark still wet with dew. Everyone knew about {WITCH_NAME}'s Magic, but her roommate had watched her sleep in their cell all morning with nothing touching her, so the girls believed the honey gatherer had slipped on the wet bark.",
+          "At the trial, the girl who found her said there had been a faint print of braided cord on the dead girl's cheek. Nothing in the forest was braided, but {WITCH_NAME}'s cuffs were, and she had slept on one that morning.",
+          "As soon as the cells opened, she had taken the sleeping drug, lain down and used her Magic on the honey gatherer. In her sleep she rolled her cheek onto her cuff. High in the tree, the honey gatherer fell asleep too, with the braid pressing into her own cheek, and a few minutes later she slumped and fell.",
+          "Long before the prison, when {WITCH_NAME} was eleven, she moved from the city to a mining town and spent a year trying to make friends with the girls there. They took everything she said for boasting, she never got their jokes, and in the end they told her to keep away, so she climbed the crumbling slag heaps alone, where only the danger felt real.",
+          "In the prison, she climbed that tall tree beside the honey gatherer every morning. The night before the death, she held her hand over the lounge fire, and the honey gatherer said, \"I wish I knew what you feel.\" So {WITCH_NAME} used her Magic on her friend and pressed her own forearm to the fire grate, and both their forearms blistered in front of the girls in the lounge. When the two were alone, the honey gatherer said, \"You wanted me to burn,\" and told her she would warn the others at breakfast. {WITCH_NAME} tried to explain, but her words had never been able to undo something like that, and the honey gatherer walked off with her blistered arm held to her chest."
+        ],
+        "epitaph": "She shared every pain she ever felt, and still no one knew what she meant.",
+        "epithet": "Pain for a Mother Tongue",
+        "execution": [
+          "A giant iron stethoscope rose from the execution stand, and beneath its bell she lay on her back, strapped to a narrow doctor's couch. The heavy bell came down and settled on her chest. She cried out, and the bell only pressed harder, bearing down with all its weight until her chest gave way beneath it."
+        ],
+        "magic": {
+          "name": "Shared Flesh",
+          "text": "She can make whatever happens to her own body happen to someone else's body too."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

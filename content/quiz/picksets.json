@@ -345,6 +345,14 @@
         ]
       }
     },
+    "ALN|Thrill-Seeker": {
+      "coping": {
+        "auto": "TS-1"
+      },
+      "origin": {
+        "auto": "ALN-1"
+      }
+    },
     "ALN|Wall-of-Anger": {
       "coping": {
         "options": [
@@ -1341,7 +1349,6 @@
     "ALN|Perfectionist": "ALN|Ritualist",
     "ALN|Ruminator": "ALN|Doomer",
     "ALN|Striker": "ALN|Wall-of-Anger",
-    "ALN|Thrill-Seeker": "ALN|Self-Soother",
     "ALN|Trickster": "ALN|Wall-of-Anger",
     "ALN|Watcher": "ALN|Ritualist",
     "DEF|Clinger": "DEF|Caretaker",
