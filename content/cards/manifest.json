@@ -1849,13 +1849,15 @@
     },
     "VC|Depender": {
       "authoredTags": [
-        "VC-1_DP-2"
+        "VC-1_DP-2",
+        "VC-8_DP-2"
       ],
       "coveredCoping": [
         "DP-2"
       ],
       "coveredOrigin": [
-        "VC-1"
+        "VC-1",
+        "VC-8"
       ],
       "family": "VC",
       "style": "Depender"
@@ -4988,6 +4990,19 @@
       ],
       "originSub": "VC-8",
       "tag": "VC-8_CL-3",
+      "variants": 1
+    },
+    "VC-8_DP-2": {
+      "cell": "VC|Depender",
+      "copingSub": "DP-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-8",
+      "tag": "VC-8_DP-2",
       "variants": 1
     },
     "VC-8_RI-1": {

@@ -1292,7 +1292,10 @@
         "auto": "DP-2"
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-8"
+        ]
       }
     },
     "VC|Detacher": {

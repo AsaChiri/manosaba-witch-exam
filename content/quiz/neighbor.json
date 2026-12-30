@@ -1371,10 +1371,12 @@
   },
   "VC|Depender": {
     "table": {
-      "VC-1|DP-2": "VC-1_DP-2"
+      "VC-1|DP-2": "VC-1_DP-2",
+      "VC-8|DP-2": "VC-8_DP-2"
     },
     "tiers": {
-      "VC-1|DP-2": 0
+      "VC-1|DP-2": 0,
+      "VC-8|DP-2": 0
     }
   },
   "VC|Detacher": {
