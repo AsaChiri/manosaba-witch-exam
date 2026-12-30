@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Trickster",
+  "tag": "MB-2_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In {WITCH_NAME}'s first week, a homesick girl asked her for a happy memory, and {WITCH_NAME} gave the girl the memory of a day the two of them had spent at the seaside, a day that never happened.",
+          "Weeks later, at the start of evening free time, the other girls saw {WITCH_NAME} walk out to the lake with her roommate. From supper until lockup she watched a film with most of them. At breakfast the next morning she said her roommate had not come back to their cell, and the girls went out and found the roommate dead in the water at the lake's edge, with a cut on her head. The homesick girl said the roommate had called her during the film to say she was still by the lake. So they believed the roommate had slipped on the bank after that call, hit her head on a stone and drowned.",
+          "At the trial, the homesick girl opened the list of calls on her phone to show the call, but there was no call from that evening. She remembered a call that was never made, and unlike the seaside day, she had never asked for it. Only {WITCH_NAME}'s Magic had ever made a girl remember something that never happened.",
+          "The roommate had died before the film began. By the lake, {WITCH_NAME} struck her on the head with a stone, and the roommate fell into the water. The next morning, {WITCH_NAME}, who had only ever used her phone as a light, made the homesick girl remember that call.",
+          "Years earlier, when {WITCH_NAME} was twelve, she had told only her best friend that her father, a lamplighter, had not drowned but had been hanged, and asked her to tell no one. Within a week the friend had told the other girls, and from then on they all knew.",
+          "In the prison, in the weeks after the seaside day, {WITCH_NAME} made each of the other girls remember a kindness from her that had never happened. Then her roommate told her a secret of her own, so {WITCH_NAME} told the roommate, and no one else, what she had done, and asked her to tell no one. A week later, on the day of the walk to the lake, the roommate said she would tell the others at the next breakfast. {WITCH_NAME} begged her not to, but the roommate only said, \"This way, they can like you as you really are.\""
+        ],
+        "epitaph": "Every girl kept a memory of her kindness, and not one of them knew who she was.",
+        "epithet": "The Friend in Everyone's Memory",
+        "execution": [
+          "A tall iron street lamp rises from the execution stand. {WITCH_NAME} stands locked inside its glass lantern, in full view of the spectators. A long lamplighter's pole, a small flame at its tip, reaches up and opens the gas tap at her feet. The flame lights the gas, and fire fills the lantern around her."
+        ],
+        "magic": {
+          "name": "False Memories",
+          "text": "She can plant a false memory in anyone's mind, and they believe it really happened."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

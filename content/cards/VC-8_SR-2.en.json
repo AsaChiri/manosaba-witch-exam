@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Self-Reliant",
+  "tag": "VC-8_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When some girls tied {WITCH_NAME}'s wrists in a game, she used her Magic to slip out of the knot and left it still tied. Every morning she and a friend braided each other's hair.",
+          "One morning, girls passing the friend's cell saw her lying dead on the floor below her upper bunk, alone in the cell. The cell had been locked all night with no one else in it, so the girls believed she had fallen from her bunk in her sleep.",
+          "At the trial, a girl going through the dead girl's phone found a photo of {WITCH_NAME} on the lower bunk of that cell, taken an hour after the cells were locked. So {WITCH_NAME} had been locked in there for the night, yet by morning she had got out through a locked door, and she was the only one anyone had ever seen slip out of anything that held her.",
+          "She had gone into the cell just before the cells were locked, when no one was in the corridor. Later that night she pulled her sleeping friend off the upper bunk head first onto the floor, and the friend never moved again. Then she slipped out between the bars of the locked door and kept out of the guards' sight until the cells opened in the morning.",
+          "When she was a child, her mother had woken her every night to sit at the window until dawn and watch the dam above their village, which never broke. On that last evening, the friend, who had slept badly since her roommate died, asked {WITCH_NAME} to sleep on the lower bunk of her cell, and once they were inside, asked her to stay awake every night and watch the door. An hour later, the friend, thinking {WITCH_NAME} had dozed off, quietly took a photo of her lying there to tease her with in the morning."
+        ],
+        "epitaph": "She could slip free of anything, yet she was still waiting for someone to come.",
+        "epithet": "The Watcher No One Came For",
+        "execution": [
+          "A tall iron post rises from the execution stand, with a bed of iron spikes around its foot. She hangs from the top by chains around her wrists, and no one comes to take her down. At last she slips out of the chains, and they swing empty as she falls onto the spikes."
+        ],
+        "magic": {
+          "name": "Slip Free",
+          "text": "She can slip out of anything that holds her, whether knots, chains or locked bars."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
