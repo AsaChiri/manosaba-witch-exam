@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Perfectionist",
+  "tag": "FAI-3_PF-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl saw {WITCH_NAME} fail, she made that girl forget her, and the others watched the girl greet her as a stranger. Her roommate, who plaited {WITCH_NAME}'s hair every morning and grew a seedling on their cell window, was the one girl she never made forget her.",
+          "One evening at dinner, she made a girl forget her, the girl who sat drawing on the stairs to the second floor every evening, and the others watched that girl stare at her as if she were a stranger. Later that evening, a girl going upstairs found the roommate dead in the second-floor hall; the roommate had hit her head on the upper railing. The girl from the stairs said no one but the roommate had passed her since dinner, so the others believed the roommate had fallen alone.",
+          "At the trial, the girl from the stairs showed her drawings from that evening, and among them was a sketch she did not remember drawing: a girl in {WITCH_NAME}'s clothes, seen from behind, going up the stairs. The girl from the stairs could only have forgotten a girl she had drawn that same evening if someone had made her forget afterward, and making someone forget was {WITCH_NAME}'s Magic.",
+          "{WITCH_NAME} had followed the roommate up and asked once more to try again. When the roommate said no, {WITCH_NAME} shoved her into the railing, and on her way back down the stairs, {WITCH_NAME} made the girl on the stairs forget her again.",
+          "Back when she was nine, she let slip the first secret her older sister had ever told her. Her sister said, \"You can't keep anything,\" and never told her anything again.",
+          "In the prison, weeks before the death, the roommate lay in the medical room and asked her to water the seedling, but she forgot, and it wilted. The roommate saved it and had the girl from the stairs water it instead, though {WITCH_NAME} asked every week to try again. At dinner that last evening she asked once more, and the roommate, with the girl from the stairs beside her, said, \"No, she does it now.\"",
+          "The roommate had passed it on only because she was afraid of falling ill again. On their window, the seedling was still green."
+        ],
+        "epitaph": "She could take herself out of anyone's memory, but never change anyone's mind.",
+        "epithet": "The Rubbed-Out Name",
+        "execution": [
+          "A wooden stamp as wide as a table rose on an iron frame, its flat face wet with black ink. Beneath it, iron bands held her on her back on a white sheet of paper. The stamp dropped and pressed her flat into the page. When it lifted, a black square was printed where she had lain."
+        ],
+        "magic": {
+          "name": "Clean Slate",
+          "text": "She can make anyone forget her, as if the two of them had never met."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

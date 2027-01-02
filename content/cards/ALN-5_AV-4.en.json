@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avoider",
+  "tag": "ALN-5_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl who sat at {WITCH_NAME}'s table in the library brought her into a game of hide-and-seek the girls played, where the seeker could only stare at the fireplace until {WITCH_NAME} let her go. So that she would not have to hide, {WITCH_NAME} told them, \"My Magic only holds while I watch.\"",
+          "At the next game, the girl hid in the shower room as always, and the seeker, once let go, found her there strangled with a towel. The seeker had been held the whole game, so the prisoners believed {WITCH_NAME} had stood watching her and a hider had done it.",
+          "At the trial, a prisoner found a bird bone in the dead girl's hair. Only {WITCH_NAME} carried such bones. And since the seeker had been held all along, {WITCH_NAME}'s Magic must not have needed her to watch.",
+          "She had left the seeker staring at the fireplace, gone to the shower room and strangled the girl, and a bone had slipped from her pocket as she bent down. Then she went back and let the seeker go.",
+          "As a child, she had built skeletons from dead birds, and whenever she held one out at supper, her family looked away until she put it away.",
+          "In the prison she built them again at that table in the library, and the girl asked her the name of each bone. When the girl asked to help, {WITCH_NAME} was sure the girl too would turn away one day, so she put away her box of bones and worked in her cell instead.",
+          "One evening, after the games had begun, she set a finished skeleton in front of the girl, and the girl turned her eyes away.",
+          "Ever since {WITCH_NAME} had put the box away, the girl had looked away whenever a bone came out, so as not to drive {WITCH_NAME} off again. That evening she kept her eyes on the shelves."
+        ],
+        "epitaph": "She could hold any eyes on what she loved, but never make them want to stay.",
+        "epithet": "The Keeper of Bones Nobody Would Look At",
+        "execution": [
+          "A bird skull of white iron, longer than {WITCH_NAME} is tall, rises from the execution stand with its beak open. She is laid along its lower half, and the upper half comes down and shuts."
+        ],
+        "magic": {
+          "name": "Captive Gaze",
+          "text": "She can lock anyone's eyes on whatever she shows them until she lets go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

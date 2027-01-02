@@ -1,0 +1,31 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-7",
+  "style": "Ruminator",
+  "tag": "ABN-7_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter evening, {WITCH_NAME} ran up from the frozen lake crying, \"The ice broke!\" The prisoners found her friend drowned in a hole far out on the ice. The friend's footprints ran out to it, past where the girls usually slid, and {WITCH_NAME}'s footprints stopped at the shore. Weeks before, her friend had made her a snow rabbit, and when it melted, {WITCH_NAME} turned it back in front of everyone. So they begged her to turn her friend back to the way she was. \"My Magic can't bring back the dead,\" she said, and they believed the ice had simply given way.",
+          "At the trial, the girl who had pulled out the body said the edge of the hole was smooth, with no cracks and no broken ice. Ice that breaks under a girl cracks, so this ice had not broken. It had turned back into water, and only {WITCH_NAME} was known to turn things back. Her friend had run far out, and {WITCH_NAME}, standing on the shore, had turned the ice under her friend back into water. She had never seen ice break, so she didn't know it cracks.",
+          "Back when she was small, her mother promised to fetch her from school every afternoon. Again and again her mother forgot, and she stood alone at the gate until dark. Each time her mother came at last, said sorry, and promised it would never happen again.",
+          "In the prison, her friend called for her every evening and slid on the lake, while {WITCH_NAME}, who came from a warm country, watched from the shore. Then one evening her friend went to the lake with other girls and forgot her, and {WITCH_NAME} waited in her cell until lockup. The next evening her friend came to the bars and said, \"I'm sorry. It will never happen again.\" Sure she would be forgotten again anyway, she decided to be the last thing her friend ever remembered."
+        ],
+        "epitaph": "For once, she was the last thing someone thought of.",
+        "epithet": "The Girl Left Waiting at the Gate",
+        "execution": [
+          "A tall hourglass rose around her and closed her inside its lower half. Sand began to pour down on her from above. She raised her hands to turn the sand back, and nothing happened. The sand rose past her chest and closed over her face."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can turn anything back to the way it was at any earlier moment."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

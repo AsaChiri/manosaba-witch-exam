@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-12",
+  "style": "Performer",
+  "tag": "DEF-12_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the dining hall, {WITCH_NAME} touched the girls' spoons and turned them into red roses, and the girls stayed at the table and laughed. Her roommate always sat beside her and laughed the most. One evening {WITCH_NAME} took a sketchbook from her roommate's lap and turned it into a dove, meaning to turn it back, but the dove flew up to the top of the cupboard. The girls laughed and left for the shower room.",
+          "A little later {WITCH_NAME} came into the shower room alone and said her roommate had told her to go away. Later still, a girl went back to the dining hall and found the roommate dead on the floor beside a fallen chair, with the dove still sitting on the cupboard. The girls believed the roommate had climbed after the dove and fallen.",
+          "But the girls who lifted her body found crushed red rose petals beneath it. No girl had seen a rose in the dining hall except the ones {WITCH_NAME} had made, and every one of those had become a spoon again. So these roses had been lying there when the roommate fell, and only {WITCH_NAME} had stayed behind.",
+          "After the others left, the roommate had stood on a chair to reach the dove, and {WITCH_NAME} had held the chair steady. Then she touched the chair and turned it into red roses, and the roommate fell and struck her head on the corner of the table. {WITCH_NAME} turned the roses back into a chair, laid it next to the girl, and went to the shower room.",
+          "Years before, the grandmother who raised {WITCH_NAME} slipped while carrying a tray of fresh bread, and {WITCH_NAME}, who was nine, laughed. Her grandmother told her, \"There is no heart in you, and no one will ever stay with a heartless girl.\"",
+          "In the dining hall that evening, just before {WITCH_NAME} touched the chair, her roommate looked down at her from it and said, \"You would hurt anyone for a laugh. There is no heart in you.\"",
+          "Every night in their cell, the roommate had bent over that sketchbook and drawn her little brother's face, so that she would not forget it."
+        ],
+        "epitaph": "She could change anything she touched, except the heart she was told she lacked.",
+        "epithet": "The Jester With No Heart",
+        "execution": [
+          "A brick bread oven rose from the execution stand, its fire already burning. She lay tied to a baker's paddle in front of its open mouth. The paddle slid her slowly inside, and the flames closed over her. Then the oven's iron door swung shut."
+        ],
+        "magic": {
+          "name": "Changing Touch",
+          "text": "She can turn anything she touches into anything else she wants, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

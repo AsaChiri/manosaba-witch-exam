@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-5",
+  "style": "Depender",
+  "tag": "POW-5_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners often saw a blind girl walk without her cane, describing everything around her while her roommate, {WITCH_NAME}, followed a step behind. At other times the blind girl went alone, tapping her cane.",
+          "One afternoon a prisoner on her way to the cells found the blind girl dead at the foot of the basement stair, her cane lying unfolded by her hand. Everyone believed she had gone down alone and missed a step.",
+          "But when the prisoners lifted her, a wet tea leaf was stuck to the cheek she had lain on. She had been carrying tea, yet no teapot or cup lay on the stair, so someone had taken them away. Carrying a tray of tea down a stair takes both hands, so she could not have been holding her cane. She had been using {WITCH_NAME}'s eyes to walk, with {WITCH_NAME} on the step behind her.",
+          "On that stair {WITCH_NAME} pushed her in the back. The blind girl fell face down to the bottom and died, and the tea spilled down the steps. {WITCH_NAME} unfolded the cane and laid it by the blind girl's hand, wiped the steps with her handkerchief and carried the tray back to the dining hall.",
+          "Years before, as a thin, pale child, {WITCH_NAME} had sat at her mother's bread stall and learned every price by watching. \"You'll faint,\" her mother told her, and for years never let her serve a customer, so she grew up doing only what she was told.",
+          "In the prison she shared a cell with the blind girl, who had woven baskets by touch since childhood and did every task herself. With her Magic, {WITCH_NAME} let the blind girl see everything she saw, and the blind girl told her where to look and where to walk.",
+          "On the afternoon of the death, in the empty dining hall, she told the blind girl, \"I'll carry the tea down myself.\" It was the first thing she had ever asked to do.",
+          "At the top of the stair, the blind girl felt through the Magic that {WITCH_NAME}'s hands were shaking and took the tray from her. \"You'll fall,\" the blind girl said. \"Just give me your eyes.\" Then she started down, the tray in both hands."
+        ],
+        "epitaph": "Her hands chose only once, and they pushed.",
+        "epithet": "Hands Kept From the Counter",
+        "execution": [
+          "A tall glass case rises around {WITCH_NAME} from the execution stand, and soft white cotton wool pours in from above. It piles up around her legs, then her chest, holding her still, until it rises over her mouth and nose. The case fills to the top with white."
+        ],
+        "magic": {
+          "name": "Shared Senses",
+          "text": "She can let anyone she chooses see, hear and feel everything she does, wherever they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

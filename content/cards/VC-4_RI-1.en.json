@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-4",
+  "style": "Ritualist",
+  "tag": "VC-4_RI-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening before lockup, girls heading down to the cells found her roommate dead at the foot of the basement stair, her slippers still wet from the shower. Everyone believed she had slipped on the stair, and they carried her up to the medical room.",
+          "At the trial the girls passed round the wool gloves from the dead girl's pocket, and when the gloves reached {WITCH_NAME}, they slid away from her across the table. Then the girls carried the body toward her, and it slid out of their arms away from her too. They had seen that slide before, every time they pushed a hot teapot her way. So she had banished her roommate, gloves and all, and a girl banished at the top of the stair would slide off the step and fall. After her shower, the roommate had stood at the top of the stair down to the cells, and {WITCH_NAME} had banished her. The roommate slid away from her off the top step and fell to the bottom.",
+          "Long before the prison, {WITCH_NAME} had grown up in a peat cutter's house on a moor, where a fire burned slowly in the peat underground. Her family had nowhere else to go, and every time the fire died down, it crept back and came up through their floor at night.",
+          "In the prison she pressed her hand to the floor beside her bunk again and again every night before she slept. Her roommate could make anything she touched hot with her Magic, and she used it to warm the other girls' tea. {WITCH_NAME} asked her never to use it in their cell, and her roommate promised.",
+          "One cold night the roommate saw her shivering in her sleep and warmed the floor under her bunk. {WITCH_NAME} woke to find the floor hot and the edge of her blanket scorched, and she decided that her roommate's heat would be gone for good only if her roommate died.",
+          "On the evening she died, before her shower, the roommate had tucked her own wool gloves into her pocket to give to {WITCH_NAME}, so she could keep warm without any Magic at all."
+        ],
+        "epitaph": "The gloves meant to keep her warm could never come to her again.",
+        "epithet": "The Peat Cutter's Daughter Who Never Believed the Fire Was Out",
+        "execution": [
+          "A round iron plate rises from the execution stand with her chained to it by the ankles, and coals glow beneath it. The coals go dark, and she crouches and presses her palm to the plate again and again until it is cold. The coals glow again, hotter than before, then go dark, and again she touches the plate until it is cold. The last time, the coals stay lit. The plate turns red under her, and she falls onto it."
+        ],
+        "magic": {
+          "name": "Banishment",
+          "text": "She can banish anything away from her for good, and it can never come back to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

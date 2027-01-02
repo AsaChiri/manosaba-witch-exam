@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Performer",
+  "tag": "ED-2_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} sang to the other prisoners many times a day. Her roommate, a quiet bookbinder's daughter, sewed small notebooks for the girls, and when {WITCH_NAME} sang to her without Magic, she put her sewing down and listened. Every evening the roommate sewed alone in the library and ate an apple there.",
+          "One evening a girl found her dead on the library floor near the door, beside a bitten apple. Everyone believed she had choked on it alone.",
+          "At the trial, a girl found that the roommate's phone held a recording of every song {WITCH_NAME} had sung to her, and that the last recording had started that evening. On it the song was faint, the roommate sang along with her mouth full of apple and choked, and the song went on until she was silent. A choking girl coughs, but {WITCH_NAME}'s Magic had kept the roommate singing instead. That evening, beside the library door, {WITCH_NAME} had sung without Magic until she heard her roommate bite the apple, then with Magic until her roommate's voice stopped.",
+          "When {WITCH_NAME} was ten, she made up a song for the older sister who was raising her and began to sing it while her sister ironed. Without looking up, her sister put a coin in her hand and told her to go buy herself some sweets.",
+          "In the prison, the day before her roommate died, she made up a song for her and began singing it to her without Magic. Before the first verse ended, the roommate put a sewn notebook into her hand and said, \"Stop singing. Write to me in this instead.\"",
+          "She never knew her roommate had heard her voice cracking from singing all day."
+        ],
+        "epitaph": "All she wanted was one listener who stayed until the end of the song.",
+        "epithet": "The Unheard Singer",
+        "execution": [
+          "A wooden stage with a heavy red curtain rose from the execution stand. {WITCH_NAME} stood alone at the front in a bright light and sang, and none of the spectators sang with her. Before her song ended, the curtain dropped, and an iron bar along its bottom came down on her head."
+        ],
+        "magic": {
+          "name": "Chorus",
+          "text": "Whenever she sings, everyone who can hear her sings along with her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
