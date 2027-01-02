@@ -227,7 +227,8 @@
       "coping": {
         "options": [
           "AV-1",
-          "AV-2"
+          "AV-2",
+          "AV-3"
         ]
       },
       "origin": {
@@ -1167,6 +1168,14 @@
         "auto": "MB-2"
       }
     },
+    "MB|Perfectionist": {
+      "coping": {
+        "auto": "PF-3"
+      },
+      "origin": {
+        "auto": "MB-10"
+      }
+    },
     "MB|Performer": {
       "coping": {
         "auto": "P-2"
@@ -1599,8 +1608,7 @@
     "MB|Clinger": "MB|Caretaker",
     "MB|Depender": "MB|Caretaker",
     "MB|Fantasist": "MB|Performer",
-    "MB|Perfectionist": "MB|Watcher",
-    "MB|Ritualist": "MB|Watcher",
+    "MB|Ritualist": "MB|Perfectionist",
     "MB|Ruminator": "MB|Doomer",
     "MB|Self-Soother": "MB|Detacher",
     "MB|Sovereign": "MB|Performer",

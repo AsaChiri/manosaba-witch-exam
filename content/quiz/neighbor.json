@@ -229,18 +229,24 @@
     "table": {
       "ALN-10|AV-1": "ALN-10_AV-2",
       "ALN-10|AV-2": "ALN-10_AV-2",
+      "ALN-10|AV-3": "ALN-10_AV-2",
       "ALN-1|AV-1": "ALN-1_AV-1",
       "ALN-1|AV-2": "ALN-1_AV-2",
+      "ALN-1|AV-3": "ALN-1_AV-3",
       "ALN-5|AV-1": "ALN-5_AV-1",
-      "ALN-5|AV-2": "ALN-5_AV-1"
+      "ALN-5|AV-2": "ALN-5_AV-1",
+      "ALN-5|AV-3": "ALN-5_AV-1"
     },
     "tiers": {
       "ALN-10|AV-1": 1,
       "ALN-10|AV-2": 0,
+      "ALN-10|AV-3": 1,
       "ALN-1|AV-1": 0,
       "ALN-1|AV-2": 0,
+      "ALN-1|AV-3": 0,
       "ALN-5|AV-1": 0,
-      "ALN-5|AV-2": 1
+      "ALN-5|AV-2": 1,
+      "ALN-5|AV-3": 1
     }
   },
   "ALN|Caretaker": {
@@ -1245,6 +1251,14 @@
       "MB-2|DM-3": 0
     }
   },
+  "MB|Perfectionist": {
+    "table": {
+      "MB-10|PF-3": "MB-10_PF-3"
+    },
+    "tiers": {
+      "MB-10|PF-3": 0
+    }
+  },
   "MB|Performer": {
     "table": {
       "MB-6|P-2": "MB-6_P-2"
@@ -1561,13 +1575,13 @@
   },
   "VC|Doomer": {
     "table": {
-      "VC-1|DM-1": "VC-1_DM-3",
+      "VC-1|DM-1": "VC-1_DM-1",
       "VC-1|DM-3": "VC-1_DM-3",
       "VC-2|DM-1": "VC-2_DM-1",
       "VC-2|DM-3": "VC-2_DM-1"
     },
     "tiers": {
-      "VC-1|DM-1": 1,
+      "VC-1|DM-1": 0,
       "VC-1|DM-3": 0,
       "VC-2|DM-1": 0,
       "VC-2|DM-3": 1
