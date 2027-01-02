@@ -30,6 +30,28 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "On {WITCH_NAME}'s first day, a girl couldn't undo the knot in her bootlace, and {WITCH_NAME} rotted the lace through with her Magic while the prisoners watched.",
+          "Later, that girl was found dead under the courtyard tree, with its low branch lying broken across her chest, and the prisoners believed the branch had snapped under her weight.",
+          "At the trial, a prisoner showed that the broken end was black and crumbled at a touch. The prisoners were sure that a branch in leaf, which had held the girl every afternoon, couldn't have rotted through by itself. The dead girl had also told them that {WITCH_NAME} had once said she hoped that branch would rot, and had asked them to keep {WITCH_NAME} away from the tree. So the court decided {WITCH_NAME} had rotted the branch to kill the girl.",
+          "But one evening two days before the death, after it had rained, {WITCH_NAME} had seen from across the courtyard that there were mushrooms where the branch met the trunk. By morning they were gone, and she knew the branch was rotten inside. She told no one, sure the girl would say she had rotted it, and at the trial she said only that she had wished it would rot.",
+          "When she was eight, her father carved a wooden horse for her little brother's birthday, and she said she hoped woodworm would eat it. Her father put the horse on a high shelf and told the family she couldn't be trusted near her brother's things. After that she never asked anyone to trust her, sure the answer would be no.",
+          "In the prison, the girl with the bootlace was the only one who sat with her, and every afternoon she sat under the tree while the girl swung from its low branch. One afternoon, after waiting hours for the girl to come down, she said, \"I hope this branch rots.\" The girl jumped down, called her spiteful, and told her never to come near the tree again."
+        ],
+        "epitaph": "No one ever told her that a wish is not a deed.",
+        "epithet": "The Wish on the High Shelf",
+        "execution": [
+          "A tall wooden shelf rose, with a carved wooden horse the size of a cart horse standing on top. She lay chained to the floor beneath it. The shelf's legs turned black and crumbled away, and the horse fell onto her chest."
+        ],
+        "magic": {
+          "name": "Rot",
+          "text": "She can make anything she chooses rot and fall apart."
+        }
+      },
+      "variant": 2
     }
   ]
 }

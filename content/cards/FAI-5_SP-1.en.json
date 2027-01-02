@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Self-Punisher",
+  "tag": "FAI-5_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} wrote poems in her sketchbook and called each one poor before anyone read it. Her roommate, a bookbinder's daughter, copied them into a stitched notebook and read them aloud in the lounge to prove they were good. When a girl began to mock one, the girl's mouth moved with no sound, and after that no girl could fault the poems aloud.",
+          "One morning {WITCH_NAME} ran down to the incinerator room shouting for help, and the girls who came found her roommate dead in the incinerator among loose pages of poems. The others believed someone had pushed the roommate down the garbage chute, sure that no girl would fall into it by herself.",
+          "At the trial, a girl laid those pages against the torn edges in {WITCH_NAME}'s sketchbook. The pages had gone down the chute with her roommate, so whoever tore them out had been there when she fell. Before anyone could say it, {WITCH_NAME} admitted tearing them out and standing at the chute, and the others decided she had pushed her roommate.",
+          "In fact, she had dropped the pages into the chute while her roommate begged her to stop, and her roommate leaned in to catch the last of them and fell. She said only that the death was her fault, because saying more meant telling what her roommate had written.",
+          "Years before, when she was a child, her teacher read her poems aloud to the whole school, but once they were no better than her classmates', the teacher handed them back unread and told the class she had been praised too young.",
+          "The evening before the fall, in their cell, her roommate started to talk about {WITCH_NAME}'s newest poem, but her mouth moved with no sound. The roommate only wanted to help {WITCH_NAME} make the poem better, and no one could tell {WITCH_NAME} aloud what was wrong with it, so the roommate wrote under her copy, \"This one is not as good as your old ones,\" and held it out to {WITCH_NAME}."
+        ],
+        "epitaph": "She could silence every voice against her except her own.",
+        "epithet": "The Prodigy Who Passed Her Own Sentence",
+        "execution": [
+          "A tall iron writing desk rose from the execution stand, a huge sheet of paper spread across its top, and she lay strapped on her back across the page. Above her hung a giant iron pen with a sharp steel nib. It came down and drew one hard line across the paper, straight through her chest."
+        ],
+        "magic": {
+          "name": "No Word Against Her",
+          "text": "No one can say a word against her; anyone who tries is struck silent."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
