@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Doomer",
+  "tag": "ALN-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls first asked about her Magic, {WITCH_NAME} cut the tape on a box and made it whole again as they watched.",
+          "Weeks later, a girl found the friend {WITCH_NAME} sat with every day dead in the flower field, with an empty bottle of sleeping drug by her hand. The girls broke the seal on the letter the dead girl had written to her sister the night before. Its one page ended: \"Forgive me, I can't go on like this.\" They believed she had taken her own life.",
+          "At the trial, a girl found faint backwards writing on the back of that page and read it from a flipped photo on her phone: \"But I'll keep going for you. Tomorrow I'll pick you the first poppies.\" The writing had come off a second page while the ink was still wet, and that page was gone. Yet the seal had been whole, just as they had seen {WITCH_NAME} leave the tape.",
+          "On her friend's last morning, {WITCH_NAME} had slipped the second page out with her Magic and sealed the letter again. That evening she gave her friend tea with the sleeping drug stirred in, and left the empty bottle by her hand.",
+          "When she was twelve, she had been sent to a boarding school halfway through the school year, and for two years the girls in her dormitory passed sealed notes every night, but never one to her.",
+          "In the prison, her friend had been the first to sit beside her, and the two sat together every day after that. Each night her friend wrote to her sister, sealed the letter at once and kept it. When {WITCH_NAME} asked to read one, her friend said they were only for her sister. So she opened each one with her Magic and sealed it again, but none of them ever mentioned her. She never knew that the letters were a promise between the sisters.",
+          "Then one morning she read in the letter from the night before: \"You are the only one I have.\""
+        ],
+        "epitaph": "She opened every seal kept from her, and never once found her own name inside.",
+        "epithet": "The Girl No Letter Was Ever Written To",
+        "execution": [
+          "A flat table rose with a sheet of paper as wide as a bed on it, and she lay strapped down in the middle of the sheet. The four sides of the sheet folded over her one by one to form an envelope. A pot tipped over and poured red wax onto the flap above her chest, and a giant brass seal came down into it and pressed until the envelope lay flat."
+        ],
+        "magic": {
+          "name": "Unbroken Seal",
+          "text": "She can open anything sealed and close it again without leaving a trace."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

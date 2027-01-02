@@ -1,0 +1,36 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Reliant",
+  "tag": "MB-2_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once in the lounge, a girl repeated what {WITCH_NAME} had said about her own town, so {WITCH_NAME} drew a ribbon of words from the girl's ear, and the girl forgot they had ever talked.",
+          "A midwife's daughter from another cell, who stood up for any girl the others gossiped about, sat beside {WITCH_NAME} at every meal for months. Then {WITCH_NAME} stopped speaking to her, and for two days the girl was seen crying.",
+          "Before lockup on the third day, a girl walked into the medical room, where the midwife's daughter took her sleeping drug each evening, and found her dead on the bed beside the empty bottle. Everyone believed the midwife's daughter had drunk it all herself, heartbroken over {WITCH_NAME}.",
+          "At the trial, the dead girl's roommate saw that she had answered a two-minute call from the dead girl that last evening, but she remembered none of it, just like the girl in the lounge.",
+          "That evening, the midwife's daughter had called her roommate from the medical room to say {WITCH_NAME} was coming to talk. When {WITCH_NAME} came, the girl told her that the roommate knew, and while the girl looked away, {WITCH_NAME} poured the rest of the sleeping drug into the girl's cup. Later, the roommate lay facing the wall while {WITCH_NAME} drew those words out of her ear.",
+          "Before she came to the prison, at a convent school, she had told only the nun who looked after her that her father was the hangman of her town. The nun promised to keep quiet, and within a week every girl knew. She never believed a promise again.",
+          "Months into those meals, she told the midwife's daughter the same thing, though the girl had never asked about her past; she begged the girl to tell no one, and for once she left the words where they were.",
+          "When girls in the group chat wrote that she must be hiding something, the midwife's daughter replied that her father had been a hangman. {WITCH_NAME} read as far as \"hangman.\"",
+          "Below it, the midwife's daughter had written that people had shunned her for it, and asked them all to leave her alone."
+        ],
+        "epitaph": "She could take back every word anyone heard, but never the one she trusted to a friend.",
+        "epithet": "The Hangman's Daughter Who Told Once",
+        "execution": [
+          "A tall wooden gallows rose from the execution stand, its noose a long ribbon of written words. The ribbon looped itself around her neck as she stood on the trapdoor. It whispered over and over that her father was the hangman. Then the trapdoor fell open, and the whispering stopped."
+        ],
+        "magic": {
+          "name": "Ear Ribbon",
+          "text": "She can pull spoken words back out of a listener's ear, and the listener forgets them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

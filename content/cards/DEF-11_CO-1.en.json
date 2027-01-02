@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-11",
+  "style": "Concealer",
+  "tag": "DEF-11_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first day, the other girls stared at the birthmark on her cheek, so {WITCH_NAME} changed her face to a plain one and told them her Magic could change only her face.",
+          "One evening before lockup, she asked a girl whose roommate had died to let her sleep in that girl's cell, while {WITCH_NAME}'s roommate cried, \"She won't even speak to me.\" At lockup the guards locked her in with that girl and left her roommate alone in her own cell. In the morning her roommate was found hanging from the upper bunk by her own hair ribbon, and since no one could have got into a locked cell, the others believed she had hanged herself.",
+          "At the trial, the girl she had slept beside held up grey cat hairs she had found caught on the lower bars of her door that morning, and the others found the same hairs on the lower bars of the dead girl's door. There was no cat in the prison, so a girl had turned into one, and only {WITCH_NAME} was known to change her shape. That night she had become a cat, slipped through the bars of both doors, turned back, strangled her sleeping roommate with the hair ribbon and tied it to the upper bunk.",
+          "Long before the prison, her mother, a photographer, painted the birthmark out of every picture of her that hung in the shop window, and when she asked for just one with it left in, her mother said no one wanted to look at that.",
+          "Weeks before that night, her roommate, who had dressed brides, brushed {WITCH_NAME}'s hair every evening and was the only girl she let touch her. Each night in their dark cell she let her own face come back, and one morning her roommate woke first and saw the birthmark. That evening her roommate held out a box of powder and said, \"With this, you never have to use your Magic to hide it again.\" She turned away without a word.",
+          "Her roommate, who had only meant that {WITCH_NAME} could stop wearing a stranger's face, stood there with the open box held out and the hairbrush still in her other hand."
+        ],
+        "epitaph": "She could take any shape in the world, and never once the one she was born with.",
+        "epithet": "The Girl Painted Out of Her Own Pictures",
+        "execution": [
+          "A narrow glass case rose from the execution stand with her inside it, and a giant magnifying glass rose in front of it. A bright lamp behind the magnifying glass lit up, and the glass gathered the lamp's light into one small white-hot spot that landed on her cheek, right on her birthmark, and stayed there until her skin began to smoke. She changed her face, then became a cat, then a plain grey shape, and each time the glass turned until the spot found her again. It stayed on her until she stopped changing."
+        ],
+        "magic": {
+          "name": "Shapeshifting",
+          "text": "She can shapeshift into anything she chooses, whether a person, an animal or a thing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

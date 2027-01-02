@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Trickster",
+  "copingSub": "TR-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Trickster",
+  "tag": "FAI-2_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever the other prisoners asked, {WITCH_NAME} would throw her voice into an empty doorway for them.",
+          "One evening she came up alone from the cells to the dining hall and sat down with the others. A while later, a girl's scream rang out from the stairs down to the cells. They all ran to the stairs and found {WITCH_NAME}'s roommate lying dead at the bottom. Everyone believed the roommate had screamed as she fell, while {WITCH_NAME} sat right there among them.",
+          "At the trial, the girl who had knelt by the body said the blood under the roommate's head had already gone dark and dry at the edge. Spilled blood takes a long while to dry, so the roommate had fallen long before anyone heard the scream. That scream had come from stairs where there was no living girl, just like the voice in those empty doorways.",
+          "In truth, {WITCH_NAME} had climbed the stairs from the cells just ahead of her roommate, turned round near the top and shoved her back down. She saw the roommate lying still at the bottom, with no blood showing yet, and went on into the dining hall. A while after she sat down, she threw a wordless scream onto the empty stairs.",
+          "Long before the prison, when she was growing up, she had been in the same class as her twin sister, who always came top. The day she brought home her first ninety, her mother asked what her sister had got, heard it was a hundred, and put the paper away without signing it.",
+          "In the prison, {WITCH_NAME} drew pictures and showed them to no one but her roommate. At supper two evenings before the scream, the roommate laid {WITCH_NAME}'s drawing of the fountain beside her own and asked the others which was better. They chose the roommate's, and {WITCH_NAME} said nothing.",
+          "The roommate had set the two drawings side by side because she was sure {WITCH_NAME}'s was the better one."
+        ],
+        "epitaph": "She only ever wanted to be looked at once, with no one standing beside her.",
+        "epithet": "The Unsigned Ninety",
+        "execution": [
+          "A tall iron balance rises from the execution stand, with a row of spikes fixed above one of its two pans. {WITCH_NAME} is strapped flat in the pan beneath the spikes. Into the other pan goes a single sheet of paper marked one hundred. The pan with the paper sinks, and hers swings up into the spikes."
+        ],
+        "magic": {
+          "name": "Thrown Voice",
+          "text": "She can throw her voice so it seems to come from any spot she picks."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

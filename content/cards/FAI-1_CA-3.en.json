@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Catastrophizer",
+  "tag": "FAI-1_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day, a girl who made up riddles climbed the unwilting cherry tree in the library to pick a blossom for luck. One evening she did not come to supper, and the prisoners found her dead under the tree, her head broken and a cherry blossom in her hand. They believed she had let go of the branch to pick it and fallen.",
+          "At the trial, a girl played the dead girl's last voice memo. The dead girl could not write, so she made up her riddles alone, saying them out loud into her phone. At the start of this memo she was alone, but its last words were \"Guess who else is up here?\" and then \"By 'who else' I meant no one else is here but you.\"",
+          "Everyone remembered the day a girl told {WITCH_NAME}, \"It's fine,\" and then went on, \"By 'It's fine' I meant I'm angry you took my seat.\" So {WITCH_NAME} had been in the library with the dead girl.",
+          "On the afternoon of the death, {WITCH_NAME} had gone up to the library and found the girl high in the cherry tree. When the girl called down her question, {WITCH_NAME} used her Magic on her, then climbed up and pushed her off the branch.",
+          "Long before the prison, when she was a little girl, {WITCH_NAME} solved the riddles in her father's riddle book every night, but when she won a riddle contest, her father told the neighbors she had guessed right by luck.",
+          "In the prison, the girl told her a new riddle every evening. She guessed every one, and the girl said no one had ever guessed her riddles before.",
+          "On the morning of the death, she guessed the girl's hardest riddle, and the girl cried, \"You lucky thing! I'll tell everyone at supper.\" She used her Magic, and the girl said, \"I meant you guessed it by luck, and I want everyone to hear how lucky you are.\" She asked her not to tell. The girl laughed and said she would tell them anyway: her grandmother had taught her that luck was the best gift a girl could have."
+        ],
+        "epitaph": "She could draw the meaning out of any word, but never learned that when that girl said \"lucky,\" she meant \"loved.\"",
+        "epithet": "The Lucky Guess",
+        "execution": [
+          "A stone sphinx rises from the execution stand and crouches with its front paws stretched out across the trial court. {WITCH_NAME} stands between its stone paws, facing it. The sphinx lowers its head and opens its stone mouth wide above her, waiting. Then the stone jaws come down and close over her, and the sphinx is still again."
+        ],
+        "magic": {
+          "name": "Plain Meaning",
+          "text": "She can make anyone say out loud exactly what they meant by what they just said."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

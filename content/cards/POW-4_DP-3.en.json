@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-4",
+  "style": "Depender",
+  "tag": "POW-4_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a farrier's daughter who could mend anything with her hands. Whenever her roommate was busy, {WITCH_NAME} made a double of her to fix whatever had broken, and each double faded away once the job was done. Every evening, her roommate walked out to the lake in her hobnailed boots.",
+          "One evening a girl walking by the lake found the roommate lying dead with her head on a bloodied stone, and the only boot prints in the soft mud were the roommate's own. The prisoners believed she had slipped and struck her head.",
+          "At the trial, a girl pointed out a second trail of the roommate's boot prints, running out to the body with none coming back. No girl could cross that mud without leaving prints, and no one else owned those boots, so whatever made that trail must have been a copy of the roommate that vanished where it stood: a double. Only {WITCH_NAME} had ever made one of her.",
+          "On the evening of the death, once her roommate had left, she had made a double and told it to push the real girl down by the lake. The double walked out after her, shoved her so that her head hit a stone, and faded.",
+          "Long before the prison, when she was little, her mother did every task for her before she could even start it. The first time she tried kneading bread, her mother took the dough out of her hands and said, \"Let me, you'll only spoil it.\"",
+          "A few days before her roommate died, she sat bending a spoon into a ring with her own hands, to give to her roommate as a present. Her roommate took the spoon from her, said, \"Let me, you'll only snap it,\" bent it into a ring and slipped it onto her own finger. That night, she decided her roommate had to die."
+        ],
+        "epitaph": "All her life, her hands waited for someone to let them try.",
+        "epithet": "Empty Hands",
+        "execution": [
+          "An iron bread oven rises from the execution stand. Guards push {WITCH_NAME} inside and shut the door, and a latch on its inner side hangs within easy reach. She calls on her Magic, but no double appears. The oven heats until its iron walls glow red. She shouts for someone to open the door, but her hands never touch the latch. The heat blisters her skin, and her skin browns into a crust like a loaf left in too long."
+        ],
+        "magic": {
+          "name": "Summon a Double",
+          "text": "She can make a double of anyone, and the double does whatever she tells it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Striker",
+  "tag": "DEF-1_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} smiled at everyone, and the others asked her into every game. To make them laugh, she made apples explode in a bowl from across the dining hall.",
+          "A quiet girl read alone every afternoon under a courtyard tree, beneath a dead branch. One afternoon the prisoners heard a loud crack and found her dead under the branch. They believed the branch had broken off by itself.",
+          "At the trial, a prisoner found a bird's nest torn to shreds on the bark above the stub of the branch, and some of the nest's down in a hole on the underside of the fallen branch, near its broken end. A snapped branch would have carried the nest down, so the branch must have burst off the trunk and flung the nest up. {WITCH_NAME}'s Magic made things burst from a distance, as the apples had shown.",
+          "That afternoon, from the second-floor hall, she had made the branch explode at the trunk, and it fell on the quiet girl's head.",
+          "Long before she came to the prison, a couple had adopted her from a children's home and praised her smile to every visitor. When she cried and shouted at dinner one evening, they drove her back the next week.",
+          "In the prison she cried alone every evening in the soundproof shower room. One evening the quiet girl found her there and stayed until her tears stopped.",
+          "The day before the branch fell, the quiet girl said that at dinner the next day she would tell everyone about the crying. {WITCH_NAME} begged her not to. The quiet girl said her own sister had smiled for everyone and cried only in front of her, and in the end had killed herself.",
+          "That night {WITCH_NAME} decided the quiet girl would not live to see that dinner."
+        ],
+        "epitaph": "She killed the one girl who wanted her tears, to keep on smiling.",
+        "epithet": "The Smile Worn for Everyone",
+        "execution": [
+          "A jack-in-the-box rises, taller than a girl and painted all over with smiling faces. She stands strapped to the spring inside as the lid shuts over her head. The crank turns by itself and plays a cheerful tune. On the last note the lid flies open, and the spring flings her head-first into the high stone ceiling."
+        ],
+        "magic": {
+          "name": "Burst",
+          "text": "She can make anything explode in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
