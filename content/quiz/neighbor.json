@@ -1165,6 +1165,14 @@
       "FAI-3|WA-1": 0
     }
   },
+  "FAI|Watcher": {
+    "table": {
+      "FAI-1|WT-3": "FAI-1_WT-3"
+    },
+    "tiers": {
+      "FAI-1|WT-3": 0
+    }
+  },
   "MB|Avenger": {
     "table": {
       "MB-2|AG-1": "MB-2_AG-1",
