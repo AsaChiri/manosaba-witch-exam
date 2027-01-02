@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-5",
+  "style": "Watcher",
+  "tag": "MB-5_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners knew that whenever a girl was kind to {WITCH_NAME}, {WITCH_NAME} made a faint picture show up in that girl's hands and watched the girl's face.",
+          "One evening every girl but {WITCH_NAME}'s roommate went up to the recreation room for a film, while the roommate stayed behind to knit in the cell they shared. In the dark, faint pictures of things the girls wanted kept appearing in their hands. After the film, {WITCH_NAME} went down with a few of the girls and found her roommate dead on the floor under the upper bunk, tangled in wool. Everyone believed she had fallen while knitting alone.",
+          "At the trial, one girl looked again at a photo she had taken by the light of her phone, showing a picture in her friend's hands, and saw {WITCH_NAME}'s empty seat behind it. {WITCH_NAME} had been sending those pictures from outside the room, without seeing anyone, while she went down to the cell and pulled her roommate off the upper bunk onto the floor.",
+          "Years before, as a child, she had minded the neighbours' babies for a year and saved her pay in a bank book in her own name. Her father, who seldom spoke gently to her, brushed her hair one day, called her his good girl and asked to keep the book safe for her. He spent the money on a new engine for his boat and told her that this was how a father looked after his daughter.",
+          "In the prison, she spent weeks knitting a blanket from her own old sweaters, until her fingers bled. Her roommate saw her bleeding fingers and offered to finish the blanket. {WITCH_NAME} used her Magic, the girls in the lounge saw a faint blanket in the roommate's hands, and {WITCH_NAME} told her no.",
+          "That night {WITCH_NAME} woke and saw her roommate up on her own bunk, knitting the blanket by the light of her phone, the way the roommate had once sat up for the six younger brothers and sisters she had raised."
+        ],
+        "epitaph": "Not every hand that reaches for you is reaching to take.",
+        "epithet": "The Good Daughter's Empty Bank Book",
+        "execution": [
+          "A tall wooden loom rose from the execution stand, its grey wool threads stretched tight from top to bottom. The guards stood her between the threads. The shuttle flew back and forth around her, weaving cloth over her feet and up her legs, then over her arms and chest, pulling tighter with every pass. It crossed her mouth and eyes, and the loom wove on until only a still grey shape stood among the threads."
+        ],
+        "magic": {
+          "name": "Open Hands",
+          "text": "She can make whatever someone wants appear as a see-through picture in their hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

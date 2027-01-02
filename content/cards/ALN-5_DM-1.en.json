@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Doomer",
+  "tag": "ALN-5_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "That night, prisoners going down to their cells found a girl with a weak heart dead, without a wound, halfway up the stairs. They had once seen her sit down on those same stairs, out of breath, and they believed her heart had given out as she climbed.",
+          "At the trial, it came out that a girl who had fetched a blanket from her cell to cover the body had found the dead girl's notebook lying open, with a pen on it. In it was a note to {WITCH_NAME} about supper the night before, and it stopped in the middle of a word. If she had simply got up to climb the stairs, she would have finished the word. And everyone remembered how {WITCH_NAME}, wanting someone to play pool with, had made a girl stop talking mid-word and come play beside her.",
+          "That evening, {WITCH_NAME} had been dancing alone in the incinerator room, and with her Magic she pulled the girl away from her note to dance beside her. {WITCH_NAME} danced faster and faster and kept going after the girl began to gasp, until the girl fell and did not move. Then, unseen, she carried the girl to the stairs and laid her down halfway up them.",
+          "Long before, as a child, she had learned a dance from some dancers at a summer fair and practiced it alone every evening. When she finally danced it for her family, her father and brothers laughed and stamped around the floor copying her.",
+          "In the prison she danced alone in the incinerator room every afternoon, until one day the girl with the weak heart watched without laughing and asked to learn. After that the two danced there together, doing only the slow steps because of the girl's heart.",
+          "Then, at supper the night before the death, a prisoner asked where the two went every afternoon. The girl, who often made everyone laugh, stood up and showed everyone the dance, stumbling on purpose, and the whole table laughed. {WITCH_NAME} walked out. Once she had gone, the girl told the others, \"She dances beautifully. She should dance for you.\""
+        ],
+        "epitaph": "All her life she wanted someone to dance with, and she never once asked.",
+        "epithet": "The Dancer in the Empty Room",
+        "execution": [
+          "An iron dancer rises from the execution stand, its arms held open. The arms close around her and turn her in a waltz, faster and faster, until her feet leave the floor. Then they draw tighter, pressing her chest against its iron chest."
+        ],
+        "magic": {
+          "name": "Partner",
+          "text": "She can make anyone drop what they're doing and come join in whatever she's doing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

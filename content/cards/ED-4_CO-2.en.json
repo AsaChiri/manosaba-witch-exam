@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Concealer",
+  "tag": "ED-4_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME}'s closest friend climbed a tall oak in the courtyard to watch birds, and she always said the old tree was hollow. Once, when her friend asked about her Magic, {WITCH_NAME} emptied an apple, and the girls cut it open and found only its peel.",
+          "One afternoon the oak broke at its base as her friend was climbing it, and she was found dead beneath it. The fallen trunk was hollow, as she had always said, and the prisoners believed the old oak had given way under her.",
+          "At the trial, a prisoner pointed out a hole high in the trunk that opened onto the empty hollow, with no nest in it or on the ground nearby. Her friend's phone held a photo of a bird's nest inside that hole, taken from the upper branches the afternoon before she died. Rot does not make a nest disappear from a hole in a tree, so something had emptied the whole trunk, nest and all, and left the bark in one piece. Only {WITCH_NAME} had been seen to do that, with the apple. That afternoon, just before her friend came to climb, she had hollowed out the oak.",
+          "Back when she was eleven, she had left a letter on her parents' pillows saying she was angry and frightened all the time. The next morning they hugged her and baked her favorite cake, and no one ever spoke of the letter.",
+          "Earlier that season, she wrote pages saying that behind her smile she was angry and frightened all the time, hid them in a book she had hollowed out, and gave the book to her friend. Her friend read them alone and put them back, and the next morning she hugged {WITCH_NAME} and braided flowers into her hair, saying nothing of the pages. For days {WITCH_NAME} stayed close to her. But in her friend's family, people had always comforted one another by doing things for each other, never by talking, so each day her friend only brought more flowers, and never asked."
+        ],
+        "epitaph": "All she wanted was for someone to look inside and ask.",
+        "epithet": "The Smile No One Opened",
+        "execution": [
+          "A hollow white porcelain statue of {WITCH_NAME}, smiling, rises in the trial court, its front standing open like a cupboard door. Guards stand her inside its empty back half, and the front swings shut and closes tight over her face and chest. Outside, the statue smiles on, just as it did when it rose."
+        ],
+        "magic": {
+          "name": "Hollowing",
+          "text": "She can empty out the inside of anything while leaving its outside exactly as it was."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

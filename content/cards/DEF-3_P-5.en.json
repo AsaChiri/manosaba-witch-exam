@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Performer",
+  "tag": "DEF-3_P-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} smiled at everyone, and the friend who braided her long white hair every morning called her the kindest girl in the prison. Once, when her friend dropped her books on the stairs, {WITCH_NAME} called her double out of a window to snatch them up, and she told the watching girls it did only what she told it.",
+          "One evening her friend took a shower during supper while {WITCH_NAME} ate with everyone else. After supper a girl went into the shower room and found {WITCH_NAME}'s friend dead on the wet floor, her head cut open on a basin, and everyone believed the friend had slipped and struck her head.",
+          "At the trial, that girl held up a few long white hairs she had taken from around the dead girl's fingers, where they had caught after the friend had washed. Only {WITCH_NAME} had white hair, and she had sat at supper the whole time, so the one in the shower room with her friend was her double.",
+          "Before supper she had called it out of her hand mirror, knowing it would act on her hidden wish to keep her friend quiet. It knocked her friend's head against a basin, her friend grabbed at its hair as she fell, and then it walked off into the shower room mirror.",
+          "Years before, when she was eight, she stuck her tongue out behind a wriggling boy in the chair at her father's barber shop, and he saw it in the mirror. Her father stood her in front of the mirror and made her tell the waiting men that she had hurt the boy.",
+          "On the day of the death, alone with her friend in the library, she called out her double to carry her friend's books. It said, \"I hate you pulling my hair every morning,\" and pushed her friend down. She begged her friend to keep quiet, but her friend said, \"The others have to hear at breakfast that it acts out what you hide, and they'll hear it either from you or from me.\""
+        ],
+        "epitaph": "Only in the mirror was she ever allowed to be unkind.",
+        "epithet": "The Smile in Every Mirror",
+        "execution": [
+          "A tall barber's chair stood in front of a mirror in an iron frame. Iron straps held {WITCH_NAME} in the chair, facing her smiling reflection. Then the reflection stopped smiling. It climbed out of the mirror with an open razor in its hand and drew the razor across her throat."
+        ],
+        "magic": {
+          "name": "Hidden Twin",
+          "text": "She can call her reflection out of glass as a living double that acts out her hidden feelings."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

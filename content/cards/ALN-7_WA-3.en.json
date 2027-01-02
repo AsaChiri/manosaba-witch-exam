@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-7_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning a girl raised in a billiard hall practiced alone in the recreation room, bent low behind her cue, driving the ball hard off the far cushion and straight back. One morning, one of the two girls she played pool with in the evenings found her dead beside the pool table, her cue under her and the cue ball on the floor. The prisoners believed the ball had jumped back off the cushion into her temple.",
+          "At the trial, the other pool girl pointed to a round blue chalk mark on {WITCH_NAME}'s sleeve. Balls pick up blue chalk from the cues and leave that mark where they hit, so a ball must have hit her. Everyone remembered the day a prisoner threw a cup at her in a quarrel and the cup bounced off her and struck the thrower. Any ball that hit her would have flown back at whoever shot it, and only one ball had ever flown back at anyone.",
+          "That morning she had found the girl alone at the table, and as the girl took a hard shot, {WITCH_NAME} laid her arm across the ball's path. The ball bounced off her and flew straight back into the girl's temple.",
+          "As a child, {WITCH_NAME} was kept from school to work in her father's quarry, and each summer she swam in its flooded pit with four other quarry children. One summer the four began jumping from a high ledge she was afraid of. They spent every afternoon up there while she sat below, until they stopped calling for her.",
+          "Weeks before the death, the girl from the billiard hall had laughed off her temper, taught her pool and brought her into the evening games. On the night before she died, she had the group take turns reading a novel aloud, and {WITCH_NAME}, who could not read, said, \"I'm not reading a children's book.\" \"Then just listen,\" the girl said. The others passed the book on past her and agreed to read it every evening until it was finished."
+        ],
+        "epitaph": "Nothing that struck her ever stayed, except being left behind.",
+        "epithet": "The Swimmer Below the Ledge",
+        "execution": [
+          "A ring of iron girls rises around her, arm in arm, their backs turned to her. The ring turns slowly, and with each turn the iron girls step inward. It keeps closing until their backs leave her chest no room to rise."
+        ],
+        "magic": {
+          "name": "Return to Sender",
+          "text": "Anything that hits her bounces straight back and strikes whoever sent it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
