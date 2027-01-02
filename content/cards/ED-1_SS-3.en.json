@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Soother",
+  "tag": "ED-1_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} turned the flower field into a fairground, and the prisoners rode its carousel and its Ferris wheel; from the top of the wheel, they could see over the wall. One girl also climbed a tall pine by the lake every day for that view, and each evening she stayed at the fair after the others left, until {WITCH_NAME} turned the fairground back into the flower field before lockup.",
+          "One evening before lockup, two prisoners found that girl dead under the pine with her head broken on the stones, and everyone believed she had fallen from the top.",
+          "At the trial, a prisoner opened the dead girl's phone. Its last photo, taken just before she was found, looked out over the wall and down on the top of the pine. Nothing above that treetop could have held a girl, but they had all ridden the Ferris wheel, which rose higher.",
+          "On the evening the girl died, after the others left, {WITCH_NAME}, meaning to kill her, walked her to the pine, turned the lake shore into a fairground and sent her up alone on the wheel. When the girl's car reached the top, {WITCH_NAME} made the fair vanish, and the girl fell onto the stones.",
+          "Before she came to the prison, {WITCH_NAME} had lived with her stepmother, and a speaking tube ran from her bedroom down to her stepmother's sitting room. One winter when she had a fever, she called down the tube every night, heard a teacup clink, and got no answer. From then on she hummed or tapped her feet in every quiet room.",
+          "In the prison, before the girl died, {WITCH_NAME} had lain sick in her cell for three days and sent the girl message after message asking her to come. Each one showed as read, and none was answered. When the girl came back to the fair smiling, {WITCH_NAME} asked why she hadn't answered, and the girl said only, \"It doesn't matter now.\"",
+          "During those three days, the girl had found a dark mark on her arm and stayed out of sight until it faded. She had written in her notebook that until she knew whether she was turning into a witch, she must not answer {WITCH_NAME} or go near her."
+        ],
+        "epitaph": "All her music was only there to cover the silence where an answer should have been.",
+        "epithet": "The Hum in Every Quiet Room",
+        "execution": [
+          "A carousel rose from the execution stand, its lights on and its music playing, with {WITCH_NAME} strapped to one of its painted horses. With every turn her horse rode higher up its pole toward the painted roof. The carousel spun faster and the music grew louder, until her horse rose one last time and pressed her head against the roof, and the music stopped."
+        ],
+        "magic": {
+          "name": "Never-Quiet Fair",
+          "text": "She can turn the place around her into a bustling fairground, rides and all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

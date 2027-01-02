@@ -1,0 +1,32 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Ruminator",
+  "tag": "MB-2_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon, {WITCH_NAME} went out to the courtyard with her roommate, who liked to walk along the rim of the fountain. Soon after, she came alone to the recreation room, where the girls were watching a film. During the film, a short shower of rain fell on the courtyard. Afterwards a girl found the roommate dead on the wet path by the fountain, with the blood by her head still wet. The girls believed she had slipped off the wet rim after the rain, while {WITCH_NAME} sat with them.",
+          "At the trial, one girl said the blood had pooled on the wet stones without being thinned by the rain; another said the stones under the body were dry. So the roommate had fallen before the rain, and her blood had stayed just as it was, like the flower on {WITCH_NAME}'s dress that never wilted. She had pushed her roommate off the rim and kept the blood fresh with her Magic before going to the film.",
+          "Years before, at twelve, she could not tell faces apart. She told only the blind widow she read to and asked her to keep it secret, but the widow told others, and soon the whole street knew.",
+          "In the prison, her roommate picked her that flower, and she wore it, telling the girls it was her Magic. Only her roommate noticed that she knew the girls by their clothes and voices alone, so {WITCH_NAME} told her roommate the truth and asked her to tell no one.",
+          "The evening before the death, she came back to supper, and one girl after another said her own name to her. While {WITCH_NAME} was out, her roommate, who had raised younger brothers and sisters, had told the girls her secret and asked each of them to say her own name to {WITCH_NAME}."
+        ],
+        "epitaph": "She could make anything last, except a secret once told.",
+        "epithet": "The Reader Who Knew No Faces",
+        "execution": [
+          "A candle as tall and thick as a pillar rises from the execution stand, with {WITCH_NAME} chained upright to its side below the flame. Hot wax runs onto her head and shoulders without end, yet the candle never grows shorter. The wax covers her face and hardens."
+        ],
+        "magic": {
+          "name": "Unending",
+          "text": "She can keep anything exactly as it is for as long as she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

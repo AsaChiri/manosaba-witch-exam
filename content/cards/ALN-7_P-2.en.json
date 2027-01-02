@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Performer",
+  "tag": "ALN-7_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon, {WITCH_NAME}'s roommate took an apple to the reception room to rehearse a story alone. A girl found her dead on the sofa with a piece of apple lodged in her throat, and the prisoners believed she had choked.",
+          "At the trial, a girl played the roommate's recording of that rehearsal. Each time the dying girl coughed, another voice giggled and her cough broke into laughter, until all went silent. That laugh was not her own; it was {WITCH_NAME}'s Magic.",
+          "{WITCH_NAME} had crept in behind her roommate and giggled as her roommate bit the apple. She made the giggle spread to her roommate, then giggled again at every cough until her roommate lay still, never knowing that a phone lying face down was recording.",
+          "As a child, she spent her summers in her village with three cousins from the city. One summer they joked in the language they spoke at school, and she always laughed a moment after them, until they stopped turning to her.",
+          "In the prison, she told jokes in the lounge each evening, and her Magic spread one giggle until everyone laughed at once. She recorded the laughter to replay in her bunk at night. One night no one laughed at her joke, and her roommate heard her crying in her bunk.",
+          "The next day she walked into the lounge while her roommate was talking with the other girls; they glanced at her and fell quiet. After that they asked her roommate for stories, and {WITCH_NAME} sat uninvited at the edge of the group, laughing along a moment late.",
+          "That day, without telling {WITCH_NAME}, her roommate had asked them to stop asking her for jokes, so that she would never again tell a joke that met silence."
+        ],
+        "epitaph": "She only wanted to laugh when everyone else did.",
+        "epithet": "The Late Laugh",
+        "execution": [
+          "A giant wooden head of a jester rises, its painted mouth wide open in a laugh. She is strapped upright on its tongue, between rows of wooden teeth. Laughter roars out all around her, and the jaw snaps shut."
+        ],
+        "magic": {
+          "name": "Contagious Laughter",
+          "text": "She can make anyone's laugh spread to everyone around them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

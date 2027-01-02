@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Doomer",
+  "tag": "FAI-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when a prisoner asked to see her Magic, {WITCH_NAME} made a flower in her hand shrivel to a stalk and bloom again.",
+          "One evening after dinner, a girl who loved flowers fell asleep on a sofa in the lounge while the others sat around her. When they left for the showers, a prisoner carrying her own yellow towel went with {WITCH_NAME} to wake the sleeping girl. The prisoner saw the girl lying dead, dropped the towel and ran to fetch the others. They came back to find {WITCH_NAME} kneeling by the sofa and an open bottle of the sleeping drug by the dead girl's hand. They believed the girl had taken too much and died in her sleep before anyone could wake her.",
+          "At the trial, a prisoner found yellow threads caught in the dead girl's teeth. The towel had not been in the lounge until it was dropped. Someone had pressed it into her mouth after she was seen lying dead, and only {WITCH_NAME} had stayed with her. So the girl had still been alive and had only looked the way she would end up, as the flower had.",
+          "At dinner, {WITCH_NAME} had slipped the sleeping drug into the girl's tea. While the prisoner with the towel looked at the sofa, {WITCH_NAME} made the sleeping girl look dead. Left alone, she pressed the towel over the girl's face until her breathing stopped, dropped it back on the floor and set the open bottle by the girl's hand.",
+          "Years before she came to the prison, she had tended her mother's dying apple orchard alone for a whole year until it bore fruit again. Then she found a letter from her mother saying the trees had come back by luck.",
+          "In the prison, she dug and watered a bare patch of the flower field every day, and the girl who loved flowers sat with her and told her she had good hands. When the patch bloomed and the others praised it, the girl told them, in front of {WITCH_NAME}, that it had bloomed by luck.",
+          "The girl had grown up on her father's fishing boat, where no one said a word of praise when a good catch came aboard."
+        ],
+        "epitaph": "She grew every flower in that field herself, and never once believed it.",
+        "epithet": "The Gardener Who Was Only Lucky",
+        "execution": [
+          "There stands a wooden cider press twice the height of a girl, its round basket heaped with red apples. The guards lay {WITCH_NAME} on her back on top of the apples. The great wooden screw turns, and the heavy round board comes down onto her chest and presses her into the apples until juice runs out under the basket."
+        ],
+        "magic": {
+          "name": "Last Look",
+          "text": "She can make anything look, for a moment, the way it will one day end up."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

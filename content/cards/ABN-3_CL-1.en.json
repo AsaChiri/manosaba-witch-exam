@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-3",
+  "style": "Clinger",
+  "tag": "ABN-3_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a prisoner walked into the shower room and found an older girl strangled with a towel. She was the girl who had been looking after {WITCH_NAME}. {WITCH_NAME} said she had sat all evening in the second-floor hall outside the recreation room. She repeated two lines she had heard coming from the room, \"I'll come down before lockup\" and \"Bring the blue cardigan,\" and the girl who had been in there said she had heard both of them too. {WITCH_NAME} had told everyone her Magic reached through one wall and no further, so that no one would keep away from her. They had seen it work, too. When a prisoner accused the older girl of stealing her sketchbook, {WITCH_NAME} repeated what the accuser had said in the next room about having hidden it herself. So the prisoners believed someone else had killed the older girl while {WITCH_NAME} sat upstairs.",
+          "At the trial, the girl from the recreation room said she had been alone. Her roommate had said \"Bring the blue cardigan\" over the phone at her ear, and she showed everyone the call. Nobody outside the door could have heard that voice. Only a Magic that hears what another girl hears could have caught it, a Magic like {WITCH_NAME}'s. That kind of hearing didn't need her next door, so nothing showed she had been upstairs at all.",
+          "That evening she had gone down to the shower room, listening all the while through the ears of the girl in the recreation room, and strangled the older girl there.",
+          "Long before the prison, {WITCH_NAME}'s older sister raised her and sat by her bed each night until she fell asleep. Then the sister began courting and stopped coming, and later married and moved away.",
+          "The older girl in the prison had once raised the little ones at her orphanage. She sat on {WITCH_NAME}'s bunk every evening until lockup, and {WITCH_NAME} listened through her ears every day.",
+          "The evening before the older girl died, she told {WITCH_NAME} to learn to manage without her, and left. A little later {WITCH_NAME} heard her promise someone, \"From now on I'll sit with you.\" It was a younger prisoner who cried every evening, and as the older girl sat down beside her, the crying stopped."
+        ],
+        "epitaph": "She heard every word the older girl said, but never what those words meant.",
+        "epithet": "The Listener for Goodbyes",
+        "execution": [
+          "A tall frame rose from the execution stand, with a huge bronze bell hanging low from it. {WITCH_NAME} stood chained inside the bell, its rim at her waist and its heavy clapper beside her head. The bell began to ring, and she could hear nothing else. With each ring, the clapper swung hard against the side of her head."
+        ],
+        "magic": {
+          "name": "Borrowed Ears",
+          "text": "She can hear whatever anyone else hears, no matter where they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

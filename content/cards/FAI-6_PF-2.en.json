@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-6",
+  "style": "Perfectionist",
+  "tag": "FAI-6_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, a girl made tea from flowers she picked by the path in the flower field. One evening, in front of the other prisoners, she took the flowers from her cup on the lounge mantel, brewed tea from them, drank it by the fire, and then collapsed on the sofa and died. The flowers left in her teapot looked like the ones she always picked, so the others believed she had picked a poisonous one by mistake.",
+          "At the trial, a prisoner found half-burned petals in the fireplace ashes. Like the flowers by the path, they had no purple line on their backs, but every petal in the teapot had a thin purple line. Someone had burned the girl's flowers and put another kind in her cup, and only {WITCH_NAME}, who had used her Magic to tell the girl about every flower in the field, could have known that kind was poisonous.",
+          "That day, she had picked those flowers by the wall of the field, and that evening, in the empty lounge, she put them in the girl's cup and threw the girl's own flowers into the fire.",
+          "Years before, in her village school, she was the slowest child at reading and sums, and her father told the teacher not to put her name down for the town examination, because she would only fail.",
+          "In the prison, the girl had asked her to use her Magic to find the best tea flowers, but never on the girl herself, because the girl wanted to be known by talking with her. Each time the girl tried the flowers she named, they made the best tea. She spent every free hour in the field until one hot afternoon she fainted, saying sorry again and again. Outside the medical room, she heard the girl tell another prisoner, \"Don't give her anything to do. She can't manage it.\"",
+          "After that, the girl walked out to the path alone every evening to pick her own flowers, and never asked her for anything again."
+        ],
+        "epitaph": "One glance told her everything, except why she was told to rest.",
+        "epithet": "The Name Left Off the List",
+        "execution": [
+          "A school desk rises, with a tall stack of examination papers hanging above it. She is chained to its chair, a pen in her hand. A paper drops, and with one glance she knows every answer, but before she can finish, the next drops on top. The papers fall faster and faster onto her head and back, pressing her face to the desk until they cover her completely."
+        ],
+        "magic": {
+          "name": "One Glance",
+          "text": "With one look, she knows everything there is to know about anything."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

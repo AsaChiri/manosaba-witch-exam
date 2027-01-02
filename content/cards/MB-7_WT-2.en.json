@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-7",
+  "style": "Watcher",
+  "tag": "MB-7_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at dusk, {WITCH_NAME} stood at the upper railing with two girls. Through the leaves of a tree they saw her friend below at the fountain, drawing in her sketchbook, and they watched her until dark. {WITCH_NAME} was still with them when a girl found the friend in the medical room, strangled with a bandage, her sketchbook beside her. Everyone believed she had left the fountain after dark and been killed while {WITCH_NAME} was with those two girls.",
+          "At the trial, a girl saw that the last drawing in the sketchbook showed the fountain with a ribbon caught in the tree above it. The ribbon's owner said she had taken it down that morning. So what the girls had watched was a replay of her drawing that picture the evening before.",
+          "{WITCH_NAME} had strangled her friend before dusk. Then, from the second-floor hall, she made her friend's see-through double sit at the fountain and draw that picture all over again.",
+          "Years before, when she was thirteen, her choir voted on whether she should keep her solo. Her best friend, who had told her the night before to keep it, raised her hand with the others to take it away.",
+          "In the prison, she sat beside her friend at the fountain every evening while the friend drew. Then her phone went missing, and in front of everyone she made a double of a girl replay taking it from the sofa. That night her friend told her she had been right to show who took it. At lunch the day before the death, that girl asked everyone to agree that {WITCH_NAME} must promise never to use her Magic on them again, and her friend said she agreed. {WITCH_NAME} did not sit at the fountain again.",
+          "Before that lunch, while {WITCH_NAME} was away, her friend had heard some girls say, \"If she won't promise, none of us speaks to her again.\""
+        ],
+        "epitaph": "She could show anyone what they had done, yet never saw what her friend had done for her.",
+        "epithet": "The Counter of Raised Hands",
+        "execution": [
+          "A tall pane of thick glass rises from the execution stand and stands on its edge beside her as she lies chained on her back. It starts to lean toward her, and she sees her own face in it. Then the pane tips over and falls flat across her chest."
+        ],
+        "magic": {
+          "name": "Encore",
+          "text": "She can make a see-through double of anyone replay something they once did, for all to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

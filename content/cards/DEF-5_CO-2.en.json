@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-5",
+  "style": "Concealer",
+  "tag": "DEF-5_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} gave every girl the same calm smile and told each one that everything was fine. When a girl chipped a teacup, she made the crack vanish, though the girl could still feel it with her finger.",
+          "One morning, when the cells were unlocked, the others found her beside her roommate, who lay dead in her bunk without a mark to be seen.",
+          "At the trial, the girl who had lifted the body said her fingers had found a swollen cut on the dead girl's temple that no one could see. The court believed {WITCH_NAME}'s Magic had hidden it, just as it had hidden the crack in the teacup. She was the only one who had been locked in all night with her roommate, so the court decided she had struck her and hidden the wound. When asked for her side of the story, she gave her calm smile and said nothing about falling on the stairs.",
+          "The evening before they found her, the two girls had been carrying a basket of washing down the stairs to the cells when they slipped and fell to the bottom. The roommate's temple hit a step and swelled around a small cut, and {WITCH_NAME} got up without a scratch. The roommate said the cut was nothing, and {WITCH_NAME} hid it so that no one would look closer at the two of them.",
+          "Long before that, when she was a child, she and her little brother had ridden a sled into a tree. He was killed, and she stood up without a scratch. Her mother looked her over and asked why there was not one scratch on her, and after the funeral her mother never spoke to her again.",
+          "In the prison, her roommate, a washerwoman's daughter, washed and folded both their clothes, and once she squeezed {WITCH_NAME}'s arm and felt a bruise that {WITCH_NAME} had hidden with her Magic.",
+          "At the bottom of the stairs, the roommate had run her hands along {WITCH_NAME}'s arms and asked how there was not one scratch on her."
+        ],
+        "epitaph": "She never had a scratch on her, and she never forgave herself for it.",
+        "epithet": "The Girl Without a Scratch",
+        "execution": [
+          "A white stand shaped like a doll's stand rose, and {WITCH_NAME} was strapped upright in it. Soft brushes on long arms dipped into a basin of white glaze and painted her hands, her dress and her neck, coat after coat. They painted over her calm smile, then over her mouth and nose. The glaze dried into a smooth white shell without a single crack."
+        ],
+        "magic": {
+          "name": "Flawless Veneer",
+          "text": "She can make any crack, bruise or other flaw on anything invisible to the eye."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
