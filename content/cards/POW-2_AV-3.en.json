@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Avoider",
+  "copingSub": "AV-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Avoider",
+  "tag": "POW-2_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a girl saw {WITCH_NAME}'s friend starting a film alone in the recreation room, then sat down to draw in ink across from {WITCH_NAME} in the library. {WITCH_NAME} reached for a book, her sleeve smeared the wet drawing, and the girl frowned and shut her sketchbook. When they left, {WITCH_NAME} went downstairs, and the girl found the friend strangled in the recreation room with the film still playing. The prisoners had watched {WITCH_NAME}'s copies vanish after each shot at the pool table, so they believed that the {WITCH_NAME} in the library, who never vanished, could not be the killer.",
+          "At the trial, the girl opened her sketchbook to show the smear on her drawing, but the drawing was clean.",
+          "On the evening of the death, {WITCH_NAME} had split in two on the empty stairs to the cells. One went up to read in the library, and the other strangled the friend from behind with the friend's own scarf, then came back down. Out of the girl's sight, {WITCH_NAME} kept the self that had killed the friend, and the copy that had been reading vanished with everything it had done, even the smear, which {WITCH_NAME} herself never saw.",
+          "Years before, at home, whenever she paused over a choice, her mother, a busy innkeeper, made it for her. At ten, she knelt to pick a kitten, and her mother put the grey one in her arms.",
+          "In the prison, her only friend was a quick girl who had run a market stall. After {WITCH_NAME} said she could never decide, the friend helped her by choosing her seat, food and books each day. Two evenings before the death, the friend pressed a flower into {WITCH_NAME}'s notebook for her in the flower field, where {WITCH_NAME} chose one to press every evening. When {WITCH_NAME} said she had wanted to choose it, the friend laughed. \"You'd still be choosing at lockup.\""
+        ],
+        "epitaph": "In the end, no one was left to choose for her.",
+        "epithet": "The Daughter Always Chosen For",
+        "execution": [
+          "A ring of seven narrow wooden doorways rises, a heavy blade hanging in each. As the floor inside the ring sinks away, she splits into seven copies, and each one steps into a doorway. All seven blades drop at once. Six of the copies fade, and one lies still beneath the blade in her doorway."
+        ],
+        "magic": {
+          "name": "Every Way",
+          "text": "She splits into copies that try every choice at once, and only the one she keeps really happens."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

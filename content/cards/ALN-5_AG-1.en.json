@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avenger",
+  "tag": "ALN-5_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon after a rain, a girl found a prisoner dead in the flower field, her dress soaked and her empty bottle of sleeping drug in her open hand. There were no footprints in the wet earth around her, so the prisoners believed she had gone out before the rain and swallowed the drug there.",
+          "At the trial, a girl pointed out that the bottle's paper label was smooth and its ink sharp, so it had come into the dead girl's hand after the rain, yet no one had walked out to her. Then the girls remembered a dinner when {WITCH_NAME}'s Magic made a girl who claimed to have lost the dead girl's ribbon pay it back, and the ribbon slid from her pocket into its owner's hands.",
+          "{WITCH_NAME} had borrowed the bottle for a night, and at lunch she emptied it into the tea the dead girl carried out to the field. Later, while a film played in the recreation room, she paid the empty bottle back, and it went from her pocket into the sleeping girl's hand.",
+          "When she was a child, she was a pawnbroker's daughter, and she wrote down the ghost stories customers told her, but no one at home would listen to them. Her sister promised to listen to one each night if {WITCH_NAME} did her mending for her, so she mended all winter, and each night her sister said, \"Tomorrow.\"",
+          "In the prison she watched every horror film alone. When the ribbon's owner asked how to thank her, {WITCH_NAME} asked her to watch the films with her, and the girl promised to come every day. For a few days the girl sat beside her in the dark with her eyes covered, then stopped coming, and each time she was asked, she said, \"Next time.\"",
+          "The girl had meant every promise, but since those films she could not fall asleep at night until she swallowed the sleeping drug."
+        ],
+        "epitaph": "She could collect any debt but an evening spent at her side.",
+        "epithet": "Keeper of Unpaid Promises",
+        "execution": [
+          "Two cinema seats rise side by side, {WITCH_NAME} strapped into one, the other empty. Before them stands a tall screen in a heavy iron frame, playing a horror film. The screen tips forward and falls, and the iron frame comes down across her chest, pressing her into her seat while the film plays on."
+        ],
+        "magic": {
+          "name": "Settled in Full",
+          "text": "She can make anyone pay back what they owe, straight into the owner's hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

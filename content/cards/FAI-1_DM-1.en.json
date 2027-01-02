@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Doomer",
+  "tag": "FAI-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a cheerful girl who had grown up climbing trees, and the two talked every evening. Once, when a girl who played pool dared anyone to beat her, {WITCH_NAME} had sunk every ball in one shot with her Magic, and everyone had watched. Every afternoon, her roommate climbed a tree in the courtyard and sat high up among the leaves.",
+          "One morning it rained, and that afternoon the roommate climbed the tree as usual. Soon after, a girl found her dead on the path beneath it, and everyone believed she had slipped on the wet bark and fallen.",
+          "At the trial, the girl who played pool found blue chalk in the dead girl's hair, just above her ear. The chalk on the cue tips rubs off onto the balls, so a pool ball must have struck her head. The leaves hid her from every side, and only {WITCH_NAME}'s Magic could make a blind throw hit.",
+          "On the afternoon after the rain, to knock her roommate out of the tree, she had stood at the upper railing and thrown a pool ball into the leaves where the roommate sat, and her Magic had made it strike the roommate's head. The ball dropped into the fountain, and that evening she fished it out and set it back on the pool table.",
+          "Years before she came to the prison, while she was growing up, she had practised cutting her little brothers' hair. When a customer praised the first haircut she gave on her own, her mother told him, \"She was lucky with your hair.\"",
+          "The day before the rain, her roommate, who knew she was a barber's daughter, asked her for a haircut, and {WITCH_NAME} cut the roommate's hair carefully, without her Magic. The roommate showed the other girls her new hair and told them, beaming, \"Her Magic makes anything come out perfect!\" Sure no one would believe the truth, {WITCH_NAME} stood beside her and said nothing."
+        ],
+        "epitaph": "For once, no one called it luck.",
+        "epithet": "The Barber's Lucky Daughter",
+        "execution": [
+          "A barber's chair, with {WITCH_NAME} strapped into it, rose in front of a mirror. Above her hung a pair of iron shears as long as a girl, their blades open. She did not try to pull free. The shears came down and cut her hair away, lock by lock, until the blades closed around her neck."
+        ],
+        "magic": {
+          "name": "Sure Hand",
+          "text": "Anything she tries, she gets right on the first try, every single time."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

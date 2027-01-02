@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Catastrophizer",
+  "tag": "ABN-6_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls asked to see her Magic, {WITCH_NAME} vanished and was back in the same blink, saying a girl would knock over the apple bowl at dinner. At dinner, that girl did.",
+          "One evening, every girl but one sat through dinner, {WITCH_NAME} among them. The missing girl was the friend she often met at the courtyard fountain. After dinner, a girl went out and found that friend face down in the fountain, with a cut on her head and her phone on the rim. Everyone believed she had slipped on the wet rim, hit her head and drowned.",
+          "At the trial, a girl played the last recording on the friend's phone, a recording made during dinner. It ended with {WITCH_NAME}'s voice calling to her friend, yet {WITCH_NAME} had sat at the table all through dinner. Her Magic let her travel ahead and come back, so she could have traveled ahead to the fountain from earlier that day.",
+          "On the afternoon of the death, she had jumped ahead to dinnertime to see whether her friend would be at the fountain. She found her there alone, recording something on her phone, and called to her. Her friend stopped, set the phone on the rim and said, \"Don't come to me anymore.\" {WITCH_NAME} pushed her, and her friend hit her head on the rim and fell face down into the water. Then {WITCH_NAME} came back to the afternoon in the same blink in which she had left, sure it would all happen.",
+          "Years before, when she was a little girl, her father told her a bedtime story on some nights and walked past her door on others. One night he stopped in the middle of a story and went out, and the next night he walked past her door and never said why.",
+          "In the prison, her friend sat with her at the fountain on some evenings, and on others said \"Not today\" and walked off, as she had on the afternoon of the death. On those days, her friend was hiding a dark patch on her arm. Her friend took it as a sign that she herself was turning into a witch, and kept away so she would not hurt {WITCH_NAME}. At the fountain that evening, she had been recording a goodbye to {WITCH_NAME}."
+        ],
+        "epitaph": "All she ever went ahead to learn was whether she would still be wanted tomorrow.",
+        "epithet": "Lookout for the Worst",
+        "execution": [
+          "A ring of railway track rises from the execution stand, with {WITCH_NAME} tied on her back across the rails. A heavy iron locomotive stands on the far side of the ring, facing the long way round toward her. It starts and comes slowly round the ring, and she watches it the whole way. She shuts her eyes to jump ahead past it, and opens them still tied to the rails. The locomotive's front wheels roll onto her chest."
+        ],
+        "magic": {
+          "name": "Ahead and Home",
+          "text": "She can travel into the future and come back in the same blink."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
