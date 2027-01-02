@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Fantasist",
+  "tag": "ABN-1_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME} played pool with another girl in the recreation room. Once, a cue snapped in her hands, and her Magic made its pieces fly back together. The other girl tried to snap it over her knee and couldn't. {WITCH_NAME} lost every game, but she said each loss brought her closer to winning.",
+          "One day, a girl found the other girl dead by the pool table, with blood on its corner, a ball by her foot and an unbroken cue beside her. Everyone believed she had slipped on the ball and hit her head.",
+          "At the trial, the girl who had found her showed everyone a dark red ring under the surface of the cue, a ring that would not wipe off, and then showed that she couldn't snap the cue over her knee. Blood could only have got inside the wood if the cue had broken with blood on its ends and been joined again. Like the cue {WITCH_NAME} had once mended, it could not be snapped over a knee.",
+          "She had struck the other girl on the head with a cue. It snapped, and the other girl fell against the corner of the table and lay still. {WITCH_NAME} mended the cue, wiped off the blood, laid it beside her and set a ball by her foot.",
+          "As a child, she had lived with her grandmother, who played cards with her every night, until one night her grandmother put them away for good and never said why.",
+          "Weeks before the death, the other girl stopped coming to the table. One morning {WITCH_NAME} found her playing alone and asked what had broken between them, saying she could mend it. The other girl had found a dark mark on her body and taken it for a sign that she was turning into a witch. She told no one and kept away so she would not be near {WITCH_NAME} if she turned. \"Nothing is broken,\" she said, and turned back to the table."
+        ],
+        "epitaph": "Nothing she lost ever broke, so there was nothing for her to mend.",
+        "epithet": "The Mender of What Never Broke",
+        "execution": [
+          "A giant iron pool ball rises from the execution stand, split into two halves that stand apart. She kneels chained in the gap between them. The halves swing toward each other and meet, and the ball stands whole again, without a seam."
+        ],
+        "magic": {
+          "name": "Better Than New",
+          "text": "She mends anything broken, and it comes back harder to break than ever."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

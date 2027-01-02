@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ruminator",
+  "tag": "ABN-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} and her friend sat together in the lounge. Once, when two girls who had fallen out shouted at each other there, she used her Magic to make them as close as they had once been, and right away they laughed together.",
+          "Then for weeks her friend avoided everyone and went to the medical room each evening for the sleeping drug, saying she couldn't sleep. One evening a girl found her dead on the bed there, with an empty bottle, one teacup and her phone beside her. Everyone believed she had poured the whole bottle into her tea herself.",
+          "At the trial, a girl looked through the phone and found the last message on it, sent to {WITCH_NAME} that evening: \"Hurry back, your tea is getting cold.\" So the two had shared tea, and since only one cup was found, {WITCH_NAME} had taken hers away and kept quiet. And her friend, alone for weeks, had grown close to her again in one evening, like the two girls in the lounge.",
+          "That evening {WITCH_NAME} had found her friend alone in the medical room and used her Magic on them both, and they laughed over tea as before, until her friend pulled down her own sleeve without a word. {WITCH_NAME} took her friend's cup to the dining hall to refill it and emptied the bottle of sleeping drug into it. When her friend had drunk it and stopped breathing, she set the empty bottle by the cup and left with her own.",
+          "Years before, as a child, she had worked before dawn in a bakery beside the baker's daughter, and the two talked the whole time. Over one winter the daughter talked less each morning, and by spring she worked at the far end of the table without saying why. Every night after that, {WITCH_NAME} went over those mornings in her mind.",
+          "Weeks before the death, her friend had first pulled down her own sleeve like that in front of {WITCH_NAME}, said it was nothing, and drawn a little further away each day. Under that sleeve was a dark mark that her friend took as a sign she was turning into a witch, so she kept away from {WITCH_NAME} so that she would not hurt her once she became one."
+        ],
+        "epitaph": "Now she can never drift away, and every night I can picture her in my mind just as she was.",
+        "epithet": "The Mender of Drifting Friends",
+        "execution": [
+          "A tall iron arm rises from the execution stand above a round iron floor, split down the middle into two halves fitted close together. She stands at the center of the floor, with an iron collar around her neck that is fixed to the arm by a short chain. The two halves begin to drift apart, a little at a time. She spreads her feet wider and wider to stay on both halves, until her feet slip off the edges and the chain pulls tight at her neck."
+        ],
+        "magic": {
+          "name": "Once Again",
+          "text": "She can make any two people as close again as they once were."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

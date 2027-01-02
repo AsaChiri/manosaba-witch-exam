@@ -10,6 +10,29 @@
     {
       "fields": {
         "crime": [
+          "The others had often seen falling things swerve in midair and hit her instead of the girl below, and she called herself a jinx. An older girl, raised by a night watchman to sleep through the day, took the sleeping drug every afternoon and napped on the bed in the medical room.",
+          "One afternoon in the lounge, {WITCH_NAME} reached up to the sword on the wall. It fell toward a girl on the sofa, then swerved and cut open the hand {WITCH_NAME} had reached up with.",
+          "The others took her to the medical room to bandage it and found the older girl cold on the bed, without a mark on her, beside an empty bottle of sleeping drug. While they stood around the bed, she bandaged her own hand.",
+          "At the trial, one girl found dried blood between the older girl's teeth, though her mouth had no wound. The girls unwound {WITCH_NAME}'s bandage and found a ring of tooth marks across the cut.",
+          "Earlier that afternoon, she had pressed that hand over the mouth and nose of the sleeping older girl, who bit it before she stopped breathing. She wiped the blood off the dead girl's lips and emptied the bottle of sleeping drug into her own pocket. Then in the lounge she pulled the sword down and turned it onto the bitten hand, so the cut would hide the bite.",
+          "Years before, as a child, she had learned the stars from caravan guides, and one desert night she used them to lead her father's lost caravan to a well. Her father told the merchants, \"We came on this well by luck.\"",
+          "In the prison, the older girl often told her, \"You're cleverer than you let anyone see.\" The day before the older girl died, a heavy book fell from a high library shelf toward her head, and {WITCH_NAME} turned it onto her own shoulder. At dinner that night, the older girl told the others, \"I was lucky she just happened to be standing next to me.\""
+        ],
+        "epitaph": "She picked every blow that ever landed on her, and blamed each one on luck.",
+        "epithet": "The Self-Made Jinx",
+        "execution": [
+          "A tall iron pole rose in the trial court, ringed by empty chairs, and above each chair a hook held out an iron weight that hung on a chain from the top of the pole. She was chained upright to the pole among the chairs. The hooks opened, and the weights swung in from above the empty chairs. Not one of them missed her."
+        ],
+        "magic": {
+          "name": "Taking the Blow",
+          "text": "She can pull an accident meant for someone else onto herself instead."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "Whatever {WITCH_NAME} did well, she called it luck or a borrowed skill before anyone else could. Once she took a girl's skill to win at pool, and the girl missed every shot.",
           "Her friend hung a hammock in the unwilting cherry tree in the library, on a rope twisted from old sheets and tied to a branch with her own sailor's knot; her friend never tied a granny knot. Most afternoons she lay in it talking while {WITCH_NAME} read below.",
           "One morning, after {WITCH_NAME} left breakfast, her friend's bootlace snapped, and her friend knotted the ends. That afternoon a girl found her dead under the tree, the rope broken inside the knot on the branch. The girls believed the sheets had worn through and dropped her as she climbed in.",

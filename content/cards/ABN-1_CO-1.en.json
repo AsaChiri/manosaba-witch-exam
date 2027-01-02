@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Concealer",
+  "tag": "ABN-1_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, a prisoner coming out of the dining hall saw a girl fall backward at the top of the stairs down to the cells. {WITCH_NAME} stood above her, and no hand touched her. The prisoner ran over and found the girl dead on the top steps, the back of her head broken on the edge of a step. The prisoners took it for a fall.",
+          "At the trial, a prisoner turned down the dead girl's collar and found that the chain she wore under it had pressed a red mark into the front of her throat. A girl who falls is not choked by her own collar, so someone behind her must have pulled her back by it. The witness had seen no hand, but no one could ever look straight at {WITCH_NAME}, and she had been the only one behind the dead girl.",
+          "She had caught the back of the girl's collar and pulled her backward onto the steps.",
+          "Back when {WITCH_NAME} was a child, she sat in her father's barber chair every Sunday evening while he cut her hair and looked her over closely. When his eyes began to fail, he stopped calling her to the chair and never said why.",
+          "In the prison, {WITCH_NAME} kept every prisoner's eyes sliding off her, so that no one would look closely at her and then stop, the way her father had.",
+          "The girl who died had been a portrait painter's apprentice before she came to the prison. She asked every evening for a week to draw {WITCH_NAME}'s face, and {WITCH_NAME} turned off her Magic for the apprentice alone. After that, the apprentice drew her face every evening in the library, until one day she stopped coming.",
+          "Days later, {WITCH_NAME} stopped her at the top of the stairs and asked, \"What did I do?\" The apprentice said, \"Nothing has changed,\" and started down without looking at her.",
+          "What {WITCH_NAME} never learned was that one day the apprentice had looked down and found a dark mark on her own hand. Afraid the mark meant she was turning into a witch, she had stayed away from the library without a word to anyone, so that she could not hurt {WITCH_NAME} if she did."
+        ],
+        "epitaph": "One girl was allowed to see her face, and she never learned why that girl looked away.",
+        "epithet": "The Barber's Daughter Who Let Only One Look",
+        "execution": [
+          "A giant iron eye rises from the execution stand, its heavy iron lids wide open. {WITCH_NAME} stands chained upright at its center, where the pupil would be. For the first time, every prisoner looks straight at her. Then the upper and lower lids swing shut on her, and the iron eye stays closed."
+        ],
+        "magic": {
+          "name": "Slipping Glance",
+          "text": "She can make anyone's eyes slide off her, so no one can look straight at her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
