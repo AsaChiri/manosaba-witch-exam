@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, {WITCH_NAME} asked a crow to fetch a hairpin, and the prisoners watched it bring the pin to her.",
+          "One morning, a prisoner found a girl dead below the tall pine by the lake, with her ribbon hanging from a high branch. The prisoners believed she had climbed the pine and fallen.",
+          "At the trial, a prisoner showed that the trunk left resin on any hand that touched it, yet the dead girl's palms were clean. She had never climbed, so someone had hung her ribbon up there. Only a bird could reach that branch without climbing, and everyone had seen a crow fetch things for {WITCH_NAME}.",
+          "The evening before, {WITCH_NAME} had struck the girl on the head with a stone from the shore, and the girl fell dead among the rocks. Then {WITCH_NAME} had a crow pull the ribbon from the girl's hair and hang it high in the pine.",
+          "Long before the prison, she grew up on a horse farm, where her father taught her to come near any animal slowly, never looking it in the eye. At eleven, she came near the girls at her new school the same way. They said she thought herself too good to look at them, and they shut her out; she never understood them.",
+          "In the prison, she got up and left whenever a prisoner sat beside her. But when that girl began joining her each morning as she fed the crows, she stayed. Without being asked, the crows told her the girl climbed the pine every evening to cry alone.",
+          "On the evening the girl died, before she could climb, {WITCH_NAME} told her, \"The crows say you cry up there. You can tell me why.\" The girl went pale. Back home, her stepmother had once had her followed everywhere. \"So your birds spy on me,\" she said, and she would not let {WITCH_NAME} explain. By nightfall, she said, every prisoner would know."
+        ],
+        "epitaph": "Every animal understood her, but she never understood the one girl who sat beside her.",
+        "epithet": "The Whisperer No One Understood",
+        "execution": [
+          "A giant iron horse rose from the execution stand, facing {WITCH_NAME}. She walked toward it slowly with her eyes lowered and spoke to it softly. The horse gave no answer. It reared up over her, and its iron hooves came down on her chest."
+        ],
+        "magic": {
+          "name": "Speak with Animals",
+          "text": "She can talk with any animal, and she and the animal understand each other."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

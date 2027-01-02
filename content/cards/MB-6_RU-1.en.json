@@ -1,0 +1,32 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Ruminator",
+  "tag": "MB-6_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On film night, the girls watched a film in the dark recreation room while {WITCH_NAME}'s friend read alone in the library. Whenever they looked round, they saw {WITCH_NAME} on a chair at the back, hugging a cushion, and partway through one girl turned and took a flash photo of the back of the room. After the film, a girl crossed the hall to the library and found the friend strangled with her own scarf.",
+          "At the trial, the girl who took the photo looked at it again and saw the back of the chair showing through {WITCH_NAME}'s body. Only the figures {WITCH_NAME} called up could be seen through. She had hugged the cushion, set it on the chair, called herself up from it and slipped out, leaving her figure hugging it. She strangled her friend in the library and came back to sit down in the figure's place.",
+          "Years before, on a farm, she had raised a foal, and her father told her to lead it to the fair. There a dealer took the halter from her hand, while her father, who had sold him the foal, and her brothers, who knew, said nothing.",
+          "In the prison, her roommate brushed her hair for her every night, until the roommate died in a fall. After that she never touched the brush, but each evening she called the roommate up from it to brush her hair again and again. Her friend brought her the bread she had missed at dinner. One evening she let her friend sit with them, and when she let the figure go, her friend brushed her own hair with the roommate's brush. The next morning she heard a girl ask her friend, \"Did you do it?\", and her friend nodded.",
+          "Earlier on the day her friend sat with them, while {WITCH_NAME} was in her cell, the friend had told the girls how her mother sat by her father's empty chair every night until she fell ill, and said she would hold the brush herself that night. The girls agreed."
+        ],
+        "epitaph": "Of all the hands she called back, not one could ever hold her.",
+        "epithet": "The Hand That Led the Foal Away",
+        "execution": [
+          "A tall iron horse rises, a halter rope running from its bridle to a loop around her neck. She stands at its head with the rope in her hand, the way a girl holds a halter. The horse rears onto its hind legs, the rope pulls tight and lifts her off the floor, and she hangs from its raised head, her feet turning slowly in the air."
+        ],
+        "magic": {
+          "name": "Last Hands",
+          "text": "She can call up whoever last held a thing, as a see-through figure repeating what they did with it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Avoider",
+  "tag": "FAI-5_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners kept asking {WITCH_NAME} to do things she had never done, and she did each one perfectly on the first try. After {WITCH_NAME} cleared the pool table in her first game, her roommate, who had played badly for weeks, began to draw each new thing {WITCH_NAME} did in a sketchbook and show the drawings to her. {WITCH_NAME} never played pool again and gave up each new thing after one try, but she spent every evening beside her roommate.",
+          "One evening she told the prisoners in the courtyard that she would stand on her hands on the fountain's rim for the first time. She did it as they watched and stayed among them until a prisoner found her roommate in the library, strangled with the string that held the pencil the roommate wore round her neck. The last drawing in the sketchbook beside the body showed the handstand as seen from the upper railing, so the prisoners believed the roommate had drawn it at the railing and had then been killed in the library.",
+          "At the trial, a prisoner tilted the pages to the light and saw faint rubbed-out guide lines under every drawing but the last. Someone had copied the look of the finished drawings perfectly on the first try, and only {WITCH_NAME} had known what she would do on the rim. Before the handstand, she had asked her roommate into the empty library and strangled her, and then, with her Magic, she had drawn a handstand she had not yet done.",
+          "The day before the handstand, her roommate, a mill worker's child who had learned all her work by doing it over and over, had cleared the pool table in one turn in front of {WITCH_NAME} and said, \"It was not so hard after all. It only took practice.\"",
+          "As a child, {WITCH_NAME} had mended nets faster than the grown women of her harbor, and the fishermen asked for her by name. By the time she was fourteen, the other girls had caught up, and a fisherman whose nets she had mended since she was small told her, \"It's not so hard. Any girl learns it with practice.\" Then he gave his net to another girl.",
+          "The morning after the game, she asked the warden for another cell.",
+          "Her roommate had practised every evening for weeks for that one game, and at the table she had held out the cue to {WITCH_NAME} and said, \"Now you can play with me.\""
+        ],
+        "epitaph": "She got every beginning right, and never learned how to stay loved after one.",
+        "epithet": "The Prodigy of First Tries",
+        "execution": [
+          "A tall, narrow iron tank full of water rose from the execution stand. Guards made her stand on her hands on its thin rim. It was only her second handstand, and her arms shook and bent. She tipped forward and fell head first into the tank, which was too narrow for her to turn, and only her feet stayed above the water."
+        ],
+        "magic": {
+          "name": "Beginner's Grace",
+          "text": "Anything she tries for the very first time, she does perfectly, with no practice at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

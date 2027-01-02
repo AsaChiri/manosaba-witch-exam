@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-10",
+  "style": "Self-Soother",
+  "tag": "ED-10_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the medical room there was an old wooden stool whose seat was pegged onto its legs, and most afternoons {WITCH_NAME}'s roommate stood on it to tidy the high shelf of medicines.",
+          "One afternoon, while {WITCH_NAME} sat in the lounge making bread for the other girls, a girl walked into the medical room and found the roommate on the floor beside the seat of the stool, which had fallen off its legs, and brown dust spilled from the peg holes in the seat. The girl poured disinfectant over the cut where the roommate's head had struck the frame of a bed in the room, but the roommate was already dead. The girls believed the stool's old pegs had finally crumbled under her.",
+          "At the trial, a girl touched the brown dust where the disinfectant had run into it and found that the dust had gone soft like dough. Old wood stays gritty when it gets wet, and only {WITCH_NAME} was known to turn things into food. That morning, alone in the medical room, she had turned the stool's pegs into hard biscuit the colour of old wood.",
+          "When she was a child, she lay sick with a fever for two days while her mother slept in the next room and never once came in. In the end she got up and ate sugar from the kitchen jar by the spoonful.",
+          "In the prison she was always eating, and the other girls watched her turn a cushion or a spoon into bread. Her roommate, who had been a nursemaid, brought her tea every morning and asked whether she had eaten.",
+          "Some days before the death, {WITCH_NAME} fell sick with a fever, and the roommate promised to bring her tea, then spent the afternoon reading in the library with her phone on silent. Too weak to stand, {WITCH_NAME} called the roommate again and again, because the roommate was the only girl whose number she had in her phone, but no one answered. She lay alone, turning her pillow into bread and eating it.",
+          "That night the roommate came back and said she had forgotten."
+        ],
+        "epitaph": "She could turn anything in the world into a meal, but never into someone who came.",
+        "epithet": "The Child at the Sugar Jar",
+        "execution": [
+          "A tall glass jar rose in the trial court with her shut inside. A spout above her began pouring white sugar into the jar. She scooped the sugar into her mouth by the handful as it rose around her. It climbed past her chin and poured over her face, and the jar filled to its lid."
+        ],
+        "magic": {
+          "name": "Larder Hand",
+          "text": "She can turn anything she touches, or just part of it, into food."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
