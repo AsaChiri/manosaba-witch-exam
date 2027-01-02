@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-5",
+  "style": "Pleaser",
+  "tag": "ABN-5_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} ran errands for anyone who asked, and the prisoners knew her by the rush of air that swept down the halls behind her. One girl who had never gone to school asked {WITCH_NAME} to read to her, so every evening {WITCH_NAME} read picture books to her.",
+          "One evening, the girl in the next cell heard her neighbor reading aloud, and then a thud. She stepped out at once into the empty cell corridor and found her neighbor dead on the floor below the upper bunk, with a picture book beside her. The prisoners believed the dead girl had fallen from her bunk while reading alone.",
+          "On the upper bunk, the dead girl's phone lay face down, still recording. At the trial the prisoners played it and heard a rush of air just before the thud and another just after it, the same rush every one of them heard whenever {WITCH_NAME} ran past. She had run into the cell faster than anyone could see, pulled the girl head-first off the upper bunk onto the floor, and run up the stairs before the neighbor stepped out.",
+          "Long before the prison, she had grown up in a house where each winter her mother taught a child to read. Each child played with her every day until they could read, and then went past her door without stopping. From then on she did whatever anyone asked of her, so that no one would stop needing her.",
+          "Earlier on the evening of her death, the girl {WITCH_NAME} read to had read a page aloud to {WITCH_NAME} and said that starting the next day she would read alone in the library.",
+          "But that girl had seen {WITCH_NAME} fall asleep over the book after a day of errands, and for weeks she had practiced alone in the library. The recording began with her own voice: \"This is for you. It's the first book you ever read me, and I'm reading it back by myself.\""
+        ],
+        "epitaph": "She could outrun anyone, but never the end of a winter.",
+        "epithet": "The Errand Runner Who Never Said No",
+        "execution": [
+          "A treadmill rises from the execution stand, with a heavy iron roller turning at its back end. {WITCH_NAME} is set on the belt, facing away from the roller. The belt starts and she runs, but her Magic does not come. The belt goes faster and faster until her feet slip, and it carries her back under the roller, which goes on turning, flat and slow."
+        ],
+        "magic": {
+          "name": "Swiftfoot",
+          "text": "She can move faster than anyone can see, crossing the mansion in a blink."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

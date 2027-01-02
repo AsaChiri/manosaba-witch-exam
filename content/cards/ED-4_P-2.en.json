@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Performer",
+  "tag": "ED-4_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME}'s Magic made the girls who laughed at her jokes follow her, and when she hopped along the courtyard path, they hopped behind her, landing exactly where she had landed. One girl came from a dry mountain town and could not swim.",
+          "One morning, that girl's roommate found her floating in the lake and took photos of the shore with her phone. Only the girl's own footprints led from the shore into the water, so the prisoners believed she had walked in alone to drown herself.",
+          "At the trial, the roommate's photo showed the rim of a larger footprint around each of the girl's prints. Someone had walked into the lake ahead of her, and she had stepped exactly in that person's steps, the way girls stepped behind {WITCH_NAME}.",
+          "The evening before, at dusk, {WITCH_NAME} had walked across the soft mud into the lake, meaning for the girl's steps to cover her own, and had swum out to deep water. Caught by her Magic, the girl followed her in, step for step, and drowned.",
+          "Long before the prison, {WITCH_NAME} grew up on her father's river ferry, swimming and making the passengers laugh with a duck voice. At ten, she began to tell him that she cried every night, and he laughed, put his hand over her mouth and said, \"Not on my boat. Do your duck.\"",
+          "In the prison, the girl met {WITCH_NAME} alone at the lake each evening so that {WITCH_NAME} would make her laugh. That last evening, {WITCH_NAME} began to tell her that she cried every night. The girl covered her ears and said, \"No sad things, please. Make me laugh.\" So {WITCH_NAME} told her a joke in her duck voice, and the girl laughed.",
+          "The girl had been hiding a dark mark on her wrist, afraid it meant she was turning into a witch, and she laughed that evening with her sleeve pulled tight over it."
+        ],
+        "epitaph": "Everyone followed her laughter, and no one ever stopped to hear her cry.",
+        "epithet": "The Clown Nobody Listened To",
+        "execution": [
+          "A tall wooden frame painted with grinning clown faces rises from the execution stand, with her strapped upright inside it. A wheel of huge white feathers begins to turn around her, brushing her ribs, her neck and the soles of her bare feet, faster and faster. She laughs and laughs, and cannot stop long enough to draw a breath."
+        ],
+        "magic": {
+          "name": "Giggle Parade",
+          "text": "Anyone she makes laugh follows her wherever she goes, stepping right where she steps."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

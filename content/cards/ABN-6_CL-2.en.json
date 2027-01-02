@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Clinger",
+  "tag": "ABN-6_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} and her closest friend traded pressed blue flowers, and {WITCH_NAME} made both of them glow. After that she carried the flower from her friend everywhere, glowing in her cupped hands, and many times a day she still asked her friend whether the two of them were all right.",
+          "One evening {WITCH_NAME} came up from her friend's cell, sat through dinner, and then sat on the lounge sofa with the glowing flower in her cupped hands. Later the glow between her fingers went out. She cried out, \"My light is gone!\" and ran down to the basement ahead of the others. They found her friend dead on the floor below her own upper bunk, still holding her glowing flower, and when {WITCH_NAME} opened her hands, the flower inside was dark. Everyone believed her friend had fallen from the bunk in her sleep the moment the light went out, while {WITCH_NAME} sat with them in the lounge.",
+          "At the trial, a girl showed a dried blue petal she had found on the sofa where {WITCH_NAME} had sat, and it fitted a gap in the dead friend's flower. So the light in the lounge had been her friend's flower, glowing with {WITCH_NAME}'s own care.",
+          "Before dinner, {WITCH_NAME} had pulled her friend headfirst off the upper bunk onto the stone floor. As her friend died, the flower in {WITCH_NAME}'s hand went dark, so she put it in her pocket and took her friend's, which still glowed. In the lounge she had only shut her hands tight. Later, alone in the cell for a moment, she put the glowing flower back into her friend's hand and took her own dark one out of her pocket.",
+          "Years before, as a child, she had played chess with her stepfather on his cheerful evenings, and on other evenings he ignored the board she set out and never said why. One evening he laughed and played with her, and the next he walked past the board and went out without a word.",
+          "In the weeks before the death, her friend had begun sending her away on some evenings, saying only that she was tired. Then, on that last evening, before dinner, her friend lay on her upper bunk beside her own glowing flower and told {WITCH_NAME} not to come to the cell again until she said so.",
+          "On all those evenings alone, her friend had been sewing a cloth bird for {WITCH_NAME}, and it lay hidden under her pillow."
+        ],
+        "epitaph": "Of all the lights she watched, only the one she gave never went out.",
+        "epithet": "The Watcher of Lights That Go Out",
+        "execution": [
+          "A tall iron lamppost rose from the execution stand, and {WITCH_NAME} sat chained at its foot. A huge iron-and-glass lantern hung from the top of the post and shone down on her. Its light flickered, then went out. The dark lantern dropped from the top of the post onto her head, and broken glass scattered across the floor."
+        ],
+        "magic": {
+          "name": "Keepsake Glow",
+          "text": "She can make a gift glow for as long as the person who gave it still cares."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-11",
+  "style": "Fantasist",
+  "tag": "ALN-11_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One night, just as evening free time ended, the roommate walked into the library and found the other girl dead on the floor beside the table. Her blood was on the corner of the table, and nothing else lay near her. The prisoners believed she had fallen on her own and hit her head.",
+          "Before the trial, the roommate went looking for the old witch-language volume that she and the other girl always kept on the low shelf. She found it up among the old volumes on the top shelf, with a speck of blood in the fold of its brass corner. No girl had ever put it up there, and only {WITCH_NAME}'s Magic could send something to where it truly belonged, so {WITCH_NAME} had sent it there. The blood showed that the book had struck the other girl.",
+          "That evening, while the roommate was in the shower room, {WITCH_NAME} had found the other girl alone in the library and hit her on the head with the volume, and the girl fell against the table's corner. Then she wiped the brass corner on her sleeve and sent the book home, so that nothing that could have struck the girl would be near the body.",
+          "Long before she came to the prison, she had joined a school halfway through the year, and the school put new pupils into its four houses only at the start of each year. All year each house let her join its games, and on sports day, when every pupil wore the color of their own house, she wore a plain white shirt and cheered for all four.",
+          "In the prison, whenever a girl lost something, {WITCH_NAME} sent it back, and the girls watched it fly through the air to where it belonged. She spent every day at the other girl's side, and many evenings she sat with the other girl and the roommate over the pictures in their old book. At lockup the two went to their cell together, and {WITCH_NAME} went on alone to a cell of her own.",
+          "On the afternoon of the day the other girl died, she stood beside {WITCH_NAME} in the courtyard, laughed, and asked to be sent where she belonged. The other girl went flying across the courtyard and landed beside her roommate, and the two of them laughed together."
+        ],
+        "epitaph": "Every lost thing she sent found its home; only she had nowhere to go.",
+        "epithet": "The Pupil of No House",
+        "execution": [
+          "Four posts rise around {WITCH_NAME}, each flying a flag of a different color, and from the top of each one a rope of that color hangs down and loops around her neck. She uses her Magic to send herself to where she belongs, and she stays right where she stands. The four posts turn, and the four ropes pull tight from four sides."
+        ],
+        "magic": {
+          "name": "Homeward",
+          "text": "She can send anything flying back to the place where it truly belongs."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

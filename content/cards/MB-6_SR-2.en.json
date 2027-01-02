@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Self-Reliant",
+  "tag": "MB-6_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon a prisoner came out into the courtyard and found a girl dead under the largest tree, with a big branch across her head. Its broken end was brown and crumbling, rotten right through, so everyone believed the old branch had simply given way.",
+          "At the trial, the girl who found her remembered that its leaves had still been green. A rotten branch can't feed its leaves, so they would have withered long before it fell. This one had rotted all at once, and only Magic does that. Then the girls remembered the day {WITCH_NAME} said her empty hand held a spool of thread, and it did.",
+          "On the afternoon the girl died, alone in the second-floor hall, {WITCH_NAME} had said aloud that the big branch above the girl was rotten through, and it rotted on the spot and fell.",
+          "Years before, when she was little, her older brother promised her the doll she had begged for. On her birthday she opened the box he gave her and found a brick, and the whole family, who had known all along, laughed. She sewed herself a doll from rags.",
+          "In the prison she mended her own clothes and turned down every girl who offered to help. But the dead girl couldn't braid her own hair and asked {WITCH_NAME} to braid it every day, and each afternoon the two sat under the tree while the girl read aloud.",
+          "The day before the branch fell, a few days before {WITCH_NAME}'s birthday, the girl said she had a headache and would lie in her cell all afternoon. {WITCH_NAME} carried a cup of water down to her and found the cell empty. Then, through the recreation room door, she heard the girl laughing with the others and saying, \"She believed me!\"",
+          "Behind that door, they were drawing her a birthday card."
+        ],
+        "epitaph": "She could make any lie come true, yet never believed the one kind lie she was told.",
+        "epithet": "The Rag Doll Who Asked for Nothing",
+        "execution": [
+          "A pair of iron sewing scissors twice as tall as {WITCH_NAME} rises from the execution stand, its open blades on either side of her neck. She says aloud that the blades are made of paper, and nothing changes. The great handles swing toward each other, and the blades close with one dry snip."
+        ],
+        "magic": {
+          "name": "Lies Made True",
+          "text": "Any lie she says out loud comes true, just because she said it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Avenger",
+  "tag": "ALN-2_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first day in the prison, a girl asked her to sit at her table with her two friends, and from then on she sat there every day. Once, a prisoner took an apple off her plate and walked off laughing, so she bound the thief in iron chains and let her go only when the apple was returned; then the chains vanished. Every evening, the girl from the table washed her clothes by hand in a washtub in the shower room.",
+          "One morning, that girl's roommate found her face down in her washtub, drowned, with a bruise on her forehead. The prisoners believed she had slipped on the wet floor, hit her forehead on the tub and fallen into the water unconscious.",
+          "At the trial, the roommate told how she had opened the dead girl's clenched hand and found a bar of soap with the print of chain links pressed into it. The prisoners saw that she had been chained as she drowned, and since no chain was left in the shower room, the chains must have vanished, like {WITCH_NAME}'s.",
+          "The evening before, while the girl was washing her clothes alone, {WITCH_NAME} pushed the girl's head into the tub and chained her there, with her hands under the soapy water, until she stopped struggling; then {WITCH_NAME} released the chains.",
+          "Years before, when she was eight, her mother died and she went to live with her aunt, who had four children. On each child's birthday the aunt stood that child against the kitchen doorframe and cut a line at the child's height with a knife, but on {WITCH_NAME}'s birthdays she cut no line. At fourteen she took the aunt's knife and cut through every line on the doorframe.",
+          "In the prison, the girl from the table asked {WITCH_NAME} when her birthday was, but when the day came, the girl said nothing about it. That evening {WITCH_NAME} found her with her two friends, and the girl hid something behind her back and told her to come back tomorrow.",
+          "What she hid was a handkerchief that the three of them were embroidering with {WITCH_NAME}'s name for her birthday, and it was not finished yet."
+        ],
+        "epitaph": "Her name was already half sewn into the cloth.",
+        "epithet": "No Line on the Doorframe",
+        "execution": [
+          "A tall kitchen doorframe rises from the execution stand, its post cut with height lines, a name beside each one. Iron chains bind her upright against the post, with her back to the lines. A broad knife blade, held level, slides down the post from the top, pausing at each line. At the top of her head it does not pause but cuts straight through, cutting its line into the post."
+        ],
+        "magic": {
+          "name": "Chains from Thin Air",
+          "text": "She can bind anyone in iron chains out of thin air, holding them in place."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

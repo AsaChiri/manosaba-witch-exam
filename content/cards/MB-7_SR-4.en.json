@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-7",
+  "style": "Self-Reliant",
+  "tag": "MB-7_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at dusk, a girl found the magistrate's daughter strangled among the lilies in the flower field, where she had gone after dinner to pick them. {WITCH_NAME} said she had been showering in the end stall of the shower room from dinner until everyone was called, and that she had heard a girl there drop a glass bottle and break it. That girl said she had.",
+          "At the trial, a girl spotted pollen in finger marks on {WITCH_NAME}'s neck, under her collar, pollen that a shower would have washed off.",
+          "After dinner, {WITCH_NAME} had gone with the magistrate's daughter to pick lilies. Among the flowers, she asked where the others were, and when the magistrate's daughter answered, \"In the shower room,\" {WITCH_NAME} saw the room before her eyes and watched a girl there drop a glass bottle and break it. Then she strangled the magistrate's daughter, and the dying girl clutched at {WITCH_NAME}'s neck.",
+          "When she was twelve, she and her older brother, who always took her side against their strict father, fell asleep minding the sheep and lost a lamb. Her brother told their father that she alone had slept, and their father believed him.",
+          "In the prison, when a girl swore no one had borrowed her lost pen, {WITCH_NAME} used her Magic and saw who had taken it and where it lay. The other girls grumbled about her Magic, but the magistrate's daughter always took her side. She won at cards by counting the cards played, and she told the magistrate's daughter she never used her Magic at cards. One evening, a girl who had lost accused her of cheating with her Magic, and the girls asked the magistrate's daughter, who had played beside her, whether it was true.",
+          "\"I saw only this,\" she said. \"She always knew my cards.\"",
+          "After that, the other girls stopped speaking to her.",
+          "The magistrate's daughter had been raised to say only what she had seen for herself, and a few days later she still came and asked {WITCH_NAME} to go pick lilies with her."
+        ],
+        "epitaph": "The only girl who never lied to her was the one she could not forgive.",
+        "epithet": "The Shepherd Who Took No One's Word",
+        "execution": [
+          "From the execution stand, a giant wooden shepherd's crook rises behind {WITCH_NAME}, who stands blindfolded with her hands tied behind her back. Its hook comes down and closes around her neck. Then the crook rises and lifts her off the floor, until her feet stop kicking."
+        ],
+        "magic": {
+          "name": "Behind the Words",
+          "text": "Whatever anyone tells her, she sees with her own eyes how it really is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-9",
+  "style": "Self-Punisher",
+  "tag": "FAI-9_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew {WITCH_NAME} had once finished another girl's half-knitted scarf with a touch of her Magic, though she never used it on her own work, saying that would not count. Her roommate spent every evening on a jigsaw puzzle at the lounge table and never left one unfinished.",
+          "Early one evening, girls on their way up to watch a film saw the two of them in the lounge with the puzzle half done. Soon after, {WITCH_NAME} joined the girls and stayed until close to lockup. On her way down from the film, one girl found the roommate stabbed to death on the lounge floor, with a sword beside her and the puzzle whole. The girls believed the roommate had finished it and been killed late in the evening, while {WITCH_NAME} was with them.",
+          "At the trial, a girl showed a puzzle piece she had found under the sofa, with the same shape and picture as a piece already in the puzzle. Without that piece, no one could have made the puzzle whole by hand, but {WITCH_NAME}'s Magic could do it in a moment. So the roommate could have died early in the evening, while {WITCH_NAME} was alone with her.",
+          "Early that evening, after {WITCH_NAME} read what her roommate had written in her notebook, she took the sword from the wall and stabbed the roommate. The loose pieces scattered as the roommate fell, and {WITCH_NAME} put back every piece she saw, then touched the puzzle and finished it.",
+          "All of this began long before the prison. As a child, she spent weeks making a chair alone in her father's shop, until her father finished it himself and told her she never finished anything.",
+          "In the prison, she wrote a story in a notebook each evening in the lounge, for her roommate alone to read, and crossed out half of what she wrote. On that last evening, her roommate handed the notebook back with an ending written in her own hand. \"You never would have finished,\" she said, \"so I finished it for you.\""
+        ],
+        "epitaph": "She could finish anything with a touch, and never once believed she had finished anything.",
+        "epithet": "Her Own First Accuser",
+        "execution": [
+          "A wooden stool taller than a girl rises from the execution stand, one leg missing. She lies tied on the floor beneath the corner where that leg belongs. The missing leg hangs upright above her chest, and a giant wooden mallet rises over it. The mallet falls and drives the leg down onto her chest."
+        ],
+        "magic": {
+          "name": "Last Touch",
+          "text": "With a single touch, she can make anything left half-done whole and finished at once."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

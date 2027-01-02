@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-4",
+  "style": "Concealer",
+  "tag": "DEF-4_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "For weeks, her roommate, a postman's daughter, had written letters home alone in the reception room each afternoon, with a chair wedged under the door handle. One evening, some girls forced the door open past the chair and found her dead beside a table, and they believed she had fallen against it while alone.",
+          "At the trial, a girl held up the last page of the roommate's letter, which broke off in the middle of a sentence. It had lain at the foot of the door with the print of a chair leg on it. The roommate had wedged the chair before she began writing, so it had come down on that page after she fell, with no one else in the room. And every girl had seen {WITCH_NAME}'s things slide back into place by themselves when someone mixed them up as a joke.",
+          "On the afternoon of the death, {WITCH_NAME} had slammed her roommate's head against the corner of the table, and her roommate fell, sweeping her pages to the floor. {WITCH_NAME} set the chair under the handle, then pulled it aside and stepped out; as the door opened, a draft slid a page to the foot of the door. She shut the door, and the chair slid back under the handle.",
+          "Years before, as a child, she had opened a guest's trunk at her aunt's inn and read his letters. She never touched a guest's things again, but for years her aunt sent her out of the inn whenever a guest came.",
+          "In the prison, her roommate wrote letters on loose pages kept in a notebook and read bits of them to her. One day the notebook fell open, and the roommate walked in just as {WITCH_NAME} was holding it. After that, the roommate wrote alone. Weeks later, she heard the roommate tell another girl, \"Keep your things out of our cell. I saw her read my notebook.\"",
+          "The next afternoon, the roommate came back from fetching tea to find her waiting beside the pages. She told her roommate the notebook had only fallen. \"You don't have to lie to me,\" the roommate said."
+        ],
+        "epitaph": "Everything she put in its place came back to it, but no one ever let her come back from one mistake.",
+        "epithet": "Forever the Snoop",
+        "execution": [
+          "A tall iron cabinet rose from the execution stand, one deep drawer pulled out at its foot. She sat tied upright in the drawer, its sides reaching only to her waist. The drawer began to slide back toward its slot by itself. The edge of the cabinet above the slot met her chest and pressed her down as the drawer slid on, until the drawer closed flush with the front of the cabinet."
+        ],
+        "magic": {
+          "name": "Back in Place",
+          "text": "Anything she puts in place slides back there by itself whenever someone moves it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

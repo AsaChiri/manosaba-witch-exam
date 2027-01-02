@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-3",
+  "style": "Concealer",
+  "tag": "ALN-3_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On film night the prisoners went up to the recreation room, while the bookbinder's daughter, who never watched, went to the shower room. Halfway through, a girl who could not bear the film went down to shower and found her strangled with a towel. The girls near the door had seen no one come in, and each remembered {WITCH_NAME} in her usual seat near them, so they believed someone had killed the bookbinder's daughter while they all sat watching.",
+          "At the trial, a photo one girl had taken as the lights went out showed that seat empty, though every girl was sure {WITCH_NAME} had been there all along. Then they remembered the day they showed one another their Magics, when {WITCH_NAME} took another girl's turn at pool and no one objected until {WITCH_NAME} stopped using her Magic. She had followed the bookbinder's daughter into the shower room, strangled her with a towel and gone up late, past girls who never thought twice.",
+          "Long before the prison, on her fishing island, she was reading a school book aloud when her father took it away and said their people did not talk like that. At school on the mainland, her class laughed when she sang her mother's net song, until she stopped singing it.",
+          "After that day at pool, she kept her Magic on all the time except when she was with the bookbinder's daughter, who read with her in the library each day and was the only one she sang the net song to. One evening, when she thought they were alone, she sang it, and afterwards the bookbinder's daughter asked her not to sing it in front of the others. She nodded and never sang to her again.",
+          "She had not seen two girls behind a shelf, mouthing the words and grinning. The bookbinder's daughter had."
+        ],
+        "epitaph": "Everywhere she went she was welcome, and nowhere as all of herself.",
+        "epithet": "The Island Girl Welcome Only by Halves",
+        "execution": [
+          "A narrow booth rises from the execution stand, a tall wall on either side of {WITCH_NAME}: one hung with fishing nets, the other covered with school blackboards. The walls slide toward each other, press against her shoulders, and keep closing until no space is left between them."
+        ],
+        "magic": {
+          "name": "Of Course She's Here",
+          "text": "Anyone who sees her takes it for granted that she belongs wherever she is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

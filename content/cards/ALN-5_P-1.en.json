@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Performer",
+  "tag": "ALN-5_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening before supper, {WITCH_NAME} set off fireworks over the courtyard, and the smoke drifted into the lounge. She had told the other prisoners that her fireworks could burst only above her own head, so anyone who wanted to see them came out to her. Only her roommate never came; she stayed on the lounge sofa, reading.",
+          "One evening at supper, while {WITCH_NAME} sat with every prisoner but her roommate, a loud bang came from the lounge. The prisoners ran in and found her roommate dead on the sofa, with a heavy metal shield lying on her and the hook it had hung from torn out of the wall. They believed the shield had fallen on her with that bang.",
+          "At the trial, the girl who had lifted the shield off the body said she had seen small burns on the leather straps on its back. That side had hung against the wall, so nothing could have burned it until the shield was lying on the dead girl. Burns like that come from falling sparks, and only {WITCH_NAME}'s fireworks made sparks. The bang had been a firework she set off in the lounge while she sat at supper. Earlier that evening, coming in from the courtyard, she had found her roommate alone on the sofa, hit her on the head with the edge of the shield, torn its hook from the wall and left the shield lying on her.",
+          "Long before the prison, when she was a little girl, she collected riddles from the travelers who crossed her father's bridge and put them to her family at supper, but they just went on eating.",
+          "In the prison, she asked her roommate riddles in their cell each night, and her roommate, who always had a book, read on without guessing.",
+          "On the evening of the death, before the fireworks, she sat down beside her roommate on the sofa and asked her the best riddle she had. Her roommate, near the end of her book, said, \"Not now,\" and turned the page.",
+          "{WITCH_NAME} got up and went out to the courtyard."
+        ],
+        "epitaph": "She lit up the whole sky for everyone to see, and only ever wanted one person to guess.",
+        "epithet": "The Riddle No One Guessed",
+        "execution": [
+          "A tall iron firework tube rises from the execution stand, with {WITCH_NAME} bound upright inside it up to her shoulders. A fuse at its foot catches and burns down into the tube. The charge beneath her feet bursts, fire roars up the tube over her body and her head, and a shower of sparks falls slowly over the trial court."
+        ],
+        "magic": {
+          "name": "Skyburst",
+          "text": "She can set off fireworks out of thin air, bursting anywhere she wants them to."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
