@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-4",
+  "style": "Performer",
+  "tag": "DEF-4_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew {WITCH_NAME}'s Magic: when she sang in the lounge and the girls kept talking, she made them all clap for her. Her roommate laughed hardest at her songs and swam in the lake every morning.",
+          "On the morning of the first frost, two girls walking by the lake found the roommate drowned. The prisoners believed she had gotten a cramp in the cold water with no one there to help.",
+          "At the trial, one girl pointed to a wire ring on the roommate's right hand, a ring she had helped make, and then to a ring-shaped bruise on the roommate's left palm. Swimming could not leave a bruise like that, but hitting the left palm again and again with the ring on the right hand could. So the roommate had been clapping hard out in the water. A drowning girl does not clap, and only {WITCH_NAME}'s Magic had ever made girls clap.",
+          "That morning, {WITCH_NAME} had stood in the trees by the lake and made her roommate clap for her, out in the cold water, until the roommate sank.",
+          "When {WITCH_NAME} was a child, she sang with her mother at a market, and one day she told the crowd one of her sister's secrets to get a laugh. She never told another, but for years her mother warned every visitor, \"Don't say anything in front of her.\"",
+          "In the mansion, she was making up a song in the lounge when she let slip that her roommate slept with her phone light on. Her roommate went red and walked out. That night {WITCH_NAME} said sorry, and after that she told no one anything.",
+          "Weeks later, on the day before the first frost, she walked in on her roommate and another girl bending wire at a table. Her roommate hid it behind her back and said, \"Not in front of her.\"",
+          "Her roommate was hiding two wire rings behind her back as a surprise: one for herself and one for {WITCH_NAME}."
+        ],
+        "epitaph": "After the first secret, she kept every one, and no one ever counted them.",
+        "epithet": "The Girl They Stopped Telling",
+        "execution": [
+          "A small wooden stage rose from the execution stand, with a heavy iron curtain hanging over its front edge. {WITCH_NAME} was chained by the ankle at that edge. She bowed, and the spectators clapped. The iron curtain dropped across her, and the show was over."
+        ],
+        "magic": {
+          "name": "Ovation",
+          "text": "She can make anyone start clapping for her, as if she had just finished a show."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Punisher",
+  "tag": "DEF-6_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once at supper, when every girl turned to one girl's laugh, {WITCH_NAME} took that laugh for her own, and the girl never laughed again. After that, only {WITCH_NAME}'s roommate, who laughed with everyone, still sat by her.",
+          "On the morning of {WITCH_NAME}'s birthday, the roommate was laughing with three girls in the dining hall, and they fell quiet when {WITCH_NAME} came in. The roommate said, \"It's nothing,\" turned away and lifted an apple to her mouth, laughing. She clutched her throat, fell and died while the girls pounded her back. They thought she had choked on it.",
+          "Before the trial, one of the three found the apple under the table, whole and unbitten. Only {WITCH_NAME} was known to take things from girls. From the door, she had taken the roommate's breath as the apple came up, so it would look like choking.",
+          "Long before she came to the prison, her uncle had been made to take her in after her parents died. Every year he baked his daughters birthday cakes and never one for her; when she asked why, he said only, \"You know why.\"",
+          "Days before {WITCH_NAME}'s birthday, the roommate gave another girl a party in the library, with paper flowers and singing, and there she asked when {WITCH_NAME}'s birthday was and heard, \"No one has ever celebrated it.\" For days after, the roommate spent free time in the library with three girls, and when she sent {WITCH_NAME} away, she said, \"It's nothing.\"",
+          "Out of {WITCH_NAME}'s sight, the four of them were making paper flowers and a card for a party on the evening of her birthday."
+        ],
+        "epitaph": "She stole every gift but the one waiting for her.",
+        "epithet": "The Girl No One Baked a Cake For",
+        "execution": [
+          "A huge birthday cake rises from the stand with {WITCH_NAME} chained upright on top among tall burning candles. A glass cover comes down over her. The candles burn on, filling the glass with smoke, until no air is left."
+        ],
+        "magic": {
+          "name": "Finders Keepers",
+          "text": "She can take anything a person has for her own, and they lose it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
