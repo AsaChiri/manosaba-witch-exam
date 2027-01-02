@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Doomer",
+  "copingSub": "DM-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Doomer",
+  "tag": "POW-3_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the mansion, {WITCH_NAME} never put a hand to a door or a lid; the prisoners watched her open each one with her Magic. Her friend sat beside her at every meal, went everywhere with her and always wore her own mother's locket around her neck.",
+          "One Sunday evening, her friend told the others she had lost the locket in the shower room, that it must have gone down the garbage chute, and that she was going down to the incinerator to look for it. Later the prisoners found her dead at the foot of the basement stairs, her neck broken, and everyone believed she had lost her footing in her hurry and fallen.",
+          "At the trial, a girl spoke of coarse rope fibres caught on the railing at the top of those stairs. The prisoners went to the warehouse and found its door open, its lock unbroken and rope inside. Someone had opened it without force and tied that rope across the stairs, and the court knew of only one girl who could do that.",
+          "{WITCH_NAME} had taken the locket while her friend showered and dropped it down the chute. Then she opened the warehouse with her Magic and tied the rope from inside across the top of the stairs, and after the fall she untied it and put it back.",
+          "Long before she came to the prison, when she was twelve, she had tried for the first time to unlock her front door with her own key. Her grandmother, who raised her and did everything for her, took the key from her hand. \"You'll only jam the lock,\" she said, and unlocked it herself.",
+          "Weeks before that Sunday, the clasp of the locket broke and the locket slipped off her friend's neck. {WITCH_NAME} picked it up and began mending it alone in the library. Her friend found her there and took it from her hands. \"You'll break it. Leave things like this to me from now on,\" she said, and mended it herself.",
+          "Her friend was the eldest of seven children and had always fixed things for the little ones. She hung the locket back around her own neck and took {WITCH_NAME}'s hand to lead her down to supper."
+        ],
+        "epitaph": "Every lock opened at a look from her, and she never learned what her own hands could do.",
+        "epithet": "The Hand That Never Reached for the Handle",
+        "execution": [
+          "A tall iron padlock rose from the execution stand in front of {WITCH_NAME}, its shackle standing open above her head. The shackle swung down and snapped shut around her neck. She looked at the lock to open it, but it stayed shut. An iron key hung from the padlock within her reach, but she never lifted a hand to it. The padlock sank into the floor and dragged her down by the neck."
+        ],
+        "magic": {
+          "name": "Opening at a Glance",
+          "text": "She can open anything that is shut, from doors to locks to lids, without touching it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

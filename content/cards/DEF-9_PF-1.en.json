@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-9",
+  "style": "Perfectionist",
+  "tag": "DEF-9_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon before tea, {WITCH_NAME} used her Magic on the cups in the dining hall to pick out the damaged ones, and every crack glowed red until the girls threw those cups away.",
+          "Later, one morning, a girl walked into the lounge and found {WITCH_NAME}'s roommate dead on the sofa by the fireplace, an empty bottle of sleeping drug in her hand. Beside her lay a note in her own handwriting saying that she alone had taken the things that went missing, and that {WITCH_NAME} had known nothing. The prisoners believed she had drunk the drug out of shame.",
+          "Then, while clearing out the fireplace, a girl found a burnt scrap of paper in the ash. It held the note's first words in the same hand, and one misspelled word on it still glowed red, just like the cracks in the cups.",
+          "On the evening before the death, {WITCH_NAME} had copied the note in her roommate's hand again and again, making its mistakes glow and writing it over until none glowed. After the others went down to their cells, she gave her roommate tea with the whole bottle of sleeping drug stirred in, and once the girl fell asleep, she put the empty bottle in the girl's hand and set the note beside her. She threw her copies on the fire, and one corner slipped through the grate into the ash.",
+          "Long before she came to the prison, her father, the town baker, had been caught mixing chalk into his flour, and after that her teacher, who had called her the best in the class, checked every answer she wrote for cheating.",
+          "Weeks before the death, in the cell they shared, her roommate began taking apples and pens left lying about and sharing them with her. Then a girl found her lost hairpin under the roommate's pillow, and the girls began searching {WITCH_NAME}'s pockets too. The roommate went on taking things. {WITCH_NAME} asked the warden for another cell, and the warden answered that no prisoner changes cells.",
+          "The roommate had grown up in a crowded orphanage, where whatever lay about was shared, and every night she still split her apple and held out the bigger half to {WITCH_NAME}."
+        ],
+        "epitaph": "She could light up every flaw but the one she was told she was born with.",
+        "epithet": "The Spotless Daughter of a Cheat",
+        "execution": [
+          "A giant white teacup rises from the execution stand with {WITCH_NAME} inside it. She turns her Magic on its walls, searching for a crack, and none glows. A giant teapot tilts over the rim and pours scalding tea down on her, and the tea climbs until it closes over her head."
+        ],
+        "magic": {
+          "name": "Flaw Light",
+          "text": "She can make every crack, flaw or mistake in anything glow red for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

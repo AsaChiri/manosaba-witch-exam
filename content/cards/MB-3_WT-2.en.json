@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-3",
+  "style": "Watcher",
+  "tag": "MB-3_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had once seen {WITCH_NAME} stare at a girl about to hit another, and the girl's hand stopped in midair.",
+          "One evening a crash brought girls running to the lounge. {WITCH_NAME}'s roommate, a blacksmith's daughter and the strongest girl in the prison, lay dead at the fireplace beside a shield, its hook torn from the wall. {WITCH_NAME} lay a few steps away and said her roommate had shoved her clear of the falling shield, so the girls believed her roommate had died saving her.",
+          "At the trial a girl noticed that the dead girl's palms were black with ash, yet {WITCH_NAME}'s white dress had no mark on it.",
+          "{WITCH_NAME} had torn the shield down herself. From her knees, her roommate turned and struck at {WITCH_NAME} with both palms, but {WITCH_NAME} stared at her face, and her roommate's hands stopped in midair. Before they could pull back, she brought the shield down on her roommate's forehead, then lay down.",
+          "Long before the prison, her mother had rented the back room to a lodger who hit people when he drank, and the only way into it was through {WITCH_NAME}'s room. Every night he walked past her bed, and she learned to tell from his face whether he had been drinking. In the prison she could sleep only after her roommate promised to stand between her and any girl who came at her.",
+          "Then a girl who had lost her roommate began to show dark marks on her wrists, the marks every prisoner feared. On the day of the death, {WITCH_NAME} told her roommate about the marks, but her roommate said the girl was only lonely and that she had already promised the girl a night locked in with them. That evening {WITCH_NAME} begged again, and her roommate, kneeling at the fireplace, said, \"I promised her.\""
+        ],
+        "epitaph": "She only wanted someone to keep watch while she slept.",
+        "epithet": "The Girl Who Never Looked Away",
+        "execution": [
+          "Posts rise in a ring around her, each holding a blacksmith's hammer high. She turns from hammer to hammer, watching each one. As she stares at the one in front of her, the one behind her comes down."
+        ],
+        "magic": {
+          "name": "Held Gaze",
+          "text": "Anyone she keeps her eyes on cannot lift a hand to hurt anyone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

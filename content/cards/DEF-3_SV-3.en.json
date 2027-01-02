@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Sovereign",
+  "tag": "DEF-3_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME}'s roommate drank her tea on the lounge sofa, under the heavy metal shield that hung on the wall.",
+          "One afternoon some girls heard a crash and ran into the lounge. They found her dead on the sofa with the shield on top of her, and its hook was torn out of the wall.",
+          "At the trial, a girl said the roommate's teacup had lain crushed flat at the far end of the sofa, past where the shield lay. A shield that struck only the roommate's head could not have reached that cup, so the shield must have been bigger when it fell, and only Magic could have made it grow and shrink back. Everyone had seen {WITCH_NAME} grow until her head touched the ceiling, the day a prisoner called her the shortest girl.",
+          "She had stood in the doorway to the back corridor, where the back of the sofa hid its seat from her, and made the shield grow huge. Its weight tore it off the wall and brought it down on her roommate, and she let it shrink back before she slipped away.",
+          "Back when she was growing up with her father, she said she hoped the girl at the top of her class would get her sums wrong, and her father made her carry that girl's satchel to make up for it. In the prison, she ranked every girl below herself in her notebook, but she left her roommate's name out.",
+          "The day before the shield fell, a girl beat her at pool, and she said she hoped the girl's cue would snap. In front of everyone, her roommate told that girl, \"I'm sorry she hurt you.\" That night she wrote her roommate's name in the notebook, below every other girl.",
+          "Her roommate had grown up serving in her parents' tea room, and she said sorry first in every quarrel, even ones that weren't hers. At the pool table, she had only been saying sorry for {WITCH_NAME}."
+        ],
+        "epitaph": "She could grow tall enough to touch the ceiling, but never big enough to forgive herself one unkind word.",
+        "epithet": "The Name at the Top of Her Own Notebook",
+        "execution": [
+          "A tall height chart marked with lines rose from the execution stand, with a heavy iron bar fitted to it above {WITCH_NAME}'s head. Iron bands held her ankles to the foot of the chart, her back pressed against it. The bar slid down onto the top of her head and kept pressing, and she sank past the lowest line on the chart."
+        ],
+        "magic": {
+          "name": "Outgrow",
+          "text": "She can make anything she chooses, herself included, grow to a giant size."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

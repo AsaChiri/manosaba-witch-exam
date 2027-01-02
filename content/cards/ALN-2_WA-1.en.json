@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-2_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every Monday, just before the incinerator started, {WITCH_NAME}'s roommate carried the rubbish basket from their cell up to the garbage chute. One Monday evening, when the cells were unlocked, {WITCH_NAME} told the others that her roommate had never come back from the chute. A girl went down to the incinerator room, lifted the lid and found the roommate's burned body inside, and everyone believed the roommate had fallen down the chute with the basket before the fire started.",
+          "Then, before the trial, a girl gathering up the roommate's things found the empty basket under the lower bunk. The roommate had come back before the cells were locked, so {WITCH_NAME} had lied: the roommate had gone from a locked cell straight into the fire, the same way everyone had once seen {WITCH_NAME} send the roommate's phone across the courtyard.",
+          "That afternoon {WITCH_NAME} had been lying on the upper bunk facing the wall when the roommate came back and slid the basket under the lower bunk, just before the guards locked them in. Once the incinerator was running, the roommate leaned close and began, \"Can I ask you some—\" and {WITCH_NAME} teleported her into the incinerator.",
+          "At thirteen, years before she came to the prison, {WITCH_NAME} had gone into service in a house where four maids had worked together since they were children. For three years they pinned up each other's hair every morning, while she pinned up her own.",
+          "That day in the courtyard, weeks before the killing, she had been watching some girls laugh together when the roommate leaned in to photograph her face. After that, the roommate never raised a phone at her again but still sat beside her at every meal, and {WITCH_NAME} stopped snapping at her.",
+          "Then at lunch that Monday, the roommate handed her the phone to pass on to three girls; on it were dozens of photos of the roommate with her arms around them, and not one of {WITCH_NAME}. She pushed it back without a word and walked out.",
+          "There were no photos of {WITCH_NAME} because the roommate believed it was only cameras {WITCH_NAME} hated, and since that day in the courtyard the roommate had kept her phone down whenever {WITCH_NAME} was near."
+        ],
+        "epitaph": "The last girl to lean close to her was only coming to let her in.",
+        "epithet": "The Maid Who Pinned Her Own Hair",
+        "execution": [
+          "A giant laundry mangle rises from the execution stand, its two wooden rollers each as long as a bed. Her wrists are tied to the front of the lower roller. The handle begins to turn by itself, and the rollers draw in her hands, then her arms, then close on her chest and keep turning, until only the flat hem of her dress comes out the other side."
+        ],
+        "magic": {
+          "name": "Teleportation",
+          "text": "She can teleport anything she chooses to any place she likes, in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

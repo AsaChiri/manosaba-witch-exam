@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Trickster",
+  "tag": "MB-10_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate loved picture books, and {WITCH_NAME} praised every one of them, so her roommate trusted her more than anyone. When the prisoners showed one another their Magics, {WITCH_NAME} turned into her roommate and named the book her roommate had read that morning.",
+          "One night just before lockup, a prisoner in the medical room saw the roommate take the sleeping drug and heard her say she couldn't sleep. By morning she was dead, the empty bottle under her pillow, and the prisoners believed she had swallowed it all herself.",
+          "At the trial, a prisoner played a recording from the roommate's phone: her voice went on without a break through that last stretch before lockup, and there was no sound of the medical room in it. So the girl seen there had only looked like her, and only {WITCH_NAME} had ever been seen becoming another girl.",
+          "On the evening of the death, while her roommate was reading alone in the library, {WITCH_NAME} had turned into her, put on her roommate's dress and fetched the drug. After lockup she stirred all of it into her roommate's tea and tucked the bottle under her roommate's pillow.",
+          "Long before she came to the prison, {WITCH_NAME} was telling her only friend a secret on the phone when she heard her mother, who ran the telephone exchange, cough on the line. After that she never said what she thought where anyone could hear, and talked with each person only about what they liked. In the prison she said aloud what she thought each evening, alone in the soundproof shower room.",
+          "A few days before the death, her roommate went there to cry behind a curtain where no one could hear her, and kept still when {WITCH_NAME} came in talking. When {WITCH_NAME} stopped, she heard a cough and pulled the curtain open, and her roommate said, \"I won't tell anyone.\"",
+          "That last evening in the library, her roommate had sat recording her own secrets on her phone, one by one, to give {WITCH_NAME} in return."
+        ],
+        "epitaph": "She was so afraid of being heard that she never once listened.",
+        "epithet": "Everyone but Herself",
+        "execution": [
+          "A tall iron switchboard rose behind her. Its rows of telephone cords tore from their sockets, swung out and wound around her neck, and the switchboard drew them back in, tight."
+        ],
+        "magic": {
+          "name": "Perfect Double",
+          "text": "She can turn into an exact copy of anyone, right down to their memories."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

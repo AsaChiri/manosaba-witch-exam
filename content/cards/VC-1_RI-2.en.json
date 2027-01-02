@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Ritualist",
+  "tag": "VC-1_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME}'s roommate knelt at a tub in the flower field and dyed cloth yellow with flowers. While her roommate worked, {WITCH_NAME} walked a circle around her to guard her, and other prisoners had pressed their hands on the wall it raised.",
+          "One afternoon, prisoners on the path saw her walk the circle around her roommate, who knelt over the tub with her back to them, and then go indoors with them. An hour later they all went back out and pressed their hands on the wall, which was still standing, and then {WITCH_NAME} took it down. They found her roommate drowned, face down in the dye, with a bruise on her forehead and dye splashed around the tub. They believed her roommate had slipped, hit her head on the tub and drowned alone inside the wall.",
+          "At the trial, a prisoner said she had seen dye on the flower stems that {WITCH_NAME} had trampled outside the path as she walked her circle. Nothing could have splashed out through that wall, so the dye must have splashed out before {WITCH_NAME} walked her circle, and by then her roommate was already face down in the tub. Before anyone came along the path, {WITCH_NAME} had held her roommate's head in the dye until the girl stopped moving. When she saw the prisoners coming, she walked the circle around the body, as she did every afternoon.",
+          "When she was small, an old cart horse that she brushed every morning kicked her without warning, broke her ribs and nearly killed her.",
+          "In the prison, she made the same checks in the same order every night, and last of all she looked over her roommate's arms for the marks that show before a girl turns into a witch. Her roommate let her. The night before the killing, her roommate laughed, pulled down her sleeves and said, \"Not for three days, then you may look all you like.\" As her roommate climbed to the upper bunk, a sleeve slipped back, and {WITCH_NAME} saw black streaks on her wrist. She decided to kill her roommate the next afternoon, before the girl could turn into a witch.",
+          "All those evenings, alone in the shower room, her roommate had been dyeing a scarf black for her, and had pulled down her sleeves to keep it a surprise."
+        ],
+        "epitaph": "Had she waited three days, the black on that wrist would have been warm around her own neck.",
+        "epithet": "The Nightly Watch for the Sign",
+        "execution": [
+          "An iron horse, fixed to a long iron arm that turned around the post where she stood chained, rose from the execution stand. It walked round and round her, always the same way, and passed her quietly each time. She counted its rounds under her breath. On one round, without warning, it kicked her in the chest with its hind legs, and her counting stopped."
+        ],
+        "magic": {
+          "name": "Closing Ring",
+          "text": "She walks a circle around any spot, and an invisible barrier rises that nothing can cross."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

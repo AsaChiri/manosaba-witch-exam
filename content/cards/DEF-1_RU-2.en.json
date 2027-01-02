@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Ruminator",
+  "copingSub": "RU-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Ruminator",
+  "tag": "DEF-1_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was always cheerful in the prison. She replayed old film nights for the girls and slipped off to fetch tea while they watched. When a girl's pen went missing, she said she could replay only what she had seen herself, so that she would never have to name anyone.",
+          "Her closest friend cheered up any girl who was sad, and she went to the flower field every evening before sundown. One evening {WITCH_NAME} sat in the lounge with the girls from before sundown until the cells were locked. At sundown, a girl at the edge of the field saw the friend far off among the flowers, and then the flash of her phone. The next morning another girl found the friend there, dead, with hand marks on her throat.",
+          "At the trial, the girl who had seen the flash opened the friend's phone. Its last photo showed the field at sundown three days earlier, so what the girl had seen was a replay of that evening. And no one but {WITCH_NAME} had ever said that she could replay only what she had seen.",
+          "Before sundown she had strangled her friend and hidden the body in the flowers. Then she replayed the evening in the field three days before, which she had never seen, and walked back indoors without watching it.",
+          "Years before, at her eleventh birthday dinner, she had cried because she had no friends at school. Her mother told the guests she was not herself that evening and sent her to bed. When she came down smiling the next morning, her mother kissed her and said she was herself again.",
+          "That last evening in the field, she cried in front of her friend for the first time. The friend asked her to replay an evening when they had laughed there, then pointed at the laughing girl in it and said, \"That's you. That's the girl I like.\"",
+          "She wiped her eyes and smiled. Her friend had only wanted to cheer her up, the way she cheered up any sad girl. In the replay, the two of them were still laughing when {WITCH_NAME}'s hands closed on her friend's throat."
+        ],
+        "epitaph": "Every replay showed her smiling, and no one ever asked to see what came after.",
+        "epithet": "The Girl Who Was Not Herself",
+        "execution": [
+          "An hourglass taller than two girls rises from the execution stand, its lower half empty and its upper half full of sand. {WITCH_NAME} is shut inside the lower half. Sand starts pouring onto her through the narrow neck, rising past her waist, then past her shoulders, until it closes over her head."
+        ],
+        "magic": {
+          "name": "Once More",
+          "text": "She can make any past moment play out again before everyone's eyes, exactly as it went."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

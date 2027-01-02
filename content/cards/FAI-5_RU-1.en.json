@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Ruminator",
+  "copingSub": "RU-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Ruminator",
+  "tag": "FAI-5_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew a miner's daughter spent her afternoons alone in the reception room. One evening a prisoner found her dead there, her head by the table and blood on its corner, and everyone believed she had fallen against it.",
+          "At the trial, that prisoner showed a china chip painted with part of a blue bird, which she had picked from deep in the dead girl's hair. The prisoners had seen that bird only on a vase in a parlor that {WITCH_NAME} made with her Magic.",
+          "That afternoon she had made the parlor in the reception room and broken the vase over the girl's head. When she changed the room back, the pieces on the floor vanished, though not the ones on the girl. Then she laid the girl with her head by the table and wiped the girl's blood on its corner.",
+          "When she was small, her mother kept house for a widow who called her up from the kitchen every Sunday to sing for guests in the parlor. She sang no better than other girls, and the widow stopped calling her up, telling a guest, \"She only had a pretty voice for a child.\"",
+          "In the prison she made that parlor in her cell. The other prisoners soon stopped coming, but the miner's daughter came every evening and called it the most wonderful Magic in the prison.",
+          "Then one evening she didn't come. The next afternoon {WITCH_NAME} made the parlor in the reception room, and the miner's daughter said, \"You don't have to make this for me anymore. You can just be an ordinary girl with me.\" All {WITCH_NAME} heard was that her Magic wasn't wanted.",
+          "One evening before that, the miner's daughter had seen her crying alone in the parlor and slipped away unseen."
+        ],
+        "epitaph": "Every room she remembered came back when she called it, but no one ever called her up again.",
+        "epithet": "The Wonder Called Up from the Kitchen",
+        "execution": [
+          "A small iron parlor rose around her, papered with flowers, with no door. Its two side walls slid toward each other, pressed her shoulders, pinned her arms to her sides, and kept closing on her chest until the flowers on each wall nearly met."
+        ],
+        "magic": {
+          "name": "Remembered Rooms",
+          "text": "She can turn the place around her into any place she remembers, made real."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
