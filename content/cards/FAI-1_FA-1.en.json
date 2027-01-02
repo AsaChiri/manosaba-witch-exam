@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Fantasist",
+  "copingSub": "FA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Fantasist",
+  "tag": "FAI-1_FA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once called her own grown-up self to show the other girls, and a woman stood among them in a coat with gold buttons shaped like bees.",
+          "Another prisoner, who played chess in the library every evening, taught {WITCH_NAME} to play and told her she thought ahead well and would beat her one day. For weeks they played every evening, and {WITCH_NAME} wrote each game down in a notebook.",
+          "One evening {WITCH_NAME} ran the projector in the recreation room, and every girl but the chess girl came to the film. Afterward, girls passing the library found the chess girl dead below a high shelf, with a stool on its side and her head cut on the corner of a table. Everyone believed she had fallen from the stool and struck her head.",
+          "At the trial, one girl opened the dead girl's fist and found a gold bee button with torn threads on it. The girls had seen buttons like that only on the coat of {WITCH_NAME}'s grown self, and only her Magic could have called that woman there.",
+          "Before the film, {WITCH_NAME} had called her grown self to the library and told the woman, who wanted the same things she did, to kill the chess girl and make it look like a fall, and then {WITCH_NAME} had left. The woman struck the chess girl's head against the table and tipped the stool over, and the dying girl tore the button from the woman's coat. As the film ended, {WITCH_NAME} sent the woman away with her Magic.",
+          "Years before, while her mother lay sick all one summer, she had kept the family's beehives alone. Their honey sold better that year than it ever had, and her mother told the market women the bees had had a lucky summer.",
+          "Here in the prison, one evening, she won a game at last. The chess girl, who after every game said aloud where it had been lost, told the girls watching, \"I left my queen open. She got lucky.\"",
+          "That night she tore every page of their games out of her notebook."
+        ],
+        "epitaph": "She waited her whole life for that woman, never knowing she was the one making her.",
+        "epithet": "The Unthanked Beekeeper Waiting for Her Grown Self",
+        "execution": [
+          "A height chart rises from the execution stand, marked with lines from a small child's height up to a grown woman's. The guards strap {WITCH_NAME} upright with her back against it. A heavy measuring bar slides down the chart onto the top of her head and keeps pressing, down past her own mark, toward the small child's line."
+        ],
+        "magic": {
+          "name": "Summon the Grown-Up Self",
+          "text": "She can summon anyone's grown-up self from the future to stand beside them, in the flesh."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

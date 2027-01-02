@@ -17,7 +17,10 @@
     },
     "ABN|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
         "options": [
@@ -296,7 +299,10 @@
         "auto": "P-2"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-5"
+        ]
       }
     },
     "ALN|Pleaser": {
@@ -408,7 +414,8 @@
       "origin": {
         "options": [
           "ALN-1",
-          "ALN-5"
+          "ALN-5",
+          "ALN-10"
         ]
       }
     },
@@ -578,6 +585,7 @@
       "origin": {
         "options": [
           "DEF-1",
+          "DEF-3",
           "DEF-6",
           "DEF-8"
         ]
@@ -648,7 +656,10 @@
         "auto": "AV-1"
       },
       "origin": {
-        "auto": "ED-4"
+        "options": [
+          "ED-1",
+          "ED-4"
+        ]
       }
     },
     "ED|Caretaker": {
@@ -910,6 +921,7 @@
       "origin": {
         "options": [
           "FAI-1",
+          "FAI-3",
           "FAI-5"
         ]
       }
@@ -936,6 +948,7 @@
       },
       "origin": {
         "options": [
+          "FAI-1",
           "FAI-3",
           "FAI-5"
         ]
@@ -1487,6 +1500,14 @@
         "auto": "VC-1"
       }
     },
+    "VC|Striker": {
+      "coping": {
+        "auto": "ST-2"
+      },
+      "origin": {
+        "auto": "VC-1"
+      }
+    },
     "VC|Thrill-Seeker": {
       "coping": {
         "auto": "TS-3"
@@ -1550,15 +1571,14 @@
     "POW|Striker": "POW|Wall-of-Anger",
     "POW|Thrill-Seeker": "POW|Self-Soother",
     "POW|Trickster": "POW|Wall-of-Anger",
-    "VC|Avenger": "VC|Depender",
+    "VC|Avenger": "VC|Striker",
     "VC|Caretaker": "VC|Clinger",
     "VC|Concealer": "VC|Avoider",
     "VC|Fantasist": "VC|Perfectionist",
     "VC|Performer": "VC|Perfectionist",
     "VC|Pleaser": "VC|Depender",
     "VC|Sovereign": "VC|Perfectionist",
-    "VC|Striker": "VC|Depender",
-    "VC|Trickster": "VC|Depender",
-    "VC|Wall-of-Anger": "VC|Depender"
+    "VC|Trickster": "VC|Striker",
+    "VC|Wall-of-Anger": "VC|Striker"
   }
 }
