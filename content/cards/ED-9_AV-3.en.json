@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Avoider",
+  "tag": "ED-9_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl had been sent away from her job as a kitchen maid for breaking dishes. She poured tea in the dining hall each evening, and she often dropped a cup. Each one flew back whole into her hands while {WITCH_NAME} sat beside her and the others watched. Lately, though, the former maid had been practicing alone. She carried a blue cup up and down the stairs in the entrance hall and photographed each cup she broke.",
+          "One evening, just as a loud film in the recreation room ended, the prisoners, {WITCH_NAME} among them, heard a cup break on the stairs. They ran out and found the former maid dead halfway down, with her blue cup broken on the steps below her hand. They believed she had fallen with it just then.",
+          "At the trial, a prisoner found the last photo on the former maid's phone. It had been taken during the film, and it showed the blue cup already broken at the top of the stairs. Only {WITCH_NAME} could make a broken cup whole so it could break again.",
+          "During the film, she had gone out to the stairs and found the former maid kneeling by her broken cup. She pushed the former maid down the stairs and went back to her seat. As the film ended, she made the cup whole, and it flew into the dead girl's hand, fell and broke on the steps.",
+          "Long before the prison, as a child, {WITCH_NAME} read every letter aloud to her mother, who could not read, and each evening her mother kept her close while they wrote the answers together. The winter her mother learned to read, she answered the letters alone and never called her over again.",
+          "A few weeks before the film, the former maid had told her, \"Stop mending my cups. I have to learn by myself not to drop them.\" On the stairs that night, when {WITCH_NAME} reached for the broken cup, the former maid said, \"Leave it. I can manage by myself now.\""
+        ],
+        "epitaph": "She could undo anyone's mistake but the one she made with her own hands.",
+        "epithet": "The Mender Who Had to Be Needed",
+        "execution": [
+          "A tall white porcelain vase rose from the execution stand with {WITCH_NAME} standing inside it. It burst into hundreds of sharp white shards that hung in the air around her. Then the shards flew back together into the shape of the vase and drove into her from every side, until the vase stood whole again with her inside it."
+        ],
+        "magic": {
+          "name": "Undone",
+          "text": "She can undo any mistake anyone has made, as if it never happened."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

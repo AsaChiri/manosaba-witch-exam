@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Avoider",
+  "tag": "ED-4_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first day, girls crowded round {WITCH_NAME}, and she shut herself inside a round shell that no knocking could open. Her roommate had once been a nursemaid and sat with any girl who sulked, singing and chattering until the girl laughed. So each evening, when {WITCH_NAME} shut herself in her shell in the library, the roommate climbed a tall bookcase to fetch a picture book from the top shelf and read it aloud beside her.",
+          "One evening, girls downstairs heard a crash from the library and ran up the stairs, passing no one. They found the roommate dead under the fallen bookcase with a picture book in her hand, and no one else was there; then {WITCH_NAME} came up the stairs behind them. They believed the bookcase had tipped over as the roommate climbed it alone.",
+          "The next morning, a girl found a deep round hollow in the flowerbed below the upper railing. The flowers in it were crushed flat but not yet wilted, the hollow was as wide as {WITCH_NAME}'s shell, and nothing lay in it, neither a hurt girl nor anything that had fallen. {WITCH_NAME} had been upstairs when the bookcase fell, and had dropped from the railing inside her shell while the girls ran up the stairs.",
+          "She had pushed the bookcase over onto the roommate while the roommate was climbing it, then dropped, aiming for the stone path. But the shell struck the edge of the flowerbed and rolled onto the path, and since she could see nothing from inside, she came out on the path in the dark.",
+          "Years before, when she was ten, she had asked her parents for a lock on her bedroom door so she could cry where no one saw. They laughed, hugged her and took the door off its hinges, saying no one in their family cried alone, and they never asked why she cried.",
+          "The evening before the crash, she came out of her shell and asked the roommate to leave her alone. The roommate laughed, hugged her, said she never would, and did not ask what was wrong. Later, sitting beside the closed shell, the roommate wrote in her notebook that a girl left alone with her troubles could turn into a witch."
+        ],
+        "epitaph": "All she ever wanted was a door to cry behind, and someone who would knock and ask why.",
+        "epithet": "A Door to Cry Behind",
+        "execution": [
+          "A giant iron nutcracker rises from the execution stand with its jaws open wide, and {WITCH_NAME} lies chained to the floor between them. As the jaws begin to close, she grows her shell and shuts herself inside it. The iron jaws meet the shell from both sides. The shell cracks, and the jaws keep closing on her."
+        ],
+        "magic": {
+          "name": "Shell of My Own",
+          "text": "She can grow a hard shell over her body and shut herself away inside it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

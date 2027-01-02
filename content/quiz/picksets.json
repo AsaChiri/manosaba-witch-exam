@@ -123,6 +123,8 @@
       "origin": {
         "options": [
           "ABN-1",
+          "ABN-2",
+          "ABN-5",
           "ABN-10"
         ]
       }
@@ -223,6 +225,14 @@
         ]
       }
     },
+    "ALN|Avenger": {
+      "coping": {
+        "auto": "AG-1"
+      },
+      "origin": {
+        "auto": "ALN-2"
+      }
+    },
     "ALN|Avoider": {
       "coping": {
         "options": [
@@ -267,6 +277,7 @@
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-3",
           "ALN-5",
           "ALN-6",
           "ALN-7",
@@ -299,12 +310,18 @@
         ]
       },
       "origin": {
-        "auto": "ALN-10"
+        "options": [
+          "ALN-10",
+          "ALN-11"
+        ]
       }
     },
     "ALN|Performer": {
       "coping": {
-        "auto": "P-2"
+        "options": [
+          "P-1",
+          "P-2"
+        ]
       },
       "origin": {
         "options": [
@@ -483,9 +500,11 @@
         "options": [
           "DEF-1",
           "DEF-3",
+          "DEF-4",
           "DEF-6",
           "DEF-7",
-          "DEF-8"
+          "DEF-8",
+          "DEF-9"
         ]
       }
     },
@@ -616,7 +635,10 @@
         "auto": "SS-1"
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-3",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Sovereign": {
@@ -662,12 +684,17 @@
     },
     "ED|Avoider": {
       "coping": {
-        "auto": "AV-1"
+        "options": [
+          "AV-1",
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
         "options": [
           "ED-1",
-          "ED-4"
+          "ED-4",
+          "ED-9"
         ]
       }
     },
@@ -1018,12 +1045,17 @@
     },
     "FAI|Self-Punisher": {
       "coping": {
-        "auto": "SP-1"
+        "options": [
+          "SP-1",
+          "SP-4"
+        ]
       },
       "origin": {
         "options": [
           "FAI-1",
-          "FAI-3"
+          "FAI-3",
+          "FAI-5",
+          "FAI-9"
         ]
       }
     },
@@ -1201,13 +1233,18 @@
     },
     "MB|Self-Reliant": {
       "coping": {
-        "auto": "SR-1"
+        "options": [
+          "SR-1",
+          "SR-2",
+          "SR-4"
+        ]
       },
       "origin": {
         "options": [
           "MB-1",
           "MB-2",
-          "MB-6"
+          "MB-6",
+          "MB-7"
         ]
       }
     },
@@ -1361,7 +1398,10 @@
     },
     "POW|Resigned": {
       "coping": {
-        "auto": "RS-1"
+        "options": [
+          "RS-1",
+          "RS-3"
+        ]
       },
       "origin": {
         "auto": "POW-2"
@@ -1507,7 +1547,10 @@
         ]
       },
       "origin": {
-        "auto": "VC-8"
+        "options": [
+          "VC-2",
+          "VC-8"
+        ]
       }
     },
     "VC|Ruminator": {
@@ -1577,7 +1620,6 @@
     "ABN|Self-Punisher": "ABN|Ruminator",
     "ABN|Sovereign": "ABN|Fantasist",
     "ABN|Striker": "ABN|Wall-of-Anger",
-    "ALN|Avenger": "ALN|Wall-of-Anger",
     "ALN|Catastrophizer": "ALN|Ritualist",
     "ALN|Depender": "ALN|Clinger",
     "ALN|Perfectionist": "ALN|Ritualist",

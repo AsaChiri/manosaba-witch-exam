@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-9",
+  "style": "Concealer",
+  "tag": "DEF-9_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, when the cells were unlocked, the girl from the next cell saw {WITCH_NAME}'s roommate step out of their cell. Later that morning, some prisoners found the roommate dead in the forest with a heavy branch beside her head. It had rained in the night, and everyone believed the branch had fallen on her that morning.",
+          "At the trial, the girl who had turned the body over said the ground under it had been dry, while the ground all around was wet. So the roommate had lain there since before the rain, while the cells were still locked. The girl seen leaving the cell had been wearing the roommate's face as a mask, like the masks {WITCH_NAME} used to lift when the girls played face-swapping games. Only {WITCH_NAME} could have walked out of that cell.",
+          "The evening before, she had walked with her roommate in the forest and hit her on the head with a heavy fallen branch. She lifted the dead girl's face off as a mask, left the branch beside her, and went back alone to their cell before lockup. When the cells opened in the morning, she walked out wearing that face and her roommate's clothes, and took the mask off once she was outdoors.",
+          "Before she came to the prison, her sister had been thrown out of the mayor's house as a thief, and her best friend had told the other schoolgirls that she would not walk with a thief's sister. In the prison, she told only her roommate, her one friend, about her sister.",
+          "On the day of that walk, she came into the dining hall, and the girls around her roommate stopped talking and looked at her.",
+          "A little earlier, while {WITCH_NAME} was in the library, her roommate had asked the girls, for {WITCH_NAME}'s sake, never to ask her about her family."
+        ],
+        "epitaph": "She hid behind every face but her own, never knowing her one friend was guarding it.",
+        "epithet": "The Thief's Sister",
+        "execution": [
+          "A wooden frame hung with rows of blank white masks rises around {WITCH_NAME}, who is tied to a chair at its center. One by one the masks come loose and fly onto her face, each pressing down over the last until her mouth and nose are sealed. The white layer grows thick and smooth, with no face on it at all."
+        ],
+        "magic": {
+          "name": "Borrowed Face",
+          "text": "She can lift anyone's face off as a mask that makes its wearer look just like them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Self-Punisher",
+  "tag": "FAI-5_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} lived in the prison as a seven-year-old and told the others, \"My Magic lets me grow up.\" They had seen her grow tall to reach a library shelf, then shrink back. An older girl, once a nursemaid, carried her about and boasted to everyone, \"She reads books at seven!\" The older girl liked to tell the age of a book or a tree by touching it with her Magic. Every night at lockup she walked {WITCH_NAME} to the younger girl's cell and tied a red ribbon in her hair for the night. She herself slept alone on the upper bunk in her cell, under an open window too small for any girl to get through, even a seven-year-old.",
+          "One morning, when the cells were unlocked, a girl looked in and found the older girl dead on the floor beneath her bunk, her skull broken. The prisoners believed she had fallen in her sleep, alone behind her locked door.",
+          "At the trial, a girl held up a red ribbon she had found in that upper bunk, still tied in its small bow. It had been tied in {WITCH_NAME}'s hair at lockup, so she had been in that locked cell and could only have come in through the window. That window was too small for her at seven, and the bow had slipped off her head still tied.",
+          "On the night the older girl died, {WITCH_NAME} had made herself four years old, crawled out through the window of her own cell and in through the older girl's, and grown to her true age of seventeen on the upper bunk. She dragged the sleeping girl head first onto the floor, then shrank again to leave.",
+          "Years before, as a child in her family's circus, she had stood at the top of the tower of acrobats, and her father had called out only her name to every crowd. At fifteen she was too big for the top, so he put her in the bottom row and told her, \"A big girl standing on her hands is nothing to clap for.\"",
+          "In the prison, one night not long before the older girl died, she touched {WITCH_NAME}'s hand with her Magic while tying the ribbon, laughed, \"Seventeen! No wonder you read so well,\" and finished the bow."
+        ],
+        "epitaph": "She had been a wonder at seven, and could not bear to be only seventeen.",
+        "epithet": "The Prodigy Who Stayed Seven",
+        "execution": [
+          "Two huge iron hands rose from the execution stand, palms facing each other, with {WITCH_NAME} chained by the ankles to the floor between them. The hands drew far apart, as if about to clap, then swung together and clapped once, with her between the palms."
+        ],
+        "magic": {
+          "name": "Second Childhood",
+          "text": "She can turn her body back to any younger age, then grow up again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

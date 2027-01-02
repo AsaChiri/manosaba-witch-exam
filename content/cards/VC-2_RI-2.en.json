@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Ritualist",
+  "tag": "VC-2_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had all seen {WITCH_NAME} cut her hand once and make the cut vanish by turning her hand back with her Magic. She kept to the same routine every day, and part of it was tea with her roommate in the recreation room before the evening film. Her roommate always stirred a pinch of sleeping drug into her own cup, where it dissolved at once.",
+          "One evening {WITCH_NAME} carried the pot up as usual. Her roommate poured a cup, added her pinch and drank, and {WITCH_NAME} drank a full cup from the same pot while the others watched. During the film her roommate fell asleep beside her. When the lights came on, her roommate was dead, with her half-empty bottle of the drug in her pocket, and the prisoners believed she had put too much in her cup by mistake.",
+          "At the trial, a prisoner emptied the teapot and found grains of the drug at the bottom. A pinch dissolves at once, so the pot had held more than could dissolve, and any cup from it would have put a girl to sleep. Yet {WITCH_NAME} had drunk a full cup and never grown sleepy.",
+          "On her way up with the pot that evening, she had tipped half of her roommate's bottle into it. Right after she drank, she turned her body back to how it was before the tea.",
+          "Long before the prison, she had carried messages and had never once run out of breath, until one day her breathing stopped without warning and she lay there, unable to breathe, until it started again. In the prison, she woke from bad dreams every night.",
+          "A few evenings before the death, halfway through her routine, she fell asleep on the floor without warning and didn't wake until the next morning. Her roommate, who had nursed her sick father before the prison, told her with a smile, \"I put a pinch of my sleeping drug in your tea, so you'd sleep without bad dreams.\""
+        ],
+        "epitaph": "Of all the moments she could turn back to, none held a body she could trust.",
+        "epithet": "The Messenger Who Lost Her Breath",
+        "execution": [
+          "A tall iron clock face rose from the execution stand, its one hand a long blade. The guards strapped {WITCH_NAME} across the top of the face, her neck over the twelve. The blade began to sweep round, one tick at a time. She tried to turn her body back, and nothing happened. With the last tick, the blade reached the twelve."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can turn her own body back to how it was at any earlier moment."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

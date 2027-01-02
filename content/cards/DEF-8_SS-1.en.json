@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Self-Soother",
+  "tag": "DEF-8_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when her cellmate twisted an ankle, {WITCH_NAME} numbed her, and the cellmate walked on the swollen ankle, laughing, while the other girls pinched her arm.",
+          "One afternoon, some girls came into the lounge and found the two of them there. Her cellmate said she was going to pick flowers and went out in her thick dark wool dress, and {WITCH_NAME} stayed with the girls. Later one of them found her cellmate dead in the flower field, stabbed in the back, with wild roses in her hand. They believed it had happened out in the field while {WITCH_NAME} sat with them.",
+          "At the trial, the girl who found the body said a trail of blood drops led from the mansion's door past a wild rose bush to the body, and that rose thorns were stuck deep in the dead girl's palm. Her cellmate had walked out already bleeding and grabbed the roses by their thorns, as only a girl who felt nothing could. Only {WITCH_NAME}'s Magic could numb a body, and her cellmate had left the lounge straight from {WITCH_NAME}'s side.",
+          "Before the girls came in, her cellmate had asked her to numb her sore ankle again, and while the cellmate bent to rub it, {WITCH_NAME} numbed her, took the sword from the lounge wall, ran it into her back, wiped it and hung it back up.",
+          "Years before, when {WITCH_NAME} was bigger than her cousins, the aunt who raised her kept a notebook beside {WITCH_NAME}'s plate and wrote in it every bite she ate, saying a girl her size had to be watched. After that she ate only where no one could see. In the prison, her cellmate, who had grown up at her parents' inn, saw her eating apples alone at night and began saving bread from dinner for her, and soon they ate side by side at meals. Then her cellmate started watching her plate, and when she reached for more apples, her cellmate put a hand over the bowl. After that she ate nothing in front of her.",
+          "But on the night she ate apples alone in the shower room until she was sick, her cellmate had looked in, seen her and slipped away. Her cellmate guarded the bowl the way she had once taken the bottle from guests at the inn who had drunk too much."
+        ],
+        "epitaph": "She spared her friend every pain, but could never numb her own.",
+        "epithet": "Apples in the Dark",
+        "execution": [
+          "A huge iron scale rose from the execution stand, with a wide iron pan below and a great iron bowl heaped with iron apples hanging above it. Iron straps held her flat on the pan, facing the bowl. The bowl tipped, and the iron apples fell onto her one after another while the needle on the scale's dial swung round. They kept falling until the needle passed the last mark."
+        ],
+        "magic": {
+          "name": "Numbing",
+          "text": "She can make anyone's body go numb, so they feel no pain or touch at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
