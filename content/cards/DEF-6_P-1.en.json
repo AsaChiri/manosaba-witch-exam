@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Performer",
+  "tag": "DEF-6_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At every meal she used her Magic to send each girl a joke note.",
+          "One day after lunch she went to the forest with her roommate and came back saying she had left her roommate there drawing. Rain soon fell, and when it stopped she wrote her roommate a note asking her to come and play cards; the girls watched it fly off toward the forest.",
+          "That evening some girls found the roommate dead under a dead tree, a branch across her head and the note in her hand. They believed the rain had brought the branch down after the note arrived.",
+          "At the trial, a girl who had helped lift the body said, \"The ground under her was dry, and everywhere else was soaked.\" So the roommate had died before the rain, when only {WITCH_NAME} was with her, and the note had flown into a dead hand.",
+          "She had struck her roommate with a fallen branch and left it across her, as if it had dropped from the tree.",
+          "Years before she came to the prison, her much older sisters whispered secrets every night in the bed they shared, going quiet when she came near. When she asked the eldest, \"What's wrong with me?\", her sister said only, \"Go to sleep.\"",
+          "In the prison, her roommate laughed on the phone with every other girl each evening, yet had turned down {WITCH_NAME}'s friend request and only went red when asked why. Under the dead tree, she asked her roommate, \"What's wrong with me?\" Her roommate said, \"Nothing,\" and went back to her phone.",
+          "But the roommate, raised alone in a lighthouse no letter ever reached, had written to the other girls, \"If she could message me, her notes would stop.\""
+        ],
+        "epitaph": "No one ever told her what was wrong with her; maybe nothing was.",
+        "epithet": "Pen Pal to Everyone",
+        "execution": [
+          "A tall wooden cabinet of pigeonholes rose up, and she stood chained to its foot. Folded notes addressed to her flew from every hole and stuck to her face one by one, layer on layer over her mouth and nose."
+        ],
+        "magic": {
+          "name": "Winged Note",
+          "text": "Anything she writes flies by itself into the hands of whoever it's for."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Doomer",
+  "tag": "FAI-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate was the one girl she ate with, a girl who tried every new thing and always asked her to measure how good she was at it. One dinner {WITCH_NAME} measured her roommate's drawing, and a ninety appeared over the roommate's head for the whole table to see.",
+          "Later the roommate told everyone she took the crossbow out to the courtyard alone each dawn to shoot at a tree. So at dinner the others asked for her crossbow number, and {WITCH_NAME} put up a six. The roommate protested, and everyone laughed.",
+          "One morning a girl found the roommate dead under that tree, with a bolt in her chest and the crossbow by her hand. The prisoners believed she had shot herself by mistake while loading a weapon she was so bad at.",
+          "At the trial, a girl searched the tree and found bolt holes only inside one small knot. Nobody but the roommate shot at that tree, so she had hit the knot every time, and the six could not have measured her skill with the crossbow. Only {WITCH_NAME} chose what her Magic measured, and she had measured some other skill and called it the crossbow to make an accident easy to believe.",
+          "That morning she had followed her roommate to the courtyard. The roommate held out the loaded crossbow for her to try, and she took it and shot her.",
+          "Long before the prison, {WITCH_NAME}'s mother taught drawing at the village school, where one of {WITCH_NAME}'s classmates drew best. Once she showed her mother a drawing of a horse, and her mother held it up beside the classmate's horse and said only, \"Hers has the legs right.\"",
+          "In the prison she drew every night but never measured her own drawings. Then one night, a while after the dinner when she had measured her roommate's drawing, she thought her roommate was asleep and finally measured one of her own. An eighty-eight appeared over her own head. The roommate woke, read it, said, \"Two below mine,\" and went back to sleep."
+        ],
+        "epitaph": "For one night, eighty-eight was hers alone.",
+        "epithet": "Always Two Below Hers",
+        "execution": [
+          "A wooden post for measuring height rose from the execution stand, twice as tall as a girl and numbered all the way up, with a heavy iron headpiece on top. She was strapped to it, standing with her back against it. The headpiece began to slide down past the numbers, ninety, eighty-nine, eighty-eight, and slammed onto the top of her head."
+        ],
+        "magic": {
+          "name": "Sole Measure",
+          "text": "She can make a number appear over anyone's head showing how good they are at something."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

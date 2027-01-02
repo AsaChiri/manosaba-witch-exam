@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Watcher",
+  "copingSub": "WT-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-7",
+  "style": "Watcher",
+  "tag": "ABN-7_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon {WITCH_NAME} sat still in the courtyard while another girl drew her. Lately the artist had also been drawing the unwilting cherry tree in the library from the top of a ladder, leaning far out and hearing nothing around her.",
+          "One afternoon a girl heard a crash in the library and found the artist dead at the foot of the ladder. The prisoners believed she had leaned out too far and fallen.",
+          "Before the trial, a girl climbed the ladder and found the artist's phone on the top shelf, still filming. The video showed the artist's hand reach for the shelf and stop in midair just short of it before she fell. A falling girl grabs whatever she reaches for, so something had stopped that hand, and the prisoners had seen that happen once before: {WITCH_NAME} had used her Magic to stop the artist's elbow just short of a teapot that was about to tip onto her sketchbook.",
+          "That afternoon, as the artist leaned out and reached for the shelf to steady herself, {WITCH_NAME} stopped her hand in midair, and the artist fell from the ladder onto her head.",
+          "Long before the prison, {WITCH_NAME}'s family sold cloth from a cart at a different town's market each week. With eight children crowded on the cart, again and again they drove on to the next town and only noticed she was missing when they got there. After that she watched her mother's hands each afternoon for the moment they began to fold the cloth.",
+          "In the prison, once the artist took to the ladder, she twice forgot the sitting and didn't answer {WITCH_NAME}'s messages until free time was over. The third time, {WITCH_NAME} sent her a chat message from the library doorway, and the artist kept drawing without looking at her phone.",
+          "Up on the ladder, the artist was drawing {WITCH_NAME} sitting under the cherry tree as a secret gift, copying her from the old sketches, while the phone on the top shelf filmed the artist's own hands at work."
+        ],
+        "epitaph": "She never knew that the hand she stopped had been drawing her.",
+        "epithet": "Watcher of the Folding Hands",
+        "execution": [
+          "Two huge wooden hands rise from the execution stand, holding the loose end of a long bolt of plain cloth. {WITCH_NAME} stands tied to a post in front of them. The hands fold the cloth back and forth over her, layer on layer, until the folds close over her face, and then they press the cloth flat. Then they let go and sink away, and the folded bolt stands there alone."
+        ],
+        "magic": {
+          "name": "Stay",
+          "text": "She can stop anyone just before they do the thing they were about to do."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

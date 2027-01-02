@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Watcher",
+  "tag": "VC-8_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone had seen {WITCH_NAME}'s Magic at work: one girl glowed red just before she threw a cup at another. When the girls complained of being watched, she told them, \"It lights every girl near me, me included.\"",
+          "One evening at the pool table, her roommate chalked both cues as always and handed her one. Just before lockup, girls at the foot of the stairs to the cells turned at a cry and saw the roommate fall down the stairs to her death, with {WITCH_NAME} at the top, unlit, reaching after her. They believed the girl had slipped and that {WITCH_NAME}, unlit and so meaning no harm, had tried to catch her.",
+          "At the trial, a girl found two faint blue handprints high on the back of the dead girl's dark shirt: chalk from the cues, left by two hands pressed flat against her as they pushed her. Only {WITCH_NAME} had stood behind her, with chalk on her hands, yet she had not glowed. She had kept her Magic off herself and pushed her roommate so that she would never be locked in with her again.",
+          "Back when {WITCH_NAME} was eight, her mother, who trusted no one, found her asleep beside a kind old woman, pulled her awake and told her, \"Kind people hurt you while you sleep.\" The old woman never hurt anyone, but after that {WITCH_NAME} never slept with anyone nearby.",
+          "Her roommate never glowed, and after weeks of lying awake, {WITCH_NAME} finally fell asleep in their cell. The night before the fall, she woke to red light and saw her roommate glowing in the upper bunk, looking down at her. In the morning she asked what was wrong, and her roommate, still red, said, \"It's nothing.\"",
+          "The day before, in the library, the girl who threw the cup had shown the others a drawing of {WITCH_NAME} with huge staring eyes, and her roommate, who met any insult with a slap, had seen it and kept it from her. All night her roommate had lain awake above her, meaning to slap the girl who drew it."
+        ],
+        "epitaph": "She lit every girl but herself, so no one saw the one who meant harm.",
+        "epithet": "The Sleepless Watcher",
+        "execution": [
+          "An iron frame rose from the execution stand, a heavy iron hood hanging from its top. She was chained upright inside it, under the hood. Red light shone from within the hood as it came down over her head and shut tight around her neck."
+        ],
+        "magic": {
+          "name": "Red Warning",
+          "text": "She can make anyone glow red for as long as they mean someone harm."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

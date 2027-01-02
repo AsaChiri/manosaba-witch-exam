@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-7",
+  "style": "Clinger",
+  "tag": "ABN-7_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} could make girls glow, and each girl said she had been thinking of {WITCH_NAME}. When one girl frowned at the idea of being seen glowing anywhere, {WITCH_NAME} said it worked only while she herself was looking.",
+          "On film night, her roommate, bent over a witch-language volume in the library, said without looking up that she would come soon. In the recreation room, {WITCH_NAME} sat behind a girl and asked her to think of {WITCH_NAME} during the scary parts, so the glow would warn {WITCH_NAME} to shut her eyes. In the dark, the girl glowed at each one.",
+          "After the film, the girls found the roommate still in the library, strangled with her own scarf. Because of the glows, they believed {WITCH_NAME} had sat behind the girl all along and that someone else had done it.",
+          "At the trial, the girl showed a photo of herself from that night, glowing alone in her dark cell, and the girls turned on {WITCH_NAME}. During the film, she had slipped out to the library, found the roommate glowing over her book and strangled her with her own scarf, so that {WITCH_NAME} would be the roommate's last thought.",
+          "When she was little, her only friend used to meet her at a bridge, but each summer, when the friend's cousins came, the friend stopped coming, and each autumn the friend came back as if nothing had happened.",
+          "In the prison, she watched her roommate, a translator's daughter, glow on the upper bunk every night, until the roommate began puzzling out the witch-language volumes with another girl and spent the film night before the killing with the books. That night, the upper bunk stayed dark."
+        ],
+        "epitaph": "All she wanted was to stay in someone's thoughts to the very end.",
+        "epithet": "Watcher for the Light of Being Remembered",
+        "execution": [
+          "A tall glass lantern rose around {WITCH_NAME}, and its door swung shut and locked. A thick wick at her feet caught fire, and its black smoke filled the glass and closed over her face. The flame shrank, and the light inside slowly faded."
+        ],
+        "magic": {
+          "name": "Thinking Light",
+          "text": "She can make anyone glow softly while they think of her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

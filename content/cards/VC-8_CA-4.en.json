@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-4",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Catastrophizer",
+  "tag": "VC-8_CA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a roofer's daughter, who had once checked roofs every morning for cracks that could spread in a day. In the prison, her roommate padlocked the garbage chute in the shower room so no girl could fall in, and when the roommate lost the key, {WITCH_NAME} put her hand on the padlock and sprang it open with her Magic while other girls watched. Afraid the girls would fear her, she told them her Magic worked only on things under her hand.",
+          "One morning, as {WITCH_NAME} stood in the entrance hall, her roommate leaned over the banister at the top of the stairs and called down, asking {WITCH_NAME} to show her arm. The banister came loose from the post at the top, and her roommate fell to the floor and died. Two girls in the hall had seen {WITCH_NAME} standing across from them with her hands at her sides, and everyone believed the old banister had worked loose under her roommate's weight.",
+          "At the trial, a girl pushed the end of the banister back into the post, and it fitted tight. A banister that tight would not come out just because one girl leaned on it, so something had made it give way, the same way the padlock had sprung open. No other girl's Magic did that, so they named her and decided she had lied about needing her hand on things. When her roommate called down that morning, {WITCH_NAME} looked up and made the banister give way.",
+          "Long before the prison, when she was small, her mother looked down her throat and felt her forehead every morning and said a fever could take a child in a day, though {WITCH_NAME} was never ill.",
+          "In their cell, her roommate told her each night that nothing bad would happen, and for the first time {WITCH_NAME} slept through the night. Then one morning her roommate saw a bruise on {WITCH_NAME}'s arm and said it might be a sign of turning into a witch. From then on, her roommate looked at the mark every morning and said it could spread in a day. When {WITCH_NAME} asked her to stop, her roommate took her arm again. \"I can't bear to lose you,\" she said. \"I'll keep looking until it's gone.\""
+        ],
+        "epitaph": "The one who let her sleep through the night was the one she let fall.",
+        "epithet": "The Child Checked Every Morning",
+        "execution": [
+          "A huge iron shield, taller than she was, rose upright from the execution stand, held up by an iron prop behind it. The guards chained her ankles to the floor in front of it. Then the prop gave way, and the shield tipped toward her and fell flat, pressing her to the floor until only the chains showed at its edge."
+        ],
+        "magic": {
+          "name": "No Safe Place",
+          "text": "She can make anything that keeps someone safe, like a lock or a railing, give way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

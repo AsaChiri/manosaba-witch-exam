@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Trickster",
+  "tag": "MB-2_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners showed one another their Magics, {WITCH_NAME} hypnotized a girl into bringing her an apple, and the girl brought it over with a glassy, faraway stare. Her roommate often sat on the upper railing over the courtyard, gripping it with both hands and leaning back, laughing as the girls below shouted that she would fall.",
+          "One afternoon {WITCH_NAME} was sitting in the lounge with some other girls when a girl came in from the courtyard, where she had been taking photos of the fountain, and said the roommate was on the railing again. Moments later they heard a thud from the courtyard, ran out and found the roommate dead on the path below the railing. Everyone believed she had leaned back too far at last, just as they had always told her she would.",
+          "At the trial, a girl enlarged one of the photos of the fountain and saw the roommate on the railing with her hands in her lap and a glassy, faraway stare. The girls said it was the same stare the girl who brought the apple had worn, and that the roommate must have been hypnotized up there.",
+          "That afternoon, before going to the lounge, {WITCH_NAME} had hypnotized her roommate and told her to sit on the railing, let go and lean back.",
+          "Back in her village, long before the prison, {WITCH_NAME} was a beekeeper's daughter. She told only her father's apprentice, a girl she followed everywhere, that she was terrified of the bees, and asked her to tell no one. The apprentice told the village girls, and soon the whole village knew.",
+          "Weeks before the fall, {WITCH_NAME} showed only her roommate a dark mark on her shoulder, said she feared it meant she was turning into a witch, and asked her to tell no one. The next day every girl glanced at her shoulder, and one girl moved her chair away from her.",
+          "Her roommate had gathered the girls and told them about the mark so that they could all watch over her together."
+        ],
+        "epitaph": "Everyone did what I told them, but no one kept what I told them.",
+        "epithet": "The Unseen Hand",
+        "execution": [
+          "A straw beehive as tall as a girl rose from the execution stand at the center of the trial court, and {WITCH_NAME} stood chained upright before its open door. Bees poured out of the door in a humming cloud and covered her face and arms, stinging. They crawled into her mouth and nose and stung her throat, until the humming was the only sound left."
+        ],
+        "magic": {
+          "name": "Glass Eyes",
+          "text": "She can hypnotize anyone into doing what she says, and they never remember she said it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

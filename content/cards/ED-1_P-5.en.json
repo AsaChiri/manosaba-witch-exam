@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-5",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Performer",
+  "tag": "ED-1_P-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often grew into a giant to fetch things off the roof of the mansion for the other girls, and they would all look up at her. Her roommate spent every afternoon drawing at the foot of a dead tree that leaned over a quiet spot in the forest.",
+          "One evening, two girls coming back from the lake found the roommate dead under that tree, her sketchbook lying beside her. The tree had snapped at its rotten base, leaving only a stump, and the girls believed it had simply fallen on her while she drew. That night it rained.",
+          "At the trial, a girl said that the rain had left two hollows shaped like feet in the ground behind the stump, each twice as long as a girl's foot. Rain makes the ground sink only where loose earth has been kicked into a hole, so someone with feet that big had stood behind the tree, and her prints had been filled in. The only girl anyone had seen grow that big was {WITCH_NAME}.",
+          "On the afternoon of the death, she had followed her roommate into the forest. Behind the dead tree, she grew to twice a girl's height and pushed it over onto her roommate, who kept drawing and never looked up. Then she shrank back down and kicked loose earth into the deep prints her huge feet had left.",
+          "Before she came to the prison, her father mapped the stars from the roof of their house. Whenever she was sick and climbed up to ask him to look after her, he kept his eye to his telescope and said, \"Not now, the sky is clear.\" After that, on clear nights, she stood on the ridge of the roof, right in front of the stars he was watching.",
+          "In the prison, when she sprained her wrist, her roommate put down her pencil and bandaged it for her. Later, for three days, she told her roommate that her chest hurt. Each time, her roommate, who was drawing a picture of her as a giant, smiled, said, \"You'll be fine, giant,\" and went on drawing."
+        ],
+        "epitaph": "She grew as tall as the sky, because the sky was the only place anyone ever looked.",
+        "epithet": "The Shadow Across Her Father's Stars",
+        "execution": [
+          "A giant wooden man rises from the execution stand, holding a telescope to his eye and aiming it at a painted sky full of stars. She lies strapped on her back on the floor at his feet. He takes one slow step forward, his eye still at the telescope, and his wooden foot comes down on her chest. She calls up to him, and he leans his whole weight onto that foot, still looking at the stars."
+        ],
+        "magic": {
+          "name": "Look Up",
+          "text": "She can grow into a giant, then shrink back down to her normal size."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

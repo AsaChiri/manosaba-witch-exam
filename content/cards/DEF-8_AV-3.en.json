@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Avoider",
+  "copingSub": "AV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Avoider",
+  "tag": "DEF-8_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day after lunch, a girl sat knitting by the fountain, and {WITCH_NAME} often sat beside her. The girls knew {WITCH_NAME}'s Magic: once, when someone reached for her sketchbook, she made it vanish.",
+          "One day after lunch, {WITCH_NAME} came up from the courtyard, which was still dry, and joined the girls for a film in the recreation room. When the film ended, a girl at the upper railing saw {WITCH_NAME}'s friend lying by the fountain on rain-wet stone, the back of her head bloody. The girls believed she had come out during the film, slipped and hit her head on the rim, while {WITCH_NAME} sat with them.",
+          "But when they lifted her, the stone beneath her was dry. A girl who had stepped out during the film showed them a photo on her phone of the rain: beside the fountain, the raindrops outlined a girl lying down, though no one was there. The dead girl had lain there unseen since before the rain, and the girls turned to {WITCH_NAME}.",
+          "Earlier, alone with her friend after lunch, {WITCH_NAME} had struck the girl's head against the fountain's rim until she died, then made the body, the knitting and every drop of blood invisible, and let them be seen again during the film.",
+          "Long before the prison, when she was eleven, {WITCH_NAME} cut the high collar off her best dress so the birthmark across her throat would show. That night, while she slept, her mother sewed it back on, and neither ever spoke of it.",
+          "In the prison, she kept a scarf wound high around her throat. Each night she laid it on her pillow, meaning to leave it off in the morning, and each morning she wound it on again.",
+          "One morning she came to breakfast without it, and the girls turned to look at her throat. Her friend got up without a word, took off her own knitted shawl and wound it around {WITCH_NAME}'s throat, high where the collar had been. Her friend had only wanted them to stop looking, and one by one, the girls turned back to their plates."
+        ],
+        "epitaph": "Tomorrow, she would have let them look.",
+        "epithet": "The Collar Coming Off Tomorrow",
+        "execution": [
+          "A huge iron sewing machine rises from the execution stand, its needle as long as a spear. Iron clamps pin her to its plate with her throat under the needle, and a high iron collar is laid around her neck. The needle drives down through the collar, again and again, stitching it shut around her throat."
+        ],
+        "magic": {
+          "name": "Invisibility",
+          "text": "She can make anything invisible, then let it be seen again whenever she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-7",
+  "style": "Self-Soother",
+  "tag": "ED-7_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Girls brought {WITCH_NAME} their cuts and burns, and she ate the pain so they would sit with her a while.",
+          "One Monday afternoon, her roommate told the girls that her own sketchbook had gone down the garbage chute, and ran to save it from the incinerator. When free time ended, some girls found her dead a few steps from the foot of the stairs down to the cells, her head bleeding and the open sketchbook on the bottom step. Everyone believed she had tripped while looking at it.",
+          "At the trial, a girl pointed out that the dead girl's shin was broken, yet her bloody shoe prints led from the stairs to her body. No one in pain walks on a broken shin. {WITCH_NAME} had pushed her roommate down the stairs, gone down when the roommate screamed, eaten her pain until she was quiet, and climbed back up without calling anyone.",
+          "Years before, when she was nine, she cut her hand badly just as her baby brother began to choke, and her parents rushed him to the doctor. She sat alone with her hand wrapped in a cloth, eating bread, until they came back at dawn with the baby asleep, and no one asked about her hand.",
+          "At lunch that Monday, she spilled hot tea on her arm and ate the pain, but the skin blistered. She held out her arm as her roommate ran past, and the roommate said, \"It doesn't hurt you anyway, right? Later.\" She waited on the stairs, and her roommate came up smiling at the sketchbook and said nothing about her arm.",
+          "Every night in their cell, her roommate had turned {WITCH_NAME}'s arms over under the light to look for wounds, because {WITCH_NAME} ate even her own pain and might not notice them."
+        ],
+        "epitaph": "She ate away everyone's pain, and waited all her life for someone to ask about hers.",
+        "epithet": "The Hurt That Could Always Wait",
+        "execution": [
+          "A dining table rises from the execution stand, with a chair, a heaped bowl and an iron arm holding a spoon. Strapped into the chair, {WITCH_NAME} is fed spoonful after spoonful, faster each time, the spoon pushing more in while her mouth is still full."
+        ],
+        "magic": {
+          "name": "Pain Eater",
+          "text": "She can eat away anyone's pain so they no longer feel it at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
