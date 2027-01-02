@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Doomer",
+  "copingSub": "DM-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Doomer",
+  "tag": "ED-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the other girls asked about her Magic, {WITCH_NAME} repeated word for word what they had said about her in another room. She told them her Magic let her hear only words about her, so they kept talking near her.",
+          "One afternoon, as free time ended, a girl who had spent it chatting with a friend in the library went into the recreation room and found {WITCH_NAME}'s roommate strangled. {WITCH_NAME} said she had sat all afternoon in an armchair behind the last shelf in the library, and she repeated word for word what the two girls had whispered about a film. Since the words were not about her, the others believed she had been in the library while someone else killed her roommate.",
+          "At the trial, the friend said she had left her sketchbook open on that armchair that morning, and it still lay open there. No one had sat in the chair all afternoon. {WITCH_NAME}'s Magic let her hear every word said anywhere, not only words about her. She had strangled her roommate, who was sitting carving in the recreation room, and from there she had heard the two girls whispering.",
+          "Long before the prison, when she was ten, she had knocked on the door of the study where her father, a banker, worked, and said she had something to tell him. A banknote slid out under the door, the door stayed shut, and she never knocked again.",
+          "In the prison she talked every night with her roommate, who gave little carved birds to sad girls. The night before the killing, she said she wanted to tell her roommate what her Magic really let her hear. Her roommate put a wooden bird in her hand, said, \"I don't want to know what you hear,\" and turned to the wall. {WITCH_NAME} looked at the bird and thought of the banknote.",
+          "Each time she had repeated what the other girls said about her, her roommate had told her that hearing such things only hurt her. Her roommate had only wanted her to stop listening, and the bird in {WITCH_NAME}'s hand was the same kind the roommate gave every sad girl."
+        ],
+        "epitaph": "She heard every word in the prison, and no one ever heard hers.",
+        "epithet": "The Unheard Listener",
+        "execution": [
+          "A tall wooden door in a heavy frame rises from the execution stand. She lies chained flat on the floor, her neck beneath it. A banknote slides across the floor and stops against her cheek. The door drops and slams shut."
+        ],
+        "magic": {
+          "name": "All Ears",
+          "text": "She can hear anything anyone says, anywhere, from wherever she happens to be."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

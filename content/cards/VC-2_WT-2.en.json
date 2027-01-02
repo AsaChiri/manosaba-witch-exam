@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Watcher",
+  "tag": "VC-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a puppeteer's daughter who carried a wooden puppet and, in games of tag, dropped girls with a look that made their legs go limp. In the first game of hide-and-seek, {WITCH_NAME} found every hidden girl by her heartbeat, so after that {WITCH_NAME} only hid, and no one could ever find her roommate's hiding places.",
+          "After one game her roommate never came back, and {WITCH_NAME} listened and said she could not hear her roommate's heartbeat anywhere. When the girls lifted the heavy lid of the incinerator, soot from its rim blackened their fingers, and they found her roommate dead inside beside her puppet. They believed her roommate had hidden there with the lid propped open on her puppet until the puppet slipped and the lid fell shut, too heavy for her to push open.",
+          "At the trial, a girl pointed out a clean curve wiped across the sooty lid and a black curve on the back of {WITCH_NAME}'s skirt that matched the round rim of the lid: {WITCH_NAME} had sat on the lid. Only she could have found the hiding place.",
+          "During that game she had heard her roommate's heart in the incinerator, its lid propped open on the puppet. She pushed the puppet in, let the lid fall and sat on it until the heartbeat stopped.",
+          "Before the prison, she had carried her family's milk cans to town each morning, proud that her legs had never failed her, until one morning they gave way without warning and left her lying on a bridge for hours.",
+          "In their cell she listened for the jump in her roommate's heartbeat that comes before a girl acts, but one evening her roommate dropped her to the floor without one. {WITCH_NAME} begged her to stop; her roommate laughed and said it was only a game, and days later did it again just as calmly. After that she kept a hand on a wall whenever her roommate could see her.",
+          "That evening her roommate had only wanted her to come and play tag, and her roommate's heart was calm because she meant {WITCH_NAME} no harm."
+        ],
+        "epitaph": "Of all the hearts she heard, the calmest was the one that meant her no harm.",
+        "epithet": "The Milkmaid Listening for the Fall",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, a heavy iron hammer hanging from its top. The guards strapped her on her back to a board beneath it. With each beat of her heart, the hammer dropped and rose again, a little lower each time. Her heart beat faster and faster, and the hammer kept time with it until the hammer came down on her chest."
+        ],
+        "magic": {
+          "name": "Heart's Ear",
+          "text": "She can hear anyone's heartbeat, no matter how far away they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

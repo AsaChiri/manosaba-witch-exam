@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Self-Punisher",
+  "tag": "FAI-5_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At supper one night, {WITCH_NAME} touched a spoon and it turned to solid gold, and the girls at the table passed it round.",
+          "A ferryman's daughter waded barefoot on the slippery stones at the lake's edge every evening. One morning the prisoners found her lying on those stones with her feet in the water and a wound on her head, and they believed she had slipped and struck her head.",
+          "Before the trial, her roommate was washing the dead girl's hair and found a tiny gold leaf, torn from its stalk, in the hair over the wound. No one had seen any girl but {WITCH_NAME} turn things to gold, so the prisoners believed the leaf was her work, and since it lay in the wound, they believed the dead girl had been struck with something gold that {WITCH_NAME} had made.",
+          "And so she had been. At dusk on the evening before they found her, {WITCH_NAME} turned an apple in her hand to solid gold and struck the ferryman's daughter on the head with it. The girl fell dead on the stones, and {WITCH_NAME} threw the gold apple into the lake.",
+          "Long before she came to the prison, when she was small, she drew better than any other child, and her parents showed her drawings to every visitor. By fourteen she drew no better than her classmates, and her parents put her drawings away and told visitors that any child could draw.",
+          "In the prison she gave away everything she turned to gold. The ferryman's daughter kept every piece on her shelf and called {WITCH_NAME}'s Magic the finest in the prison. Then a girl whose Magic could heal wounds closed a cut on the foot of the ferryman's daughter, who afterward told {WITCH_NAME} that the healer's Magic was the finest in the prison.",
+          "That last evening at the lake, {WITCH_NAME} held out an apple with a leaf still on its stalk, and the ferryman's daughter said, \"Not more gold. My shelf is full.\""
+        ],
+        "epitaph": "She could make anything precious except herself.",
+        "epithet": "The Pauper with Golden Hands",
+        "execution": [
+          "A tall iron furnace rises from the execution stand, with a great ladle of glowing molten gold hanging from an arm on its side, and she stands beneath the ladle, chained by the ankles. The ladle tips slowly forward. The gold pours over her head and shoulders, runs down over her whole body, and hardens there, bright and still."
+        ],
+        "magic": {
+          "name": "Golden Touch",
+          "text": "She can turn anything she touches into solid gold."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

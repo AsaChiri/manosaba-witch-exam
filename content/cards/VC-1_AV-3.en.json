@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Avoider",
+  "tag": "VC-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, a few prisoners played cards in the entrance hall at the foot of the stair from just after supper on, and no one came down it. Then a crash sounded upstairs. They ran up and found a girl dead by the pool table in the recreation room, a cue on the floor beside her and no one else on the second floor. When they came back down, {WITCH_NAME} walked in from the lounge and said she had been in the courtyard since supper. Everyone believed the dead girl had been playing alone and had slipped and hit her head on the table.",
+          "At the trial, one girl saw that the blue chalk on the dead girl's fingertips was smeared, and that the same blue was smudged across {WITCH_NAME}'s eyelids, left there by hands laid over her eyes from behind. She had been upstairs after all, and she had not come down the stair. The moment the crash sounded, she had climbed over the upper railing and dropped into the courtyard, keeping her eyes on her own legs, and she had landed on the stone path unhurt. In the same way, a teacup that the dead girl had once knocked off a table had hit the stone floor whole while {WITCH_NAME} watched it.",
+          "Years before, when {WITCH_NAME} was a small child, she was sitting on a harbor wall with her back to a calm sea when a great wave rose behind her without warning and swept her in, and a fisherman pulled her out barely alive. Ever since, wherever there were a lot of girls around, she had always sat with her back to a wall. In the prison, from the day of that teacup on, she played pool every evening with the dead girl in the empty recreation room, and the dead girl always stood across the table, where {WITCH_NAME} could see her.",
+          "On the evening of the crash, as {WITCH_NAME} bent over a shot, the other girl crept round behind her and covered her eyes with both hands. {WITCH_NAME} whirled round and struck the other girl's temple with the thick end of the cue, and the other girl fell dead against the table, sending the balls crashing to the floor.",
+          "At home, the other girl used to creep up on her sisters just like that and cover their eyes, waiting for them to guess who it was."
+        ],
+        "epitaph": "Whatever she looked at was safe; the friend behind her never was.",
+        "epithet": "Back to the Wall",
+        "execution": [
+          "A deep, empty glass basin rises at the center of the court, with a tall tank of water standing behind it. She stands chained to a post inside the basin, facing the spectators, her back to the tank. She twists to look behind her, but the chains hold her facing forward. Without a sound, the front of the tank falls open, and the water crashes down on her from behind and fills the basin over her head."
+        ],
+        "magic": {
+          "name": "Watchful Eyes",
+          "text": "Whatever she keeps her eyes on, person or thing, comes to no harm at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Performer",
+  "tag": "ALN-10_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At supper, {WITCH_NAME} often stood up and used her Magic, and every girl who could see her turned to look at her. Her roommate, the quiet daughter of a roofer, liked to sit on the upper railing in the second-floor hall and film the fountain below on her phone so she could draw it. For weeks, {WITCH_NAME} did not use her Magic and sat quietly on the hall floor beside her roommate while the roommate drew.",
+          "Then one afternoon, a girl found the roommate dead in the courtyard below the railing. When the girl cried out, {WITCH_NAME} came out of the library, saying she had been alone in there with the door shut. The prisoners believed the roommate had fallen by accident, since {WITCH_NAME}'s Magic had only ever turned girls who could see {WITCH_NAME}.",
+          "At the trial, the roommate's phone turned up under her body and played her last video: the fountain, then a sudden swing round to the shut library door, then the fall. No one had called to her and the door was shut, so only {WITCH_NAME}'s Magic could have turned her toward it from behind that door.",
+          "That afternoon, {WITCH_NAME} had watched the roommate stop filming and start drawing as she sat on the railing, and had then shut herself in the library. Out of {WITCH_NAME}'s sight, the roommate began filming the fountain again. Behind the door, {WITCH_NAME} used her Magic, knowing it reached through walls, so that the roommate would twist round and fall.",
+          "Long before the prison, she had grown up with three older sisters, who made lace together at the window every day without a word. On each sister's seventh birthday, their mother gave that sister a pillow for making lace and a place at the window. On her own seventh birthday, her mother gave her a drum and said, \"You were never a quiet one like us.\"",
+          "The afternoon before the fall, on the hall floor, she started to hum and stopped herself. The roommate looked up from her drawing. \"You don't have to keep quiet for me,\" she said. \"You're not like me, and that's fine.\" She meant it kindly, and she smiled and went back to drawing the fountain."
+        ],
+        "epitaph": "All she ever wanted was for someone she lived with to say she was one of them.",
+        "epithet": "The Drum Among the Lace",
+        "execution": [
+          "A great drum rises from the execution stand, wider than a girl is tall. Iron bands close over {WITCH_NAME}'s wrists and ankles and hold her, face up, across the drum's skin. Two iron drumsticks rise above her on jointed arms and beat down on her chest and head, again and again, in a steady march, until the drum is the only thing in the court still making a sound."
+        ],
+        "magic": {
+          "name": "All Eyes",
+          "text": "She can make everyone near her turn around and look at her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Pleaser",
+  "tag": "ABN-6_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever two girls quarreled, {WITCH_NAME} turned whatever one of them raised into flowers and apologized as if the fault were hers. On some days she spent time with a girl who had once been a bookbinder's apprentice, and she brought the girl flowers. On other days the apprentice mended old books alone in the library.",
+          "One evening a prisoner found the apprentice dead on the library floor beside a tipped-over step stool, her head bleeding. Above her, a book stuck half out of a high shelf. The prisoners believed she had fallen while reaching for it and struck her head.",
+          "But when the girls lifted her body, they found under it a neat stack of pressed flowers, with a few torn fresh petals among them. Flowers lie stacked like that only between the closed pages of a book, yet no book was near her. A book carried off would have taken its flowers with it, and the torn petals meant fresh flowers had been pulled from under her. The book she lay on had been turned into flowers, and that was {WITCH_NAME}'s Magic.",
+          "Earlier that day she had taken the heavy old book from the apprentice's hands and struck the girl on the head with it; she dropped the book, and the girl fell onto it and died. Then she turned the bloodied book into flowers and drew them out without moving the body. She tipped over the stool, pulled a book half out of the high shelf, and left with the flowers.",
+          "Years before, as a child, she had ridden in her father's lorry on some trips, and on others he left at dawn without her and never said why. After a week of being called his co-driver, she sat dressed on the doorstep one dawn, and he drove off without looking at her.",
+          "Then, one evening in the prison, the apprentice told {WITCH_NAME}, \"You're the first person I've wanted beside me every day.\" The next day {WITCH_NAME} came to the library, and the apprentice, who was on the step stool mending that old book, closed it and sent her away for the day.",
+          "Between its pages the apprentice had been pressing every bunch of flowers {WITCH_NAME} gave her, to surprise her with once the book was mended."
+        ],
+        "epitaph": "She gave flowers so no one would leave her, and one girl had kept every one.",
+        "epithet": "Apologies in Bloom",
+        "execution": [
+          "A lorry three times a girl's height rises from the execution stand, its open back heaped with stones. She sits chained on a low step behind it, facing the back. The back tilts up slowly, and the stones begin to slide toward her. She turns the first ones into flowers, and they fall into her lap. The rest pour down and bury her."
+        ],
+        "magic": {
+          "name": "Peace Bouquet",
+          "text": "She can turn any object into a bunch of fresh flowers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
