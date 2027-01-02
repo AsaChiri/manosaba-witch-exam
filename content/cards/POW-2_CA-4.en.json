@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Catastrophizer",
+  "copingSub": "CA-4",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Catastrophizer",
+  "tag": "POW-2_CA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At their first dinner, her roommate knocked her teacup off the table, and she used her Magic to make it drift slowly down and land upright without spilling a drop. At every meal after that, she stood a long time in front of the bowl of apples and took none. In the afternoons, her roommate climbed the library steps to fetch books for her from the top shelf.",
+          "One evening, a girl walked into the library and found the roommate dead on the floor under a fallen shelf, with the steps beside her. The prisoners believed she had pulled the shelf down on herself while reaching for a book.",
+          "At the trial, the girls lifted the shelf, and under it lay the roommate's teacup, upright and still full. A shelf that had fallen hard would have broken that cup or spilled the tea, so it must have come down slowly, and they had all seen {WITCH_NAME}'s Magic set a falling teacup down just like that.",
+          "That afternoon, she had struck her roommate dead with a heavy book. Then she set the steps beside the tall shelf and pushed it over onto the body, slowing it with her Magic so nothing crashed. From the floor, she never saw the top shelf, where her roommate had left her own teacup.",
+          "Long before she came to the prison, her father had hired governesses who chose her clothes, her meals and what she did with every hour of her day. Each time she drove one away by disobeying her, he hired a new one.",
+          "In the prison, her roommate, who had sold fruit at her family's stall, began picking an apple for her at every meal, and soon the roommate was choosing her books too. Once, she said she would choose her own book, and her roommate laughed and said, \"You would stand there until lights out,\" and picked one for her.",
+          "She asked the warden to move her to another cell. The warden answered that no girl changes cells, and no girl is ever put in another's place."
+        ],
+        "epitaph": "She thought of everything that could go wrong, except a cup that would not break.",
+        "epithet": "The Ward Never Left to Choose",
+        "execution": [
+          "A narrow stone tower rises from the execution stand, and she is shut in a small room at its top, with a door in each of its four walls. The ceiling begins to lower toward her. She stands among the doors and opens none, until the ceiling presses her down onto her knees. Then she opens them one by one, and below every door lies the same bed of iron spikes at the tower's foot. The ceiling pushes her out through the last door, and this time, nothing slows her fall. She lands on the iron spikes, and they drive through her body."
+        ],
+        "magic": {
+          "name": "Soft Landing",
+          "text": "She can make anything that falls drift slowly down and land without harm."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

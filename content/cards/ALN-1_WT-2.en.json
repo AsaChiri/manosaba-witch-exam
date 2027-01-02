@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Watcher",
+  "copingSub": "WT-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Watcher",
+  "tag": "ALN-1_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "As the others watched, {WITCH_NAME} joined a clapping game with a girl who loved to draw, and her hands met the girl's at the very same instant no matter how the girl changed the beat. After that the two of them drew together in the flower field every evening, line for line, and her friend showed everyone their twin pictures.",
+          "One morning a girl found {WITCH_NAME}'s friend dead in the flower field beside an empty bottle of sleeping drug, holding a page in her own handwriting: \"I'm sorry. I can't do this anymore.\" Everyone believed she had taken her own life.",
+          "At the trial, a girl laid the page over the same line in the dead girl's sketchbook and held both up to the light. Every stroke matched, and the word \"anymore,\" which had been rubbed out of the pencil line in the sketchbook, was there on the page in ink. No hand writes a line the same way twice, and no one copies a word that has been rubbed out, so another hand had moved with the dead girl's as she wrote, and only {WITCH_NAME}'s could do that, as the clapping game and the twin pictures had shown.",
+          "The evening before, she had emptied the bottle into the tea her friend took out to the flower field. Finding her friend dead, she set the empty bottle beside her and put the page from her own sketchbook in her friend's hand.",
+          "Years before, when she was eleven, her father went silent for a week. She guessed he was angry with her and polished his lamp every night, until he shouted, \"Can't you leave anything be?\" She never learned what had been wrong, and they lived on as strangers.",
+          "The evening before she drugged the tea, her friend wrote that line in pencil, and {WITCH_NAME}, moving in step, wrote it in pen in her own sketchbook. She left, and her friend rubbed out \"anymore.\" The next day she said, \"Tell me what I did wrong, and I'll change it,\" and her friend said, \"That's just it,\" and walked away.",
+          "That evening, kneeling by the body, she opened her friend's sketchbook to tear the line out, and read for the first time what was written below it: \"When you copy me, I only see myself. Tell me what you want, in your own words.\" She left the sketchbook as it was, so the others would learn her friend had not wanted to die."
+        ],
+        "epitaph": "The only step she ever took on her own was letting her friend be understood.",
+        "epithet": "The Stranger Who Kept in Step",
+        "execution": [
+          "A tall mirror rose from the execution stand, with {WITCH_NAME} chained to the floor in front of it. She raised her hand, and her reflection did not move. Then the reflection lifted its own hands first, reached out of the glass and closed them around her throat, squeezing tighter and tighter."
+        ],
+        "magic": {
+          "name": "In Step",
+          "text": "She moves in step with anyone she watches, copying their every move in the same instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avenger",
+  "tag": "ALN-1_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl slapped {WITCH_NAME}, and a red handprint rose on that girl's own cheek. After that the others kept away from her, all but an innkeeper's daughter, who chatted with everyone the way she had with her family's guests. Every evening she sat on a high branch of a tree at the edge of the forest, told stories to the girls below and leaned far out to toss them apples, laughing off every warning.",
+          "One evening {WITCH_NAME} ran for help, and the girls who followed her found the innkeeper's daughter dead under the tree with a split apple beside her. {WITCH_NAME} told them the innkeeper's daughter had leaned out to toss it and fallen, and they all believed she had leaned too far.",
+          "At the trial that night, the girl behind {WITCH_NAME} saw a scrap of apple peel in the back of her hair, and an apple that only hit the ground could not have put it there. Then the court found a red swelling on top of the dead girl's head, though she had landed face down. The apple's blow had come back on the girl who tossed it, just as the slap had, and only {WITCH_NAME}'s Magic could do that.",
+          "That evening, before the others finished supper, she had stood under the branch and cursed the innkeeper's daughter, and when the girl tossed down an apple, she let it hit the top of her own head. The same blow struck the innkeeper's daughter, who pitched forward off the branch onto the roots and died. {WITCH_NAME} brushed the bits of apple out of her hair and ran for help.",
+          "Years before, she had grown up among uncles who called her \"Little Owl\" because of her big round glasses. When she was ten she told them it hurt, they laughed louder, and her mother said, \"They only tease the ones they love.\" She never understood it.",
+          "In the prison she told that story only to the innkeeper's daughter. One evening, hoping the girls would warm to {WITCH_NAME}, the innkeeper's daughter told it from the branch, and they laughed and started calling {WITCH_NAME} Little Owl. The day before the fall, {WITCH_NAME} told her it hurt, and the innkeeper's daughter laughed. \"They only tease you because they like you now.\""
+        ],
+        "epitaph": "All she ever wanted was for one person to feel what she felt without being made to.",
+        "epithet": "The Owl Who Couldn't Laugh Along",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, with a giant iron ball hanging from it on a chain, and {WITCH_NAME}'s feet were chained to the floor in front of the frame. The ball swung at her, and she pushed it away with both hands. Each time it swung back she pushed it away again, and each time it came back harder, until it came too hard for her hands and struck her full in the chest."
+        ],
+        "magic": {
+          "name": "Payback",
+          "text": "Whatever someone she curses does to another person happens to them as well."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
