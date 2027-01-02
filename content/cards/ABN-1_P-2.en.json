@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Performer",
+  "copingSub": "P-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Performer",
+  "tag": "ABN-1_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} told jokes in the lounge, and with her Magic she drew one prisoner to her side, and the prisoner glided across the floor on both feet without taking a step. One girl always sat in front and laughed first, until one evening she left after the first joke, and after that she left early every evening.",
+          "The morning after the fifth such evening, the prisoners found her face down in the courtyard fountain, with a cut on her head and three apples floating beside her. They believed she had slipped in the dark, hit her head on the rim and drowned.",
+          "Before the trial, a prisoner found two narrow strips of bare ground side by side in the fallen leaves under the trees, running to the fountain, and showed them to the others. A girl walking there, or dragging someone, would have scattered the leaves, but the leaves beside and between the stripes lay untouched. Only two feet gliding together could leave stripes like that, the way girls glided to {WITCH_NAME} at her shows.",
+          "On that fifth evening, after the show, {WITCH_NAME} had gone out to the fountain and called out. Under the trees, the girl turned her back and pushed the apples into her pocket. {WITCH_NAME} drew her across the path to her side, and the girl said, \"It's nothing, go back inside,\" and turned away. {WITCH_NAME} pulled her back, and in a rage she struck the girl's head against the rim and held her face under the water until she lay still; at the trial, {WITCH_NAME} said she had left the girl in the fountain and gone back to her cell before the doors were locked.",
+          "Long before the prison, when she was a little girl, she lived with her grandfather, and every evening she sat on the arm of his chair while he talked with her. One evening she heard him cough as she reached his door, and inside she found him with his eyes shut, as if asleep. Every evening after that he was asleep like that when she came in, and he never told her why.",
+          "Back in the prison, when she asked the girl where she went in the evenings, the girl said, \"It's nothing.\" All those evenings, the girl had been alone under the courtyard trees, learning to juggle three apples, so that one evening she could surprise {WITCH_NAME} with a show of her own."
+        ],
+        "epitaph": "She could bring anyone to her side, but never waited to see what they were bringing her.",
+        "epithet": "The Jester Who Could Not Bear to Be Left",
+        "execution": [
+          "A small iron stage rises, and from one side a long iron pole reaches out over it, a hook at its end. She stands at the center of the stage and holds out her hand to the prisoners, but none of them glides to her. From behind, the hook closes around her neck and drags her backward across the stage, her feet sliding along without her taking a step. The pole rises and lifts her by the neck until her feet hang above the stage."
+        ],
+        "magic": {
+          "name": "Come Hither",
+          "text": "She can make anyone glide across the ground, without taking a step, to stand right beside her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

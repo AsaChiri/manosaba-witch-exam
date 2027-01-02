@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Doomer",
+  "copingSub": "DM-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Doomer",
+  "tag": "ED-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had seen {WITCH_NAME}'s Magic once, when a girl told her, \"No, that seat is mine,\" and the girl's head shake turned into a nod. A girl who stammered and answered people on a notepad came every evening to sit with her and listen.",
+          "One day before dinner, a girl found the girl with the notepad dead on the library floor under the unwilting cherry tree, a cherry blossom in her hand. Everyone thought she had climbed for it and fallen.",
+          "At the trial, a girl rubbed a pencil over the blank top page of the notepad in the dead girl's pocket, and the words pressed into it showed through: \"No. I'm afraid of heights.\" The dead girl had refused to climb, and yet she had climbed, and only {WITCH_NAME} could turn a no into a yes.",
+          "That afternoon, meaning to kill her, {WITCH_NAME} had found her alone in the library and asked her to climb to the top of the tree and pick her a blossom. The girl wrote her no, tore off the page and handed it over, and {WITCH_NAME} turned it into a yes. Once the girl held the blossom, {WITCH_NAME} asked her to let go. Her head shake turned into a nod, and she let go.",
+          "Back when {WITCH_NAME} was twelve, she had left a letter on her mother's pillow asking her mother, who was seldom home, to sit and talk with her for one evening. The next morning a new bicycle stood in the hall, and her mother never spoke of the letter.",
+          "The evening before the death, for the first time since the letter, {WITCH_NAME} asked the girl with the notepad to sit with her that night and listen to something. The girl wrote \"Not tonight\" and went to knit, and {WITCH_NAME} left the no as it was.",
+          "The next morning the girl put a knitted scarf in her hands and wrote nothing about the night before. She had spent that night making it for her."
+        ],
+        "epitaph": "She could make any no a yes, and the one she let stand was the one she could not bear.",
+        "epithet": "The Unanswered Letter",
+        "execution": [
+          "A notepad as big as a bed rises in the trial court. She lies strapped flat on its blank top page. A pen as tall as a tree comes down over her, sets its point on her chest and begins to write \"No\" across her, each stroke pressing deeper, through her and into the pages below."
+        ],
+        "magic": {
+          "name": "No into Yes",
+          "text": "When someone tells her no, she can turn that answer into a yes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

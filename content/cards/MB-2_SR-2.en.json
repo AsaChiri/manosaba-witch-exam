@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Self-Reliant",
+  "tag": "MB-2_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} mended her own clothes, cut her own hair and ate alone. When two girls looked at her and whispered, she made their whisper ring out across the dining hall, and everyone heard them say she cut her own hair well.",
+          "One night after lockup, the girls in the cell corridor heard the girl who had a cell to herself say aloud, \"I'm sorry. Good night.\" The next morning a girl found her dead on her bunk bed, beside her cup of tea and an empty bottle of sleeping drug. The prisoners believed she had drunk it alone in her locked cell after saying goodbye.",
+          "At the trial, one girl showed a chat message the dead girl had sent her right after saying good night: \"I whispered sorry to her through the bars again, and she still won't answer.\" The dead girl had whispered only to {WITCH_NAME}, her only neighbor, yet the whole corridor had heard.",
+          "Earlier that evening, while the dead girl was in the shower, {WITCH_NAME} had emptied a bottle of sleeping drug into the dead girl's tea and left the bottle by the bed. After lockup, she made that whisper ring down the corridor.",
+          "It had begun when she was twelve. She was a coal miner's daughter. She told only her best friend that she wore her brother's boots stuffed with paper, and she asked the friend to tell no one. The friend put it in her composition, \"My Best Friend,\" and read it to the class. After that, {WITCH_NAME} asked no one for anything and told no one anything.",
+          "In the prison, the girl in the solo cell, who had once been a nursemaid, whispered to {WITCH_NAME} through the bars each night until {WITCH_NAME} answered. One night {WITCH_NAME} whispered that she had been lonely every day since she was twelve, and asked her neighbor to tell no one. Days later, a girl came to her table and said, \"She told me you've been lonely for years, so come and sit with us.\"",
+          "{WITCH_NAME} turned her down and stopped answering. Every night after that, her neighbor whispered, \"I'm sorry. Good night.\""
+        ],
+        "epitaph": "The only secret she kept from everyone was that she needed someone.",
+        "epithet": "The Hermit Who Needed No One",
+        "execution": [
+          "A giant pair of iron scissors rises from the execution stand, its blades standing open, with {WITCH_NAME} chained upright between them. The blades close once, and her hair falls away. Then they open again around her neck, and close."
+        ],
+        "magic": {
+          "name": "Ringing Whisper",
+          "text": "She can make any whisper ring out loud for everyone nearby to hear."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Detacher",
+  "tag": "ALN-10_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every girl had seen {WITCH_NAME} help an aching girl: she drew the pain out, it became a pebble in her hand, and the girl stood up straight again.",
+          "At supper one night, her roommate gave the girls paper so they could write to someone they had lost; the letters would be burned on Monday, as people did in her roommate's village. After supper, her roommate held the box of letters in both arms and carried it down the stairs to the cells. Before lockup, two girls found her dead at the foot of the stairs with her head split open and her leg broken, and the prisoners believed she had tripped while carrying the box and died where she fell.",
+          "At the trial, a girl pointed to the letters stacked under the dead girl's hand, and to bloody prints of both her knees on the steps. A fall would have scattered the letters, so she must have stacked them afterwards, while she was still alive. No girl with a split head and a broken leg could do that calmly unless someone had taken her pain away, and only one girl in the prison could take pain away.",
+          "{WITCH_NAME} had pushed her roommate from the top of the stairs, run down while the roommate lay stunned, drawn out her pain, and promised, \"I'll get help.\" She went back up and told no one, and her roommate died waiting.",
+          "Years before, she had grown up in her stepfather's house. When his father died, his mother sent her out of the room where the family wept, saying, \"You haven't lost a grandfather.\" Afterwards she told everyone, \"I don't miss him.\"",
+          "In the prison, she drew the ache out of her roommate's badly healed wrist every night. When her roommate asked whom she missed, she said, \"No one.\"",
+          "At that supper, her roommate went round with the sheets and passed her by, and she sat alone while the other girls wrote and wept together. Her roommate had only believed her, and so went on down the table."
+        ],
+        "epitaph": "There was a name she would have written, too.",
+        "epithet": "The Girl Who Missed No One",
+        "execution": [
+          "A great iron drum, lying on its side and half full of grey pebbles, rises up. She is shut inside among them. The drum begins to turn, faster and faster, until the pebbles tumble over her and strike her head and body again and again. With every blow she draws the pain out, and the drum fills with more pebbles."
+        ],
+        "magic": {
+          "name": "Painstone",
+          "text": "She can draw the pain out of anyone, and it turns into a pebble in her hand."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Detacher",
+  "tag": "ED-9_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} took the tiredness of any prisoner who asked; the girl would stand up rested while {WITCH_NAME} sagged. Every evening she also took it from her roommate, who could not sleep, until after weeks of it she collapsed and slept in her bunk for three days and nights. Her roommate sat by her the whole time, never really sleeping, only dozing off and waking again. Whenever {WITCH_NAME} woke, her roommate fed her and wrote what she ate in a notebook, in a hand that shook more each day.",
+          "The day she got up, she missed dinner, and her roommate fell asleep at the table. The others couldn't shake her awake, so they left her. Later that evening a prisoner found her dead at the foot of the stairs down to the basement, the notebook in her pocket. The prisoners believed she had woken half asleep and fallen on her way to bed.",
+          "At the trial, a prisoner read out the last line in the notebook, which said that {WITCH_NAME} ate dinner late, and pointed out how steady the writing was. {WITCH_NAME} had missed dinner, so her roommate must have written that line after the others left her asleep at the table, and after three sleepless days the roommate could not have written that steadily unless someone had taken her tiredness. In the empty dining hall, {WITCH_NAME} had woken her that way, walked her to the top of the stairs and pushed her down them.",
+          "One winter when {WITCH_NAME} was small, lye cracked her hands so badly that she could not help her mother with the washing. Every evening her mother rubbed salve into them and sat talking with her. The morning they healed, her mother put the washboard back in her hands, and the evenings ended.",
+          "Back in the prison, during those three days, she told her roommate where her body hurt, something she had never told anyone. The morning she got up, her roommate said, \"Good, you're up. Will you take my tiredness tonight? I haven't slept since you fell.\" She said yes, and stopped telling her where it hurt.",
+          "While she slept, a prisoner had offered to sit with her instead. Her roommate shook her head. \"I'll stay. No one's ever looked after her.\""
+        ],
+        "epitaph": "She could lift anyone's tiredness, but never the fear that it was all they loved her for.",
+        "epithet": "Carrier of Everyone's Tiredness",
+        "execution": [
+          "A wide white bed rose from the execution stand with {WITCH_NAME} lying in it. A thick quilt dropped over her and tucked itself tight beneath her on both sides. A huge soft pillow came down onto her face and pressed there. The quilt over her chest rose a few times, then lay still."
+        ],
+        "magic": {
+          "name": "Taking On Tiredness",
+          "text": "She can take anyone's tiredness into her own body, leaving them fully rested."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
