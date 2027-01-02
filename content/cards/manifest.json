@@ -1582,6 +1582,7 @@
     },
     "MB|Catastrophizer": {
       "authoredTags": [
+        "MB-2_CA-1",
         "MB-2_CA-3",
         "MB-6_CA-1"
       ],
@@ -4923,6 +4924,19 @@
       "originSub": "MB-2",
       "tag": "MB-2_AV-2",
       "variants": 2
+    },
+    "MB-2_CA-1": {
+      "cell": "MB|Catastrophizer",
+      "copingSub": "CA-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-2",
+      "tag": "MB-2_CA-1",
+      "variants": 1
     },
     "MB-2_CA-3": {
       "cell": "MB|Catastrophizer",
