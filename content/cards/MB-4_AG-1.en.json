@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-4",
+  "style": "Avenger",
+  "tag": "MB-4_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} flew paper kites on the lake shore, and a former housemaid, fired over one broken cup, often came to watch; once she pulled {WITCH_NAME}, unconscious, out of the lake.",
+          "When a girl shoved {WITCH_NAME} and said {WITCH_NAME} had tripped, the others watched {WITCH_NAME}'s bruise rise on that girl's arm.",
+          "One afternoon a girl found the maid face down in the courtyard fountain, her back dry and her washing beside her, and turned her over. Everyone believed she had fainted over the washing and drowned.",
+          "At the trial, a girl pointed to green weed on the fountain's edge, where water had run from the maid's mouth. That weed grows only in the lake, so lake water had drowned her, and with her back dry, no one had carried her up from the lake. Lake water in a girl who had not gone into the lake that day was a hurt put on her body, like that bruise, and the only girl the lake had ever nearly drowned was {WITCH_NAME}.",
+          "That afternoon, from the upper railing, she had put every hurt the maid had ever done onto the maid's own body, that drowning among them.",
+          "Before {WITCH_NAME} came to the prison, her elder sister, whose kites never flew as high, always held her and helped her mend her torn kites, until one night {WITCH_NAME} saw her sister tear a new one; the next morning her sister held her and mended it with her as before.",
+          "Then, in the prison, two hands struck her back on the lake shore and knocked her into the deep water. When {WITCH_NAME} woke, the maid, holding her hand, said, \"You slipped,\" and after that sat with her every evening. {WITCH_NAME} decided to give her that drowning back, with no one there to pull her out.",
+          "The maid had slipped on a wet rock, and her hands had hit {WITCH_NAME}'s back only as she fell."
+        ],
+        "epitaph": "The hands on her back had only been falling, too.",
+        "epithet": "The Kite That Flinches from Mending Hands",
+        "execution": [
+          "A tall paper kite on crossed sticks rose upright in the trial court. Guards tied her across its sticks with her arms spread, and wound its line around her neck and down to a reel at its foot. The reel turned, the line pulled tight, and the paper above her shook once, like a kite catching the wind."
+        ],
+        "magic": {
+          "name": "Returned Wounds",
+          "text": "She can make anyone's own body take every hurt they have ever done to others."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

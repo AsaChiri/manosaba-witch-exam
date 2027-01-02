@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Sovereign",
+  "tag": "ALN-6_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a prisoner came down into the entrance hall and found a girl lying dead at the foot of the stairs, her books scattered around her. At the top, a broom was leaning against the wall. The prisoners believed she had lost her footing with her arms full and fallen.",
+          "At the trial, a girl picked up that broom and burned her palm on the handle. Only the dead girl's Magic burned like that, and she would put it on a broom only if someone was holding that broom against her. Anyone else would have dropped a burning broom, so whoever leaned it against the wall had to be {WITCH_NAME}.",
+          "{WITCH_NAME} had come up behind the girl as the girl started down the stairs and pushed her with the broom. Holding her books in one arm, the girl reached back, grabbed the handle and set her Magic on it, but {WITCH_NAME} pulled the broom free, and the girl fell. Then {WITCH_NAME} leaned the broom against the wall and left.",
+          "Years before the prison, {WITCH_NAME} had lived with her mother's family, who were smugglers, while her father was a customs officer. On nights when the boats came in, her grandmother sent her to her father's house, so she would see nothing she could tell him.",
+          "In the prison, the girl could make anything she chose burn in other people's hands until she took her Magic off it, but {WITCH_NAME} could pick up her things without being burned, and the girl let her.",
+          "Then one evening, the girl told her not to come to see her anymore, and would not say why.",
+          "Earlier that same day, where {WITCH_NAME} could not hear, {WITCH_NAME}'s roommate had told the girl that as long as {WITCH_NAME} kept coming to see her, she would make {WITCH_NAME}'s nights miserable."
+        ],
+        "epitaph": "No Magic could ever reach her, and neither could the kindness that sent her away.",
+        "epithet": "Daughter of Neither Shore",
+        "execution": [
+          "A wooden frame rose from the execution stand, holding level a long, pointed iron rod of the kind customs officers push into cargo sacks to see what is hidden inside. {WITCH_NAME} was tied inside a cargo sack and set down in front of the rod's point. The rod drove forward into the sack and through her chest."
+        ],
+        "magic": {
+          "name": "Untouchable",
+          "text": "Whatever Magic anyone uses on her does nothing to her at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Concealer",
+  "tag": "DEF-1_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} made the other prisoners laugh every day, and they all liked her. One girl held film nights in the recreation room, and once she gathered every prisoner there to cheer up a homesick girl. On those nights, {WITCH_NAME} got the biggest laughs by turning a cup invisible in a girl's hand while she could still feel it.",
+          "One afternoon, the girl who ran the film nights leaned over the upper railing to call down to the girls in the courtyard about that night's film. As they watched, she tipped over with no one near her, grabbing at the air, and fell head first onto the path.",
+          "At the trial, a prisoner opened the dead girl's clenched hand and felt a button in it that no one could see. Someone invisible had stood beside her at the railing, and turning things invisible was {WITCH_NAME}'s Magic.",
+          "That afternoon, before the girl called down, {WITCH_NAME} had turned herself invisible and followed her up to the second-floor hall. When the girl leaned out, {WITCH_NAME} lifted her over the railing by the legs, and as the girl fell, her hand caught {WITCH_NAME}'s sleeve and tore a button off before {WITCH_NAME} pulled free. Still unseen, {WITCH_NAME} went down to the courtyard and let herself be seen again among the girls around the body.",
+          "Years before the prison, as a child, she had lived on a canal barge with her grandparents, who called her their merry girl. One evening her grandmother found her crying in the hold, and both her grandparents tickled her until she laughed, said their merry girl was back, and never asked why she had cried.",
+          "In the prison, she went alone into the shower room every evening and cried there. On the evening before the fall, the girl who ran the film nights walked in and found her. {WITCH_NAME} laughed and asked her to forget it, but the girl only smiled. \"Tomorrow night I'll tell everyone,\" she said, \"and we'll all bring your smile back.\""
+        ],
+        "epitaph": "She only ever wished someone would ask her why she was crying.",
+        "epithet": "The Laughing Girl No One Saw Cry",
+        "execution": [
+          "A tall magician's cabinet painted with stars rises from the execution stand, and its door shuts on {WITCH_NAME}. One after another, long swords slide in through slots in its sides and come out the far side. The door never opens for a bow."
+        ],
+        "magic": {
+          "name": "Out of Sight",
+          "text": "She can turn anything she chooses invisible, whether it's an object, another person, or herself."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

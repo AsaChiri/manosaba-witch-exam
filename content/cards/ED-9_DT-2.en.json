@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Detacher",
+  "tag": "ED-9_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In front of the other prisoners, {WITCH_NAME} turned a sheet of paper into white feathers for a seamstress's pillow. After that, the seamstress sat on a sofa in the lounge every afternoon, sewing feathers into the prisoners' blankets and chatting with {WITCH_NAME} while {WITCH_NAME} made the feathers. The seamstress hung each finished quilt over a heavy metal shield above the sofa.",
+          "One afternoon the seamstress asked {WITCH_NAME} for a big heap of feathers to finish one last quilt, and {WITCH_NAME} smiled and said, \"Of course.\" Later that afternoon a prisoner found the seamstress dead on the sofa under the fallen shield, with loose feathers all over her. The prisoners believed that hanging the quilts over the shield and taking them down again had worked loose the nail that held the shield, and that the shield had fallen on her by accident.",
+          "Before the trial, a prisoner climbed onto the sofa and found white down packed deep in the nail hole. A nail pulled from a wall leaves an empty hole, and drifting feathers could not pack it full, so the nail had turned to feathers inside the wall. Only {WITCH_NAME}'s Magic could have done that, and the court named her.",
+          "Right after saying \"Of course,\" she had turned the nail into feathers. The shield dropped onto the seamstress's head, and {WITCH_NAME} picked the down from the mouth of the hole with a sewing needle.",
+          "As a child, {WITCH_NAME} stirred the vats in her mother's dye works every day, and her mother spoke to her only to praise her work. On her birthday, no one at home said a word to her all day. That evening she finished stirring the vat alone, and her mother hugged her and said, \"What would I do without you?\" but said nothing about her birthday.",
+          "The evening before the death, she went to the seamstress's cell with no feathers, only to sit with her. The seamstress said, \"Not now, I'm busy,\" and {WITCH_NAME} went back to her own cell. When she heard {WITCH_NAME} coming, the seamstress had pushed a half-sewn quilt with {WITCH_NAME}'s name stitched on it under her blanket."
+        ],
+        "epitaph": "She could make anything weigh nothing, except the wish to be wanted for herself.",
+        "epithet": "The Pair of Hands at the Dye Vat",
+        "execution": [
+          "A tall wooden tower rises from the execution stand, and she stands on the platform at its top with two large wings of white feathers strapped to her arms. The platform tips forward, and she falls with her arms spread. The wings come apart into loose feathers, which are still drifting slowly down when she strikes the stone floor head first."
+        ],
+        "magic": {
+          "name": "Turn to Feathers",
+          "text": "She can turn anything at all into a soft heap of feathers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

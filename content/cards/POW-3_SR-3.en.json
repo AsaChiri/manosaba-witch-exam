@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Self-Reliant",
+  "copingSub": "SR-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Self-Reliant",
+  "tag": "POW-3_SR-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "After film night, the girls went down to their cells, leaving {WITCH_NAME}'s roommate in the dark recreation room to rewind the film by her phone's light.",
+          "Before lockup, a girl came back, switched on the light and found the roommate crushed under the tall film cupboard, a chair knocked over beside her and a reel by her hand. It took three girls to lift the cupboard off her. They believed she had stood on the chair to put the reel on top and pulled the cupboard down on herself.",
+          "At the trial, a girl showed that the four deep dents of the cupboard's feet lay a step to one side of where it fell, so someone had carried it before it fell. No girl could lift it alone, but they had all seen {WITCH_NAME} turn down two girls' help, make a sofa weigh nothing and carry it upstairs by herself.",
+          "That night she had slipped back up while her roommate knelt in the dark, facing away, a step from the cupboard. She made the cupboard weigh nothing, carried it one step to stand over her, tipped it and let go.",
+          "Long before, as a child, she was raised by her grandmother, who did every task for her. At twelve she opened a beehive alone for the first time, and her grandmother came over, said she was doing it wrong, took the smoker from her hands and opened the hive herself.",
+          "In the prison, she sat beside her roommate at every film night while the roommate, who had grown up in her father's cinema booth, ran the projector. On that last evening the roommate was late, so she threaded the film herself while the girls waited. The roommate came in, took the reel from her hands and threaded it again as they watched, saying, \"It's threaded wrong. It'll tear.\""
+        ],
+        "epitaph": "She could lift anything by herself; she only wanted to be allowed to.",
+        "epithet": "Hands That Would Carry It Alone",
+        "execution": [
+          "A tall glass tank rises around her, and on its floor an iron ball is chained to her ankle. Water pours in and climbs her body. She grips the ball in both hands, and it stays heavy. The water closes over her head, and the ball holds her to the floor."
+        ],
+        "magic": {
+          "name": "Featherweight Touch",
+          "text": "She can make anything she touches weigh as little as a feather."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

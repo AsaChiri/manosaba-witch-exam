@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Avoider",
+  "copingSub": "AV-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-1",
+  "style": "Avoider",
+  "tag": "MB-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with the cheerful daughter of an acrobat. In the second-floor hall, the prisoners once watched the roommate run at her with open arms, and {WITCH_NAME} stretched the distance so the roommate never got any closer.",
+          "One afternoon a prisoner found the roommate dead on the floor of the cell she shared with {WITCH_NAME}, and everyone believed she had fallen headfirst off the upper bunk.",
+          "At the trial, the girl who had found her said the flagstone under the roommate's head was cracked through, with fresh stone dust in the crack; a fall from a bunk could never crack stone, so the roommate had fallen from much higher than anything in a cell.",
+          "That afternoon, as the roommate jumped from the upper bunk toward {WITCH_NAME}, {WITCH_NAME} stretched the distance so the roommate kept falling, then stepped aside and let it snap back. The roommate hit the stone floor headfirst at full speed, and {WITCH_NAME} left her lying there and walked out of the cell.",
+          "Years before, as a small child, {WITCH_NAME} followed her older cousin everywhere, and again and again the cousin took her hand, called her 'little sister' and pushed her into the millpond.",
+          "The roommate, the only girl {WITCH_NAME} talked to, took her arm everywhere. Every afternoon she jumped from the upper bunk toward {WITCH_NAME}, who stretched the distance so the roommate landed short and laughed. One evening she said, 'One night you'll be too tired to stretch, and I'll land right on top of you.' On the morning the roommate died, {WITCH_NAME} asked the warden for another cell."
+        ],
+        "epitaph": "She fled every pair of arms, even the ones that only meant to hold her.",
+        "epithet": "The Little Sister Out of Reach",
+        "execution": [
+          "An iron post rises with {WITCH_NAME} strapped upright to it. In front of her, an iron figure rises with its arms spread wide, rolls slowly toward her and closes them around her chest, squeezing tighter and tighter and never letting go."
+        ],
+        "magic": {
+          "name": "Endless Distance",
+          "text": "She can stretch the distance between herself and anything, as far as she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Striker",
+  "tag": "DEF-8_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At {WITCH_NAME}'s first breakfast in the prison, her roommate reached for her hand in its grey wool glove to shake it, and {WITCH_NAME}'s forearm turned into a long blade that cut through her own sleeve and stopped at the roommate's throat.",
+          "Weeks later, the roommate took the sword down from the lounge wall and drew it on loose paper, while a girl who sewed sat leafing through the roommate's sketchbook, as the girls often did. The girl stepped out, and when she came back she found the roommate face down on the floor, the sword through her chest and its grip in her hand, beside the half-done drawing. The others believed she had tripped while carrying it and fallen on its point.",
+          "But when the sword was drawn out, the girl who sewed found a shred of grey wool deep in the wound. Only {WITCH_NAME} wore grey wool gloves, and a sword could not carry wool into a wound.",
+          "Once the girl who sewed had left, {WITCH_NAME} had turned her gloved hand into a blade and stabbed the roommate. Then she pushed the sword into the wound, laid the roommate face down, closed the dead girl's hand on the grip, threw her torn glove down the garbage chute and put on her other pair of gloves.",
+          "At twelve, she had gone alone to the village healer, shown the healer her bare hands, whose fingers were joined by skin, and asked if the skin could be cut. The healer promised to tell no one. Then she heard the healer describing her fingers to the village women. From then on she wore gloves everywhere and struck any hand that reached for them.",
+          "In the prison, the roommate never reached for them again, and after some weeks {WITCH_NAME} took them off at night. On the day of the death, she saw the girl who sewed beside the roommate, holding the sketchbook open at a drawing of {WITCH_NAME}'s bare hand.",
+          "The roommate drew everything she saw and never tore out a page, and one night, while {WITCH_NAME} slept, she had drawn that hand lying open on the blanket."
+        ],
+        "epitaph": "The only hand that ever reached for hers had come to give, not to take.",
+        "epithet": "The Gloved Blade",
+        "execution": [
+          "A tall iron girl in iron gloves rises from the execution stand and faces her, arms held out. {WITCH_NAME}'s arms stay flesh. Two long blades slide out of the iron girl's forearms, swing in and cross through {WITCH_NAME}'s chest."
+        ],
+        "magic": {
+          "name": "Living Edge",
+          "text": "She can turn any part of her body into a blade and change it back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

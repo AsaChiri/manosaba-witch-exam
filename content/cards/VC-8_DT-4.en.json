@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Detacher",
+  "copingSub": "DT-4",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Detacher",
+  "tag": "VC-8_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who had grown up laying out the dead in her family's funeral home, and the two went everywhere together. When she stepped out as a ghost, her body went limp, and at night her ghost often slipped through the wall to chat with the two girls next door.",
+          "One night those girls heard a thud from her cell just as her ghost came through. She said her roommate must have dropped something, and she stayed with them till dawn. In the morning, back in her body, she called out that her roommate lay dead on the floor under the upper bunk. Everyone believed the girl had fallen from it and made that thud while {WITCH_NAME}'s body lay empty.",
+          "At the trial, a girl from next door saw a fresh, straight bruise across the back of {WITCH_NAME}'s neck, and {WITCH_NAME} said she didn't know how she got it. She would have felt a blow like that, so it came while she was out. The thud had been her own empty body falling against a bunk, and by then her roommate was already lying on the floor.",
+          "Earlier that night, she had pressed a pillow over her sleeping roommate's face and laid her under the upper bunk. Then she stood with her back to the lower bunk and stepped out, and her body fell back and struck its neck on the edge just as her ghost reached the next cell.",
+          "Back when she was small, her mother, who had lost a baby before her, was sure she would die young, though she was never ill. At eight she found a little white dress, and her mother said it was for laying her out in. From then on, she ignored every ache in her body.",
+          "Then one night in the cell, she came back to find her hands folded on her chest and a white cloth over her face. \"You were so cold and still,\" her roommate said, \"I got you ready the way my family readies the dead, in case you never came back.\" She asked her roommate never to do it again and stopped going out at night, yet every night after, she woke to the girl's hand on her chest, feeling for her breath."
+        ],
+        "epitaph": "Everyone stood ready for her to die, but no one ever waited for her to live.",
+        "epithet": "The Daughter Kept Ready for the Grave",
+        "execution": [
+          "A tall white coffin rose upright on the execution stand, its lid open. {WITCH_NAME} was shut inside, and the lid closed over her. In the dark she tried to step out of her body, but she stayed where she was. Iron hammers rose around the coffin, each poised over a long iron nail set against the lid. They struck, and the nails went through the wood and into her."
+        ],
+        "magic": {
+          "name": "Astral Projection",
+          "text": "She can leave her body as a ghost and then slip back into it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

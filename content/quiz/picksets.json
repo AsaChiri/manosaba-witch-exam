@@ -261,7 +261,8 @@
       "coping": {
         "options": [
           "CO-1",
-          "CO-2"
+          "CO-2",
+          "CO-3"
         ]
       },
       "origin": {
@@ -389,7 +390,8 @@
       "origin": {
         "options": [
           "ALN-1",
-          "ALN-5"
+          "ALN-5",
+          "ALN-6"
         ]
       }
     },
@@ -482,6 +484,7 @@
       "origin": {
         "options": [
           "DEF-1",
+          "DEF-2",
           "DEF-3",
           "DEF-6",
           "DEF-7",
@@ -635,7 +638,10 @@
         "auto": "ST-2"
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-3",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Watcher": {
@@ -774,7 +780,8 @@
       "coping": {
         "options": [
           "P-1",
-          "P-2"
+          "P-2",
+          "P-3"
         ]
       },
       "origin": {
@@ -889,7 +896,8 @@
       "coping": {
         "options": [
           "AV-2",
-          "AV-3"
+          "AV-3",
+          "AV-4"
         ]
       },
       "origin": {
@@ -1099,16 +1107,23 @@
       "origin": {
         "options": [
           "MB-2",
+          "MB-4",
           "MB-6"
         ]
       }
     },
     "MB|Avoider": {
       "coping": {
-        "auto": "AV-2"
+        "options": [
+          "AV-2",
+          "AV-3"
+        ]
       },
       "origin": {
-        "auto": "MB-2"
+        "options": [
+          "MB-1",
+          "MB-2"
+        ]
       }
     },
     "MB|Caretaker": {
@@ -1388,7 +1403,10 @@
         "auto": "SR-3"
       },
       "origin": {
-        "auto": "POW-2"
+        "options": [
+          "POW-2",
+          "POW-3"
+        ]
       }
     },
     "POW|Self-Soother": {
@@ -1428,12 +1446,16 @@
     },
     "VC|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
         "options": [
           "VC-1",
           "VC-2",
+          "VC-3",
           "VC-8"
         ]
       }
@@ -1465,7 +1487,8 @@
       "origin": {
         "options": [
           "VC-1",
-          "VC-2"
+          "VC-2",
+          "VC-8"
         ]
       }
     },
