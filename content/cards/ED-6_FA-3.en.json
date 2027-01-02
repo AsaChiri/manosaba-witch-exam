@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-6",
+  "style": "Fantasist",
+  "tag": "ED-6_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate called {WITCH_NAME} her best friend and talked to her every night until she fell asleep. Once, when her roommate begged, {WITCH_NAME} used her Magic to turn the roommate into a princess while the other prisoners watched. Every evening the two of them sat on a high branch of a tree in the courtyard, and every morning her roommate climbed it alone to watch the sunrise.",
+          "One morning, when the cells were unlocked, a prisoner saw the roommate step out of her cell and heard her say she was going to see the sunrise. Later that morning another prisoner found her dead under the tree, in grass soaked by the night's rain. The prisoners believed she had slipped from the wet branch.",
+          "At the trial, a prisoner turned the body over and showed that the back of the dead girl's clothes was dry. She had been lying there since before the rain began. So the girl seen leaving the cell had been someone turned into her by Magic, as she had once been turned into a princess. That girl had been locked in that cell all night, and the only other girl in it was {WITCH_NAME}.",
+          "The evening before, {WITCH_NAME} had pushed her roommate off the branch, and the roommate fell head first onto the roots. {WITCH_NAME} went back to the cell alone, and in the morning she turned herself into her roommate, walked out, and changed back.",
+          "Long before she came to the prison, she had sat up every night with her elder sister, listening to her sister's troubles. One night she began to tell her sister that she cried every day at school, and her sister said, \"Tell me another time,\" and went back to talking about her own troubles. After that, she told her troubles only to people she imagined in her head.",
+          "That last evening on the branch, her roommate asked {WITCH_NAME} about her past. She began to tell her roommate about her sister, and her roommate cried, \"My sister was the same!\" and talked about her own sister until dark."
+        ],
+        "epitaph": "All she ever wanted was someone who would let her finish one sentence.",
+        "epithet": "The Listener No One Heard",
+        "execution": [
+          "A ring of tall wooden dolls rises around her, each with no face, only one large carved ear. She starts to speak, and every doll turns its ear toward her and leans in. They lean closer until their wooden shoulders press against her from every side. They keep leaning, pressing on her chest, until there is no room left for a single word."
+        ],
+        "magic": {
+          "name": "Daydream Likeness",
+          "text": "She can transform anyone into whoever she imagines them to be."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

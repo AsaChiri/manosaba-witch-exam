@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Resigned",
+  "copingSub": "RS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Resigned",
+  "tag": "ED-4_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, while girls sat in the lounge and the entrance hall, they saw only one girl go toward the shower room. Later, a girl who came in to shower found her dead on the floor, and the prisoners believed she had been alone and had slipped on the wet floor.",
+          "At the trial, a girl found a thin line of ash in the seam under the rim of the garbage chute. Ash lay only in the incinerator below, so someone had come up the chute and pulled herself out into the shower room. No girl could climb that steep chute, but they had all watched {WITCH_NAME}'s Magic let the wind carry her from the upper railing down into the courtyard, so she was the one the chute had carried up.",
+          "She had climbed into the incinerator in the basement, where no one in the lounge could see her, and let the chute carry her up. In the shower room she pushed the other girl hard, and the girl fell and struck the back of her head on the floor. Then {WITCH_NAME} washed the ash from her hands, wiped the rim of the chute and let it carry her back down.",
+          "Years before, at seven, she had lost her parents and been taken in by kind relatives in another country who did not speak her language. Whenever she cried and told them what was wrong, they hugged her and sang her their own songs, never knowing what she had said.",
+          "What brought her down into the courtyard that day in the prison was a lullaby in her own language, sung by the girl. The girl had learned it from her foreign nurse, and when {WITCH_NAME} asked in that language whether she understood, the girl smiled and nodded. After that, every evening, she told the girl all she had never told anyone, and the girl held her hand and sang back.",
+          "On the evening before the death, another girl asked the girl what {WITCH_NAME} was always telling her. In front of {WITCH_NAME}, the girl laughed and said, \"I don't understand a word, and I don't need to. I love her voice, like my nurse's songs.\""
+        ],
+        "epitaph": "She let anything carry her, hoping one day it would bring her to someone who understood.",
+        "epithet": "The Voice That Was Hugged but Never Heard",
+        "execution": [
+          "A tall wooden water wheel rises from the execution stand above a long trough of dark water. She is strapped on her back to one of its broad paddles, near the top. The wheel turns, carries her down under the water, and lifts her out again, dripping. It turns slower and slower and stops with her paddle at the bottom, under the water, and stays there until the surface goes still."
+        ],
+        "magic": {
+          "name": "Drift",
+          "text": "Whatever she lets carry her, even the wind, takes her wherever she wants to go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

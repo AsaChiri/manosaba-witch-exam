@@ -1,0 +1,36 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Fantasist",
+  "tag": "ALN-6_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} made tiny towns in her cupped hands, and their little people waved up at her. In the evenings the prisoners often gathered in the lounge to watch them.",
+          "One evening, the girl from the next cell went to the shower room and found {WITCH_NAME}'s roommate dead on the floor under the running hot water, with blood under her head and her soap by her foot. The prisoners believed she had slipped on the soap and hit her head.",
+          "At the trial, the girl from the next cell held up a dead fish no bigger than a grain of rice, which she had picked out of the roommate's hair when she lifted the roommate's head. The fish was whole, and only {WITCH_NAME}'s tiny worlds held anything that small.",
+          "Earlier that evening, {WITCH_NAME} had made a tiny frozen lake in her hands, a block of ice as big as a brick. She went into the shower room and struck her roommate on the head with it while her roommate stood under the hot water, then left the ice under the spray to melt and walked out.",
+          "Long before the prison, her mother and father had fought in court over which of them she would live with, and she went back and forth between their two homes. In each home, the parent there finished every phone call behind a closed door, telling her she would carry what she heard to the other one.",
+          "In the prison, she kept her towns beside her bunk bed, and her roommate sat with her every night to watch them, so she made one town with a tiny copy of her roommate in it. When her roommate and the girl from the next cell quarrelled and stopped speaking to each other, she kept visiting both of them.",
+          "On the evening before she died, her roommate covered the letter she was writing and said, \"Don't look. You'd only go and tell her next door.\"",
+          "That night, she crushed the town with the tiny roommate in her fist.",
+          "She never saw the letter. It asked the girl from the next cell to be friends again."
+        ],
+        "epitaph": "Every world she made wanted her, and not one was big enough to step inside.",
+        "epithet": "The Go-Between Outside Every Door",
+        "execution": [
+          "A giant stone hand rises from the execution stand, palm up and cupped. {WITCH_NAME} stands in the hollow of its palm, among tiny carved houses where tiny carved people wave up at her. The stone fingers curl down over her, slowly, until the hand closes into a tight fist."
+        ],
+        "magic": {
+          "name": "World in Hand",
+          "text": "She can make any world she imagines come to life, tiny and real, in her cupped hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-4",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Concealer",
+  "tag": "MB-2_CO-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} answered every question about herself with a question about the girl who asked. Only one prisoner never asked her about herself, a girl who told everyone she had grown up in an orphanage. That girl had always climbed trees to be alone, and each evening she sat up in the unwilting cherry tree in the library and recorded a video diary on her phone.",
+          "One evening just before lockup, a prisoner walked into the library and found her dead under the tree, her head smashed and her phone by her hand. The prisoners believed she had fallen while filming, alone.",
+          "At the trial, a prisoner played her last video. In it she said, \"Tonight I'm going to—\", and then her lips kept moving with no sound. Everyone had seen the same thing at dinner, when a prisoner who had pressed {WITCH_NAME} about her home opened her mouth and couldn't get a word out. So {WITCH_NAME} had hushed the orphanage girl too, and the girl had not been alone that night.",
+          "Earlier that day, {WITCH_NAME} had asked her to come down from the tree before lockup to hear something she had told no one, and had forbidden her to speak of it. When the girl climbed down, {WITCH_NAME} hit her on the head with a witch-language volume, put the book back on its shelf and laid the phone by her hand.",
+          "Long before the prison, when {WITCH_NAME} carried bricks in a brickyard, she told only the girl who carried bricks beside her that she had been born in a workhouse, and asked her to tell no one. That girl told all the other girls in the brickyard.",
+          "One evening in the prison, {WITCH_NAME} told the orphanage girl the same thing and asked the same of her. Then at dinner, when the prisoner pressed her, the orphanage girl turned to the table and said, \"Leave her be. She was born in a workhouse and I grew up in an orphanage, and neither is a shame.\""
+        ],
+        "epitaph": "She could silence any word but the one she had already given away.",
+        "epithet": "The Workhouse Child Who Told Only One",
+        "execution": [
+          "A giant wooden brick mold rose at the center of the trial court, with {WITCH_NAME} chained on her back at the bottom of it. Wet red clay poured in over her body and filled her open mouth. A heavy wooden board came down on the clay and pressed it flat. Then the mold lifted away from a single red brick."
+        ],
+        "magic": {
+          "name": "Hush",
+          "text": "She can forbid anyone from saying a single word about whatever she names."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

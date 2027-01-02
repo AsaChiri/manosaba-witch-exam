@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Concealer",
+  "tag": "MB-2_CO-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} joked loudly with the girls at the pool table and read quietly with the girls in the library, and she kept the two groups apart. When the pool-table girls doubted her Magic, she said a word and had each of them write it on their own hand. Then she took it back, and none of them knew why the word was there.",
+          "Her roommate painted in the courtyard every evening, washed her brushes in the fountain, and let anyone look through her sketchbook. One evening at dinnertime, a girl found the roommate face down in the fountain, with a cut on her head and her brushes in the water. Everyone believed she had slipped on the wet rim, hit her head and drowned.",
+          "At the trial, a library girl read out the last message the roommate had sent her: \"{WITCH_NAME} asked me to the fountain at dinner.\" Below it was her own reply, which she did not remember sending. She had read that message once, and only one girl's Magic made everyone forget what they had learned. Only the girl who was at the fountain would need it forgotten.",
+          "On the day of the death, {WITCH_NAME} had asked her roommate to meet her at the fountain at dinner. There she slammed the roommate's head against the rim, held her under, and then took back her request.",
+          "A few weeks before the death, as {WITCH_NAME} changed in their cell, her roommate saw a birthmark that her high collar always hid, and she asked the roommate to tell no one. She had asked that once before. At fourteen, working as a telephone operator, she told only the older operator who trained her that she was born before her parents married. That night the older operator told the others, and from then on every operator knew.",
+          "The evening before the roommate died, girls from the pool table and girls from the library found a picture of {WITCH_NAME} in the sketchbook, with her collar open and her birthmark showing, and came to ask her about the mark. She had never said it, so she had nothing to take back.",
+          "The roommate had drawn that picture as a present for her."
+        ],
+        "epitaph": "She could take back every word she ever said, but never what she let someone see.",
+        "epithet": "A Different Girl at Every Table",
+        "execution": [
+          "A tall iron post rises from the execution stand. She is chained upright against it, and above her head hangs a stack of open iron collars. The first collar drops, settles on her shoulders and snaps shut around her throat, over the birthmark. The next lands on top of it and snaps shut over her chin, and the next over her mouth. The last one drops and snaps shut over her nose."
+        ],
+        "magic": {
+          "name": "Unsaid",
+          "text": "She can take back anything she has said, and everyone who learned it forgets it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

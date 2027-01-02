@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Catastrophizer",
+  "tag": "VC-2_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl fell ill, {WITCH_NAME} looked inside her and named the berries she had eaten in secret, and the girl admitted it.",
+          "One day at lunch, {WITCH_NAME}'s roommate drank her own tea, grew dizzy and asked {WITCH_NAME} to look. {WITCH_NAME} told her she had a fever and should lie down in the medical room, so her roommate went there alone. Later a girl found her dead on the floor there, with blood on the iron corner of the bed beside her head. Everyone believed the fever had made her faint and hit her head.",
+          "At the trial, the girl who found her said a thermometer had been lying under the bed, its mercury showing a normal temperature. A mercury thermometer holds its highest reading until someone shakes it down, so the dead girl had taken her temperature and had no fever. The Magic that found those berries could not have shown {WITCH_NAME} a fever that wasn't there, so she had lied to send her roommate off alone.",
+          "At lunch she had stirred the sleeping drug into the tea. Once her roommate was asleep, she came in through the medical room's outer door, struck the girl's head against the iron corner of the bed, and left the same way.",
+          "Before the prison, she had never been ill, but one night her heart stopped in her sleep, and her mother pressed on her chest until her heart started beating again. The doctor found nothing wrong, and after that she never slept more than an hour at a time.",
+          "In their cell, her phone alarm woke her every hour of every night. Her roommate, who had nursed her grandmother before the prison, told her that since Inner Sight found nothing wrong with her heart, she needed a whole night's sleep. {WITCH_NAME} answered that the doctor had found nothing either, and that a long sleep would stop her heart. That night her roommate switched the alarm off while she slept. At dawn she woke to daylight, and her roommate smiled and said she would do it every night."
+        ],
+        "epitaph": "She could see that every heart was sound, but never believed it of her own.",
+        "epithet": "The Sleepless Sentry",
+        "execution": [
+          "A metronome rises from the execution stand, its arm a blade. She lies bound to a board beneath it. The arm swings back and forth above her, ticking like a heartbeat, and with every tick it slides lower. The blade cuts across her chest, and the ticking stops."
+        ],
+        "magic": {
+          "name": "Inner Sight",
+          "text": "She can see whatever is wrong inside anyone's body, even her own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cell": "ED|Doomer",
+  "copingSub": "DM-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Doomer",
+  "tag": "ED-9_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl at the pool table needed a partner, {WITCH_NAME} watched her make a trick shot and made the same shot at once, and after that she could do anything else she saw done just as well.",
+          "Another girl had been raised by maids and could not braid her own long black hair, so every evening in the lounge {WITCH_NAME} braided it for her, and the girl talked with her the whole time.",
+          "Then one night at dinner, the girl braided her own hair at the table, crooked and with a lump halfway down. She took a photo of it and said, \"You don't need to come to me in the evenings any more.\"",
+          "Later that evening a prisoner found her dead under the running shower. The back of her head was split open on a cracked floor tile, and her crooked braid was still in place. The prisoners believed she had slipped while showering alone.",
+          "At the trial, a prisoner undid the braid to look at the cut beneath it and found a short red hair woven deep inside, and only {WITCH_NAME} had red hair. The dead girl had braided her own hair at dinner, so the red hair meant someone had braided it again afterward, yet the braid matched the dinner photo in every crooked turn, down to the lump.",
+          "That evening after dinner, {WITCH_NAME} had followed the girl into the shower room with her comb. When the girl said, \"I can do it myself now,\" {WITCH_NAME} pulled her down by the braid and struck her head against the floor until she stopped moving. Then she bent over the girl, braided the loose hair exactly as she had watched the girl braid it at dinner, turned on the shower over her and went to the lounge.",
+          "Long before the prison, as a child, she had hauled nets every day on her father's fishing boat, and only there did he talk and laugh with her. When she broke her arm, he said, \"A girl who can't haul is no use on the boat,\" and sent her to her aunt until it healed, and no one from home came to see her.",
+          "So at that dinner she said nothing, and did not ask whether she might still come.",
+          "For weeks before that dinner, the girl had gone each morning to the empty shower room to practice braiding her own hair, so that {WITCH_NAME} would never again have to wait on her the way her maids had."
+        ],
+        "epitaph": "She could copy every pair of hands she watched, but never learned to ask to be kept.",
+        "epithet": "The Deckhand Who Never Asked to Stay",
+        "execution": [
+          "A wooden boom rose beside a deep tank of seawater, with a fishing net hanging from it on a winch rope. The net dropped over her and drew shut around her body. The winch hauled her up in the net and swung her out over the tank, then let the net down into the water until it lay on the bottom with her inside it. The winch stopped, and the rope hung still."
+        ],
+        "magic": {
+          "name": "Borrowed Hands",
+          "text": "She can do anything she watches someone do, exactly as well as they can."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
