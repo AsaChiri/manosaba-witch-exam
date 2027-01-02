@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-4",
+  "style": "Perfectionist",
+  "tag": "FAI-4_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The others had known about her Magic since the night they argued over the pool score she was keeping and she turned the wrong number red.",
+          "One evening a girl found {WITCH_NAME}'s roommate dead on the wet shower room floor with a bar of soap beside her, and everyone believed she had slipped.",
+          "Before the trial, a girl searched the incinerator for anything dropped down the garbage chute and found torn notebook paper on the cold ash. Fitted together, the pieces read \"No one saw me come in\" in black and \"My roommate is alive\" in red. Only {WITCH_NAME}'s Magic had ever turned writing red, so the red line meant her roommate was already dead when {WITCH_NAME} wrote it, and the black one meant she had come in unseen. The court named her.",
+          "That evening she had come in unseen while her roommate was drying herself and pushed her, and her roommate's head struck the floor. She wrote the two lines, and her Magic turned the second one red. Then she dropped a bar of soap by the body, tore out the page, tore it into pieces, sent them down the chute and left unseen.",
+          "Years before, on her family's farm, she had told her father the weather would stay dry, so he cut all the hay. It rained for a week, the hay rotted, and all that winter he said it was her fault. From then on she wrote down every choice she made and checked it with her Magic when she was alone.",
+          "In the prison, she and her roommate nursed a sparrow with a hurt wing. The day before the death, her roommate took {WITCH_NAME}'s notebook and said, \"You grew up on a farm. Stop writing and tell me: can it fly?\" {WITCH_NAME} said \"Probably\" and reached for the notebook, but her roommate let the sparrow go over the upper railing, and it fell and died. Her roommate wept, said, \"You told me it could fly,\" and pinned one of its feathers above their bunk bed.",
+          "That night, lying under the feather, she decided to kill her roommate."
+        ],
+        "epitaph": "Her Magic could find every wrong word she wrote, but never which ones would have been forgiven.",
+        "epithet": "The Farm Daughter Who Never Trusted Her Own Word",
+        "execution": [
+          "An open book twice a girl's height rose in the middle of the trial court. Guards laid her on its left page and strapped her down. On the right page, the words \"She was right\" wrote themselves out in large letters and then turned red. The right half of the book swung up and slammed shut on her, and the book lay closed."
+        ],
+        "magic": {
+          "name": "Red Mark",
+          "text": "She can make anything written turn red in every place where it is wrong."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

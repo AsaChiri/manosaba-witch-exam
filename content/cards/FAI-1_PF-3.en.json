@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Perfectionist",
+  "tag": "FAI-1_PF-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls blamed {WITCH_NAME} for a torn sketchbook, she used her Magic on the tearing, and another girl's hands lit up.",
+          "When the projector in the recreation room broke, she mended it, wiping black grease off her fingers. That evening a girl found {WITCH_NAME}'s roommate dead there, lying on her back beside a fallen chair. Pressed by the girls, {WITCH_NAME} said she would use her Magic on the fall; only her roommate's hands lit up, so the girls believed her roommate had simply fallen.",
+          "But as they carried the dead girl to her bunk, one girl found four black fingermarks on the back of her white blouse: projector grease, from a hand that had pushed her.",
+          "After the girls had left the recreation room, {WITCH_NAME} shoved her roommate from behind as she stood on a chair hanging a sheet on the wall. Her roommate fell back and struck her head on the edge of the pool table. Later {WITCH_NAME} aimed her Magic not at the fall but at the climb onto the chair.",
+          "Long before, as a child, she had spent years learning from her mother how to mend pianos. When a teacher praised her for mending the school's piano alone, her mother, who had been paid for the job, told the teacher it was luck.",
+          "In the prison, she let only her roommate watch her mend things, and her roommate told her she had clever hands. On the evening she mended the projector, when it lit up and the girls praised her, she went pale, and her roommate said it was luck.",
+          "As the girls left, her roommate whispered to one of them, out of {WITCH_NAME}'s hearing, \"I only said it because praise makes her go pale.\""
+        ],
+        "epitaph": "The one work of her hands no one called luck was the one she hid.",
+        "epithet": "The Mender Called Lucky",
+        "execution": [
+          "A grand piano rose, twice as tall as a girl, its heavy lid propped wide open. She lay tied flat across its strings. The prop slipped away, and the lid slammed shut on her."
+        ],
+        "magic": {
+          "name": "Hands Alight",
+          "text": "She can make the hands of whoever did a thing glow for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

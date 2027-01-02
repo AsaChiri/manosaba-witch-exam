@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-4",
+  "style": "Self-Soother",
+  "tag": "DEF-4_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a horror film scared them, girls gave {WITCH_NAME} an apple, and she ate the worst scene out of their heads. Most afternoons she sat in the library while her friend wrote in her diary.",
+          "One afternoon she watched a film with some other girls instead, and after the worst scene they gave her their apples. A girl who had seen {WITCH_NAME}'s friend writing in the library as the film began went back afterwards and found the friend dead under a step-ladder. Everyone believed she had fallen while {WITCH_NAME} sat through the whole film with them.",
+          "At the trial, a girl found a video on her phone she did not remember taking: the girls screaming at the worst scene, and {WITCH_NAME}'s seat empty. Only {WITCH_NAME} could make a girl forget. As that scene began, she had slipped out to the library, pushed her friend head first off the step-ladder and come back, and then she had eaten the memory of the empty seat out of the girls' heads along with the scene.",
+          "Long before, as a child, she had smashed her little sister's doll in a temper. For years after, whenever anything in the house broke, her mother came straight to her, though she never broke anything on purpose again.",
+          "Weeks before the film, after a quarrel, she ate the memory of it out of her friend's head without asking. Her friend read about the quarrel in her own diary and could not remember it, and {WITCH_NAME} admitted what she had done. {WITCH_NAME} never did it again, yet whenever her friend forgot anything, she asked in front of the others whether {WITCH_NAME} had eaten it.",
+          "On the morning of the film, her friend lost her pen while they were alone and asked {WITCH_NAME} whether she had eaten that too."
+        ],
+        "epitaph": "She could eat any memory but the one everyone kept of her.",
+        "epithet": "Forever the Doll-Breaker",
+        "execution": [
+          "A giant open book with iron covers rose. Guards laid her on one of its blank pages and chained her wrists to it. The other cover swung up and slammed shut on her. The book stood closed, with the hem of her dress caught between its pages."
+        ],
+        "magic": {
+          "name": "Memory Eating",
+          "text": "She can eat any memory out of anyone's head, and they forget it for good."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

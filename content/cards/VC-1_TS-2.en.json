@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Thrill-Seeker",
+  "tag": "VC-1_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} bet on pool shots, and she used her Magic to hang each shot's chance over the table until the ball stopped. Another number floated day and night over her roommate, a girl from a travelling circus who laughed at everything, even the trials. It read one in fifty, the chance that the girl would kill someone.",
+          "One evening, as snow began to fall, {WITCH_NAME} was playing cards with other prisoners in the second-floor hall, and below them that number glowed behind the trees by the courtyard fountain. When it went out, they hurried down and found her roommate drowned in the fountain, and a prisoner photographed the girl where she lay. They believed the girl had slipped, hit her head on the rim and drowned the moment her number went out, while {WITCH_NAME} was upstairs with them.",
+          "At the trial, the photo showed snow lying as thick on the girl's coat as on the rim. On a girl who had drowned only a minute before, the snow would have been thin, so she must have lain there since before it began. Her own number had gone out unseen when she died, and the glow after that was one only {WITCH_NAME} could make.",
+          "Before the snow, she had struck her roommate's head on the rim and left her slumped over it, face in the water. Then she set the alarm on the girl's phone to ring soon, laid the phone on the rim, and used her Magic to hang the chance of the alarm going off above the phone.",
+          "Long before, as a child, she had lived in a village under a mountain that had been quiet for a thousand years, until one ordinary morning it erupted and burning ash fell on her and nearly killed her. Later, one evening at the pool table in the prison, her roommate had laughed and asked to see the chance that she herself would ever kill someone. One in fifty appeared above her, and the prisoners laughed at how small it was. {WITCH_NAME} kept it there to see if it rose. After a week of lying awake under it, she asked the warden to move her to another cell, and the warden answered that no one changes cells."
+        ],
+        "epitaph": "She watched every chance but one: the chance that she herself would kill.",
+        "epithet": "Survivor of the Thousand-Year Chance",
+        "execution": [
+          "A stone mountain rises from the execution stand, and she sits chained to a seat at its foot. On its side, a wheel of fifty slots, one of them painted red, begins to turn. It slows, ticks past slot after slot, and stops on the red one. The top of the mountain cracks open, and burning ash pours down the slope onto her until the ash closes over her face."
+        ],
+        "magic": {
+          "name": "Hanging Odds",
+          "text": "She can make the chance of anything happening hang in the air as a number everyone can see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

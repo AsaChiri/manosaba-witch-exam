@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Performer",
+  "tag": "DEF-1_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night after lockup, {WITCH_NAME} came into each girl's mirror to say goodnight, and she told them she could only come into a mirror someone was looking into.",
+          "One night, rain dripped in through the cell windows onto the floor, and after it stopped, the girls next door heard her laughing in the mirror of a quiet girl who slept alone, as if the girl were answering. In the morning they found the quiet girl dead below her upper bunk with her head broken open, and a sketchbook page that had covered her mirror had been torn away. Everyone believed she had talked late with {WITCH_NAME} and then fallen in her sleep.",
+          "At the trial, a girl brought out the sketchbook, which had been found lying open under the dead girl's arm below the window; it was spotted with rain everywhere except where her arm had lain. So the quiet girl had been lying there before the rain stopped, and no one was looking into that mirror when the girls heard the laughter.",
+          "That evening before lockup, {WITCH_NAME} had pulled the quiet girl headfirst off the bunk where she sat drawing, torn the page off the mirror and gone back to her own cell. After lockup she laughed into the dead girl's mirror to make her seem alive.",
+          "Long before the prison, {WITCH_NAME} lived in a foster home where the cheerful children got the seats beside the house mother at supper. One night she cried at the table, and the house mother moved her to the far end.",
+          "Not long before the death, on the night of her birthday, she began crying in the mirror of the quiet girl, who had always watched for her longer than anyone else. When she went to the girl's cell the next day, the girl kept her face to the wall and asked her to go, and every night after that the girl's mirror showed only darkness. {WITCH_NAME} decided to kill her before the girl could tell the others about the crying.",
+          "She never knew that on the morning after that birthday, the girl had found a dark mark on her neck and, afraid she was turning into a witch, pasted a page of her sketchbook over her mirror so she would not have to see herself."
+        ],
+        "epitaph": "In every mirror they saw her smile, and not one was left open for the girl who cried.",
+        "epithet": "The Girl Who Only Came Where She Was Wanted",
+        "execution": [
+          "A mirror taller than two girls rises from the execution stand in an iron frame, leaning forward. She lies strapped on her back on the floor beneath it. In the glass she sees only herself, crying. Then the frame lets go, and the mirror falls face-down on her."
+        ],
+        "magic": {
+          "name": "Mirror Visit",
+          "text": "She can appear in any mirror, from anywhere, to see and talk with whoever stands before it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Self-Soother",
+  "copingSub": "SS-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Self-Soother",
+  "tag": "ABN-1_SS-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the mansion the prisoners had no sweets, so {WITCH_NAME} turned teacups into candy for any girl who asked. Whenever something upset her, she turned whatever was in her hand into candy and ate it. Every afternoon she turned one girl's teacup into candy, and the two of them broke it and shared it.",
+          "Then, for weeks, that girl refused every candy and went down alone to her cell each afternoon, and she never told anyone why.",
+          "One afternoon the prisoners found her dead at the foot of the stair down to the cells, her hand closed in a fist. They believed she had fallen on her way down alone.",
+          "At the trial, a girl opened the dead girl's fist and found a crumb of candy stuck to her palm. The dead girl had refused every candy, so the crumb was all that was left of something she had held as she fell, and only {WITCH_NAME} could have turned it into candy after the fist closed.",
+          "That afternoon {WITCH_NAME} had pushed the other girl down the stair. As she fell, the other girl reached back and tore the ribbon from {WITCH_NAME}'s hair. At the foot of the stair the dead girl's fist was shut tight on it, so {WITCH_NAME} turned the ribbon into candy, broke it out of the fist piece by piece, and ate it.",
+          "Years before, when {WITCH_NAME} was small, she had spent every afternoon in an old beekeeper's garden, where the woman fed her honey from a spoon and talked with her. Then one spring the beekeeper kept her gate shut every afternoon and never told her why.",
+          "On the afternoon of the fall, {WITCH_NAME} had followed the other girl to the top of the stair and held out a candy. The other girl said only, \"Please stop following me,\" and turned away down the stair.",
+          "Weeks before that, the other girl had found a mark on her arm and taken it for a sign that she was turning into a witch. She had pulled her sleeve down over it and kept away from {WITCH_NAME}, so that she would not hurt {WITCH_NAME} if she turned."
+        ],
+        "epitaph": "She could turn anything into candy, but never the silence of someone walking away.",
+        "epithet": "Candy for Every Hurt",
+        "execution": [
+          "A giant iron spoon rises high over a great iron pot of boiling sugar syrup. Beneath it, {WITCH_NAME} stands chained to an iron post. The spoon dips into the pot and lifts, brimming. It tips, and the syrup pours over her head and shoulders, again and again, until it hardens around her into a shining shell of candy, and nothing inside it moves."
+        ],
+        "magic": {
+          "name": "Sugarcraft",
+          "text": "She can turn anything at all, a cup, a cloth or a stone, into candy."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

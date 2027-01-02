@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Concealer",
+  "tag": "ALN-2_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate had grown up sharing one room with her cousins, and she took any girl's things without asking. When she wore {WITCH_NAME}'s sweater, {WITCH_NAME} smiled and said it was all right, as she did about everything. The roommate couldn't get to sleep on her own, so every day after lunch she took one pill of the sleeping drug and napped in a chair in the recreation room, though lately she'd been saying one pill wasn't enough.",
+          "One afternoon a girl found her dead in that chair. The prisoners gathered round, and one of them took a photo. Then {WITCH_NAME} came in and knelt beside her, and the girls saw an empty bottle of the sleeping drug in the dead girl's hand. They all believed she had swallowed the whole bottle just to get to sleep.",
+          "At the trial, the girl who had taken the photo looked at it again. In it, the dead girl's hands lay empty in her lap, with no bottle anywhere near her. So someone had put the bottle into her hand while they all stood there, and not one of them had found it strange. Then they remembered the day {WITCH_NAME} took the bread off a girl's plate, and the girl only nodded and kept eating while everyone around them stared. As she knelt, {WITCH_NAME} had slipped the bottle into her roommate's hand.",
+          "Years before, when {WITCH_NAME} was eleven, her family moved to a mountain village, and every summer she herded goats with the village girls, who had herded together since they were small. For three summers they drank from each other's flasks without asking, and each of them asked her before drinking from hers, and thanked her after.",
+          "In the prison, her roommate once came upon her alone, sewing up the sweater sleeve the roommate had stretched. From the next day on, the roommate asked {WITCH_NAME} before taking anything of hers, and still took the other girls' things without asking.",
+          "After lunch on the day she died, the roommate asked if she could drink {WITCH_NAME}'s tea. {WITCH_NAME} had stirred the whole bottle of the sleeping drug into it, and she smiled and said it was all right."
+        ],
+        "epitaph": "The only girl who ever asked her first was the only one hoping she would say no.",
+        "epithet": "The Smiling Guest",
+        "execution": [
+          "A chair rose from the execution stand with {WITCH_NAME} strapped into it. Above her, an iron arm held a porcelain mask with a calm smile painted on it and no holes in it. The arm lowered the mask onto her face and pressed it tight over her nose and mouth. Her chest heaved against the straps while the painted smile faced the spectators, until her hands went still. The mask went on smiling."
+        ],
+        "magic": {
+          "name": "Nothing to See",
+          "text": "Whatever she does, anyone she chooses sees it as perfectly normal."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

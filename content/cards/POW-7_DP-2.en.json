@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-7",
+  "style": "Depender",
+  "tag": "POW-7_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "With her Magic, {WITCH_NAME} knew just how each girl wanted her tea and made it that way, and each girl said it was perfect. For her roommate she added a strip of apple peel, and her roommate, who always made her own tea plain, said only her father had ever made it like that. Her roommate couldn't sleep in the dark cell, so she took one pill of sleeping drug in her evening tea.",
+          "One evening a girl walked into the recreation room and found the roommate dead on the sofa. Beside her stood a cup of plain tea and her own bottle of sleeping drug, open and nearly empty. The prisoners believed she had made her own tea that night and taken too many pills by mistake.",
+          "At the trial, a girl took a handkerchief from the dead girl's pocket. Inside were many dried strips of apple peel and one that was still wet, which showed that the dead girl had drunk tea with peel just before she died, not the plain tea beside her. Only {WITCH_NAME} had ever made her tea with peel.",
+          "That evening she had crushed pills from her roommate's own bottle into a cup of tea with peel and brought it to her, and once her roommate fell asleep, she pressed a cushion over her face. Then she set a second cup beside her, this one of plain tea. She never knew that every time she turned her back, her roommate slipped the strip of peel into her own pocket.",
+          "Long before the prison, when she was a child, she had lived alone with her mother, who kept her home from school and let her out only at her side. She never once asked to go out, and each day she waited to be told what to do.",
+          "In the prison she went everywhere at her roommate's side. A few evenings before the death, her Magic brought her roommate's wish to her in her roommate's own voice: \"Never leave my side.\" She asked her roommate if she wanted that. Her roommate had grown up alone with her father in a lighthouse and had called her the first friend she ever had. She smiled and said, \"Forever.\""
+        ],
+        "epitaph": "The only thing she ever chose for herself was the one thing she could never take back.",
+        "epithet": "The Daughter Who Never Once Said No",
+        "execution": [
+          "A small wooden house with a single door rises from the floor. {WITCH_NAME} is put inside, and the door is shut and locked behind her. The four walls begin to slide inward. They press against her shoulders, her back and her chest, and keep closing until the house is no wider than a box."
+        ],
+        "magic": {
+          "name": "Unspoken Orders",
+          "text": "She knows what anyone wants her to do, without them ever having to say it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
