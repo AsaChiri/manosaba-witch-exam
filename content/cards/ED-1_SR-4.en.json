@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Reliant",
+  "tag": "ED-1_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a girl stepped into the reception room and found the girl who had raised six brothers dead in the armchair. The chair had been pushed back against a cabinet, and the heavy clock that stood on top of it lay on the floor beside her. The prisoners believed she had leaned back, jolted the cabinet and brought the clock down onto her own head.",
+          "Before the trial, a girl found small drops of the dead girl's blood on the rug, three steps in front of the armchair, toward the door. A falling clock could not throw blood that far forward, so the clock must have hit her while flying toward the door from behind the chair, where no girl could stand. Making things fly across a room was exactly what {WITCH_NAME}'s Magic did, so the court turned to her.",
+          "Earlier that evening she had stood in the reception-room doorway and called the clock to her hand. It flew off the cabinet and struck the seated girl in the back of the head on its way. {WITCH_NAME} let go of her Magic, the clock dropped, and she walked away without going in.",
+          "Long before the prison, {WITCH_NAME}'s mother ran the town telephone exchange from their front room. All one winter {WITCH_NAME} was sick with fever, and she stood by the switchboard asking her mother to sit with her, but her mother answered every caller except her.",
+          "In the prison she asked no one for anything and called what she needed into her hand with her Magic. Then one day she cut her hand, and the girl who had raised six brothers bandaged it without being asked and hurried off. After that, whenever {WITCH_NAME} was hurt, she asked that girl for help and no one else.",
+          "One day, as she lay feverish in her cell, she asked the girl to sit with her. The girl felt her forehead, said, \"Not now,\" and hurried out. That evening {WITCH_NAME} asked again from the reception-room door, and the girl, knitting in the armchair, said, \"Not now,\" without looking up.",
+          "In the girl's lap, on two pens she was using as needles, was the warm shawl she had been secretly knitting for {WITCH_NAME} out of her own unravelled sweater."
+        ],
+        "epitaph": "Everything she called came flying to her hand; the warmth she asked for was already being knitted for her.",
+        "epithet": "The Unanswered Caller",
+        "execution": [
+          "A giant black desk telephone rises from the execution stand, with {WITCH_NAME} strapped on her back across its cradle. It rings and rings, and no one answers. The huge receiver lifts high above her, then drops back onto its cradle, onto her chest, and the ringing stops."
+        ],
+        "magic": {
+          "name": "Beckon",
+          "text": "She can call any object to her, and it flies through the air into her hand."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

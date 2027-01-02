@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Detacher",
+  "tag": "ALN-10_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, {WITCH_NAME} told the others that her roommate had not come back to their cell the night before. The girls found the roommate dead on the forest path, her head beside a bloody rock. She had often told them she walked that path alone at night for the thrill, so they believed she had tripped on a root in the dark and hit her head.",
+          "At the trial, one girl looked through the roommate's phone. In its last photo, the roommate's own glow lit the path red, and a pale blue light from behind her threw her shadow ahead. A phone light is white, so the blue had to be a second girl's glow, and only {WITCH_NAME}'s Magic made girls glow. They had all seen her glow that same pale blue at one of the roommate's film nights.",
+          "On the evening she died, the roommate had asked {WITCH_NAME} to walk the path with her, and {WITCH_NAME} had made them both glow. While {WITCH_NAME} looked back at the mansion, the roommate took a photo of the path ahead. Further on, {WITCH_NAME} hit the roommate on the head with a rock, then laid her down with her foot under a tree root and her head beside the bloody rock.",
+          "Long before the prison, she had grown up with her parents and three brothers, who all laughed together at her father's jokes over supper. One evening she didn't laugh, and her father told the table, \"The fairies must have left this one on our doorstep,\" and they all laughed.",
+          "In the prison, her roommate held horror film nights in the recreation room and told her, \"You're one of us now.\" At one of those nights, a few evenings before the walk, the roommate asked her to show everyone's feelings. Every other girl glowed red with fear, and she glowed a still, pale blue. The roommate laughed and told the others, \"Look, she's the odd one out!\" and they all laughed."
+        ],
+        "epitaph": "All she ever wanted was to glow the same color as someone else.",
+        "epithet": "The Changeling Who Never Laughed",
+        "execution": [
+          "A tall iron lamp rose from the execution stand, and a magnifying glass wider than a girl hung beneath it. Iron straps held {WITCH_NAME} on her back under the glass. The lamp blazed, and the glass gathered its light into one white-hot point on her chest. Her dress caught fire there, and the flames spread over her until she shone the same color as the fire."
+        ],
+        "magic": {
+          "name": "Heartglow",
+          "text": "She can make anyone's feelings show as a colored glow around them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

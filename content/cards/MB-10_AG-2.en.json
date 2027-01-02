@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Avenger",
+  "tag": "MB-10_AG-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl said {WITCH_NAME} had taken her comb, {WITCH_NAME} played that girl's memory in the air, and everyone watched the girl drop the comb herself. Afterward, {WITCH_NAME} told them her Magic reached only what a person had seen that same day.",
+          "After one dinner, she kept smiling at her roommate's side, and after that, each evening she sat on the lounge sofa while her roommate showered. One evening, another prisoner read a red picture book in the dining hall until it was her turn to shower. On her way she passed {WITCH_NAME} on the sofa, and in the shower room she found the roommate dead on the floor with a wound to her head.",
+          "{WITCH_NAME} played her own memory for everyone: her roommate going into the shower room alone, and herself reading on the sofa while the door stayed shut. The prisoners believed the roommate had slipped alone while {WITCH_NAME} sat on the sofa the whole time.",
+          "At the trial, the girl who found the body held up the red picture book, the same book everyone had seen in {WITCH_NAME}'s lap in that memory. She had kept it with her in the dining hall all evening, so the memory came from another day. That evening, {WITCH_NAME} had followed her roommate into the shower room and pushed her, and her roommate's head struck the floor.",
+          "Before the prison, her father was a stage hypnotist, and every night he put her to sleep in front of an audience. One night, while she slept, he had her tell the whole room the name of the boy she loved. From then on she only pretended to sleep, until his biggest night, when she opened her eyes in the middle of the act and walked off the stage.",
+          "In the prison, her roommate was the only girl she let sit beside her. Then one night at dinner, the roommate told everyone that as a child she had watched {WITCH_NAME} asleep on stage, answering whatever her father asked. The roommate turned to {WITCH_NAME}, who kept smiling beside her, and said with shining eyes, \"I loved it.\""
+        ],
+        "epitaph": "She could open anyone's past to the crowd, and wanted only her own kept shut.",
+        "epithet": "The Sleeper Who Never Slept",
+        "execution": [
+          "A tall iron frame rose from the execution stand, with a huge iron pocket watch hanging on a chain from its top, and {WITCH_NAME} sat chained to a chair in front of the frame. The watch began to swing back and forth before her eyes. With each swing the chain grew longer and the watch hung lower, until it struck her forehead, swung away, and struck it again."
+        ],
+        "magic": {
+          "name": "Memory Stage",
+          "text": "She can play anyone's memories in the air, like a film, for everyone to watch."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

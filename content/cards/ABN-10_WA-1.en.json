@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Wall-of-Anger",
+  "tag": "ABN-10_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl asked {WITCH_NAME} about herself, she charged her body with electricity and sparks stung the girl's hand. They could only sting, she said. One girl, who had grown up helping her mother wash the town's laundry, kept coming close anyway. She laughed off the sparks and washed {WITCH_NAME}'s clothes with her own.",
+          "One summer evening, at the first thunder, the laundry girl ran out to the flower field to bring in her drying sheets. Before the rain, her roommate messaged her to come in, but the message never went through. Then lightning struck the field again and again while the girls, {WITCH_NAME} among them, watched from the windows. After the storm they found the laundry girl dead and burnt among the soaked sheets, her phone burnt out. Everyone believed lightning had struck her.",
+          "At the trial, one girl saw that the message had failed before any lightning struck. So something had burnt the phone, and the girl holding it, before any lightning came, and only {WITCH_NAME}'s body was known to carry electricity. In the field she had charged her body and gripped the laundry girl until the girl fell. Then she slipped back in through the outside door of the medical room before the rain.",
+          "Long before the prison, she and her best friend had knitted one scarf between them, each adding a row and passing it back. One winter it came back more slowly, then not at all, and her friend said she'd thought they had stopped long ago.",
+          "One evening in the prison, the laundry girl asked {WITCH_NAME} about her home, and the sparks stung so hard that the laundry girl dropped the washing. After that she came for the clothes every other day, then twice a week. On the evening of the storm, {WITCH_NAME} came out to the field for her shirt, and the laundry girl handed it over and said, \"You can wash your own things from now on.\"",
+          "On the night of the sting, the laundry girl had written in her notebook that she would come less often, so as not to crowd {WITCH_NAME}."
+        ],
+        "epitaph": "No one got close enough to tell her they were only giving her room.",
+        "epithet": "Sparks for Every Outstretched Hand",
+        "execution": [
+          "A tall iron rod rises from the execution stand, with {WITCH_NAME} tied to it by a long, unfinished knitted scarf. A black storm cloud gathers over the top of the rod, and thunder rolls. Lightning strikes the tip and runs down the iron into her, and the loose end of the scarf goes black."
+        ],
+        "magic": {
+          "name": "Live Wire",
+          "text": "She can charge her body with electricity, so anyone who touches her gets a shock."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

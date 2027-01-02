@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-11",
+  "style": "Concealer",
+  "tag": "DEF-11_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate never watched the films; on film nights she read in the library instead. One film night, a girl sat drawing in the library until the film began, and she took a photo of the unwilting cherry tree. Every other girl, {WITCH_NAME} among them, watched the film from start to finish. Afterward the girl who had been drawing went back and found the roommate dead on the floor under the top shelf, a heavy volume beside her head. Everyone believed the roommate had come in after the girl left, and the volume had fallen on her.",
+          "At the trial, the girl looked at her photo again and saw the roommate lying on the floor behind the tree, just as she had been found. The girl had seen no one there while she drew, so the body had already been lying there, unnoticed. Then everyone remembered the day a girl had searched a whole table for {WITCH_NAME}'s notebook until {WITCH_NAME} let her see it again.",
+          "That film night, as evening free time began, {WITCH_NAME} had pulled the volume from the top shelf and struck her roommate on the head with it. She walked out and kept anyone from noticing the body until the film was over.",
+          "Long before the prison, her father made her say a sentence again every time she stammered on it. Once she told him, stammering, that she loved him, and he told her to say it again without stopping.",
+          "In the prison she smiled and said only a few calm words around the others, but in their cell she talked freely, stammering, and her roommate never corrected her. Soon her roommate began asking her to read a picture book aloud each evening.",
+          "That film night in the library, she told her roommate, stammering, that she was glad they shared a cell. Her roommate smiled and said, \"Say it again, slowly, without stopping.\"",
+          "As a child, her roommate had stammered too, until her sister sat with her every night and read picture books aloud with her."
+        ],
+        "epitaph": "Said once, broken as it came, it was already true.",
+        "epithet": "The Smile Over Every Broken Word",
+        "execution": [
+          "A giant gramophone rises from the execution stand, with {WITCH_NAME} strapped flat across its record. Its arm swings out over her, and its needle is a steel spike as long as her arm. The record turns, and as she comes round under the arm, the needle drops onto her chest. Then the needle jumps back to where it started, and the record carries her round again until the needle drops onto her chest once more, in the same spot."
+        ],
+        "magic": {
+          "name": "Passing Glance",
+          "text": "She can make anything go unnoticed by everyone, even while it stays in plain view."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

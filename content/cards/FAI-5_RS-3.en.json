@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Resigned",
+  "copingSub": "RS-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Resigned",
+  "tag": "FAI-5_RS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day {WITCH_NAME} wore a silver clip in her hair, and at times she rose on the wind and drifted over the courtyard while the other prisoners watched.",
+          "One evening a strong wind blew through the forest until nightfall. The next morning, a thatcher's daughter lay dead beneath the tall pine at the forest edge, where her roommate found her; the two of them sometimes climbed the pine together. The prisoners believed the wind had blown her off the top while she was climbing.",
+          "The roommate climbed the pine to see whether its top branch had snapped, and found the silver clip caught on a twig far too thin to hold any climbing girl. Whoever left it there had come through the air, and the clip was never out of {WITCH_NAME}'s hair.",
+          "On that windy evening, she had risen upwind of the pine, and the wind swept her through its top, past the thatcher's daughter. As she passed, she pushed the girl off her branch. The wind carried her on, and a twig pulled the clip from her hair without her feeling it.",
+          "Long before the prison, when she was small, she learned so fast that her headmaster moved her up two classes and brought visitors to watch her lessons. At twelve, when she did no better than her older classmates, the headmaster moved her back down two classes, and the visitors stopped coming.",
+          "In the prison, the thatcher's daughter, who had climbed roofs since she was little, asked {WITCH_NAME} to float for her every evening and told everyone it was the best Magic. Some weeks before the death, on a windy evening, the girl's scarf blew into the top of the pine. {WITCH_NAME} floated up after it, but the wind swept her past too fast for her to grab it. The thatcher's daughter climbed up, brought the scarf down and said with a laugh, \"I can reach anywhere you can float.\" After that, she never asked {WITCH_NAME} to float again; every evening she climbed to the top of the pine herself."
+        ],
+        "epitaph": "The wind could still lift her, but it could never again make anyone look up.",
+        "epithet": "The Prodigy Sent Back Down",
+        "execution": [
+          "A tall iron pole rises from the execution stand, and {WITCH_NAME} stands on a small iron plate at its top. Beside it stands a huge iron fan, facing her. The fan begins to turn, and its wind pushes against her harder and harder. She opens her arms, leans back into the wind and lets it take her. She does not float. She falls from the plate, head first, to the iron floor at the foot of the pole, and the fan keeps turning."
+        ],
+        "magic": {
+          "name": "Riding the Wind",
+          "text": "She can rise into the air and float on the wind, drifting wherever it carries her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
