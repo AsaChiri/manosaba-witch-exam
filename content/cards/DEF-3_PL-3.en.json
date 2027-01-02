@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Pleaser",
+  "copingSub": "PL-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Pleaser",
+  "tag": "DEF-3_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} made tea for any girl who asked, with a violet petal in every cup. When the others asked to see her Magic, her friend swore she would turn down the cup, then drank it anyway. Her friend drank no tea but her own: each evening she sat beside {WITCH_NAME} and stirred sleeping drug into it from her own tin.",
+          "One evening before lockup, the others found her friend dead at the dining table, beside her cup and her empty tin. They believed she had stirred the whole tin into her tea.",
+          "But one girl tipped out the cup and found a torn scrap of violet petal under the drug. At the trial, the others argued that only {WITCH_NAME} put violet petals in tea, so she had made that cup. Since her friend never took {WITCH_NAME}'s tea, only the Magic that had once before made her friend drink could have made her drink it.",
+          "Earlier that evening, alone with her friend in the dining hall, {WITCH_NAME} had held out a cup thick with sleeping drug, and her friend had drunk it gladly. Once her friend fell asleep, {WITCH_NAME} picked the petal out of the cup, emptied the tin into her own pocket and left it open beside the cup.",
+          "Long before, when she was eight, she would not let her little cousin wear her coat, and called her greedy. Her mother told the whole family that {WITCH_NAME} had hurt the little girl out of spite and was a bad girl.",
+          "In the prison, she went alone into the shower room each evening and said aloud the unkind things she had held back. On that last evening, her friend walked in and heard her wish that the girls who kept asking her for things would all disappear. Her friend said, \"At breakfast I'll tell the others what you said.\" {WITCH_NAME} begged her not to. \"You never stand up for yourself,\" her friend said. \"Once they know, they'll stop asking so much of you.\""
+        ],
+        "epitaph": "Of all the hands that took what she offered, only the one that tried to refuse her was ever on her side.",
+        "epithet": "The Tea-Maker Who Never Said No",
+        "execution": [
+          "A great iron arm rose from the execution stand, holding out a silver tray with {WITCH_NAME} standing on it in chains. Opposite the tray, a giant iron hand rose with its palm open, as if reaching to take a gift. The hand reached out and closed around her, and its fingers squeezed tighter and tighter around her chest, until the tray held out nothing at all."
+        ],
+        "magic": {
+          "name": "Gladly Received",
+          "text": "Whatever she offers someone, they take it gladly and cannot turn it down."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

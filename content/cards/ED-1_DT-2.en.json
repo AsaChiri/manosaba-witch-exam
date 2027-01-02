@@ -28,6 +28,30 @@
         }
       },
       "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "At meals she used her Magic to ask the other girls for small things, and even a girl who covered her ears still heard her.",
+          "Late one evening a girl walked into the medical room and found {WITCH_NAME}'s roommate dead on the floor in spilled disinfectant, with blood on the iron corner of the bed. Everyone believed she had slipped and struck her head.",
+          "At the trial a girl played the last recording on the roommate's phone, which had been left on a shelf in the shower room. In it the roommate stopped singing and said, \"I hear you. Hold on, I'm coming.\" No voice from outside could reach the shower room, and no other voice was on the recording, so the roommate had answered words that only she could hear, the way the girls had heard {WITCH_NAME}'s words at meals.",
+          "Earlier that evening {WITCH_NAME} had stood at the shower-room door and said, \"I feel ill. Come to the medical room,\" and through her Magic the words reached her roommate inside. When the roommate ran into the medical room, {WITCH_NAME} beat the roommate's head against the iron corner of the bed until she was dead, then poured disinfectant on the floor under the body and left the empty bottle by her hand.",
+          "Long before the prison, one winter at a convent school, {WITCH_NAME} lay sick with fever and whispered night after night to the sister on watch, who read her prayer book and never answered. After that winter, whenever something hurt her, she said it didn't matter.",
+          "In the prison her roommate, who had once sung on the streets, told her, \"Don't use your Magic on me. Ask me plainly and I will always answer,\" and {WITCH_NAME} never used it on her. Every evening the roommate sang alone in the shower room and recorded herself on her phone.",
+          "The night before the killing, {WITCH_NAME} lay in the lower bunk with a fever and could see only the glow of a phone on the upper bunk. Three times she said plainly, \"I feel ill. Please stay awake with me,\" and no answer came. Up there her roommate had earphones in and was listening to her own songs.",
+          "In the morning the roommate asked why she looked so pale, and she said, \"It's nothing.\""
+        ],
+        "epitaph": "She asked plainly only once, on the one night her Magic would have been heard.",
+        "epithet": "The Girl Who Asked Only for Small Things",
+        "execution": [
+          "A giant prayer book rises from the execution stand and lies open, with {WITCH_NAME} lying on her back, strapped across its pages. The pages begin to turn by themselves and fall onto her one at a time, piling on her chest and face, each heavier than the last. Then the thick cover swings over and shuts the book on her."
+        ],
+        "magic": {
+          "name": "Ringing Words",
+          "text": "Anyone she speaks to keeps hearing her words in their head until they answer her."
+        }
+      },
+      "variant": 3
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Perfectionist",
+  "copingSub": "PF-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Perfectionist",
+  "tag": "ALN-2_PF-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the first week, a girl who liked to draw started an evening tea and drew each girl who came. At the first tea the girls showed their Magic, and {WITCH_NAME} used hers on the girl who drew, who had volunteered. The girl hugged her and talked about their childhood until {WITCH_NAME} ended the Magic.",
+          "From then on, {WITCH_NAME} came to every tea and cleared the cups. She never went first, and when asked to be drawn she said, \"Draw the others first.\" The girl who drew often climbed the library ladder alone to copy pictures from the witch-language volumes on the top shelf.",
+          "Weeks later, one evening after the tea, a girl went to the library and found the girl who drew dead below the top shelf, with the ladder on its side and a witch-language volume and her sketchbook beside her. The girls believed she had climbed alone and fallen. {WITCH_NAME} said, \"I cleared the cups and went to my cell.\"",
+          "At the trial, a girl opened the sketchbook and found, inside the back cover, a drawing of {WITCH_NAME} in the dead girl's hand, with \"my oldest friend\" written under it. No one had known {WITCH_NAME} before the prison, and only her Magic had ever made the dead girl take her for a lifelong friend. Every page of the sketchbook had been full the evening before, so {WITCH_NAME} must have used her Magic on the girl after that and never said so.",
+          "After that last tea, she had used it on the girl and asked her to wait in the library while she cleared the cups. When the girl climbed the ladder to bring down a witch-language volume for her, {WITCH_NAME} pulled the ladder over.",
+          "Long before the prison, {WITCH_NAME}'s mother had married a widower with three daughters. For six years the sisters called one another by pet names, and called her only by her full name.",
+          "At the tea the evening before the death, the girl who drew showed everyone her full sketchbook. Every girl at the table was in it except {WITCH_NAME}, and the girl who drew said, \"There are no pages left.\""
+        ],
+        "epitaph": "She could make anyone her oldest friend, and was never once anyone's.",
+        "epithet": "The Forever Newcomer",
+        "execution": [
+          "A ring of life-size wooden dolls rose from the execution stand around {WITCH_NAME}, each with its arms held open. She stood in the middle, her ankles chained to the floor. The dolls stepped in and wrapped their arms around her, one pair over another, and she did not pull away. The arms tightened around her chest, and kept tightening."
+        ],
+        "magic": {
+          "name": "Old Friend",
+          "text": "She can make anyone believe she is a friend they have known all their life."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

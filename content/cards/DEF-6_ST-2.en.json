@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Striker",
+  "copingSub": "ST-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Striker",
+  "tag": "DEF-6_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "During a quarrel, a girl grabbed {WITCH_NAME} by the collar, and {WITCH_NAME}'s fists burst into flame and set the girl's sleeve alight. After that the others kept away from her, all except a palm reader's daughter, who had seen the other girl grab her first and still sat beside her at meals.",
+          "Every evening the palm reader's daughter held each girl's hand, read the palm and drew its lines in her sketchbook. The first time {WITCH_NAME} held out her hand, the girl looked at the palm, gently closed the hand and said only, \"Not tonight.\" She said the same thing every time after that.",
+          "One evening the prisoners found the palm reader's daughter dead at the foot of the stairs in the entrance hall, her sketchbook lying open on the steps above her. They believed she had fallen while looking at it on her way down.",
+          "At the trial, one girl found ash and a few burnt ends of red hair tangled in the dead girl's long black hair. Nothing at the foot of the stairs could make fire, and only {WITCH_NAME} had red hair and hands that burned, so she must have been beside the body after the fall.",
+          "Earlier that evening, alone with the girl at the top of the stairs, she had held out her hand again, and the girl had closed it and said, \"Not tonight.\" As the girl turned to go down, {WITCH_NAME} shoved her. As the girl fell, she tore out a lock of red hair, and she died at the bottom with it in her hand. {WITCH_NAME} pried it from her fingers, burned it in her flaming palm and brushed away the ash.",
+          "Years before, on the island where she grew up, her father had left his first wife for her mother. His first wife's son, her older half-brother, taught every other child to swim each summer, but never her. When she asked him why, he dived back into the sea without answering. The palm reader's daughter never said her reason aloud, but when she was alone she had written in her notebook that {WITCH_NAME}'s life line was short and that she could not bring herself to tell her."
+        ],
+        "epitaph": "No one ever told her why, and the one who kept quiet did it only to spare her.",
+        "epithet": "The Hand No One Took",
+        "execution": [
+          "A tall wooden post rises from the execution stand, straw heaped around its foot. A chain on the post wraps around {WITCH_NAME}'s waist and holds her standing in the straw. A wooden hand on a long arm reaches slowly toward her face. Her fists burst into flame, and she strikes it. The burning hand drops into the straw at her feet, the straw blazes up around her, and the flames climb over her body."
+        ],
+        "magic": {
+          "name": "Burning Hands",
+          "text": "She can set her own hands on fire and burn whatever they touch."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
