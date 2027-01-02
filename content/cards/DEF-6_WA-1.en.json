@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Wall-of-Anger",
+  "tag": "DEF-6_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often sat under a blossoming tree by the lake, and only her roommate came to sit with her. Once, when the wind blew her roommate's hat into its branches, {WITCH_NAME} made thorny brambles spring up under it and knock it down while other girls watched.",
+          "One morning her roommate told the other girls she was going to the lake to pick blossom, and she went alone. Later a girl found her dead on the stones under that tree, with a half-made flower crown hanging from a twig above her, and everyone believed she had slipped from a branch while picking blossom.",
+          "Before the trial, a girl climbed the tree to bring the crown down and found a broken thorn stuck in the underside of the branch. The thorn matched {WITCH_NAME}'s brambles, which had reached that branch before, so brambles must have sprung up right under her roommate, and only {WITCH_NAME}'s Magic could make them.",
+          "That morning {WITCH_NAME} had come to her tree and found her roommate up in it, picking its blossom, and her roommate said only that it was for a crown. So she made a thorny cane shoot up beside the branch and knock her roommate down onto the stones. Then she pulled the cane out, trod the earth flat and threw the cane deep into the forest.",
+          "Long before she came to the prison, her father's flock had died the spring she was born. Every spring after that, he let all the other farm children name a lamb, but never her, and when she asked him why, he looked away.",
+          "In the weeks before that morning, her roommate gave flower crowns to the other girls one by one, and none to her. When she asked why, her roommate only smiled and went on weaving.",
+          "While {WITCH_NAME} was out of earshot, her roommate had told the other girls she would make {WITCH_NAME}'s crown last, from that tree's blossom, and had asked them not to tell her. The half-made crown above the stones had been hers."
+        ],
+        "epitaph": "The one girl who ever chose her had saved her for last, so hers would be the best.",
+        "epithet": "The Lamb No One Named",
+        "execution": [
+          "A tall wooden chair rose from the execution stand, with a great iron crown hanging above its seat and long iron thorns pointing inward from the crown's ring. Iron bands on the chair closed around her and held her in the seat. The crown came down onto her head and tightened, and its thorns drove in until thin red lines ran down from under the ring."
+        ],
+        "magic": {
+          "name": "Thicket",
+          "text": "She makes thorny brambles spring up out of the ground wherever she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

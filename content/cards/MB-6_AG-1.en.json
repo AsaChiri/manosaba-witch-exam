@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Avenger",
+  "tag": "MB-6_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Everyone knew her ghost. When a girl laughed at {WITCH_NAME}, {WITCH_NAME} sent a ghost of herself to float at that girl's shoulder in front of everyone until the girl said sorry. When she sent it to her only friend, though, her friend just smiled at it and went to find her.",
+          "One evening, the prisoners found that friend dead in the forest, with a heavy dead branch beside her head and flowers scattered around her. She had gone there every day lately to pick flowers, so they believed the branch had fallen from a tree onto her while she was picking them. {WITCH_NAME} told them she had not seen her friend all day.",
+          "At the trial, the girls looked through the dead girl's phone and found an album full of photos of the ghost at her shoulder, and the last one had been taken in the forest that afternoon. So after that photo, her friend had gone looking for {WITCH_NAME}.",
+          "That afternoon, {WITCH_NAME} had waited out of sight on her friend's way back and sent the ghost to her shoulder. When her friend came by, {WITCH_NAME} struck her on the head with a heavy dead branch, made the ghost vanish and left the branch where it fell.",
+          "Long before the prison, when she was a child, her brother told her that the ghost in the old mill would grant one wish to a girl who came alone at night. She went alone and said her wish aloud, and the ghost threw off its sheet. It was her brother's friend. The village children had all known about it, and they burst out laughing.",
+          "The day before she died, her friend asked {WITCH_NAME} to meet her at the fountain the next evening to look for a ribbon she said she had lost. That same afternoon, {WITCH_NAME} heard the others laughing and saying that she would believe anything her friend told her.",
+          "There was no ribbon. Her friend had asked the others to help with a surprise for {WITCH_NAME}'s birthday and to keep it from her, and the flowers scattered beside the branch had been picked for it."
+        ],
+        "epitaph": "In every photo of the gift she never opened, her ghost floats beside a smiling friend.",
+        "epithet": "The Ghost That Never Forgot a Laugh",
+        "execution": [
+          "Two huge millstones rise from the execution stand, one above the other, and she lies on the lower stone with iron bands holding her wrists and ankles to it. The upper stone begins to turn and sinks slowly toward her until it presses down on her chest, and it keeps grinding, slow and steady, long after she has gone quiet."
+        ],
+        "magic": {
+          "name": "Shoulder Ghost",
+          "text": "She can send a ghost of herself to haunt anyone and follow them wherever they go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
