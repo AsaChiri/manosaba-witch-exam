@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-5_WA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The girl in the solo cell had grown up on a river barge and could not sleep in the quiet. Everyone knew that {WITCH_NAME} had once played her an old radio play through her Magic, and that the girl repeated any line she liked aloud until she knew it, the way bargemen learn their songs.",
+          "One evening in the lounge, with {WITCH_NAME} out of the room, the girl said, \"I want to sleep and never wake up.\" The next morning {WITCH_NAME} found her dead in the solo cell beside an empty packet of sleeping drug and at once told the others she had taken it herself. The others believed she had swallowed the whole packet so she would never wake.",
+          "At the trial, they found those words in her notebook, written that evening under the title of a radio play. So she had been hearing a play when she said them, and with none playing in the lounge, only {WITCH_NAME}'s Magic could have carried it. The farewell was a line {WITCH_NAME} had chosen.",
+          "Earlier that evening she had stirred the sleeping drug into the girl's bedtime tea, and before lockup she walked her to the solo cell and left the empty packet by her bunk bed.",
+          "Years before, as a child, she bought an old radio and every night played serials on it for her family, who fell asleep to them. The night one long serial ended, she turned to tell them the ending, but they were all asleep.",
+          "In the prison she listened to radio plays on her phone, and after that first play she played the girl one every night from her own cell. One morning, weeks later, the girl thanked her and said, \"Your plays put me to sleep faster than the sleeping drug ever did.\"",
+          "Every one of those nights, the girl had stayed awake until the last line, then written the lines she liked in her notebook under the play's title."
+        ],
+        "epitaph": "Someone had stayed up for the ending; she only had to ask.",
+        "epithet": "The Last One Awake",
+        "execution": [
+          "A narrow iron bed rises from the execution stand, with a huge wooden radio standing at its head. She lies strapped to it on her back. The radio crackles, and an old radio play begins. From above the radio, a huge pillow on an iron arm swings down onto her face and presses on it while the play runs on, line by line, to its end."
+        ],
+        "magic": {
+          "name": "Shared Senses",
+          "text": "She can make anyone see, hear and feel whatever she does, as if from inside her body."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

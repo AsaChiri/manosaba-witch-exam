@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Self-Reliant",
+  "tag": "ALN-1_SR-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} could not read and turned away every girl who offered to teach her. When one girl kept offering, {WITCH_NAME} swapped bodies with her, and the girl cried out her own name in {WITCH_NAME}'s voice until they were swapped back.",
+          "Only one girl, who had once been a midwife's apprentice and kept the bottles in the medical room sorted by label, never offered help, and hers was the only friendship {WITCH_NAME} accepted.",
+          "One day the apprentice spoke to no one and pushed away every girl who came near. That evening {WITCH_NAME} sat in the lounge until lockup, and the next morning a girl found the apprentice dead on the medical room bed beside an empty bottle of the sleeping drug.",
+          "At the trial, a girl noticed that some bottles on the shelf in the medical room were no longer sorted by label. The apprentice read those labels every day, so whoever took the sleeping drug must not have been able to read. {WITCH_NAME} could not, and her body had sat in the lounge all evening, so she had been in the apprentice's.",
+          "On the evening before the death, inside the apprentice's body, she opened bottles until she found the sleeping pills, put the rest back, swallowed the pills, and swapped back as she fell asleep.",
+          "Long before the prison, when she was nine, she lay burning with fever and begged her grandmother to open the window. Her grandmother piled on more quilts, and through every illness after that, she tucked them back in whenever {WITCH_NAME} pushed them off, saying, \"Hush, you don't know what you need.\" {WITCH_NAME} never understood why no one believed her, and she let no one help her again.",
+          "In the prison, she hid her burned hand in her sleeve and refused the apprentice's bandages even when the burn festered. The day before the death, she swapped bodies with the apprentice so the apprentice would feel for herself that the burn was bearable, and she asked her to tell no one. In {WITCH_NAME}'s body, the apprentice wept at the pain and said she would tell everyone once she was back in her own. {WITCH_NAME} begged her not to, and the apprentice said, \"You only say that because you're proud.\""
+        ],
+        "epitaph": "She let another live inside her pain, and still she was not believed.",
+        "epithet": "The Fevered Child Who Pushed Away Every Hand",
+        "execution": [
+          "A wooden bed piled with white quilts rose from the execution stand, with {WITCH_NAME} lying on it. Dozens of wooden hands rose around her and laid the quilts over her. Each time she pushed the quilts off, the hands tucked them back in tighter, until the quilts pressed down on her chest and it could no longer rise."
+        ],
+        "magic": {
+          "name": "Body Swap",
+          "text": "She can make any two people trade bodies, so each one lives inside the other's."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

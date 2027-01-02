@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Ruminator",
+  "copingSub": "RU-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Ruminator",
+  "tag": "FAI-3_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s only friend, an apothecary's daughter, was afraid of the dark cells and slept only after lunch, on a sofa in the lounge. Each day she measured one spoon of sleeping drug into a paper twist in the medical room and tipped it into her tea in the dining hall.",
+          "One day, her right hand bandaged, she asked {WITCH_NAME} to tip the twist in for her. {WITCH_NAME}'s hand shook and spilled the powder across the table, so, in front of the other prisoners, she used her Magic to make the spill turn out right: the powder on the table was gone, and one spoonful lay in the tea.",
+          "Some days later, her friend drank her tea and lay down. At the end of afternoon free time, a prisoner found her dead on the sofa, with a sludge of powder at the bottom of her empty cup. The prisoners believed that, measuring left-handed, she had put a heap into the twist instead of one spoon.",
+          "At the trial, a prisoner brought the bottle of sleeping drug. Pencil lines on its label marked off one spoon for each day, and the powder sat at the lowest line: the dead girl had taken one spoon on her last day, and no one had taken any since. So the heap in her cup was more than had left the bottle. What she tipped in had turned out bigger, just as {WITCH_NAME}'s Magic had once turned a spill of that powder into one spoonful.",
+          "On the afternoon of the death, once her friend had drunk her tea and lain down, {WITCH_NAME} had used her Magic to make the powder tipped in that day turn out to be a heap.",
+          "Years before, as a child, she had lived above her father's photography shop. She once scowled into the sun while he took her picture, and he called it the truest picture of her, and for years he showed it to everyone as the picture of her.",
+          "On the day of the spill, her friend had said, \"I saw your hand shake. From now on I will do it myself.\" The day before the death, {WITCH_NAME} offered again, and her friend said, \"No, I will always do it myself,\" and tipped the twist into her tea with her left hand, spilling some."
+        ],
+        "epitaph": "She could make anything turn out differently, except what someone had already seen.",
+        "epithet": "The Picture Her Father Called True",
+        "execution": [
+          "A wooden box camera taller than a person rose from the execution stand, with a tray of flash powder raised on a pole above its lens. {WITCH_NAME} sat chained to a chair facing the lens. The powder burst into white fire, and she made the burst turn out unlit; it burst again, and again she made it turn out unlit. The third time it burst, its white fire poured down over the chair and over her."
+        ],
+        "magic": {
+          "name": "Other Ending",
+          "text": "She can make anything that's already over turn out differently."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Concealer",
+  "tag": "ED-9_CO-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was loud with the girls at the pool table, and in the library she turned into a ladder whenever a girl wanted a book from a high shelf. Another girl drew everything she saw and often stood on the rail of her upper bunk to look out of her cell window.",
+          "One evening, just before lockup, that girl's roommate came back and found her dead on the floor below the window, her sketchbook open beside her with a half-finished drawing of snow. Everyone believed she had stood on the rail to draw, slipped, and hit her head.",
+          "In the light of the next morning, a girl saw two clean stripes in the dust on the wall below the window, an arm's width apart and higher than the bunk. Only a ladder leaning there could have left them, so the dead girl had climbed a ladder, and it was gone by the time her roommate came back. No one had ever seen a ladder except the one {WITCH_NAME}'s body became. {WITCH_NAME} had become that ladder, and while the girl drew at the top, {WITCH_NAME} turned back into herself and let the girl fall.",
+          "Long before the prison, as a child, she ran errands for every house on her street, and the neighbors smiled and called her name whenever she brought them something. Then one day, with nothing to carry, she walked the whole street, and no one looked up or said her name.",
+          "She and the girl who drew only ever sat on the courtyard bench and talked. Once, they were caught in the rain there, and {WITCH_NAME} turned into an umbrella over the girl. Then the girl showed her a page of her sketchbook: an umbrella, with {WITCH_NAME} written under it. That same evening, in her cell, the girl asked, \"I need both hands to draw the first snow from my window. Will you be my ladder?\"",
+          "The girl's sketchbook was full of such pages: she had drawn every girl she had seen use her Magic as that Magic, and the umbrella was just one of them."
+        ],
+        "epitaph": "She could become anything at all, except a girl someone wanted for nothing.",
+        "epithet": "Everyone's Useful Thing",
+        "execution": [
+          "A ring of tall mirrors rose around {WITCH_NAME}, set so close together that she could not step between them. In each one she was something else: a laughing girl in one, a ladder in another, an umbrella in a third. The glass pressed against her from every side, and the mirrors kept closing in until no space was left between them."
+        ],
+        "magic": {
+          "name": "Anything for You",
+          "text": "She can turn her body into whatever the person in front of her needs."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Pleaser",
+  "copingSub": "PL-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-1",
+  "style": "Pleaser",
+  "tag": "POW-1_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never turned down a girl who asked her for a gift. A girl who had once sold ices by the sea took her to the pool table in the recreation room every evening, saying, \"You love it as much as I do.\" Every pebble {WITCH_NAME} handed her turned into a lemon ice, and the seaside girl always ate it on the spot.",
+          "Late one evening, a girl walked into the recreation room and found the seaside girl dead beside the table, with blood on one corner of it and a ball by the dead girl's foot. Everyone believed she had slipped on the ball and hit her head.",
+          "At the trial, the girl who had lifted the body said the inside of one of the dead girl's sleeves was sticky and smelled of lemon. Another girl said one cue was missing from the rack. Only {WITCH_NAME}'s Magic made lemon ice, and the seaside girl never left an ice uneaten. So the ice must have come after she fell, and the missing cue must have been what {WITCH_NAME} handed her.",
+          "That evening, {WITCH_NAME} had hit the seaside girl over the head with a cue. The cue cracked, and the seaside girl fell against the corner of the table. While the seaside girl was still breathing, {WITCH_NAME} pressed the cracked cue into her hand, and it turned into a lemon ice. Once it melted, she wiped the hand and the floor, set a ball by the girl's foot, and walked out.",
+          "It had begun when she was twelve. The girl next door, her closest friend, cut off both their braids, saying, \"We both hate long hair.\" That night she touched her short hair and could not tell whether she minded.",
+          "Years later, one evening at the pool table, the seaside girl asked {WITCH_NAME} to hand herself a pebble, to find out what {WITCH_NAME} liked best. The pebble stayed a pebble. The seaside girl laughed. \"It would be lemon ice anyway. You like what I like.\""
+        ],
+        "epitaph": "She gave every girl what that girl loved most, and never found out what she loved herself.",
+        "epithet": "A Gift-Giver with Empty Hands",
+        "execution": [
+          "A tall chute rises above her as she stands with her hands bound in front of her, palms up. Wrapped gift boxes slide down it one by one into her hands, stacking against her chest and climbing past her face. A box as big as a trunk drops on top. The whole stack comes crashing down on her head and knocks her to the floor."
+        ],
+        "magic": {
+          "name": "Favorite Gift",
+          "text": "Anything she hands to someone turns into the thing that person likes best."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Detacher",
+  "tag": "ALN-1_DT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} and her roommate drank tea by the lounge fireplace, as they did every evening, until {WITCH_NAME} went up to the recreation room. Soon after, girls passing through saw her roommate weeping alone on a sofa, and later asleep there. Just before lockup, a girl tried to wake her and found her dead, an empty sleeping drug bottle in her bag. The prisoners believed she had drunk it herself after {WITCH_NAME} left.",
+          "At the trial, a girl found a message on the dead girl's phone, typed to {WITCH_NAME} but never sent: \"Please stop. Why are you so sad?\" Her roommate had wept with {WITCH_NAME}'s sadness, just as, in {WITCH_NAME}'s first week, the girls who said she felt nothing about being locked up had shaken with her fear, until she stopped. No other girl could do that.",
+          "At tea, {WITCH_NAME} had promised to tell the others herself at breakfast, then poured the whole bottle into her roommate's cup and slipped the empty bottle into her roommate's bag. From upstairs, she made her roommate feel her own despair, so that other girls would see her roommate weep alone.",
+          "Long before the prison, her mother had been paid to weep at strangers' funerals. When {WITCH_NAME} wept at her grandfather's grave, her aunts said, \"Just like her mother.\" Each time she told them she had loved him, they said, \"You do it well,\" and she never understood what they wanted. After that, at the worst times, she held in everything she felt.",
+          "In the prison, her roommate, scared too, sat with her every day. On the morning of that last day, her roommate said, \"Sometimes I think you feel nothing for me.\" To show her, {WITCH_NAME} made her roommate feel her own fondness. Her roommate went pale. \"So that is how you made me sit with you,\" she said, and told her she would warn the others at breakfast unless {WITCH_NAME} told them first. {WITCH_NAME} kept her face still."
+        ],
+        "epitaph": "No one believed her tears until she wept them through another girl's eyes.",
+        "epithet": "The Hired Mourner's Daughter",
+        "execution": [
+          "A tall stone statue of a veiled woman in mourning rose from the execution stand, a deep stone basin at its feet. {WITCH_NAME} sat chained at the bottom of the basin. Water began to run from the statue's eyes, down its stone face and into the basin. It rose over her chest, then her shoulders. She held her face still as the water closed over her head."
+        ],
+        "magic": {
+          "name": "Borrowed Heart",
+          "text": "She can make anyone feel exactly what she is feeling."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

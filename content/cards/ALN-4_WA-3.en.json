@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-4_WA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl laughed at {WITCH_NAME}'s scowl, and {WITCH_NAME} swelled into a towering mass of muscle. The seams of her red checked shirt split open, and the girl backed away. After that {WITCH_NAME} walked by the lake every evening with one girl, and she laughed with no one else.",
+          "One evening a strong wind blew round the prison, and the girls inside heard it. The next morning a girl found {WITCH_NAME}'s friend dead under an old tree by the lake, with a heavy dead branch across her crushed chest. The prisoners believed the wind had broken the branch off and dropped it on her.",
+          "Before the trial, a girl looked up at the stub where the branch had broken off and saw a strip of red checked cloth caught on a twig beside it, higher than any girl could reach or climb. Only {WITCH_NAME} wore red checked shirts. On that windy evening she had grown huge under the tree and crushed her friend in her hands. Then she tore the dead branch from the tree above her and dropped it across her friend's chest.",
+          "Long before the prison, she had walked her older cousins to their dances every Saturday, because she was the biggest. One Saturday she wore a dress she had sewn herself, and a cousin told her to go home and change, because a guard could not run in a dress.",
+          "Back in her first week here, her friend had mended her split shirt. Then one afternoon she picked up a notebook her friend had dropped, and on its first page, written in that first week, she read: \"Stay near the big girl; she is strong enough to stop a witch.\" That windy evening under the old tree, she asked her friend why she had first sat with her, and her friend said she felt safe beside her.",
+          "The notebook's last page, which she never turned to, said: \"I would walk with her even if she had no Magic.\""
+        ],
+        "epitaph": "Someone had wanted her for more than her hands, and she never knew.",
+        "epithet": "The Guard Never Asked In",
+        "execution": [
+          "A narrow iron sentry box rose from the execution stand, just big enough for one girl to stand in. She was shut inside, and the door was bolted behind her. She used her Magic to swell and burst it open, but the iron walls did not give at all, and her growing body pressed against them on every side until the box went silent."
+        ],
+        "magic": {
+          "name": "Mountain of Muscle",
+          "text": "She can swell into a towering giant of enormous strength, then shrink back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
