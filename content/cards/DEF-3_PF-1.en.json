@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Perfectionist",
+  "tag": "DEF-3_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Most days after lunch, a girl went alone to the library, stood on a chair and lifted down the heavy witch-language volumes to copy their pictures. One afternoon another girl found her dead by a fallen chair, with a volume bloody at one corner beside her head. Everyone believed she had fallen with the heavy book and it had hit her.",
+          "At the trial, the girl who had found her held up a small grey chip that she had picked from the dead girl's hair, with one edge lined like the edges of a book's pages. They had all seen {WITCH_NAME} turn a wilting daisy to stone with a glare, every petal still in place. This chip had come from a book turned to stone. Only {WITCH_NAME}'s glare could turn things to stone, so it was {WITCH_NAME} who had turned that book to stone.",
+          "That afternoon, alone with {WITCH_NAME} in the library, the girl covered her eyes at {WITCH_NAME}'s frown, laughed and climbed the chair for a volume. {WITCH_NAME} glared, and the book turned to stone in the girl's hands, fell on her head and knocked her off the chair. {WITCH_NAME} smeared the girl's blood on the corner of another volume, laid that volume by her head and dropped the stone book down the garbage chute.",
+          "When {WITCH_NAME} was nine, she checked proofs in her father's print shop, and once she frowned at an apprentice who had spoiled a page she had checked. Her father told the whole shop her frown had struck the boy like a fist, and made her beg his pardon.",
+          "In the prison she checked every word of a picture book the girl was drawing. When the girl spilled ink on a checked page, {WITCH_NAME} glared, and the girl hid her face in front of everyone and cried, \"Don't turn me to stone!\" {WITCH_NAME} said, \"It only works when I want it to.\" The girl laughed. \"I know. It's your look I'm hiding from.\"",
+          "After that she covered her eyes whenever {WITCH_NAME} frowned, even at meals with everyone watching."
+        ],
+        "epitaph": "All she ever wanted was someone who would see her frown and not look away.",
+        "epithet": "The Girl Who Must Not Frown",
+        "execution": [
+          "A tall stone pillar rose from the execution stand, and at its top two great stone hands were held open like a girl's hands just before she hides her face. Iron bands held her with her back to the pillar. She glared up at the hands, but they were already stone. They came down over her eyes, nose and mouth and pressed tighter and tighter, holding her head hard against the pillar."
+        ],
+        "magic": {
+          "name": "Stone Glare",
+          "text": "She can turn anything to stone just by glaring at it."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
