@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Thrill-Seeker",
+  "copingSub": "TS-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Thrill-Seeker",
+  "tag": "VC-2_TS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore a red wool shawl, and every day she stepped off the upper railing and landed on her feet in the courtyard below.",
+          "Her roommate had been a doctor's helper. She bandaged the girls' scrapes, put sleepless girls to sleep with a touch, and every evening dropped the used bandages down the garbage chute in the shower room.",
+          "One evening a prisoner sitting on a sofa in the lounge saw {WITCH_NAME}'s roommate go into the shower room and saw no one come out. Later the prisoner went in to shower and found the room empty and the chute's flap hanging open. The girls went down to the incinerator room and found {WITCH_NAME}'s roommate dead in the incinerator. They believed she had been alone, leaned in too far and fallen.",
+          "Before the trial, a prisoner shone her phone's light up the chute from the incinerator and saw red wool threads caught inside, out of reach from either end. Only {WITCH_NAME} wore red wool, and only she could drop down that chute and walk away unhurt.",
+          "On the evening of the death, she had been waiting in the shower room. When her roommate leaned into the chute, {WITCH_NAME} pushed her in head first. To get out unseen, she went down after her, landed on her feet in the incinerator and climbed out through its lid.",
+          "A few evenings before the death, she had a fever, and her roommate told her not to jump. She climbed onto the railing anyway. Her roommate touched her, and she went limp without warning and fell asleep in her roommate's arms. Afterward her roommate told her, \"I'll do it again whenever I think you're in danger.\" When she asked her to promise she wouldn't, her roommate refused.",
+          "Before {WITCH_NAME} came to the prison, she used to drive her family's cart over the mountain alone, proud of her sharp eyes. On a narrow mountain road her sight went black without warning, and she sat there blind, holding the reins, until it came back."
+        ],
+        "epitaph": "Her feet always found the ground, as long as she chose when to fall.",
+        "epithet": "The Cart Driver Who Chose Her Own Falls",
+        "execution": [
+          "A tall gallows rose from the execution stand, with a rope hanging over a trapdoor in its floor. The guards tied a black cloth over her eyes, stood her on the trapdoor and put the rope's loop around her neck. Without warning, the trapdoor dropped open under her, and the rope jerked tight before her feet could find the floor."
+        ],
+        "magic": {
+          "name": "Sure Landing",
+          "text": "She can fall from any height and land on her feet without a scratch."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

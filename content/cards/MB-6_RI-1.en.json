@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Ritualist",
+  "copingSub": "RI-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Ritualist",
+  "tag": "MB-6_RI-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} would try the cell door again and again, until her roommate told her it was locked. When her roommate lost a ribbon, {WITCH_NAME} found it with her Magic and said where it was, and it was there. When a girl asked {WITCH_NAME} if she could watch the other girls with her Magic, {WITCH_NAME} said it showed only things, never people.",
+          "One evening the girls found the wastebasket from the lounge beside the open garbage chute, and {WITCH_NAME}'s roommate dead at the bottom of the chute. {WITCH_NAME} said she had stood at the upper railing all afternoon, and told how a girl in the courtyard had dropped her hat in the fountain and fished it out. That girl said it was so. Everyone believed the roommate had fallen in while emptying the wastebasket.",
+          "At the trial, the girl with the hat showed a photo she had taken of a tree just before her hat fell, and another girl saw the whole upper railing in the photo, behind the tree, with no one at it. {WITCH_NAME} had never been there. She had watched the courtyard with her Magic, which showed people after all.",
+          "It had shown her that her roommate emptied the wastebasket from the lounge down the chute after every afternoon she spent in the lounge, so that afternoon {WITCH_NAME} followed her into the shower room and pushed her in. Right afterward, she looked at the courtyard with her Magic to see if anyone had noticed, and saw the girl fish her hat out of the fountain.",
+          "Years before, as a little girl, she used to tell everyone in her village that she had been born in her mother's bed, because her mother had said so. Then a neighbor's child told her that her own mother had found her on the church step, and that the whole village had always known.",
+          "A few weeks before her roommate's death, she looked for her roommate with her Magic and saw her standing in front of all the other girls in the lounge. {WITCH_NAME} could not hear them, and when she walked in, they stopped talking. When she asked her roommate where she spent her afternoons, the roommate said she read alone in the library. That night {WITCH_NAME} tried the cell door herself, again and again.",
+          "All those afternoons, her roommate had been teaching the girls a song for {WITCH_NAME}'s birthday, and had asked them to keep it secret."
+        ],
+        "epitaph": "She watched every room in the prison, and never heard the one song that was hers.",
+        "epithet": "The Eye That Trusted Only Itself",
+        "execution": [
+          "An iron door, shut and locked, rose from the execution stand in front of her. She tried to see behind it with her Magic and saw nothing. She bent and put her eye to the keyhole. An iron key shot out through the keyhole, into her eye."
+        ],
+        "magic": {
+          "name": "Far Sight",
+          "text": "She can see anything she thinks of, as it is right now, from anywhere."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

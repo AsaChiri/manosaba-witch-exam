@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Wall-of-Anger",
+  "tag": "DEF-3_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} ate alone until a girl who had grown up breaking horses sat beside her and asked why. {WITCH_NAME} shouted at her, and the girl was blasted back across the dining hall floor. She got up laughing, said, \"I've been thrown by worse horses,\" and sat beside her again the next day. After that, {WITCH_NAME} sat with no one but her.",
+          "Every afternoon her friend climbed a tall tree deep in the forest and sat on a high branch, so she could see a long way, as she had on the open plains. One evening she didn't come back, and a girl who went looking found her dead at the foot of the tree with a broken branch beside her. Everyone believed the branch had broken under her and she had fallen.",
+          "At the trial, a girl who had climbed the tree to check for rot reported that the stump of the branch was sound wood, with its splinters and torn bark pointing upward. A branch that breaks under a girl's weight tears downward, so this one had been forced up from below, where no girl could reach. Only {WITCH_NAME}'s shout was known to blast things away.",
+          "On the afternoon her friend died, {WITCH_NAME}, a city girl who had never climbed a tree, had stood below and shouted up, and the shout blasted her friend off the branch to her death. Then she shouted a high branch off the trunk, laid it beside the body and walked back alone.",
+          "Back when she was eight, living above her mother's hat shop, she told a customer's little girl, \"That hat makes you look ugly.\" Her mother pulled the child behind her as if to shield her from a blow and told the customer, \"My daughter is a hurtful child.\"",
+          "At supper the evening before her friend died, a girl beside her friend laughed at {WITCH_NAME}, who said, \"I hate you.\" Her friend pulled the girl behind her and said in front of everyone, \"You could hurt her.\""
+        ],
+        "epitaph": "All she ever wanted was someone to be cross with who would stay.",
+        "epithet": "The Hurtful Child",
+        "execution": [
+          "A tall glass dome, like the ones over hats in a shop window, rose up and came down over {WITCH_NAME} all the way to the floor. It was so narrow that the glass pressed against her face and arms. She shouted at it with all her breath, and the glass didn't move. Her breath clouded the glass in front of her mouth, and the cloud grew smaller and smaller."
+        ],
+        "magic": {
+          "name": "Blasting Shout",
+          "text": "Anything she shouts at is blasted away from her, as if hit by a sudden blow."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

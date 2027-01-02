@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Soother",
+  "tag": "DEF-6_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} healed any cut a girl showed her, biting at the air above it while the girl watched it close. Her roommate wore her thick hair loose over her neck and sat beside her at every meal. When the roommate cut her palm on a broken cup, she let another prisoner bandage it and pulled her hand away from {WITCH_NAME}, saying, \"Not you.\" Days later, at dinner, she told the others her hand throbbed so much she couldn't sleep. Before lockup, a prisoner found her dead on the bed in the medical room, with the bottle of sleeping drug open and pills spilled beside her, and everyone believed she had taken too many.",
+          "At the trial, a prisoner checking for a bump lifted the dead girl's hair and found four fingertip bruises on the back of her neck. A hand gripping from the front would have left a thumb mark on her throat, but her throat was clean. A Magic had taken away the marks on her throat and missed the hidden ones, and {WITCH_NAME} was the one girl they had all watched make a wound disappear.",
+          "On the last evening, in the medical room, {WITCH_NAME} had strangled her roommate with one hand, lifted the girl's hair and seen no marks on the back of her neck. Then she ate the red marks off the girl's throat, laid her on the bed and spilled the sleeping drug beside her.",
+          "Before she came to the prison, she and her younger brother lived away from home for six years; their mother wrote him long letters full of news and jokes and wrote her a few lines about the weather, and every holiday {WITCH_NAME} saw his letters. When she wrote to ask her mother what she had done wrong, the next letter was about the weather.",
+          "In the days after the cut, whenever {WITCH_NAME} offered to heal it, her roommate said, \"Just leave it,\" and gave no reason. On that last evening, {WITCH_NAME} found her alone in the medical room and asked, \"What is wrong with me?\" The roommate said, \"Nothing. Just leave it.\"",
+          "On the day of the cut, out of {WITCH_NAME}'s hearing, the girl who bandaged the hand had asked why, and the roommate had said, \"After every hurt she heals, she eats the apples she hides in our cell till she's sick. Not for mine.\""
+        ],
+        "epitaph": "She could eat away every hurt but the one no one would explain.",
+        "epithet": "The Hungry Healer",
+        "execution": [
+          "A round dining table rises from the execution stand, with smiling wooden figures sitting in front of heaped plates. {WITCH_NAME} is strapped into the one chair with no plate in front of it. Around her, the figures pass their dishes to one another and never to her. Then a wooden spoon on a long arm swings over and pushes food into her mouth. It comes back again and again, faster than she can swallow, until her mouth and throat are packed full."
+        ],
+        "magic": {
+          "name": "Wound-Eating",
+          "text": "She can eat away any injury on anyone's body, from a cut to a bruise, and it heals."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Ruminator",
+  "tag": "MB-6_RU-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever two girls argued over what one of them had said, {WITCH_NAME} played the words back aloud from the spot where they had been spoken. Her roommate, a flower seller's daughter who was used to fresh flowers every day, picked some in the flower field each evening for their cell.",
+          "One rainy night at supper, the others asked where the roommate was. {WITCH_NAME} went to the entrance door and called her name into the rain, and the roommate's voice called back from the dark field: \"Go on in, I'm picking a few more!\" She sat in the lounge with the others until lockup, but her roommate never came back to their cell. The next morning, the girls found her dead in the flower field with her head against a bloody stone, and they all believed she had slipped in the rain after she called back.",
+          "At the trial, the girl who had found the roommate said the dead girl's shoes were clean, though the field all around her was deep mud. So the roommate had been lying there since before the rain, already dead when her voice answered, and {WITCH_NAME} was the one who had stood at the door. Before supper that night, while it was still dry, she had struck her roommate on the head with a stone, left her lying with her head against it and gone back inside. At the door, she had played back words her roommate had once called to her from the field.",
+          "Long before the prison, when she was a little girl, the aunt who raised her told her that a village boy wanted to marry her, and put a white veil on her for the midsummer feast. In front of the whole village, she said her vows to the boy and meant them, and everyone laughed, because they all knew it was the feast's yearly joke wedding.",
+          "A few days before her birthday, she walked into the lounge, and the others went quiet and laughed. Her roommate told her it was nothing. That evening, alone in the lounge, she played back what had been said just before she came in and heard her roommate say, \"Leave her to me. She believes anything I tell her.\"",
+          "Her roommate had asked them all to help throw her a surprise party on her birthday."
+        ],
+        "epitaph": "She could bring back any word ever spoken, except the \"happy birthday\" no one was left to say.",
+        "epithet": "The Midsummer Bride",
+        "execution": [
+          "A tall maypole hung with long white ribbons rises from the execution stand. She stands at its foot with the ends of the ribbons tied around her neck. The pole begins to turn, faster and faster, and the ribbons wind around it, pulling her against the wood and wrapping tighter and tighter around her neck."
+        ],
+        "magic": {
+          "name": "Echo",
+          "text": "She can make anything anyone has ever said be heard again, in the speaker's own voice."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

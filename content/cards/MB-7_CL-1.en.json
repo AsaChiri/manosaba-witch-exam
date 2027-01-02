@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Clinger",
+  "copingSub": "CL-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-7",
+  "style": "Clinger",
+  "tag": "MB-7_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning, a girl found the parson's daughter face down in the lake shallows, a wound on her head. The parson's daughter had prayed alone on the shore every evening for a prisoner murdered weeks before. When {WITCH_NAME} lit the footprints of the parson's daughter, they ran from the outside door of the entrance hall to the water. Everyone believed she had slipped on the stones and hit her head.",
+          "Before the trial, the girl who had washed the entrance hall floor during dinner the night before had {WITCH_NAME} light the footprints again. On the clean floor they led only toward the lounge, so the trail to the lake was an old one. At the trial, {WITCH_NAME} was made to light her own steps, and they ran from the medical room's outside door to the shore.",
+          "She had asked her friend to come to the medical room after that dinner to bandage her cut hand, then hit her on the head with a heavy bottle of disinfectant and carried her out that door into the shallows.",
+          "Years before, when she was thirteen, she and her best friend at boarding school planned to run away together one night, but when she came downstairs with her bag, the headmistress was waiting: her friend had told on her.",
+          "In the prison, the parson's daughter, who never told even a small lie, became her only friend. When the murdered prisoner was found and the others suspected {WITCH_NAME}, she asked her friend to tell the court they had been together that evening, and got no answer. At the trial, her friend said she had seen {WITCH_NAME} alone near where the prisoner died. After that, she watched her friend walk down to the lake every evening.",
+          "Her friend would not lie, even for her, so she told only what she had seen and trusted the truth to clear {WITCH_NAME}. From what she said, the court found the real killer."
+        ],
+        "epitaph": "She could light every step her friend ever took, and the last ones led to her door.",
+        "epithet": "Her Only Friend's Shadow",
+        "execution": [
+          "A tall iron leg rose from the execution stand, ending in a giant iron foot. She lay chained on her back on the floor a few steps in front of it. The foot lifted and stamped down, again and again, each time leaving a glowing footprint one step nearer to her. Its last step came down on her chest."
+        ],
+        "magic": {
+          "name": "Lantern Steps",
+          "text": "She can make any one person's footprints glow so everyone can see where they walked."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
