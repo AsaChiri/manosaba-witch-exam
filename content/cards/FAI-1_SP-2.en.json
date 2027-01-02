@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Self-Punisher",
+  "tag": "FAI-1_SP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never joined the other girls' games. Before each one, though, she made the players glow gold to see whether luck would pick the winner, and the brightest girl usually won. One girl who knew a lot about the stars talked her into learning pool anyway. The girl taught {WITCH_NAME} every evening for a month and told the others she had never seen a better eye. That girl also went out to the flower field every clear evening to watch the stars with her phone light off.",
+          "One morning, a prisoner found her lying in the flower field, her head bleeding beside a stone. Everyone believed she had tripped in the dark and hit her head on it.",
+          "At the trial, a girl going through the dead girl's phone found a photo the dead girl had taken of herself on her last night, her face lit gold in the dark field. {WITCH_NAME} had made her glow. On the evening before the body was found, after a game of pool, {WITCH_NAME} followed her out toward the flower field and made her shine gold. That way {WITCH_NAME} could find her across the dark field with no light of her own to give her away. Then she struck the girl on the head with a stone and dropped the stone beside her.",
+          "Long before the prison, when she was a girl at her father's forge, she shod a frightened carthorse by herself after her father could not calm it. When the cart driver thanked her, her father told him it was luck that the horse had stood still for her.",
+          "On that last evening in the recreation room, she beat her teacher at pool for the first time, after making them both glow. Her teacher laughed and said, \"You glowed brighter, so that was luck.\"",
+          "She put down her cue and left without a word."
+        ],
+        "epitaph": "She lit up everyone's luck and never once saw her own hands in what she did well.",
+        "epithet": "The Smith's Lucky Daughter",
+        "execution": [
+          "A blacksmith's anvil as long as a girl rose from the execution stand, with a giant hammer raised above it. An iron horseshoe as wide as a girl closed over her waist and pinned her flat on the anvil. The hammer swung down onto her chest, and the anvil rang once."
+        ],
+        "magic": {
+          "name": "Luck Glow",
+          "text": "She can make anyone's luck shine around them in a gold glow everyone can see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-8",
+  "style": "Concealer",
+  "tag": "ALN-8_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On the night the girls put on a ghost play in the recreation room, the girl who wrote it went into the library with {WITCH_NAME} to put on the ghost's long white dress.",
+          "In the ghost's scene, the ghost sat on the edge of the pool table while two girls chalked their cues, and thanks to {WITCH_NAME}'s Magic no one could remember the ghost's face once they looked away. At the end the ghost walked out the door, and {WITCH_NAME} came straight in to turn on the lights. After the bows, a girl went to the library and found the playwright dead by the corner of the reading table, her head bleeding. Everyone believed she had tripped on the long dress while changing and hit her head.",
+          "At the trial, one of the girls who had chalked a cue saw that the back of the dead girl's dress was clean, though the blue chalk along the edge of the pool table had been wiped away where the ghost had sat. Someone else had played the ghost, and whoever she was, {WITCH_NAME}'s Magic had kept her face from being remembered.",
+          "Before the play, {WITCH_NAME} had struck the playwright's head against the reading table. Then, over her own clothes, she pulled on a spare dress she had sewn, played the ghost herself, and pulled it off at the door.",
+          "Long before the prison, after years of keeping house for her little brothers, she went to the river with a friend. The friend's mother said, \"You have such a grown-up face,\" and handed her the baby to mind. Her friend ran into the water with the other girls, calling back, \"You're so lucky to be grown-up!\"",
+          "In the prison she kept her Magic on her own face, so no girl could remember how grown-up it looked. The playwright, the youngest of four sisters, brought {WITCH_NAME} into every game, but when {WITCH_NAME} asked to play the ghost, the playwright told her she was as grown-up as the eldest of those sisters and should run everything backstage. So at every rehearsal she sat sewing in the hall outside the door and sent the ghost in on cue.",
+          "On the night of the play, in the library, the playwright pulled the hood of the dress over her hair and, beaming, promised to write a new play every month just for {WITCH_NAME} to run."
+        ],
+        "epitaph": "She only wanted to be one of the girls for once, not the one left holding the baby.",
+        "epithet": "The Little Mother",
+        "execution": [
+          "A tall pole rises from the execution stand with {WITCH_NAME} tied upright against it, long ribbons hanging from its top. Wooden girls with blank faces rise in a ring around her, each holding the end of a ribbon. They dance round the pole, and the ribbons wind down toward her, across her chest and then her throat. The wooden girls dance on, and the ribbons pull tight."
+        ],
+        "magic": {
+          "name": "Forgotten Face",
+          "text": "She can make anyone's face impossible to remember the moment you look away."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

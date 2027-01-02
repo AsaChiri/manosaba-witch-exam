@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-5",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Concealer",
+  "tag": "MB-2_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening, after making the tea alone in the dining hall, {WITCH_NAME}'s roommate held a reading circle in the library, where the girls took turns reading picture books aloud. {WITCH_NAME} always passed. Once, when the girls pressed her, she took the word \"sorry\" from one girl instead, and everyone laughed as that girl's voice kept stopping dead on it.",
+          "One evening the girl who had lost \"sorry\" got a weak, broken voice message from the roommate, begging her to come to the dining hall quickly. The girls ran down and found the roommate dead by the table, her head cut, blood on the table's corner, the tea spilled and the teapot broken. They believed she had slipped on the tea, hit the table, called for help and died.",
+          "At the trial, that girl played the message again: twice the voice began one word and stopped dead, then said \"please hurry\" whole. The voice was not too weak for those words, so the word it stopped on had been taken, like \"sorry\". And when a girl is hurt, the first thing she cries out is the name of whoever hurt her, so someone had been there and kept the roommate from saying it.",
+          "On the evening of the death, {WITCH_NAME} had followed her roommate into the dining hall and taken from her the word \"{WITCH_NAME}\". She struck her roommate's head against the table's corner, and the teapot broke on the floor. When the roommate lay still and did not seem to be breathing, {WITCH_NAME} went back up to the library.",
+          "Years before, at eleven, she had told only a schoolmistress lodging in her house that she stuttered, and begged her to keep it secret. At supper the next day, the schoolmistress told the other lodgers that {WITCH_NAME} stuttered, so they would wait for her to get her words out.",
+          "One night in the prison, her roommate asked if she stuttered, and she said yes and begged her, too, to tell no one. The next evening at the circle, a girl told her kindly that she didn't have to read, because they all knew. Her roommate, who had grown up with a little brother who stuttered, had told the girls about it that afternoon while {WITCH_NAME} was out, so they would stop pressing her."
+        ],
+        "epitaph": "Every word was hers to take, except the one she had already given away.",
+        "epithet": "The Weigher of Words",
+        "execution": [
+          "A giant picture book rises from the execution stand and falls open, with her chained on her back across its left-hand page. The thick board pages on the right turn over by themselves, one after another, each slapping down onto her. Last, the heavy back cover swings over and slams the book shut."
+        ],
+        "magic": {
+          "name": "Stolen Word",
+          "text": "She can take one word from anyone, and after that they cannot say it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

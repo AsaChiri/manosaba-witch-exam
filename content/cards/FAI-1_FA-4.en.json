@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Fantasist",
+  "copingSub": "FA-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Fantasist",
+  "tag": "FAI-1_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate had once carried letters on foot between hill villages, and she beat {WITCH_NAME} in a race from the front doors to the lake and back. {WITCH_NAME} said losing was how she would win, and in their next race, as the other girls watched, she used her Magic to keep pace with the roommate.",
+          "One morning after a night of snow, the roommate went out alone for her run to the lake. When she missed breakfast, a girl followed her single line of footprints to the water, found her dead with a wound on her head, and took photos of the prints. Everyone believed she had slipped on the snowy bank and hit her head on a stone.",
+          "At the trial, a girl enlarging the photos saw, inside several footprints, the edge of a second, smaller sole whose toe pointed back toward the doors. Only someone as fast as the roommate could cover the distance from one print to the next, and only {WITCH_NAME}, using her Magic, had ever kept up with her.",
+          "That morning she had run after the roommate just as fast, landing in each footprint. At the water's edge she pushed her from behind, and the roommate hit her head on a stone and fell face down into the shallow water. Then {WITCH_NAME} ran back to the doors, landing in each print again.",
+          "Back when she was small, she had practised the fiddle every night for two years at the inn run by the grandmother who raised her. When she won the fiddle contest at the harvest fair, her grandmother told the guests she had only been lucky.",
+          "In the prison, a month before the snow, the roommate promised her, \"The day you beat me, I'll tell everyone you're the fastest girl here.\" From then on, {WITCH_NAME} ran extra laps around the lake alone every evening. On the day before the snow, she beat the roommate by one step in front of the girls. The roommate, who had never lost a race, laughed and told them, \"No wonder. She's got my legs, with that Magic of hers.\""
+        ],
+        "epitaph": "She lost again and again to get fast, and the one race she won, nobody called hers.",
+        "epithet": "The Winner Who Was Only Lucky",
+        "execution": [
+          "A wide iron treadmill rises from the execution stand, with a row of iron spikes standing at its back end. The guards set {WITCH_NAME} on the belt, and it starts to run back toward the spikes. She runs against it, and each time she gains a step, the belt runs faster. Her feet keep moving as the belt carries her back, until the spikes go into her back."
+        ],
+        "magic": {
+          "name": "Loser's Gift",
+          "text": "Whenever someone beats her at something, she becomes exactly as good at it as they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
