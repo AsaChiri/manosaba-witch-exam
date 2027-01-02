@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Depender",
+  "copingSub": "DP-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Depender",
+  "tag": "VC-2_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} was small and weak, and she held another girl's sleeve wherever that girl went and did whatever that girl told her. The other girl was stronger than any other prisoner and swam alone in the lake every dawn. Once, holding the other girl's shoulder, {WITCH_NAME} swam across the lake as fast as her while the other prisoners watched, and in the water she never let go, not even where it was shallow.",
+          "One morning a girl walking by the lake found the other girl floating there, and the prisoners believed she had drowned while swimming alone.",
+          "At the trial, a girl opened the dead girl's fists and found torn reed roots and a button from {WITCH_NAME}'s dress. Reeds grow only in the shallows, so the other girl had drowned clutching at the bottom, in water where she could have stood. No prisoner was strong enough to hold her down there, but {WITCH_NAME} could borrow her strength.",
+          "At dawn that day, out in the shallows, she had gripped the other girl's neck and, with the other girl's own strength, held her under. When the other girl stopped moving, {WITCH_NAME} let go, and her own feet touched the bottom.",
+          "Back before the prison, she had worked in her mother's glass shop and was proud of her steady hands, until her hands began to open by themselves and drop whatever glass they held.",
+          "That last dawn, the other girl took her swimming and, without a word, pulled free of her hands. At once she could not swim, and she sank, clutching at the other girl.",
+          "Before the prison, the other girl had taught children to swim at her mother's swimming school by letting go of them where their feet could touch the bottom."
+        ],
+        "epitaph": "The ground had been under her feet the whole time.",
+        "epithet": "The Hand That Would Not Let Go",
+        "execution": [
+          "A glowing furnace for melting glass rises from the execution stand with a long iron blowpipe sticking out of its mouth, and a ball of glowing glass hangs on the end of the pipe, just above {WITCH_NAME}. Air rushes through the pipe, and the glass swells into a bubble wider than she is. The bubble drops over her and closes around her."
+        ],
+        "magic": {
+          "name": "Borrowed Body",
+          "text": "While she holds on to someone, she can do anything that person's body can do."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

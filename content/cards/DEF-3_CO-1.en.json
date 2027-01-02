@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Concealer",
+  "tag": "DEF-3_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had only one friend. When the friend could not smile for a group photo, the girls watched her face break into a smile while {WITCH_NAME}'s stayed still, and {WITCH_NAME} told them, \"My Magic makes people smile.\" After that, the girls saw the friend scowl at them, and one by one they stopped speaking to her.",
+          "One evening, girls in the courtyard saw her crying at the upper railing on her way to the library. Later her roommate found her dead in a library chair beside an empty bottle of sleeping drug, and the prisoners believed she had cried and then taken it all herself.",
+          "At the trial, the roommate played a video the friend had taken of herself at the railing as the girls below stared up. Her face looked as if she were crying, but her voice said calmly, \"I'm not sad. I'll show them at breakfast.\" No girl who is really crying sounds that calm, so someone had made her face look as if she were crying, and the girls had seen {WITCH_NAME}'s Magic make that same face smile.",
+          "At supper that evening, {WITCH_NAME} had stirred the sleeping drug into her friend's tea. Then, at the hour the friend usually walked to the library, she waited among the library shelves and put her own grief on the friend's face for the girls below to see. When the friend fell asleep, {WITCH_NAME} left the empty bottle beside her.",
+          "As a little girl, she had lived with her grandmother, a flower seller at the market. When she pulled a sour face at a woman haggling over roses, her grandmother threw the roses away, saying that face had spoiled them, and after that made her stand behind the stall facing away from the customers. In the prison, whenever {WITCH_NAME} was cross, she put her cross face on the friend beside her. On the day she died, the friend saw on her phone camera that her own face was scowling at a girl who had pushed {WITCH_NAME}, though the friend herself was laughing. \"Those cross faces are yours,\" she said. {WITCH_NAME} begged her to keep it secret, but the friend only wanted the others to speak to her again. \"I'll tell them at breakfast,\" she said."
+        ],
+        "epitaph": "She kept her own face clean, and let the girl she loved wear everything else.",
+        "epithet": "The Blameless Face",
+        "execution": [
+          "A pair of iron flower shears rose from the execution stand, its blades spread wide. Iron bands held her upright in a tall tin flower bucket, her neck between the open blades. Her face stayed perfectly still until the blades snapped shut across her neck."
+        ],
+        "magic": {
+          "name": "Lent Face",
+          "text": "She can make anyone's face show what she feels, while her own face stays blank."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}
