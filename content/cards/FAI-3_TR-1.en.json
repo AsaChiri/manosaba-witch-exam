@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Trickster",
+  "copingSub": "TR-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Trickster",
+  "tag": "FAI-3_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate called down to her from the upper railing, asking her to come up and watch her play pool: \"You're my luck!\"",
+          "Once, a girl tipped a cup of hot tea toward the roommate, and the girl's own hand snapped out and caught it. The girl cried out, and {WITCH_NAME} said, \"That was my Magic.\"",
+          "One evening, the roommate leaned far out over the railing, waving a cue, and called down to {WITCH_NAME}, who stood in the courtyard with other girls. As they talked, there was a thud but no cry, and the girls found the roommate dead on the path below. Everyone believed she had leaned out too far.",
+          "At the trial, one girl said, \"There's a whole blue shoe print, flat on the railing where she went over,\" and another said, \"Her right sole is blue with cue chalk.\" Leaning out would not leave a print like that, so she had pushed herself over. Yet she had been calling {WITCH_NAME} up to watch her play, so her body had been moved against her will, like that girl's hand with the tea.",
+          "From the courtyard, {WITCH_NAME} had taken control of her roommate's body and made her set her right foot on the railing, push herself over and keep her mouth shut as she fell.",
+          "Years earlier, as a child, she had lived in her father's inn. The first time she made the guests' soup, she salted it twice. Her father tasted it in front of them, poured it away and said, \"You have no tongue for it.\" He never let her cook again, and after that she quietly told the kitchen girl what to put in each pot.",
+          "Days before the fall, the roommate put a cue in {WITCH_NAME}'s hands and asked her to play one game in front of the girls, and {WITCH_NAME} missed every shot. The evening before the fall, a girl held out a cue to her, and the roommate took it and said, \"She doesn't play.\"",
+          "After that game, while {WITCH_NAME} was showering, the roommate had told the girls, \"Don't ask her again. Her hands were shaking all game.\""
+        ],
+        "epitaph": "All she ever wanted was one more try, and she never once asked for it.",
+        "epithet": "The Cook Who Worked Through Other Hands",
+        "execution": [
+          "A great iron soup pot rises from the execution stand, full to the rim with boiling water. A long iron ladle swings down over her, scoops her up and tips her in. An iron lid slides shut over the pot, rattles once, then lies still."
+        ],
+        "magic": {
+          "name": "Puppet Strings",
+          "text": "She can take hold of anyone's body and move it however she likes, like a puppet."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

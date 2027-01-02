@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Ritualist",
+  "copingSub": "RI-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Ritualist",
+  "tag": "FAI-3_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when a tray of forks and spoons fell, {WITCH_NAME} used her Magic, and every piece flew back into its place as the other prisoners watched.",
+          "One evening, the girls in the library saw her roommate drop a picture book into the gap behind a tall bookcase, and none of them could get it out. The next morning, {WITCH_NAME} told the others her roommate hadn't come back, and they found her dead by that bookcase, with blood on its corner, the picture books back on the top shelf, a step stool on its side and one book by her hand. They believed she had fallen from the stool while putting the books back and hit her head on the corner.",
+          "At the trial, as they looked over the top shelf, one prisoner saw the lost book standing among the others, though no hand could have reached it.",
+          "Late on the evening it fell, {WITCH_NAME} had seized her roommate in the library and struck her head against the corner of the bookcase until she lay still, kicking picture books across the floor in the struggle. Then she tidied the room with her Magic, and every book flew back onto the top shelf, the lost one too. She tipped the stool over by the body and laid one book by the dead girl's hand.",
+          "Years before, when {WITCH_NAME} was eight, her grandmother let her read one evening's chapter aloud, and the girl stumbled over every long word. Her grandmother took the book and said, \"Leave it, child,\" and after that she listened to the radio every evening, though {WITCH_NAME} practised reading aloud every night.",
+          "In the prison, she read a chapter each evening to her roommate, who couldn't read and told everyone that {WITCH_NAME} was the cleverest girl there. One evening her roommate proudly had her read in the lounge, where {WITCH_NAME} lost her place and stumbled, and the others laughed. The next evening her roommate said, \"You needn't read to me any more,\" and after that spent her evenings alone in the library with the picture books. On that last evening, {WITCH_NAME} went to the library and asked her roommate if she could read to her once more, and her roommate said, \"No, never again.\"",
+          "She never knew that on the night in the lounge, her roommate had seen her crying and slipped away unseen."
+        ],
+        "epitaph": "If anyone had let me try again, I could have read it without a single mistake.",
+        "epithet": "The Reader Never Asked Again",
+        "execution": [
+          "A tall bookcase rose from the execution stand, its shelves packed with books in neat rows, with one gap in the middle row as tall and wide as a girl. She was made to stand in the gap. The books on both sides slid inward and pressed against her until the row stood neat and straight, with no gap left."
+        ],
+        "magic": {
+          "name": "Put in Order",
+          "text": "She can tidy everything around her at once, sending each thing flying back to its place."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

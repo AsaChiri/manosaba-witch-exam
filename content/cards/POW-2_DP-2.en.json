@@ -34,6 +34,28 @@
     {
       "fields": {
         "crime": [
+          "Every morning, {WITCH_NAME} asked another prisoner, a girl, what to wear and where to sit, and did what the girl said. One day in the dining hall, the girl gripped {WITCH_NAME}'s wrist and told her to make the hand let go, and {WITCH_NAME} used her Magic to make it spring open.",
+          "One morning the girl went down to the punishment cell where {WITCH_NAME} was chained and stood at its door. Soon after, the prisoners found the girl dead at the foot of the stone stairs leading up from the basement, her head broken open; they found {WITCH_NAME}, in her yellow woollen dress, still chained to the back wall of the cell on a chain too short to reach the door.",
+          "At trial, a prisoner pointed out a yellow woollen thread under the dead girl's fingernails. Only {WITCH_NAME} wore yellow wool, and in her irons she could not have reached the girl at the door, so the girl must have clutched at her later, once {WITCH_NAME} was out of her irons. A Magic that opened a gripping hand could open irons too, and the court named her.",
+          "After the visit, {WITCH_NAME} had made her irons let go of her, caught the girl by the arm at the top of the stairs and swung her down them, and as the girl fell, she had clutched at {WITCH_NAME}'s sleeve. Back in the cell, she snapped each iron shut again.",
+          "Long before {WITCH_NAME} came to the prison, her mother had chosen everything she ate, wore and did. One day her mother sent her to let the goats out into the field, and the goats ate a neighbour's barley. When he came shouting, her mother told him, \"She let them out.\"",
+          "One evening in the prison, the girl told {WITCH_NAME} that the fountain was loveliest when the moon rose over it and that she should see it sometime. {WITCH_NAME} stayed out in the courtyard past lockup, and a guard snapped irons shut on her wrists, chained her to the back wall of a punishment cell and left the cell door open. The next morning the girl came to that door, and {WITCH_NAME} said she had only done as she was told. \"I only said it was lovely,\" the girl said. \"You chose to go.\" Then she turned and went up the stone stairs."
+        ],
+        "epitaph": "The only thing she ever chose for herself was the one thing truly hers to answer for.",
+        "epithet": "The Daughter Who Did as She Was Told",
+        "execution": [
+          "A wooden gallows rises from the execution stand, and {WITCH_NAME} stands on its trapdoor with a noose around her neck. Beside her hand stands a lever, and a sign on it reads, \"Pull.\" She pulls it. The trapdoor drops open beneath her, and the noose snaps tight."
+        ],
+        "magic": {
+          "name": "Unclasp",
+          "text": "She can make any hand, chain or shackle holding someone let go of them."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "In the prison, {WITCH_NAME} spent every morning lying alone under a chestnut tree in the forest. Once a girl told her to get up and fetch the girl's shawl, and the girl went and fetched it herself.",
           "She answered every question with \"Whatever you decide,\" so each day her roommate wrote out a plan for {WITCH_NAME}'s free hours in a notebook, telling her what to do in each one. The roommate left only the morning hour empty, the hour {WITCH_NAME} spent under the tree, and {WITCH_NAME} always did as the notebook said.",
           "One morning a girl in the entrance hall saw her come in alone, take a bucket and go back out. Soon she ran back with it and said her roommate had sent her for it and had fallen from the chestnut tree while she was gone. The girls found the roommate dead under the tree, beside its biggest branch, which had snapped off high up, its broken end pale and splintered. They believed she had climbed up alone to shake down chestnuts and the branch had given way.",
