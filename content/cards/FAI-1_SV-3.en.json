@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Sovereign",
+  "copingSub": "SV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Sovereign",
+  "tag": "FAI-1_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often named a skill, always one she was first at, and a glowing number rose over each girl she could see. One girl came last in nearly every ranking, but she clapped each time and told the others that {WITCH_NAME} was the most able girl there. When {WITCH_NAME} named swimming, the girl came last again, laughed, and said she would learn.",
+          "One morning, a prisoner walking by the lake saw that girl drowned under the clear water, a few steps from her shoes and phone on the shore. The prisoners believed she had gone into the lake alone to practise.",
+          "At the trial, a prisoner went through the phone and found its last photo, taken at the lake at dusk the evening before: a glowing number 1 over a dark figure. Only {WITCH_NAME}'s Magic put numbers over heads, and only for skills she was first at, so the figure was her.",
+          "The girl had asked her for swimming lessons at the lake, where no one would see, and the two had gone there every evening. That last evening, {WITCH_NAME} named swimming, as she did at every lesson, and saw no number among the trees. Then she led the girl just out of her depth, let go of her, and swam back alone.",
+          "Long before the prison, she was a little girl raised by her aunt, a potter, and she practised at her aunt's wheel all one winter. Then a buyer chose her jug over all her aunt's pots, and her aunt told the buyer that her niece had been lucky with the clay.",
+          "In the prison, during the weeks of lessons, she named steady hands and beat another prisoner at stacking cups, and the prisoner cried. The girl she was teaching knelt beside the crying prisoner and told her that {WITCH_NAME} had only been lucky that the table hadn't shaken.",
+          "That girl had looked after the little ones in her orphanage, and she knew how to stop tears. And behind {WITCH_NAME}'s back she had photographed every number 1 over her head, to make her an album. The photo from the lake was the last one in it."
+        ],
+        "epitaph": "She ranked every girl truly, and never once believed her own number.",
+        "epithet": "The Lucky Number One",
+        "execution": [
+          "A potter's wheel as wide as a cell rises from the execution stand, heaped with wet clay. She stands sunk to her knees in the middle of it as the wheel begins to spin. Two huge iron hands come down and draw the clay up around her into a tall jug, and its narrow neck closes over her head."
+        ],
+        "magic": {
+          "name": "Rank Lights",
+          "text": "She names any skill, and everyone's rank at it shines as a number above their heads."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

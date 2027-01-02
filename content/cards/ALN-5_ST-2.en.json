@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Striker",
+  "copingSub": "ST-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Striker",
+  "tag": "ALN-5_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening on the lake shore, {WITCH_NAME} fenced with a broom handle against one other girl. Once, with prisoners watching, that girl swung her stick at {WITCH_NAME}'s back, and {WITCH_NAME}'s fist knocked it away before she had even turned around; after that, no one else would fence with her. After each bout, her partner climbed a tree on the shore and sat on a branch that hung over some rocks.",
+          "One morning a prisoner found her partner dead on the rocks under that tree, with a broken branch beside her. The prisoners believed the branch had snapped under her and she had hit her head.",
+          "At the trial, a prisoner noticed four small dents in a row in the bare wood of the branch, fresh knuckle marks from a hard punch. {WITCH_NAME}'s fist struck at anything that came at her, so the branch had broken with her standing under it, not with her partner sitting on it.",
+          "The evening before, she had hit her partner on the head with the broom handle and laid her under the tree with her head on a rock. Then she hooked the handle over the branch and pulled it down; her fist struck the branch as it fell, and she peeled off the bark where her fist had hit and left the branch by the body.",
+          "Long ago, as a little girl, she had fenced with sticks every evening against her old grandfather, the only one at home who cared about fencing. One evening he leaned his stick by the door and never picked it up again, and he never told her his hands had begun to shake. After that she fenced alone against the barn wall.",
+          "On that last evening, with no one else at the lake, her partner told her she would not fence any more, and would not say why.",
+          "In an earlier bout, {WITCH_NAME}'s fist had knocked her partner's stick back into the girl's own ribs, and the girl had laughed and tugged her shirt down over the bruise so that {WITCH_NAME} would never learn what her fist had done."
+        ],
+        "epitaph": "Her fists kept every blow away, and with it everyone who might have fenced beside her.",
+        "epithet": "The Fencer Without a Partner",
+        "execution": [
+          "A ring of iron arms rose around {WITCH_NAME}, each gripping an iron rod. Every arm swung at her at once. Her fists knocked away the two rods in front of her, and all the rest came down on her head and back."
+        ],
+        "magic": {
+          "name": "Blind Parry",
+          "text": "Her body strikes back at anything about to hurt her, before she even sees it coming."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

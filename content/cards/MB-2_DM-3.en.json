@@ -1,0 +1,31 @@
+{
+  "cell": "MB|Doomer",
+  "copingSub": "DM-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Doomer",
+  "tag": "MB-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each night just before the cells were locked, {WITCH_NAME} vanished from her cell and skipped ahead to six in the morning, so she would not lie awake. She took her phone with her, and the only friend request she had accepted was her roommate's. The roommate talked in her sleep, loud enough for the next cell to hear.",
+          "One night the girl from that cell walked past and saw {WITCH_NAME} vanish. At six she walked past again: the roommate lay dead on the stone floor under the upper bunk, and {WITCH_NAME} appeared beside her, phone in hand. Everyone believed the roommate had fallen in her sleep.",
+          "At the trial, that girl learned from the roommate's phone that a message had reached {WITCH_NAME}'s phone in the middle of the night. A phone carried ahead could receive nothing until {WITCH_NAME} came back. So {WITCH_NAME} had come back into the locked cell, pulled her sleeping roommate head first off the upper bunk, and skipped ahead again.",
+          "Years before, at thirteen, she had told only her best friend next door that her mother was locked in a madhouse, and asked her to tell no one. The friend told her own mother, and soon every woman on the street knew. After that she lay awake each night wondering who else knew, until she decided everyone did. In the prison, after her roommate shared a secret, {WITCH_NAME} told the roommate about her mother and again asked her to tell no one. On the last evening, the girl from the next cell took the two aside and told them the roommate had talked about {WITCH_NAME}'s mother in her sleep. That night the roommate sent her a message: \"I'm sorry. I'll stay awake if I have to.\" It reached {WITCH_NAME} in the middle of the night, the moment she came back into the cell, while the roommate slept on the upper bunk."
+        ],
+        "epitaph": "She skipped every hour of not knowing, and came back for the one she can never undo.",
+        "epithet": "The Daughter Who Skipped the Nights",
+        "execution": [
+          "A tall clock rises from the execution stand, with {WITCH_NAME} chained on her back to a table below its face. Its pendulum is a broad steel blade, swinging a little lower over her chest with every tick. She tries to skip ahead, and stays where she is. The blade swings down into her chest, and again, and again."
+        ],
+        "magic": {
+          "name": "Skip Ahead",
+          "text": "She can vanish and skip ahead in time, reappearing at any later moment she picks."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

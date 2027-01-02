@@ -28,6 +28,29 @@
         }
       },
       "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} always kept every girl where she could see her. Once, as a joke, a girl crept toward her just as {WITCH_NAME} looked away, and the girl froze mid-step until {WITCH_NAME} turned and looked at her. Then the girl gasped for breath.",
+          "One afternoon, her roommate, worn out, took the sleeping drug and lay down in their cell for a nap. {WITCH_NAME} spent the free time in the lounge with the others and told them she had left her roommate asleep. Near the end of free time she fetched the others, and they found the roommate dead on her bunk, without a mark, the sleeping drug beside her. They believed the drug had stopped her breathing in her sleep.",
+          "At the trial, a girl found the roommate's phone under the roommate's pillow. It had been recording since the nap began, and on the recording the roommate's breathing stopped in the middle of a breath just as {WITCH_NAME} could be heard walking out of the cell.",
+          "She had turned her eyes away from her roommate and walked out, so her roommate lay frozen mid-breath all afternoon until she died. Just before she fetched the others, she went back alone and looked at her.",
+          "Long before the prison, when she was a child, an adder had slid into her lap without her seeing it, and its bite nearly killed her.",
+          "One night in the prison, she woke to find both of her roommate's hands on her own throat; the roommate was walking in her sleep. When {WITCH_NAME} told her about it, the roommate began tying her wrist to her bunk with a bandage every night so that she would stay in her own bed.",
+          "On the night before that nap, she woke to the same hands on her throat, and the bandage hung loose from the bunk."
+        ],
+        "epitaph": "She watched every face, but never saw who was watching over her.",
+        "epithet": "The Lookout Who Never Turned Away",
+        "execution": [
+          "A wooden chair with a high back rose from the execution stand, facing the spectators. The guards strapped her into it, and her eyes moved from face to face among the spectators. Behind her, a long iron spike slid slowly out of the chair's back and into hers."
+        ],
+        "magic": {
+          "name": "Frozen Out of Sight",
+          "text": "Whatever she looks away from freezes where it is until she looks at it again."
+        }
+      },
+      "variant": 3
     }
   ]
 }
