@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Pleaser",
+  "copingSub": "PL-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Pleaser",
+  "tag": "POW-3_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} said yes to every request, and the girls' trays, books and coats floated in the air around her. She got through it all only with her roommate beside her. Her roommate had grown up washing other people's clothes, and every evening she carried her washing down the stairs to the cells in a basket.",
+          "One evening a girl found the roommate dead at the foot of those stairs, with the basket and wet washing spilled on the steps above her. The prisoners believed that the full basket had kept her from seeing her feet, and that she had missed her footing at the top and fallen.",
+          "At the trial, a girl noticed a thin, straight pink line across a wet white shirt from the basket. Wet white cloth turns pink where it touches red wool, and nothing red had been in the basket or on the stairs, so the shirt must have crossed a tight red wool thread above the top step. Nothing up there could hold a thread, and the roommate would have seen any girl holding one, so the thread must have hung in the air by itself, like {WITCH_NAME}'s things.",
+          "Before the fall, {WITCH_NAME} had stretched a red wool thread across the top step at shin height, let go of it so it hung tight, and waited. Her roommate tripped and fell, a wet shirt dragging across the thread, and {WITCH_NAME} took the thread back from the top step without ever going down.",
+          "Years before, her elder brother, a ferryman, had raised her and done every task for her. When she was thirteen, she began rowing a passenger across the river alone while he slept. He woke, said, \"You're rowing it all wrong,\" took the oars from her hands and rowed the passenger across himself.",
+          "The evening before the fall, a girl asked her to wash a wool cardigan. Washing it was the first task she had taken on without her roommate, but once she had begun, her roommate said, \"You're doing it all wrong,\" took the cardigan from her hands and washed it herself."
+        ],
+        "epitaph": "She finished one thing alone at last, and no one was left to take it from her hands.",
+        "epithet": "The Sister with Empty Hands",
+        "execution": [
+          "A tall iron post rose in front of her, and a chute at its top opened above her. Iron bands clamped her arms around a wide wooden tray, so that she held it out in front of her chest. She opened her hands, but the tray did not stay in the air. Iron weights slid down the chute onto the tray one after another and pulled her down onto her back, and still they kept piling onto the tray across her chest."
+        ],
+        "magic": {
+          "name": "Left Hanging",
+          "text": "Anything she lets go of stays floating in midair, right where she left it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

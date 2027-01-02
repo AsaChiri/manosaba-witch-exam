@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Striker",
+  "copingSub": "ST-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Striker",
+  "tag": "MB-2_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When some girls laughed at {WITCH_NAME}, she punched the air and knocked them all flying. After that, only her roommate still sat with her at meals.",
+          "One evening, a girl walked into the steamy shower room and found the roommate dead on the floor at the foot of a wall, with a wound on the back of her head. A bar of soap lay by her foot on the wet tiles, so the prisoners believed she had slipped on it and hit her head on the wall.",
+          "Once the steam had cleared, another girl found a cracked tile on that wall, higher up than the roommate was tall, with a strand of her hair caught in it. At the trial, the tile showed that her head had hit the wall while her feet were off the floor. A girl who slips falls down, and a push can't lift her, so something had thrown her through the air, and only {WITCH_NAME}'s Magic had ever been seen doing that.",
+          "On the evening of the death, {WITCH_NAME} had stood at the shower room door and punched the air, and her roommate and all the bottles and towels had flown against the far wall. Then, through the steam, she put the bottles and towels back, set a bar of soap by the dead girl's foot and walked out.",
+          "Long before she came to the prison, at her father's butcher shop, she had let only her best friend know that she couldn't count out a customer's change, and begged her to keep it secret. The friend passed it on to the boys at the market, and from then on they all knew.",
+          "Earlier on the day of the death, while the two of them were changing, her roommate saw a dark birthmark across {WITCH_NAME}'s back, and {WITCH_NAME} made her promise to tell no one. But the roommate said, \"I can't sleep locked in with you and that mark. I'm going to ask the others if it's a sign of turning into a witch.\"",
+          "\"I was born with it,\" {WITCH_NAME} pleaded, but the roommate only said, \"I'm too scared to keep quiet.\""
+        ],
+        "epitaph": "Only one girl ever sat close enough to be struck.",
+        "epithet": "The Butcher's Daughter Who Struck First",
+        "execution": [
+          "A tall iron rack hung with steel butcher's hooks rose from the execution stand, and she stood chained upright in front of it. A giant iron fist on an iron arm rose before her and drew back. It punched her in the chest and drove her back onto the hooks. Blood ran down the steel, and her eyes closed."
+        ],
+        "magic": {
+          "name": "Empty Fist",
+          "text": "With one punch at the air, she knocks everything in front of her flying."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Doomer",
+  "tag": "FAI-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, a girl who had gathered mushrooms with her family roasted mushrooms from the forest at the lounge fireplace, and she often said that a poisonous kind looked almost the same as the kind she picked. Once, when the girl hurt her foot, {WITCH_NAME} used her Magic to swap their skills at telling mushrooms apart and went to gather them in her place. The others watched the girl mix up one mushroom with another while {WITCH_NAME} sorted them without a mistake, until she swapped their skills back.",
+          "One evening, the girl roasted and ate her mushrooms and soon fell sick. She was unable to speak, and the others carried her to the medical room, where she died. They believed she had picked the poisonous kind by mistake.",
+          "At the trial, one girl read through the dead girl's notebook. Her drawing of that day's mushrooms showed a ring on every stem, the same ring an earlier page showed next to the word \"poison.\" She had drawn the ring and still eaten them, so that day she had not known what it meant. And everyone had once seen {WITCH_NAME} use her Magic to take that very skill from her.",
+          "That day, as the girl set out for the forest, {WITCH_NAME} had swapped their skills, so the girl could not tell the poisonous kind from hers. As soon as the girl fell sick, {WITCH_NAME} swapped them back.",
+          "As a child, years before she came to the prison, {WITCH_NAME} had drawn the birds of the marsh every day for two years. When a naturalist paid her a coin for her drawing of a heron, her mother told him, \"The bird just stood still for her by luck.\"",
+          "In the prison, a few days before her last trip to the forest, the girl was laughing at her own clumsy drawings of mushrooms in her notebook. {WITCH_NAME}, who had never shown anyone her drawings, drew one of the mushrooms in the notebook for her. The girl, who sat beside her at every meal and told the others her friend was cleverer than she let on, held up the page for them and laughed, \"Whose skill did you swap for this one?\""
+        ],
+        "epitaph": "She could hold anyone's skill, but never believed her own was real.",
+        "epithet": "The Heron Drawn by Luck",
+        "execution": [
+          "A huge iron heron rose from a pool of water. {WITCH_NAME} stood in the pool before it, the water up to her knees. The heron held perfectly still above her, its long beak pointed down at her. Then the beak darted down and went through her chest."
+        ],
+        "magic": {
+          "name": "Swapped Hands",
+          "text": "She can trade her own skill at something for another person's skill at the same thing."
+        }
+      },
+      "variant": 3
+    }
+  ]
+}
