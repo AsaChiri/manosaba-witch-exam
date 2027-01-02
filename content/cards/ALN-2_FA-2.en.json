@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Fantasist",
+  "tag": "ALN-2_FA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a girl's roommate found her dead on the library floor beside a stool, three heavy old volumes around her and a picture book in her hand. It was the second copy of the one the two of them read together every afternoon. The prisoners believed she had pulled it from under a pile on top of the tall bookcase and the volumes had fallen on her head. Her roommate told them, \"She was with me from our reading until she left for the library, and she never said a word about that book.\"",
+          "At the trial, a prisoner climbed higher than the stool and found the dust lying thick and even where the pile had been. If the books had lain there for a long time, they would have kept the dust off one patch, so someone had stacked them on the book that same day, knowing the girl would reach for it even though she had only thought of doing so. The copy was for {WITCH_NAME}, who read with the pair and had no copy of her own, and who could hear whatever anyone thought about her.",
+          "During supper she had stood on the stool, moved the copy from the top shelf to the top of the bookcase, above her eye level, with its end jutting over the edge, and pushed three heavy volumes onto it.",
+          "Long before the prison, she had been apprenticed to a bookbinder whose three other apprentices had trained together since they were small. For four winters they sat close together around the workshop stove and set her up with a small stove of her own beside her bench.",
+          "Weeks before the death, she heard the girl wondering about her and said the thought aloud: \"You want to ask if I'll join you.\" The girl laughed, said \"I do,\" and made room. After that, {WITCH_NAME} leaned over their one book with them every afternoon, and in her sketchbook she drew the three of them at one table.",
+          "On the last of those afternoons, she heard the girl think: \"She should have her own copy instead of craning over ours. I'll fetch the other one from the top shelf after supper.\""
+        ],
+        "epitaph": "She heard every kind thought anyone had of her, and not one of them said \"one of us.\"",
+        "epithet": "Guest at Every Hearth",
+        "execution": [
+          "A small ring of railway track rises from the execution stand, and she stands chained between the rails beside a station bench. A heavy iron engine comes round the ring pulling one carriage, its windows full of painted passengers smiling at one another. The engine rings its bell as it nears her and does not slow. It strikes her, and its wheels pass over her. It rolls on round the ring, and the bench stands empty beside the track while the passengers go on smiling at one another."
+        ],
+        "magic": {
+          "name": "Who Thinks of Me",
+          "text": "She can hear whatever anyone thinks about her, from anywhere, in their own voice."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

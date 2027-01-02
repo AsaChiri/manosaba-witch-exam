@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-8",
+  "style": "Avoider",
+  "tag": "FAI-8_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} never sang for anyone, but she always told the girls who was behind a closed door, and she was always right. To show the others how, her roommate often loaded the crossbow from the lounge by bracing it against her own chest.",
+          "One evening the girls came back from the showers and found the roommate dead behind the bedsheet they had hung in a lounge corner as a concert curtain, with a bolt in her chest and the crossbow beside her. They believed she had shot herself by accident while loading it.",
+          "At the trial a girl pulled out the bolt and found a thread caught on its head that matched nothing the roommate was wearing. The thread came from the same cloth as the curtain, but the curtain had no hole, so the shot must have come through a sheet that hung there before it, at a girl hidden behind that sheet. Only {WITCH_NAME} could see through cloth.",
+          "On the evening of the death she had loaded the crossbow, seen her roommate through the curtain and shot her through it. Then she laid the crossbow beside the body, hung her own bedsheet in place of the torn one and hid the torn one in her cell.",
+          "Long before the prison, when she could not yet talk, her father, a choirmaster, told their town she would be its finest singer. After her first church solo the town clapped, and he told her in front of everyone that she had sung far worse than she should have.",
+          "Weeks before the death, the roommate heard {WITCH_NAME} singing in their cell; she was the only girl {WITCH_NAME} let near her. The concert had no singer, so the roommate told the girls that {WITCH_NAME} was the prison's best voice and would sing. When she refused, the roommate said she was only afraid and promised to rehearse with her every evening.",
+          "To keep her only friend, {WITCH_NAME} sang each evening while the others showered, and because she could not sing facing anyone, the roommate stayed behind the curtain. After every song the roommate said, \"Not yet. They expect the best voice in the prison. Again.\""
+        ],
+        "epitaph": "No one ever asked her what she wanted to sing.",
+        "epithet": "The Promised Voice",
+        "execution": [
+          "Rings of wooden walls rise around her, one inside another, each carved with rows of faces. Every face slowly shakes its head. She looks through the walls and finds only more rows of shaking heads behind them. Then the inner walls close in and press against her arms and chest from every side until no space is left between her and the walls."
+        ],
+        "magic": {
+          "name": "X-Ray Vision",
+          "text": "She can see straight through walls, doors, cloth or anything else in her way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

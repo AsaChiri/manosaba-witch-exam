@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-9",
+  "style": "Ruminator",
+  "tag": "ABN-9_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening a girl walked into the library and saw the shepherd's daughter talking with {WITCH_NAME}. The shepherd's daughter said her head ached, took the picture book {WITCH_NAME} had drawn for their lessons from the shelf by the door, and went out for medicine. {WITCH_NAME} sat reading, and no one else came in before lockup, when she and the girl went down together.",
+          "The next morning a girl found the shepherd's daughter dead on the medical room floor, with a stool tipped over beside her; her head had struck the edge of the bed. The prisoners believed she had fallen from the stool while reaching for medicine.",
+          "At the trial, a girl pointed out that the picture book {WITCH_NAME} had drawn was not in the medical room but in {WITCH_NAME}'s cell. Since no one had come back in, the shepherd's daughter who carried it out had never really been there. The girl had seen an evening brought back to life, and only {WITCH_NAME} had ever been seen doing that.",
+          "Earlier that evening, {WITCH_NAME} had followed the shepherd's daughter to the medical room, pushed her so that her head struck the edge of the bed, and tipped over a stool beside her. Back in the library she brought an old lesson back to life and spoke her old lines with her back to the door, so she never saw the shepherd's daughter take the book behind her.",
+          "Long before, when she was a small child, she walked her father's evening rounds holding his hand while he lit the street lamps. Whenever she asked for something he had not chosen, he let go and walked on ahead in the dark until she ran after him and said she no longer wanted it.",
+          "In the prison she had taught the shepherd's daughter to read from picture books in the library every evening. Once she could read alone, the shepherd's daughter spent her evenings in the recreation room with other girls. After that, {WITCH_NAME} sat silent in lessons she had brought back to life, where her own chair stood empty, and girls who came in saw her there.",
+          "On that last evening the shepherd's daughter walked into one of those lessons and said, \"Stop this and come to the recreation room with us. If you bring them back again, I won't sit with you anymore.\" {WITCH_NAME} decided to kill her and keep her only in evenings brought back to life, where the shepherd's daughter could never stop sitting with her.",
+          "Yet the shepherd's daughter had stood there with her hand held out, ready to lead her to the others."
+        ],
+        "epitaph": "Nothing she brought back could ever leave her, and nothing she brought back could ever stay.",
+        "epithet": "The Lamplighter's Daughter Left in the Dark",
+        "execution": [
+          "A tall iron street lamp rose from the execution stand, already lit, with a ring of iron spikes around its foot and an iron hand hanging from its arm. The iron hand took her hand and lifted her up beside the light. Then the lamp went out, and in the dark the hand let go, and she fell onto the spikes."
+        ],
+        "magic": {
+          "name": "Once More",
+          "text": "She can bring any moment she remembers back to life around her, just as it happened."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-5",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Performer",
+  "tag": "ALN-1_P-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} was always laughing. When the other prisoners asked her to pretend to cry with her Magic, every girl watching wept with a sorrow not her own. A prisoner who drew the others' faces became her only friend, and that girl always left the room whenever the other prisoners asked {WITCH_NAME} to cry.",
+          "One evening a girl looking for a bandage in the medical room found the friend dead, an empty bottle of sleeping drug in her hand and, on the last page of her sketchbook, a crying face blurred by tears. The prisoners believed she had drawn her own despair and swallowed the whole bottle.",
+          "At the trial, a girl saw that the collar drawn under the blurred face was {WITCH_NAME}'s. {WITCH_NAME} only ever cried through her Magic, and her friend never stayed to watch, so those tears had come from Magic she had used on her friend alone. {WITCH_NAME} had put that despair in her.",
+          "That evening she had stood before her friend and pretended to cry. Still weeping, her friend went to the medical room, took the sleeping drug to sleep off the sorrow, drew the face she had cried at and fell asleep. {WITCH_NAME} followed her in, pressed a pillow over her face until her friend stopped breathing, poured the rest of the drug down the sink and put the empty bottle in the dead girl's hand.",
+          "Long before the prison, as a shepherd's daughter in the hills, she ran home with a letter offering her a place at a city school. Her father said, \"So the hills aren't good enough for you.\" When she said she would stay, her mother said, \"Now you're throwing it away to spite us.\" She never understood what they wanted.",
+          "On the evening before the death, she acted out how glad she was to have her friend, so that her friend would feel it. Her friend said, \"Never put a feeling in me again; a feeling someone puts in you is a trick,\" and turned away. She decided that the last feeling she gave her friend would be a despair no one could call a trick.",
+          "When her friend was a small child, her friend's mother had made the girl weep at strangers' doors for money."
+        ],
+        "epitaph": "The only face of hers anyone truly saw was one she never saw herself.",
+        "epithet": "The Shepherd's Daughter Who Only Laughed",
+        "execution": [
+          "A pair of iron sheep shears, taller than a girl, rose from the execution stand with its blades wide open. {WITCH_NAME} stood bound between them, the blades level with her neck, and laughed at the spectators. The blades snapped shut across her neck."
+        ],
+        "magic": {
+          "name": "Shared Heart",
+          "text": "Anyone watching her truly feels whatever feeling she acts out, as if it were their own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

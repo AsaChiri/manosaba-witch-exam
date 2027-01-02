@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Doomer",
+  "copingSub": "DM-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Doomer",
+  "tag": "VC-2_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, when the other girls asked about her Magic, {WITCH_NAME} made her teacup unbreakable and dropped it on the floor, and it bounced whole.",
+          "Weeks later, at dinner one evening, her roommate finished first and headed for the stairs down to the cells, as she always did. Soon after, the girls still at the table heard a fall and found her dead at the foot of the stairs. They believed she had tripped and fallen on her own.",
+          "At the trial, a prisoner rolled down the dead girl's stockings and found a thin, straight red line across both shins at the same height. Something as thin as a hair had been stretched tight across the stairs, and a thread that thin would have snapped under a falling girl unless someone had made it unbreakable.",
+          "Before her roommate left the table, {WITCH_NAME} had slipped out and looped a thread between the handrail posts at the top of the stairs, and when the fall came, she ran out ahead of the others and lifted the loops off the posts.",
+          "Back home, before the prison, she had watched her family's sheep alone at night, sure she could stay awake until dawn. One night, as she sat singing, she fell asleep in the middle of a song and woke at noon. Ever since, she had gone to bed early and slept till morning, and in the prison she went to bed at lockup.",
+          "But her roommate woke screaming from nightmares every night, and each time {WITCH_NAME} woke too and could not get back to sleep. She asked her to stop, and the girl cried that she couldn't help it. No one there ever changed cells, and {WITCH_NAME} could not sleep by day. Three weeks in, she fell asleep at breakfast in the middle of a sentence, and rather than wait to find out when sleep would take her again, she decided to kill her roommate."
+        ],
+        "epitaph": "She made the world around her unbreakable, and never once let herself rest.",
+        "epithet": "The Shepherd Who Fought Sleep",
+        "execution": [
+          "A huge wooden music box rose from the execution stand, its heavy lid open over a narrow bed inside. The guards laid {WITCH_NAME} on the bed and strapped her down. The box began to play a slow lullaby, and she fought to keep her eyes open. Halfway through the tune her eyes closed, and the heavy lid slammed shut."
+        ],
+        "magic": {
+          "name": "Never Breaks",
+          "text": "She can make any object unbreakable, so it will never crack, snap or shatter."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

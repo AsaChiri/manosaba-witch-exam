@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Avoider",
+  "tag": "ABN-6_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening a girl raised in a travelling cinema climbed onto a chair to load the projector on a tall cupboard in the recreation room, and only {WITCH_NAME} watched with her, holding her hand, except on the evenings when the others saw {WITCH_NAME} being turned away at the door.",
+          "One morning a girl found the cinema girl dead by the pool table, the chair tipped over and the evening's reel by her hand, still full, and everyone believed she had fallen while loading it and hit her head.",
+          "At the trial, a girl showed a strip of film from the dead girl's pocket, its ends cut straight, yet the reel by her hand held those same frames, whole. Only a film made brand-new could have those frames back, and everyone had seen {WITCH_NAME} tear pages out of her notebook and make it brand-new.",
+          "The evening the cinema girl died, {WITCH_NAME} had hit her on the back of the head with a pool ball, climbed onto the chair, taken the reel down, made it brand-new and full, laid it by her hand, wiped the ball and put it back, and tipped the chair over.",
+          "Years before, {WITCH_NAME}'s foster mother had brushed her hair and called her \"my girl\" some weeks, and other weeks had only sent her to bed, never saying why; once she had given {WITCH_NAME} a key to the house, and days later had taken it back without a word.",
+          "That last evening, the cinema girl let {WITCH_NAME} start the film, saying the projector was {WITCH_NAME}'s job now, but soon the cinema girl looked at her own arm in the projector's light, pulled her hand away and told {WITCH_NAME} to go for good, and when {WITCH_NAME} asked why, she turned her back.",
+          "On the evenings she had sent {WITCH_NAME} away, the cinema girl had found dark marks on her arm and feared she was turning into a witch. The night before, she had cut out the scene that always made {WITCH_NAME} cover her eyes, and put the strip in her pocket to show {WITCH_NAME}."
+        ],
+        "epitaph": "She could make anything new again, except the hand that never meant to let go.",
+        "epithet": "Keeper of Blank Pages",
+        "execution": [
+          "A giant paper cutter rises from the execution stand, its long iron blade held high on a lever above an iron bed. A clamp presses her flat on the bed among stacks of crisp blank pages, every one untouched, with her neck along the edge. The lever drops."
+        ],
+        "magic": {
+          "name": "Good as New",
+          "text": "She can make anything brand-new again, as if no one had ever touched it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

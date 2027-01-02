@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-2",
+  "style": "Self-Punisher",
+  "tag": "DEF-2_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, a gift a girl held out to {WITCH_NAME} never reached her. With her Magic she sent it on, and it flew into another girl's hands.",
+          "One windy afternoon her roommate went into the forest and did not come back. That evening two girls went looking and found her dead under a tree, beside a dead branch so heavy that two girls could barely lift it. Everyone believed the wind had snapped the branch off the tree above her and dropped it on her.",
+          "At the trial, one girl said that the branch's twigs held fresh leaves from bushes that grew only between the body and a tree twenty steps away, and that that tree had a fresh break where a dead branch had hung. So the branch had flown straight from that tree through the bushes, farther than any wind could carry it or any girl could throw it. Only a Magic that sends things on could do that, and only one girl's Magic sent on whatever came at her. The branch had been falling toward {WITCH_NAME}.",
+          "That afternoon she had followed her roommate into the forest and hidden behind the far tree, under the dead branch. She pried it loose with a stick, and as it fell toward her she sent it on to her roommate, who was out of sight. Then she walked away without going to look.",
+          "Back when she was small, she held her mother's sleeve wherever her mother went. When she was nine, her mother cut the sleeve off an old dress, handed it to her and said, \"Hold this instead of me. You need me too much.\"",
+          "In the prison she let only her roommate, a tailor's daughter, sit beside her, and soon she was holding that girl's sleeve wherever they went. Then one morning, three days before the death, her roommate gave her a cloth doll and said, laughing, \"Hold this instead of me. You hang on me too much.\"",
+          "All along, the tailor's daughter had been trying to sew her a shawl in secret, and she could never do it with that hand on her sleeve."
+        ],
+        "epitaph": "Everything that came to her she could pass on, except her own need.",
+        "epithet": "The Hand on the Sleeve",
+        "execution": [
+          "A tall wooden rack rose from the execution stand, stacked high with heavy wrapped presents, and {WITCH_NAME} stood chained to its foot. The rack tipped forward, and the presents tumbled down at her. She raised her hands to send them on, but every one kept falling toward her. They struck her and piled up until nothing of her showed beneath the bright paper."
+        ],
+        "magic": {
+          "name": "Not for Me",
+          "text": "Anything headed her way, she can send flying on to anyone else she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
