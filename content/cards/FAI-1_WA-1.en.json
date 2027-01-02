@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Wall-of-Anger",
+  "tag": "FAI-1_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl from the single cell at the end of the basement once asked {WITCH_NAME} why she never smiled. {WITCH_NAME}, who drove off anyone asking about her feelings, turned the girl into a white cat in front of everyone, then back, and the girl only laughed. After that, the girl, who had no one else to play chess with, taught {WITCH_NAME} chess every evening, and she was the only one {WITCH_NAME} let sit with her. No prisoner had ever beaten the girl. The girl told the others that at night she stood on her bunk, under the cell's high window, to look at the stars.",
+          "One evening, with other prisoners watching, {WITCH_NAME} beat her.",
+          "When the cells were unlocked the next morning, a prisoner found the girl dead on the floor under the window, the back of her head bloody. Her door had been locked all night, so the prisoners believed she had fallen from her bunk while looking at the stars.",
+          "At the trial, a prisoner pointed to white cat hairs caught on the bars of that cell door. No cat lived in the prison, and the only cat anyone had seen there was the one {WITCH_NAME}'s Magic had made. So a girl turned into a cat had come through those bars, and only {WITCH_NAME}'s Magic could have turned her into one.",
+          "That night after the game, to kill the girl before the rematch, {WITCH_NAME} had turned herself into a cat and slipped through the bars of her own door, then into the single cell the same way. There she turned back into herself and pulled the girl, who was standing on her bunk, backward by her nightdress. The girl fell onto the stone floor, and {WITCH_NAME} went back to her cell as a cat.",
+          "Long before, as a child in her harbour town, she had practised every day for a whole summer to swim across the harbour. When she won the harbour race, the two older sisters she followed everywhere told their parents the tide had carried her.",
+          "That evening at the chessboard, the girl had laughed and told the watching prisoners, \"It was only luck. I'll win it back tomorrow.\" {WITCH_NAME} kept her eyes on the board."
+        ],
+        "epitaph": "She won every game she ever played, and never once believed she had.",
+        "epithet": "The Lucky One",
+        "execution": [
+          "A long iron table rose from the execution stand, and at one end stood an iron die as tall as a girl. At the other end, iron cuffs held {WITCH_NAME} flat on her back. The die tipped over and rolled down the table toward her, one face at a time, each one slamming onto the iron. One roll short of her it stopped and rocked on its edge, then tipped over once more and came down flat on top of her."
+        ],
+        "magic": {
+          "name": "Animal Transformation",
+          "text": "She can turn anyone, even herself, into an animal and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

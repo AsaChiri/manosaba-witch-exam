@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Concealer",
+  "tag": "ALN-10_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening her roommate brought {WITCH_NAME} to sit among the girls in the lounge. Once, in a game of hide-and-seek there, she hid by turning into a copy of a vase, and the girls clapped when she turned back.",
+          "One day her roommate asked everyone to keep out of the reception room until she had hung the backdrop for her play. Late that evening a girl found her dead there, a velvet chair on its side beside her and the backdrop hanging from one end of the curtain rail. Everyone believed she had fallen from the chair while hanging the backdrop alone.",
+          "At the trial, one girl pointed out that none of the velvet seats in the room, including the fallen chair's, showed a shoe print. Shoes sink into velvet, so the roommate must have stood on a chair that was now gone, and a chair that came and went could only have been {WITCH_NAME}, since the girls had all seen her turn into the vase.",
+          "That evening, before her roommate came in, {WITCH_NAME} had turned into a copy of one of the velvet chairs and stood under the rail. Once her roommate had climbed on and hooked up one end of the backdrop, {WITCH_NAME} turned back into herself underneath. Her roommate fell and hit her head on the floor, and {WITCH_NAME} beat it against the floor until her roommate was dead. She had grown up without velvet. She tipped another velvet chair over under the rail and left.",
+          "Years before, she had grown up among her uncle's children in his fishing house, which had a boathouse where an oar for each family member, painted with that person's name, hung on the wall. When she painted her own name on an oar and hung it there, her aunt took it down and handed it back, saying the wall was for the family.",
+          "Days before the death, her roommate had pinned up in the lounge the cast list for her play about the prison. It named every other girl under \"The girls,\" and {WITCH_NAME} alone under \"Things in the room: the vase.\" She asked to be listed with the girls. Her roommate, a puppeteer's daughter who loved her puppets like people, laughed and said that list was for the girls, and the vase was the best part."
+        ],
+        "epitaph": "She could become anything in a room except one of the girls in it.",
+        "epithet": "The Vase Among the Girls",
+        "execution": [
+          "A tall wooden pedestal rises from the execution stand, a glass dome hanging above it. The pedestal lifts her onto its top, and straps close around her ankles. The dome comes down over her and seals against the pedestal, its glass pressed to her shoulders and palms. Her breath clouds the inside of the glass, and the cloud spreads until only a pale shape stands on the pedestal."
+        ],
+        "magic": {
+          "name": "Object Shapeshifting",
+          "text": "She can turn herself into an exact copy of any object she sees, then change back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

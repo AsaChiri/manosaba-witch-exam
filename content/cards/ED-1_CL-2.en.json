@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Clinger",
+  "copingSub": "CL-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Clinger",
+  "tag": "ED-1_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} and her best friend sat side by side at every meal, and many times a day {WITCH_NAME} made the bond between them show as a thread, always a thick one. Most nights she phoned her friend to ask, \"Are we still friends?\" and her friend always answered, \"Yes.\"",
+          "One afternoon a girl crossing the entrance hall found the friend dead at the foot of the stairs, with one felt slipper still on the top step. Everyone believed she had slipped in her loose slippers and fallen.",
+          "At the trial, a girl opened the dead girl's closed hand and found a green wooden button. A girl who falls alone has nothing to tear a button from, so someone had stood beside her at the top. Only {WITCH_NAME} wore a cardigan with green wooden buttons, and one of hers was missing.",
+          "Earlier that afternoon she had asked her friend to meet her at the top of the stairs, and then she pushed her friend down them. As her friend fell, she brushed the cardigan with her fingers and pulled off a button that was already hanging by one thread. {WITCH_NAME} went to the lounge and sat down with the others.",
+          "Long before the prison, she was a lockkeeper's daughter. Once she scalded her arm and called from the window to her father at the lock gates below, and he looked up, waved, and went on working the gates. It went the same way every time she called him.",
+          "On the night before the death, she woke with a high fever and phoned her friend again and again, and her friend lay watching her own phone light up and did not answer. The next morning her friend said, \"I saw you calling all night, and I didn't pick up.\" {WITCH_NAME} made their bond show, and the thread was as thick as ever.",
+          "Earlier that same evening, out of {WITCH_NAME}'s hearing, her friend had told her own roommate, \"I'm going to stop answering her at night, so she learns we're still friends without asking.\""
+        ],
+        "epitaph": "The thread was thick the whole time; she only wanted someone to pick up.",
+        "epithet": "The Lockkeeper's Daughter Who Kept Calling",
+        "execution": [
+          "A pair of tall wooden lock gates rises from the execution stand, standing open, with {WITCH_NAME} tied upright between them. Above the gates, a wooden figure of a man looks down at her and waves. The heavy gates swing shut from both sides against her body and keep closing until they meet in the middle."
+        ],
+        "magic": {
+          "name": "Bond Thread",
+          "text": "She can make the bond between any two people show as a thread, as thick as the bond is strong."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

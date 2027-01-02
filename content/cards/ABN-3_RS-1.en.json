@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Resigned",
+  "copingSub": "RS-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-3",
+  "style": "Resigned",
+  "tag": "ABN-3_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her friend, the eldest of nine children, washed the younger girls' clothes every evening, then walked {WITCH_NAME} down the stairs to her cell and sat on her bunk with her until lockup. When the prisoners tested {WITCH_NAME}'s Magic, each girl who walked away from her turned around and came straight back to her side, however hard the girl tried to stop.",
+          "One evening, girls going down to their cells before lockup found her friend dead at the foot of the stairs, with her laundry basket beside her and the wet washing scattered around her, as if she had fallen.",
+          "At the trial, a girl showed the court one of her own socks from the washing, which she had found lying wet outside the dead girl's cell. So the dead girl had reached her own door and turned back up the stairs still holding the basket, without setting it down or picking up the sock. Only a girl who could not stop would do that, and the court turned to {WITCH_NAME}.",
+          "For three evenings {WITCH_NAME} had waited at the top of the stairs while her friend walked past her and down the stairs with the basket. On the third, once her friend was out of sight in the cell corridor, {WITCH_NAME} turned her around with her Magic, and her friend came back up to her side. \"Never use your Magic on me again. I won't come back to you,\" her friend said, and as she turned to go down, {WITCH_NAME} pushed her.",
+          "Long before the prison, as a little girl, {WITCH_NAME} slept beside her mother every night, until her baby brother was born weak and her mother moved into his room to nurse him. Every night after that she sat outside his door, waiting for her mother, who never came back to sleep beside her.",
+          "Three evenings before she died, her friend had found a dark mark on her arm, taken it for the first sign of turning into a witch, and hidden it under a bandage. From the next evening on, her friend went down the stairs alone, so that {WITCH_NAME} would learn to do without her."
+        ],
+        "epitaph": "She could bring anyone back to her side, but she could never make anyone stay.",
+        "epithet": "The Daughter Left Outside the Door",
+        "execution": [
+          "A tall glass tank rose from the execution stand with {WITCH_NAME} shut inside, and water began to pour in. She sat down on the floor of the tank and looked toward the door of the trial court. The water rose over her lap, then her shoulders, then her head, and she stayed sitting there, still looking at the door."
+        ],
+        "magic": {
+          "name": "Come Back to Me",
+          "text": "Anyone who walks away from her turns around and walks right back to her side."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
