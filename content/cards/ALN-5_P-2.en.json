@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Performer",
+  "tag": "ALN-5_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} drew ink cats that climbed off the page and tumbled about the floor, leaving the page blank. The girls laughed and asked for them every night, and she never said no. One girl, a smith's daughter, took a heavy metal shield down from the wall each evening to polish it, and hung it back up herself.",
+          "One evening, while {WITCH_NAME} sat at supper with the others, a girl in the entrance hall heard a crash. The girl found the smith's daughter dead on the sofa under the shield, her polishing cloth beside her. Everyone believed the shield had fallen from its hook onto her after she hung it back up.",
+          "Before the trial, a girl climbed up to the hook and found a tiny feather caught on it, made only of black ink, without any paper. Only a drawing brought to life leaves ink with no paper, and only {WITCH_NAME}'s drawings came to life.",
+          "On the evening of the killing, as the others were going to supper, {WITCH_NAME} had taken the shield and struck the smith's daughter on the head with its edge, killing her. She drew a small bird on the wall under the hook, hung the shield on the very tip of the hook, and went to supper. From her seat at the table, she brought the bird to life, and it pushed the shield off and flew up the chimney.",
+          "She grew up a barber's daughter, and as a child she drew funny faces of the customers for her family and, in secret, a long picture story of her own. One evening she showed them the story, and they leafed through it for the funny faces and asked her to draw the customers again.",
+          "In the prison, the smith's daughter asked to hear that story, so each evening {WITCH_NAME} read it to her on the sofa below the shield. Just as {WITCH_NAME} turned to the last page, some girls came for the cats, and the smith's daughter shut the book and said, \"Show them the cats first; the story will keep.\" She laughed hardest of all at the cats and told {WITCH_NAME}, \"They're the best thing you draw.\"",
+          "On the evening she died, as the others went to supper, the smith's daughter sat polishing the shield on the sofa and asked {WITCH_NAME} for the cats again that night."
+        ],
+        "epitaph": "She made the whole prison laugh, yet no one ever read her last page.",
+        "epithet": "The Jester Whose Story Went Unread",
+        "execution": [
+          "A tall barber's chair rises before a wide mirror, and she sits strapped into it. Funny faces are painted all around the mirror's frame, every one of them laughing. From above the mirror, a long razor on an iron arm swings slowly down, and its edge draws across her throat while the painted faces go on laughing."
+        ],
+        "magic": {
+          "name": "Living Sketch",
+          "text": "She can bring the pictures she draws to life, and they move on their own."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

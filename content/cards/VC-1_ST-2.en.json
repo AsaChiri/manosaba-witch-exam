@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Striker",
+  "copingSub": "ST-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Striker",
+  "tag": "VC-1_ST-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} once caught a pool ball flying at her face before anyone saw her hand move. Every night she sat up watching the door of the cell she shared with her roommate, a short girl who had once made sleeping drugs and who brought her tea each evening. In the library she reached down books for her roommate from a tall shelf that rocked whenever a book was pulled out.",
+          "One afternoon a girl walked into the library and found the roommate dead, a book still in her hands, under that shelf, which lay flat on the floor. Everyone believed the rocking shelf had come down on her as she took the book.",
+          "At the trial, a girl found threads from {WITCH_NAME}'s skirt hem on the shelf's top edge. That edge had been higher than anyone's head and had hit the floor a shelf's height away from where the shelf had stood, so it could only have caught the hem of a girl leaping just ahead of it. {WITCH_NAME} had stood under the falling shelf and walked away unhurt, and only the speed she showed with the pool ball could have got her clear. That afternoon, as her roommate took a book, she had jerked one from the top row, and as the shelf came down she had sprung out ahead of it.",
+          "Long before the prison, when she was a small child, a wild boar had burst from a hedge and gored her before she could move.",
+          "The evening before the shelf fell, she drank her tea as always and slept without waking until late morning. Then she found white grains in the cup. She asked what had been in it, and her roommate said it was only tea. Sure her roommate would drug her again and hurt her while she could not move, she decided to kill her before they were locked in together that night.",
+          "Her roommate had said it was only tea because she feared {WITCH_NAME} would refuse it if she knew, and she had stirred in the sleeping drug for one reason: so that for one night the girl in the other bunk would stop watching the door and sleep."
+        ],
+        "epitaph": "She caught everything that came at her except a kindness.",
+        "epithet": "The Hand That Struck First",
+        "execution": [
+          "A tall iron post rose from the execution stand, ringed with iron arms that each held a knife, and she stood before it, chained by her ankles. The arms threw their knives at her one after another, faster and faster, and she caught every one, until both her hands were full of knives. The next knife went into her chest."
+        ],
+        "magic": {
+          "name": "Lightning Reflexes",
+          "text": "She reacts faster than anything that comes at her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

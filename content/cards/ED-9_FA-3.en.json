@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Fantasist",
+  "tag": "ED-9_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate stood on a chair in the recreation room to start a film on a heavy projector on top of a tall cupboard, then sat in that chair under the projector while it shook.",
+          "For the three weeks the roommate's wrist was sprained, {WITCH_NAME} dressed her, poured her tea and started her film by Magic, and was thanked every time.",
+          "Late on the evening the wrist healed, a girl found the roommate dead in her chair, her head wounded, the projector on the floor beside her. Everyone believed it had shaken off the cupboard onto her.",
+          "At the trial, a girl who had stood on that chair said the dust between the place where the projector had stood and the edge of the cupboard was undisturbed. The projector had gone straight up, and no girl lifts that weight overhead without pulling it toward her first. The only Magic anyone had ever seen lift things without a hand was {WITCH_NAME}'s, when it poured her roommate's tea.",
+          "After supper she had lain on her bunk and daydreamed about lifting the projector and bringing it down on her roommate's head, and it had happened.",
+          "As a child, she had knelt behind the curtain of her family's theatre, whispering lines to actors who forgot them. The first night no one forgot their lines, her family went out to celebrate and locked the theatre with her still behind the curtain.",
+          "At supper that last evening, the roommate poured tea round the table and skipped {WITCH_NAME}'s cup. {WITCH_NAME} looked into her empty cup while the roommate, glad to have her hand back, filled the next one."
+        ],
+        "epitaph": "In her dreams, someone always poured for her.",
+        "epithet": "The Forgotten Prompter",
+        "execution": [
+          "A small wooden stage rises, an iron curtain hanging over its front. She kneels in the prompter's box below it as the lights go out one by one. The curtain drops onto her head and shoulders and keeps coming down."
+        ],
+        "magic": {
+          "name": "Waking Dream",
+          "text": "Whatever she daydreams herself doing really happens, without her lifting a finger."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

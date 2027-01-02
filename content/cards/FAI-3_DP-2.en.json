@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Depender",
+  "copingSub": "DP-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Depender",
+  "tag": "FAI-3_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each evening, a washerwoman's eldest daughter washed the girls' clothes in the shower room, then said, \"I'm going out to the fountain,\" and went to sit on its stone rim. {WITCH_NAME} helped her and did each thing she was told. When {WITCH_NAME} forgot a step, she played the instruction back in the daughter's own voice, right there in front of the girls.",
+          "One evening, rain fell on the courtyard. When it stopped, the girls in the lounge heard the daughter's voice in the back corridor say, \"I'm going out to the fountain.\" Soon after, {WITCH_NAME} came in from the entrance hall and stayed with them. When the daughter didn't come back, the girls went out and found her lying face down beside the fountain, her head broken on its stone rim. They believed she had slipped on the wet stones and hit her head.",
+          "At the trial, the girl who had turned the daughter over said that the front of the daughter's dress and the stones under her were dry, though the courtyard all round was wet. So she had been lying there since before the rain, and the voice after it was not hers. The girls had heard {WITCH_NAME} play back the daughter's words in that same voice, and she had walked in just after it.",
+          "Before the rain, she had struck the daughter's head against the stone rim until the daughter lay still. Then she waited in the shower room, where no sound of rain reached her. After that she stood in the back corridor, played the daughter's words, and went round by the side corridor and the entrance hall into the lounge.",
+          "Years before, as a child, she had helped at her mother's cheese stall. Once her mother left her alone there, and a man talked her into selling him a whole cheese for half its price. Her mother said, \"You can't be left on your own,\" and never left her alone at the stall again.",
+          "In the prison, the daughter once sent her to do the washing alone. She washed a white blouse with a red skirt, and the blouse's owner shouted at her because it had turned pink. Shortly before the rain, at the fountain, she asked to do the washing on her own. The daughter answered, \"No. I'll do the washing myself from now on.\"",
+          "After the shouting, the daughter had gone to the blouse's owner and, where {WITCH_NAME} could not hear, said, \"It was my fault for leaving her alone. No one will shout at her again.\""
+        ],
+        "epitaph": "Of all the words she kept, the kindest were the ones she never heard.",
+        "epithet": "The Girl Never Left on Her Own",
+        "execution": [
+          "A cheese board as long as a bed rose from the execution stand, with a wire stretched on a frame above it. The board called to {WITCH_NAME} in her mother's voice and told her to lie down on it, and she lay down. The wire came down across her neck and cut through it."
+        ],
+        "magic": {
+          "name": "Kept Words",
+          "text": "She can play back any words she has heard, whenever she likes, in the speaker's own voice."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

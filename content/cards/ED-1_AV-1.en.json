@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Avoider",
+  "tag": "ED-1_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} turned her arm to water whenever a girl took it, and it ran out of the girl's hand. One girl, who took everyone's arm, laughed when her hand came away wet and took it again each day, until after a month {WITCH_NAME} let her hold it.",
+          "Later that girl fell sick with a fever in a cell by herself. Girls sat with her by day, but {WITCH_NAME}, the only girl with long white hair, never went in. At lockup on the third night of her fever, the sick girl shook so hard she could not stand. The next morning the girls found her dead on her bunk, her blanket twisted around her, and believed the fever had killed her in the night, alone behind her locked door.",
+          "At the trial, a girl said she had found three long white hairs in the dead girl's closed hand. {WITCH_NAME} had been locked in her own cell all night, so only her Magic could have taken her through the bars, as water.",
+          "That third night, she had turned her whole body into water, flowed out through her bars and into the solo cell, and taken her own shape again. She held a pillow over the sleeping girl's face while the girl's hand clutched at {WITCH_NAME}'s long hair. When the girl stopped breathing, {WITCH_NAME} flowed back to her own bunk, so that the death would look like the fever's doing and no one would ever reach out to {WITCH_NAME} again.",
+          "Before the prison, as a child, she had held on to her mother's apron whenever she was sick or hurt, while her mother went on calling to customers at her stall as if her daughter were not there. In the end she let go, and never held on to anyone again.",
+          "Then, in the prison, a week before the other girl's fever, she caught the fever herself and told no one. Three times she came up beside the other girl and held the loose end of that girl's long coat sleeve. Each time, the other girl tugged it free without looking round and walked on, talking to the girls around her. The other girl thought it was only her sleeve catching on something."
+        ],
+        "epitaph": "She only ever held on lightly enough to let go, so no one knew she was asking.",
+        "epithet": "The Hand Too Light to Feel",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, with a huge coat sleeve of grey wool hanging inside it from top to bottom, and she stood bound within the sleeve. Two wheels, one at the top of the frame and one at the bottom, gripped the two ends of the sleeve and began to turn opposite ways. With every turn the sleeve twisted tighter around her, squeezed her chest and closed over her face, and the wheels kept turning."
+        ],
+        "magic": {
+          "name": "Living Water",
+          "text": "She can turn all or part of her body into water and move it however she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
