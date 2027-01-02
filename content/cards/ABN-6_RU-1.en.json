@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Ruminator",
+  "tag": "ABN-6_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} grew close to an ice-fisher's daughter whose hands were always cold and who walked to the frozen lake each day. {WITCH_NAME} held her gloved hands every day, and other prisoners could feel that the gloves stayed warm for hours.",
+          "One day at noon she followed her friend toward the lake, came back alone and sat with the others in the lounge, and soon a cold wind and rain set in. By mid-afternoon her friend still wasn't back, so {WITCH_NAME} and two other prisoners went looking and found her dead on the forest path under a heavy branch, still warm beneath her coat. Everyone believed the wind had snapped the branch off in the rain and dropped it on her only minutes before.",
+          "At the trial, a prisoner who had carried her back said, \"The ground under her was dry.\" So her friend had lain there since before the rain, for over an hour, and should have gone cold, unless someone had kept her warm the way {WITCH_NAME} kept the gloves warm.",
+          "At noon on the path, {WITCH_NAME} had struck her on the head with a fallen branch, left it lying on her, and kept her body warm inside the coat.",
+          "Back when {WITCH_NAME} was small, her grandmother took her into her warm bed on some winter nights and on others sent her to her own cold bed without a word. On the mornings after a cold night, she crept into her grandmother's empty bed and lay in the warmth left there until it was gone.",
+          "In the prison, her friend reached for her hands on some days and on others pulled away without a word. One evening, holding {WITCH_NAME}'s hand during a film, she said, \"I never want to be cold again.\" The next morning, the day she died, she pulled her hand away and said, \"Don't touch me.\" {WITCH_NAME} decided to kill her, so she could never pull away again and her warmth would last as long as {WITCH_NAME} liked.",
+          "On each day she pulled away, her friend had written in her notebook: \"A dark mark has come up on my arm. I'm afraid I'm turning into a witch. I have to stay away from {WITCH_NAME} until it fades.\""
+        ],
+        "epitaph": "She could keep any warmth as long as she liked, but never make it come back on its own.",
+        "epithet": "Keeper of Leftover Warmth",
+        "execution": [
+          "A giant iron hand rises from the floor, palm up and open. She kneels chained in the middle of the cold palm. Slowly the fingers curl in and rest against her, like a hand holding hers. Then they close into a fist and crush her inside it."
+        ],
+        "magic": {
+          "name": "Lingering Warmth",
+          "text": "She can keep anything someone has touched warm from that touch for as long as she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

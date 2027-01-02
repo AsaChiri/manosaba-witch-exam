@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Fantasist",
+  "copingSub": "FA-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Fantasist",
+  "tag": "POW-2_FA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening in the lounge, {WITCH_NAME} used her Magic to make a girl believe she was a sailor from her sketchbook, and the girl told sea stories all evening.",
+          "Her roommate always wore her own little sister's ribbon and often cried for the sister at meals, so when the roommate was found drowned in the lake one morning, the prisoners believed she had drowned herself because she missed her sister.",
+          "At the trial, a girl held up the ribbon, which she had found in a bin that morning. A girl who drowned herself over her sister would never have thrown it away. Only a girl who no longer knew who she was would have thrown it out as if it belonged to a stranger, and the prisoners had all seen {WITCH_NAME}'s Magic make a girl believe she was someone else.",
+          "The evening before the drowning, in their cell, {WITCH_NAME} had made her roommate believe she was a girl from her sketchbook who lived alone by the sea and swam in it every evening. The roommate could not swim, but she walked into the lake to swim as that girl did, and drowned.",
+          "Long before the prison, {WITCH_NAME}'s parents had named her after an older sister who had died before she was born, and they chose her clothes, food and lessons the way that sister had liked them. Once she left the piano to draw, and her father shut her sketchbook, saying, \"You have always loved the piano.\"",
+          "In the prison, her roommate was the first girl ever to ask her what she liked. Then the roommate began calling her by the little sister's name and tying her hair the way that sister had worn hers. When she told the roommate her own name, the roommate hugged her and said, \"Let me pretend you are her, until we get out.\""
+        ],
+        "epitaph": "She handed out new selves with a thought, but no one ever gave her one of her own.",
+        "epithet": "The Stand-In",
+        "execution": [
+          "A tall gilded frame rose, holding a portrait of a girl in a blue dress with the face cut out. {WITCH_NAME} was fastened behind it, her own face filling the hole. An iron arm dipped a wide brush in thick paint and swept it across her face, again and again, until the paint lay thick over her nose and mouth and the portrait was finished."
+        ],
+        "magic": {
+          "name": "Recast",
+          "text": "She can make anyone believe they are someone she has imagined."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

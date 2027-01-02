@@ -32,6 +32,29 @@
     {
       "fields": {
         "crime": [
+          "When the girls wanted a shouting girl quieted, they asked {WITCH_NAME}, and she made that girl's voice reach only her own ears, so the others watched the girl shout without a sound. {WITCH_NAME}'s closest friend, who had grown up above a mill wheel, sat on the upper railing every evening to watch the fountain below and asked {WITCH_NAME} to keep her company there.",
+          "One evening a girl crossing the courtyard found the friend dead on the path below the railing. The friend's phone lay on the fountain's edge, still recording. The girls believed she had fallen from the railing where she sat every evening.",
+          "At the trial, a girl played the recording and saw the friend fall onto the path with her mouth wide open, but she heard only the water and the thud of the landing. It was the same silent scream the girls had seen whenever {WITCH_NAME} used her Magic.",
+          "That evening {WITCH_NAME} had pushed her friend off the railing, and as the friend fell, {WITCH_NAME} kept her scream for her own ears, so that no one would come. While the friend lay on the path calling {WITCH_NAME}'s name, {WITCH_NAME} heard her until she went still.",
+          "Years before, as a child, {WITCH_NAME} had sat by her mother's bed every night and talked to her until she fell asleep. Then one night her mother fell asleep to a radio, and after that she never asked {WITCH_NAME} to sit with her again or told her why, and {WITCH_NAME} never dared to ask.",
+          "In the weeks before that evening, the friend had stopped asking her to come to the railing and never told her why. On the last evening, when {WITCH_NAME} came anyway, the friend, sitting on the railing, told her she had left her phone on the fountain's edge to record the water, so she could listen to it at night.",
+          "The friend had stopped asking because every evening she had watched {WITCH_NAME} hurry from one girl's request to the next."
+        ],
+        "epitaph": "She could keep any voice for herself, yet she never asked for the one that would have told her why.",
+        "epithet": "The Girl Who Never Said No",
+        "execution": [
+          "A huge iron bell rises from the execution stand, and she is chained to the floor beneath it. The bell drops over her and shuts her inside. Then it begins to swing, and its heavy iron clapper strikes her head again and again, until the bell hangs still."
+        ],
+        "magic": {
+          "name": "Mine to Hear",
+          "text": "She can silence anyone's voice to everyone else, so that only she can hear it."
+        }
+      },
+      "variant": 2
+    },
+    {
+      "fields": {
+        "crime": [
           "In the mansion, {WITCH_NAME} did whatever any prisoner asked, and whatever chair or basket a girl needed floated one step behind her to where it was wanted.",
           "A girl in red shoes sat on the upper railing with the others every evening. One evening before lockup, the others went down to their cells and left her there, and the next morning a prisoner found her dead on the courtyard path below. Everyone believed she had fallen.",
           "At the trial, a prisoner pointed to a heel mark, as red as the dead girl's shoes, that ran up the hall wall across from the railing to a point higher than any girl's head. No fall could have put her feet there, and no girl could lift another so high, so she had been carried through the air, the way chairs and baskets floated beside {WITCH_NAME}.",

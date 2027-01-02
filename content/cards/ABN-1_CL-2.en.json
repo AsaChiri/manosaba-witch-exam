@@ -30,6 +30,29 @@
         }
       },
       "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
+          "Each girl's thought of {WITCH_NAME} felt different from every other girl's and came from where that girl was, and the prisoners were used to her head turning toward each one. Whenever she said that her closest friend had just thought of her, the friend always agreed. Lately her friend spent every day up the library ladder, drawing the unwilting cherry tree.",
+          "One evening, partway through a film in the recreation room, {WITCH_NAME}'s head turned and she said her friend had just thought of her. After the film, a girl went into the library and found her friend dead on the floor beside the fallen ladder. Everyone believed that her friend had fallen while drawing and that {WITCH_NAME} had been sitting with them at the time.",
+          "At the trial, a girl played a video she had taken of their faces during the film. In it, {WITCH_NAME}'s head turned toward the floor as she spoke. The library was on the same floor as the recreation room, so that thought had come from some girl downstairs, not from her friend.",
+          "Before the film, she had pushed over the ladder while her friend stood on it drawing, and her friend's head had struck the floor.",
+          "Years before, when she was a child, her older brother sent a letter home every month, and each one ended with a line to her. When she was nine, the letters started coming without the line, and he never said why.",
+          "In the prison, while her friend drew, no thought of her came for whole afternoons, then whole days. She asked if they were still all right, and her friend said, \"Of course,\" without looking up, and no thought came with it. She decided to kill her friend, so that the last thing her friend thought of would be her.",
+          "Her friend had grown up painting flowers for her father's seed catalogue, and he had praised her only when she handed him a finished page."
+        ],
+        "epitaph": "Now every girl thinks of her, and she feels none of it.",
+        "epithet": "The Sister Left Out of the Letters",
+        "execution": [
+          "A tall iron weathervane rises from the execution stand, a long iron arrow turning on its top. She stands chained to an iron post in front of it, her chest level with the arrow. The arrow swings round and round, pointing at each of the spectators in turn, then stops on her. It flies off the top, point first, into her chest."
+        ],
+        "magic": {
+          "name": "Called to Mind",
+          "text": "She can feel whenever someone thinks of her, and which way the thought comes from."
+        }
+      },
+      "variant": 2
     }
   ]
 }

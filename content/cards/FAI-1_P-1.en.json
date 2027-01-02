@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Performer",
+  "copingSub": "P-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Performer",
+  "tag": "FAI-1_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon, {WITCH_NAME} juggled apples in the courtyard, and her Magic turned every watching girl to face her. One girl drew each show from the upper railing and gave the drawing to {WITCH_NAME}, who kept every one.",
+          "One afternoon, the girls below saw that girl sitting with her face to the bars, turning to follow {WITCH_NAME} across the courtyard. After the show they all went to the lounge. Later, a girl went upstairs and found her dead against the railing, with a wound on the back of her head. Everyone believed someone had hit her after the show, while {WITCH_NAME} was in the lounge with them.",
+          "At the trial, the girl who had found the body said that the blood behind the dead girl had already dried, yet the dead girl had seemed to watch the whole show, and a dead girl cannot turn by herself.",
+          "Just before the show, {WITCH_NAME} had struck her from behind with a pool ball, seen no blood, and left her facing the bars. All through the show she kept the dead girl turned toward herself, and let her go as she walked into the lounge.",
+          "Years before, in a crowded orphanage, she had juggled apples for months so that visiting couples would notice her. When a couple chose her, the matron who had raised her told the other children, in front of her, that it was only luck.",
+          "The afternoon before the death, she juggled without her Magic to see if the girls would watch her for herself. They watched to the end and clapped. Then a girl who had missed the show asked how it went, and the girl from the railing, standing beside {WITCH_NAME}, told her that {WITCH_NAME}'s Magic had turned them all. {WITCH_NAME} said she hadn't used it that day. \"From up here,\" the girl answered, \"it looked just the same.\""
+        ],
+        "epitaph": "She never learned whether anyone would have turned to her on their own.",
+        "epithet": "The Juggler Who Doubted the Applause",
+        "execution": [
+          "A huge iron weathervane rose from the execution stand, and its long arrow, as sharp as a spear, turned on a pole at chest height. She stood chained to a post beside the pole, where the point passed. The arrow swung round and round, faster and faster, until its point came round into her chest."
+        ],
+        "magic": {
+          "name": "Center Stage",
+          "text": "She can turn anything around her to face her, and keep it facing her as she moves."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
