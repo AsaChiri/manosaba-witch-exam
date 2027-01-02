@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Ritualist",
+  "copingSub": "RI-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Ritualist",
+  "tag": "POW-3_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a quarrel wrecked the recreation room, {WITCH_NAME} used her Magic to put it back the way it had been the night before, while the others watched.",
+          "One evening a girl's drawing fell from the lounge mantel into the fire and burned, while its owner and the girl who lit that fire every evening watched.",
+          "The next evening, most of the girls were watching a film in the recreation room when {WITCH_NAME} came up and sat with them until the end. Afterward the girl with the drawing went down to the lounge and found the girl who lit the fires dead, stabbed in the back, beside a fire that had just caught. Everyone believed she had lit it just before someone killed her, while {WITCH_NAME} sat upstairs with them.",
+          "At the trial, the girl with the drawing pointed to the drawing standing on the mantel: it was the one she had watched burn. A burned drawing could stand whole again only if someone had put the fireplace back to how it had been before the drawing fell, so the fire showed nothing about when the girl died. And everyone had watched {WITCH_NAME} put a room back.",
+          "Before the film, she had found the girl kneeling alone at the fireplace, stabbed her in the back with the sword from the lounge wall, wiped it and hung it back. Near the end of the film, from her seat, she put the fireplace back to how it had been just after the girl lit it the evening before.",
+          "Long before she came to the prison, her elder sister had raised her and done everything for her. The first time {WITCH_NAME} cooked supper alone, her sister said it was wrong and cooked it again.",
+          "In the prison she followed the same routine every day, always beside the girl, ending each evening by the fire the girl lit. Then one evening the girl lay sick with a chill, and {WITCH_NAME} began laying the fire by herself for the first time. The girl said the wood was laid wrong and would only smoke, and took the logs from her hands. {WITCH_NAME} walked out of the lounge and stopped coming in the evenings.",
+          "The girl, who had been raised in a charcoal burner's hut, had taken the logs only to kneel there shivering and lay the fire herself, so it would burn clean and warm them both."
+        ],
+        "epitaph": "She could put any place back the way it was, but never the way she had made it herself.",
+        "epithet": "The Supper Cooked Over Again",
+        "execution": [
+          "The scattered pieces of a broken iron block lay all around her on the execution stand. One by one they lifted into the air and flew back into place, from her feet upward, each one closing tight against her body. The last piece shut over her head, and the iron block stood whole again, without a crack."
+        ],
+        "magic": {
+          "name": "Put Back",
+          "text": "She can turn any place back to exactly how it was at any earlier moment."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

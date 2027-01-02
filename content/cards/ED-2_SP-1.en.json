@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Self-Punisher",
+  "tag": "ED-2_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A grocer's daughter, who thanked people with food and lost her temper at the slightest mishap, was the only girl who sat with {WITCH_NAME} at meals. Once, she spilled her tea and threw her cup at the wall, and {WITCH_NAME} drew the anger out of her: the grocer's daughter went calm, and {WITCH_NAME} shook. Then the grocer's daughter polished an apple on her sleeve and put it in {WITCH_NAME}'s hand, as she did every time.",
+          "One evening a girl walked into the dining hall and found the grocer's daughter dead beside a corner of the table, among broken cups and spilled tea. The others believed she had smashed the cups in one of her rages, slipped on the tea and hit her head.",
+          "At the trial, a girl opened the phone still in the dead girl's hand. A note was open on it, counting each time {WITCH_NAME} had taken her anger, and its last line broke off: \"She took it again. Gave her an app\". So that evening the grocer's daughter had been calm, not raging, with {WITCH_NAME} beside her, and the rage that smashed the cups had been in {WITCH_NAME}.",
+          "That evening {WITCH_NAME} had come to the dining hall for tea, found the grocer's daughter shouting over a teapot she had knocked over, and drawn the anger out of her. A few moments later {WITCH_NAME} shoved her from behind, and her head struck the corner of the table. {WITCH_NAME} smashed the cups onto the spilled tea and went back to her cell with the apple she had just been given.",
+          "Years before, when she was twelve, she had shouted at her father across the dinner table that he never listened to her. The next morning a new violin lay on her bed, and he never spoke of what she had said.",
+          "In the dining hall that evening, still shaking, she asked, \"Can I tell you what it is like for me?\" The grocer's daughter smiled, put an apple in her hand and said, \"You don't have to say anything. Here.\" Then she turned away to her phone, to add one more to her count of the times {WITCH_NAME} had carried her anger for her."
+        ],
+        "epitaph": "She carried everyone's anger, and only wanted someone to ask how heavy it was.",
+        "epithet": "Keeper of Unheard Fury",
+        "execution": [
+          "A giant wooden fruit press rose from the execution stand, its tub heaped with red apples. {WITCH_NAME} was set in the tub, sunk among the apples up to her chest. Above her, a heavy wooden board turned slowly down the screw until it pressed on her head and shoulders and pushed her down into the apples. It kept turning, pressing her flat among the bursting apples, until juice ran over the edge of the tub."
+        ],
+        "magic": {
+          "name": "Borrowed Fury",
+          "text": "She can draw the anger out of anyone, and then it burns inside her instead."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

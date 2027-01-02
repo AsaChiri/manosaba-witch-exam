@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Self-Reliant",
+  "tag": "ALN-10_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate always answered her calls at once, and the girls on their cell corridor teased her for it.",
+          "One evening in the recreation room, {WITCH_NAME} called her roommate and got no answer, and the girls laughed and said she was busy. {WITCH_NAME} went alone to look for her, then called the girls down to the reception room, where they found her holding her roommate, who had been stabbed to death, with a sword beside them. They believed the roommate had been stabbed before {WITCH_NAME}'s unanswered call, while {WITCH_NAME} was sitting with them.",
+          "At the trial, one of the girls from their corridor found something in the reception room bin: the book the roommate had been binding each evening from pages the girls had written. Only a cut bond could have made the roommate throw it away, and the girls had seen {WITCH_NAME} use her Magic to cut the bond between two friends who quarrelled every night.",
+          "Earlier that evening, as the roommate left the recreation room, {WITCH_NAME} had cut the bond between the two of them, so the roommate left {WITCH_NAME}'s call unanswered. On her way down, {WITCH_NAME} took the sword from the lounge, stabbed her roommate in the reception room, and then called the girls.",
+          "Long before, when she was a small child who had been sent to live with her uncle's family, they left her with a neighbor each summer while they went to a cottage that, in her uncle's words, \"only had beds for the family.\" Since then she had done everything herself, and in the prison she mended her own clothes and cut her own hair. Her roommate, a bookbinder's daughter, was the only person she let bring her into the group of girls on their corridor.",
+          "The evening before her roommate's death, she found the girls in the reception room with her roommate, who asked her to wait outside, and through the door she heard them laughing.",
+          "Inside, the roommate was binding the pages the girls had written for {WITCH_NAME} into a book."
+        ],
+        "epitaph": "She cut the only thread that was tying her in.",
+        "epithet": "Her Own Seamstress",
+        "execution": [
+          "A pair of iron shears, taller than a girl, rises with its blades open. Red threads running from the handles hold {WITCH_NAME} by the wrists between the blades, with one blade on each side of her neck. She tries to cut the threads with her Magic, but they hold as the handles close, and the blades shut."
+        ],
+        "magic": {
+          "name": "Severance",
+          "text": "She can cut the bond between any two people, so they stop caring for each other."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

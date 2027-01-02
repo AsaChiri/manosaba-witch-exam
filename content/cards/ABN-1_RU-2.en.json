@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ruminator",
+  "tag": "ABN-1_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her roommate's birthday, {WITCH_NAME} called up the little girl her roommate had once been, and the three of them laughed together all through supper.",
+          "Weeks later, at supper, her roommate took an apple to the lounge as she did every evening now. Then a girl knocked over a teapot and spilled hot tea across {WITCH_NAME}'s hand. After supper the girls found her roommate dead on the sofa with a heavy shield lying on her. Every girl had been at supper, so they believed the shield had fallen by itself.",
+          "At the trial, the girl who had spilled the tea looked at {WITCH_NAME}'s hand and saw no scald on it, though a scald does not fade overnight.",
+          "On the evening her roommate died, {WITCH_NAME} had called up herself as she had been an hour before, when she already knew the plan, and sent that self to supper in her place. Meanwhile she went into the lounge, found her roommate asleep on the sofa, lifted the shield off the wall above it and brought it down on her head.",
+          "Years before, as a child, she had walked to school every day with her best friend. Then she spent a summer at her aunt's farm, and when she came home, her best friend greeted her like any other classmate, walked with other girls after that, and never said why.",
+          "In the prison, she and her roommate talked every night until they fell asleep. After the birthday her roommate began keeping away from her and lying awake at night, and when {WITCH_NAME} asked what was wrong, her roommate said nothing had changed. {WITCH_NAME} could not live out her days beside another friend who had pulled away without a word, so she decided to kill her.",
+          "Her roommate had kept away only so that, if she turned into a witch, she would never hurt {WITCH_NAME}. One morning while {WITCH_NAME} still slept, her roommate had found a dark mark on her own wrist, taken it for the first sign, and pulled her sleeve down over it."
+        ],
+        "epitaph": "She could call back anyone as they had been, but never the morning that would have told her why.",
+        "epithet": "Keeper of the Unsaid Goodbye",
+        "execution": [
+          "A giant iron music box rose from the execution stand, its lid open over a long iron drum studded with pins. She lay chained along the drum between the pins. The drum began to turn, and a tune rang out from a heavy iron comb above it. Each turn carried her under the comb, and its teeth pressed down into her chest. When the tune ended it started again, over and over, and the drum kept turning."
+        ],
+        "magic": {
+          "name": "Call Up a Past Self",
+          "text": "She can call up anyone as they were at any past moment, alive beside who they are now."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
