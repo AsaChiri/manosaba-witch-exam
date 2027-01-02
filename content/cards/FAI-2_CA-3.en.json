@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Catastrophizer",
+  "tag": "FAI-2_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, {WITCH_NAME} brought tea to a friend's cell and sang while the friend recorded her on her phone. Then she went up to the lounge and sat with the other girls until lockup. Just before lockup, a girl passing the cell heard the song playing from a phone inside and saw the friend lying on her bunk. In the morning the friend was found dead there beside empty packets of sleeping drug, and the prisoners believed she had taken it herself after lockup.",
+          "At the trial, a girl played the recording. It ran on past the song, through the sound of {WITCH_NAME} leaving, and then the slow breathing of someone asleep. It stopped when a call from {WITCH_NAME} came in, just as the passing girl reached the cell. No one had played the song. The friend had set the song to play whenever {WITCH_NAME} called, and the phone had rung and played it beside a girl already asleep.",
+          "{WITCH_NAME} had stirred the drug into the tea and left the packets by her friend as the friend drifted off. Then from the lounge she listened through her Magic for footsteps at the cell, and when they came, she called.",
+          "Before the prison, she had swum every morning at her mother's river club, beside a neighbor girl her mother trained for races. Her mother timed only that girl, and when she asked for her own time, her mother said, \"You came in behind her. That is your time.\"",
+          "In the prison, she once heard through her Magic two girls whispering about her in the library, and she repeated their words to them word for word until they admitted what they had said. Then her friend heard her singing and hummed the lullaby the friend's dead sister used to sing. The friend asked {WITCH_NAME} to sing in her cell every evening, recorded each song, and told her that her voice was lovely.",
+          "The night before the tea, she listened in on that cell and heard her friend play the song, hum the lullaby and say, \"Almost.\"",
+          "She stopped listening. Her friend went on, \"Almost like having you back.\""
+        ],
+        "epitaph": "She could hear anything, but she stopped listening one word too soon.",
+        "epithet": "The Untimed Swimmer",
+        "execution": [
+          "A narrow glass tank shaped like a single swimming lane rises from the execution stand, with a huge stopwatch hanging above it. {WITCH_NAME} is put inside, and a glass lid closes over the top. Water pours in, and the stopwatch starts. She swims from end to end as the water climbs over her head to the lid. The stopwatch keeps running after she stops."
+        ],
+        "magic": {
+          "name": "Far Ear",
+          "text": "She can hear any sound in any place, as if she were standing right there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

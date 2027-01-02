@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Ruminator",
+  "copingSub": "RU-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Ruminator",
+  "tag": "POW-3_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon {WITCH_NAME} left her scarf on the courtyard fountain, and snow fell until dinner. At dinner her friend's glasses fell and bent, and {WITCH_NAME} straightened them from across the table with her Magic. The prisoners had never seen her use it before.",
+          "After dinner her friend went out to fetch the scarf. A girl passing the courtyard door found her dead by the fountain, her head cut on its stone rim. Only the friend's footprints crossed the snow from the door, and the prisoners kept off them. They believed she had slipped and struck her head.",
+          "At the trial, a girl noticed that the footprints stopped three steps short of the body, with smooth snow between. No snow had fallen after the friend went out, yet that patch had no mark of a foot, a hand or a broom. Something had reshaped it without touching it, the way {WITCH_NAME} had reshaped the glasses, and the court found that she had smoothed it.",
+          "That evening she had followed her friend out to the fountain and struck her friend's head against its rim. Then, from the lit doorway, she smoothed away her own footprints with her Magic. In the dark she did not see that near the fountain her own steps had wiped out her friend's last footprints.",
+          "Before the prison, {WITCH_NAME} had lived with her mother, a dressmaker who did everything for her. When she was twelve, she stayed up alone to sew her own dress, and in the morning she found it sewn over with her mother's stitches. \"Your seams were crooked,\" her mother said.",
+          "In the prison she followed her friend everywhere. Her friend, who had raised her own brothers, carried {WITCH_NAME}'s tray at every meal. That night at dinner, her friend put on the straightened glasses, said, \"They pinch,\" and bent them back with her own fingers."
+        ],
+        "epitaph": "Just once, she wanted something she had made to be left the way she made it.",
+        "epithet": "The Unpicked Seam",
+        "execution": [
+          "An iron dress form rose from the execution stand, split down its front and lined inside with long pins. Its two halves swung open and drew her in backward. They closed on her, and the pins drove in. The form pressed shut until its two halves met at the seam."
+        ],
+        "magic": {
+          "name": "Picture Made Real",
+          "text": "She can make anything take whatever shape she pictures in her mind, without touching it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

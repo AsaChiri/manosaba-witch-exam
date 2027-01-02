@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-1",
+  "style": "Avenger",
+  "tag": "MB-1_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners knew what {WITCH_NAME} could do: when a girl denied breaking {WITCH_NAME}'s pen, {WITCH_NAME} looked into the room's past and said where the pieces were hidden, and wouldn't speak to the girl until the girl replaced the pen.",
+          "Later, two girls left an unfinished card game in the lounge and photographed it so no one could cheat. That night a girl found {WITCH_NAME}'s roommate dead by the fireplace, the cards untouched beside her.",
+          "At the trial, every card matched the photo, but one card lying under another had blood from the roommate's head on it, which showed it had been on the floor before being put back. No girl could remember so many cards, but {WITCH_NAME} could see the table's past.",
+          "After dinner she had shoved her roommate hard against the fireplace, and as the roommate fell, her arm swept the cards to the floor, so {WITCH_NAME} had looked into the table's past and put each card back.",
+          "When she was small, her sister stroked her hair each night, asked about her day, and each morning told the children on their street about it, and the children laughed at {WITCH_NAME}. When she asked why, the sister hugged her and said, \"I tell them because I love you.\"",
+          "In the prison, her roommate brushed her hair every night for weeks, until one night she told the roommate which girls had wronged her and never made it right. At dinner the next day, the roommate told the table what she had heard and asked those girls to say sorry, and some of them laughed. The evening before she died, the roommate hugged her and said, \"I told them because I care about you.\"",
+          "The roommate had grown up watching her mother, a matchmaker, end quarrels by having both sides talk them out at the same table."
+        ],
+        "epitaph": "She wrote down every wrong but the one kindness that meant no harm.",
+        "epithet": "The Ledger of Every Wrong",
+        "execution": [
+          "A giant notebook rises with {WITCH_NAME} strapped across its page, beneath her name in large letters. A steel pen rises and gently traces the name once more, then brings its point down hard through the name and across her throat."
+        ],
+        "magic": {
+          "name": "Every Yesterday",
+          "text": "She can look at any place and see everything that ever happened there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Concealer",
+  "tag": "DEF-6_CO-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning {WITCH_NAME} called the prisoners to her cell, where her roommate lay dead in her bunk bed by an empty bottle of sleeping drug. She opened the girl's phone and showed them a note from the evening before: \"I cry in the shower room every evening for my little brother, who drowned while I was minding him. I can't go on.\" The prisoners believed the girl had taken the drug herself.",
+          "At the trial, a girl the roommate had visited showed a message the roommate had sent her after lockup that night: \"At breakfast I'll tell you something I've never told anyone.\" So someone else had written the note, and that person knew why the roommate went alone to the soundproof shower room. In her first week in the prison, whenever a girl asked {WITCH_NAME} about her home, {WITCH_NAME} had told that girl why she was really asking.",
+          "The evening before, while her roommate showered, {WITCH_NAME} had unlocked the girl's phone with the code she'd watched her type, and written the note. At lockup she gave her roommate tea with a whole bottle of the drug stirred into it, and in the night set the empty bottle by her pillow.",
+          "Years before, at supper at home, her parents laughed at her brothers' stories and turned away whenever she began hers. When she asked why no one listened, her mother said, \"Eat your supper,\" and she never told anyone about herself again.",
+          "In the prison, her roommate asked about her home every night over tea, and {WITCH_NAME} knew it was because the girl liked her. One evening, when {WITCH_NAME} meant to answer at last, the girl left before tea to go to another prisoner's cell and laugh at her stories, and {WITCH_NAME} knew why: the girl liked that prisoner's company better. {WITCH_NAME} drank her tea alone, listening to the laughter down the corridor, and decided to kill her roommate rather than share a cell for good with one more person who liked another girl better."
+        ],
+        "epitaph": "She knew why anyone did anything, but never why no one listened to her.",
+        "epithet": "The Question Turned Back",
+        "execution": [
+          "A huge iron question mark rises from the execution stand, its hook curling high above {WITCH_NAME}, who stands chained on the iron dot at its foot. The hook swings down, closes around her neck and lifts her off the dot."
+        ],
+        "magic": {
+          "name": "Every Why",
+          "text": "She knows the true reason behind anything anyone does."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

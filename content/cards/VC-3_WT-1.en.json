@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-3",
+  "style": "Watcher",
+  "tag": "VC-3_WT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every night before lockup, {WITCH_NAME} made every girl in the prison glow. \"If the roof ever falls, I'll still see you all,\" she said.",
+          "Her roommate spent every afternoon reading on the grass in the shade of a tree in the courtyard. One afternoon a girl standing in the courtyard doorway took a photo of that tree, heard a crack, and walked over. She found the roommate dead beneath it, her head crushed, with a thick dead branch lying beside her. The prisoners believed the branch had broken off the tree and fallen on her.",
+          "At the trial, the girl looked at her photo again and saw the roommate glowing faintly under the tree. Someone had made her glow with Magic just before the crack, and only {WITCH_NAME} was known to do that. She had stood at the upper railing of the second-floor hall, where leafy twigs hid the grass below. She made the roommate glow, saw her through the twigs, and dropped a dead branch onto her head.",
+          "Long before she came to the prison, when she was a child, she had lived in a stone house that her father said no storm could break. Then one rainy night the hillside behind it gave way, and the roof fell onto her bed while she slept. She woke under the beams and could see no one.",
+          "One night not long before the death, a slat in the roommate's upper bunk, under the cell's small window, cracked and sagged down onto {WITCH_NAME} as she slept below. She asked to swap bunks, but the roommate said she couldn't sleep without the air from the window. Instead the roommate tied her own scarf around the cracked slat, patted it, and said, \"There. It will never break.\""
+        ],
+        "epitaph": "She could see through every wall, but never found one that would hold.",
+        "epithet": "The Watcher Who Could Not Sleep",
+        "execution": [
+          "A high-backed chair rose from the execution stand, facing a blank wooden screen, and {WITCH_NAME} was strapped into it. Behind her, where she could not see, a great blade on a long arm slowly rose into the air. She stared at the plain wood in front of her. Then the blade swung down and struck the back of her neck."
+        ],
+        "magic": {
+          "name": "Shine Through",
+          "text": "She can make anyone glow, so they can be seen through anything in the way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

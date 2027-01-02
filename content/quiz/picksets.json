@@ -56,7 +56,8 @@
         "options": [
           "ABN-1",
           "ABN-6",
-          "ABN-7"
+          "ABN-7",
+          "ABN-10"
         ]
       }
     },
@@ -227,7 +228,8 @@
       "coping": {
         "options": [
           "AV-1",
-          "AV-2"
+          "AV-2",
+          "AV-3"
         ]
       },
       "origin": {
@@ -285,10 +287,16 @@
     },
     "ALN|Doomer": {
       "coping": {
-        "auto": "DM-3"
+        "options": [
+          "DM-1",
+          "DM-3"
+        ]
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-5"
+        ]
       }
     },
     "ALN|Fantasist": {
@@ -422,7 +430,9 @@
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-2",
           "ALN-5",
+          "ALN-7",
           "ALN-10"
         ]
       }
@@ -476,6 +486,7 @@
           "CO-1",
           "CO-2",
           "CO-3",
+          "CO-4",
           "CO-5"
         ]
       },
@@ -546,11 +557,13 @@
       "coping": {
         "options": [
           "P-1",
-          "P-2"
+          "P-2",
+          "P-5"
         ]
       },
       "origin": {
         "options": [
+          "DEF-1",
           "DEF-3",
           "DEF-7",
           "DEF-8"
@@ -632,7 +645,10 @@
     },
     "DEF|Striker": {
       "coping": {
-        "auto": "ST-2"
+        "options": [
+          "ST-2",
+          "ST-3"
+        ]
       },
       "origin": {
         "auto": "DEF-3"
@@ -726,6 +742,7 @@
       "origin": {
         "options": [
           "ED-1",
+          "ED-4",
           "ED-5",
           "ED-9"
         ]
@@ -749,6 +766,7 @@
     "ED|Fantasist": {
       "coping": {
         "options": [
+          "FA-1",
           "FA-3",
           "FA-4"
         ]
@@ -910,11 +928,15 @@
     },
     "FAI|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
         "options": [
           "FAI-1",
+          "FAI-2",
           "FAI-3",
           "FAI-5"
         ]
@@ -959,7 +981,10 @@
         "auto": "DM-1"
       },
       "origin": {
-        "auto": "FAI-3"
+        "options": [
+          "FAI-3",
+          "FAI-9"
+        ]
       }
     },
     "FAI|Fantasist": {
@@ -1098,6 +1123,7 @@
       },
       "origin": {
         "options": [
+          "MB-1",
           "MB-2",
           "MB-6"
         ]
@@ -1267,6 +1293,7 @@
       },
       "origin": {
         "options": [
+          "MB-5",
           "MB-6",
           "MB-7",
           "MB-10"
@@ -1372,7 +1399,10 @@
         "auto": "RU-2"
       },
       "origin": {
-        "auto": "POW-2"
+        "options": [
+          "POW-2",
+          "POW-3"
+        ]
       }
     },
     "POW|Self-Punisher": {
@@ -1434,6 +1464,7 @@
         "options": [
           "VC-1",
           "VC-2",
+          "VC-6",
           "VC-8"
         ]
       }
@@ -1567,7 +1598,10 @@
         "auto": "WT-1"
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-3"
+        ]
       }
     }
   },

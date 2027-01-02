@@ -1,0 +1,37 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Detacher",
+  "tag": "ED-4_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On their first day, {WITCH_NAME}'s roommate asked to see her Magic, so she dipped a hand in the cold fountain, and the roommate was the one who shivered. After that, the roommate climbed a tall pine in the forest every afternoon to pick pinecones for the fireplace.",
+          "One afternoon, a prisoner on the forest path saw her cry out high in the pine, clutch one hand, let go and fall, and found her dead at the foot of the pine with no one nearby. Everyone believed something had stung or pricked her hand.",
+          "Then a prisoner searching the forest found a wild rose bush within sight of the pine, with fresh blood on the thorns of one stem deep inside it. But the dead girl's hand had no mark on it, and the prisoners remembered the fountain.",
+          "Hidden behind that bush, {WITCH_NAME} had gripped the thorny stem just as her roommate reached for a pinecone, and the roommate felt the thorns in her own hand. Afterward {WITCH_NAME} wiped the stem with her skirt.",
+          "Years before, her mother was a midwife, praised for knowing from a baby's cry what it needed. One night when {WITCH_NAME} was nine and lay shaking in bed, her mother hugged her, said, \"You're cold,\" laid another blanket over her and went back to bed, and never asked what she was afraid of.",
+          "In the prison she shook every night, and her roommate laid her own blanket over her and said, \"You're cold.\" One night, so the roommate would understand, {WITCH_NAME} made her feel it all in her own body: the racing heart, the tight chest, the shaking.",
+          "In the morning the roommate gave her a second blanket and said, \"You're freezing. I couldn't sleep all night. Never do that to me again; I already know what you need.\"",
+          "The roommate had grown up on a mountain farm, warming shivering lambs by the stove. That afternoon she climbed the pine again, for pinecones to keep {WITCH_NAME} warm."
+        ],
+        "epitaph": "One question would have warmed her more than every blanket.",
+        "epithet": "Shaking, but Never Cold",
+        "execution": [
+          "A giant wooden cradle rises from the execution stand with {WITCH_NAME} strapped on her back inside it, and a tall stack of thick wool blankets hangs above it.",
+          "The cradle begins to rock gently, and the blankets drop into it one after another, piling up on her face and chest, the pile growing heavier with each one.",
+          "The cradle keeps rocking under the heap."
+        ],
+        "magic": {
+          "name": "Shared Skin",
+          "text": "She can make anyone feel in their own body whatever she feels in hers."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

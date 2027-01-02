@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Fantasist",
+  "tag": "ED-1_FA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate, a shepherd's daughter who missed the open night sky, took photos of the stars in the fountain's water with her phone. One evening, girls in the second-floor hall saw just one phone light in the dark courtyard: hers. A prisoner crossing the courtyard found her face down in the fountain, a cut on her forehead and her phone on the rim. Everyone believed she had slipped on the rim in the dark, hit her head and drowned alone.",
+          "At the trial, a prisoner spotted a faint red glow shining through cloth in the roommate's last photo, low on the path past the fountain. Only {WITCH_NAME}'s Magic made an injury shine like that, and for days everyone had seen her sprained ankle glowing.",
+          "On the roommate's last evening, {WITCH_NAME} had crossed the courtyard without her phone light, finding the path by the faint glow of her ankle under her long skirt, so that no one in the second-floor hall would see her light. The roommate saw the glow across the water and looked down at her phone; {WITCH_NAME} came round behind her, struck her head against the rim and held her under until the roommate stopped moving.",
+          "Before she came to the prison, {WITCH_NAME} had shown her bleeding toes to her father, a dancing master, every evening, and every evening he had looked away without a word. After that she told herself her real life would begin later, on a great stage.",
+          "In the prison, whenever she hurt herself dancing, she made the injury glow red and showed it off in the lounge, and at night her roommate bandaged it by that glow. Then she sprained her ankle, made it glow and asked for a bandage, and for three days the roommate turned her back without a word.",
+          "Earlier, in an old library book, the roommate had seen a picture of a girl whose skin shone, and on the next page that girl was a witch. That night she wrote in her notebook: \"I won't respond to the glow anymore, so she'll stop before it turns her into a witch. I won't scare her by telling her why.\""
+        ],
+        "epitaph": "She waited for her real life to begin, never knowing someone had turned away to save the life she had.",
+        "epithet": "The Dancer Whose Pain Shone for No One",
+        "execution": [
+          "A tall, narrow wooden post rose out of a bed of upright iron spikes and lifted {WITCH_NAME} high, and she stood on tiptoe on top of it like a dancer. She held herself there, balanced, for a long time, until her ankle gave way and she dropped onto the spikes."
+        ],
+        "magic": {
+          "name": "Telltale Glow",
+          "text": "She can make anyone's pain glow through their skin for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

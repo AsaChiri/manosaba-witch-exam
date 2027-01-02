@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-9",
+  "style": "Doomer",
+  "tag": "FAI-9_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening a girl read picture books aloud in the library, as she had once read to her younger sisters. When she wished aloud for a picture of them, {WITCH_NAME}, who had never drawn, drew the sisters from her words like a master while the girls watched.",
+          "One evening a prisoner saw {WITCH_NAME} leave the library alone, carrying two teacups. Before lockup, the roommate of the girl who read aloud found her dead at the library table, an empty sleeping-drug packet by her hand and a picture book open at the page after its last picture. On that page, a note in her handwriting said she missed her sisters too much to go on, and the girls believed she had taken her own life.",
+          "At the trial, the roommate laid the dead girl's notebook beside the note. In the notebook her left hand had smeared each line as she wrote the next, but the note had no smear. A right hand had written it, copying her letters exactly. No ordinary girl could do that, but they had all seen {WITCH_NAME} draw like a master.",
+          "That evening {WITCH_NAME} had put sleeping drug in the girl's tea, and the girl fell asleep at the table and never woke. Then {WITCH_NAME} used her Magic to write the note in the girl's handwriting, copying the letters from the lines under the pictures in the picture book, and laid the empty packet by the girl's hand.",
+          "When {WITCH_NAME} was a child, her mother kept on a shelf everything {WITCH_NAME} had started and never finished. When she asked to learn the violin, her mother pointed at the shelf in front of a visiting aunt and said no. She never asked her for anything again.",
+          "In the prison, the girl who read aloud gave {WITCH_NAME} a notebook to make into a picture book of the girl's days with her sisters. {WITCH_NAME} drew the days the girl had told her about, then stopped rather than ask to hear more. The girl drew the rest herself and wrote one line under each picture in a clumsy hand, and the evening before she died, she read the book aloud to the girls, {WITCH_NAME} among them. \"She left it half done,\" she said, \"so I finished it.\""
+        ],
+        "epitaph": "Of all she ever began, the only thing she finished was a life.",
+        "epithet": "The Prodigy Who Finished Nothing",
+        "execution": [
+          "An open picture book taller than a girl rises from the floor. Its pages turn by themselves, each with a drawing that stops halfway, until the book comes to rest open at the last page, which is blank. Guards lay her on her back across the blank page. The heavy front cover swings over and slams shut on her."
+        ],
+        "magic": {
+          "name": "First Touch",
+          "text": "The moment she wants to, she can use any skill like a master."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
