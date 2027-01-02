@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Sovereign",
+  "tag": "DEF-8_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The costume maker's daughter planned a dance show and sewed felt-soled slippers for herself and every dancer, and two dancers slipped in them on the stone stair of the entrance hall.",
+          "When the costume maker's daughter stood aside and asked who danced best, {WITCH_NAME} used her Magic, and the dancers slid in their slippers into one row, with {WITCH_NAME} first.",
+          "One evening, a girl crossing the entrance hall found the costume maker's daughter dead at the foot of the stair, still in her slippers, and everyone believed she had slipped at the top and fallen.",
+          "At the trial, a girl turned the dead girl's slippers over and found stripes rubbed straight along the felt from toe to heel. The dancers turned theirs over and found straight stripes too, each running the way that dancer had been slid. A slip doesn't rub straight stripes into a sole like that, so the dead girl had been slid too. She had stood aside from that row, so she must have been slid in another row, and only {WITCH_NAME} could make such a row.",
+          "On the evening of the death, {WITCH_NAME} had stood beside her at the top of the stair, facing down, and lined the two of them up by who danced best. {WITCH_NAME} stayed where she was, in first place, and the costume maker's daughter slid out ahead of her and over the edge.",
+          "The reason went back years, to {WITCH_NAME}'s village. She danced best at the village dance, but the grandmother who raised her judged the dance, gave the first-place ribbon to her cousin, and told her that no first-place ribbon went to legs as bowed as hers. After that she wore skirts down to her ankles.",
+          "In the prison she danced every evening in the recreation room for the costume maker's daughter, who clapped for her. On the day of the death, the costume maker's daughter gave the lead in a dance with high kicks to the dancer second in the row, and all she told {WITCH_NAME} was, \"The lead's legs show.\"",
+          "Earlier, while measuring {WITCH_NAME} for the lead's dress, the costume maker's daughter had watched her pull her skirt down over her legs, had looked at those legs, and had said nothing."
+        ],
+        "epitaph": "She stood first in every row, and still kept her legs out of sight.",
+        "epithet": "The First-Place Dancer in Long Skirts",
+        "execution": [
+          "A huge first-place ribbon made of iron rose from the execution stand, with a pin as long as a spear on its back. {WITCH_NAME} stood before it on a narrow winner's step made of iron, with iron bands closed around her legs. The ribbon swung toward her, pin first, until the pin drove through her chest and fastened the ribbon to her."
+        ],
+        "magic": {
+          "name": "Best First",
+          "text": "She makes people or things around her slide into one row, best first, at whatever she names."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

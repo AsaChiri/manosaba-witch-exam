@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Avoider",
+  "copingSub": "AV-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Avoider",
+  "tag": "VC-2_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One rainy evening, two girls sitting on the stairs to the second floor watched {WITCH_NAME}'s roommate go up alone. Soon they heard a cry, ran up, and found the roommate dead by the upper railing with her skull broken, and no one else there. Since no one had come down, everyone believed she had slipped and hit her head.",
+          "The next morning, a girl found two deep shoe prints side by side in the flower bed below the railing, where someone had smoothed the soil and the rain had made it sink. Only a girl who had dropped from the railing could have left them, and no ordinary girl could land from there unhurt, yet every girl was unhurt. Then the girls remembered the pool ball that had struck {WITCH_NAME}'s arm and left no mark until they began to doubt her, when she let the blow land and a dark bruise appeared all at once.",
+          "That evening she had gone up before the two girls sat down. When her roommate arrived, {WITCH_NAME} struck the girl's head against the railing, climbed over, dropped into the dark courtyard while putting off the fall, and smoothed her prints away.",
+          "Before she came to the prison, she tuned pianos by ear beside her father, until one night she went deaf in her sleep and woke to a silence that lasted till the next morning.",
+          "In the prison, she put off her tiredness and lay awake most nights. Her roommate, the daughter of a village nurse, offered her the sleeping drug, and {WITCH_NAME} refused. One evening the roommate slipped it into her tea, and {WITCH_NAME} fell asleep mid-sentence without feeling sleep coming on. The roommate told her what she had done and said she would put it in any food or drink again whenever she thought {WITCH_NAME} needed sleep. {WITCH_NAME} stopped drinking tea, but one day she fell asleep at the table without feeling sleep coming on."
+        ],
+        "epitaph": "Everything she put off was only waiting for her.",
+        "epithet": "The Piano Tuner Who Says Not Yet",
+        "execution": [
+          "A huge open piano rises from the execution stand, with {WITCH_NAME} strapped on her back across its strings. Its keys begin to play by themselves, and its iron hammers strike her again and again. She puts off every blow. At the last chord, every blow she put off lands on her at once, and the piano falls silent."
+        ],
+        "magic": {
+          "name": "Not Yet",
+          "text": "She can put off anything that happens to her body for as long as she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

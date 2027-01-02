@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Ruminator",
+  "tag": "ABN-2_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} braided her roommate's hair in front of the shower-room mirror, then went back to the lounge while her roommate washed her face. Once, when her roommate lost a hair ribbon, {WITCH_NAME} made the mirror play back the evening before, and the girls watched her roommate's reflection set the ribbon on a shelf.",
+          "One afternoon, while she was in the library, her roommate burned her forearm on a teapot, bandaged it and kept her sleeve down over it.",
+          "That evening the girls in the lounge saw {WITCH_NAME} come back alone from the shower room, as always. Later the girl from the next cell found {WITCH_NAME}'s roommate dead on the wet floor by the basin, her head bleeding. When the girls asked what had happened, {WITCH_NAME} made the mirror replay what it had reflected of her roommate and said it was the last thing the mirror had shown. In it she finished the braid and went out, and her roommate rolled up her sleeves and washed her face alone. So the girls believed that after she left, her roommate had slipped on the wet floor and struck her head on the basin.",
+          "At the trial, the girl from the next cell pushed up the dead girl's sleeve and found a bandage over a fresh burn. In the mirror, the dead girl's bare forearms had shown no burn, so the reflection came from an earlier evening, and the girls turned on {WITCH_NAME}.",
+          "On the evening of the death, once the braid was done, her roommate leaned toward the mirror, and {WITCH_NAME} seized the braid and struck her roommate's head against the edge of the basin. Then she splashed water over the floor around the body and went back to the lounge alone.",
+          "Long before the prison, when she was a child, she played the fiddle beside her father at every wedding, until at one wedding he handed her fiddle to her younger sister and sat the sister on the stool beside him, while {WITCH_NAME} stood holding her bow.",
+          "On the evening of the death, while {WITCH_NAME} was braiding, the girl from the next cell looked in and said that, as agreed, she would braid the roommate's hair from the next day on. Her roommate, who said yes to anyone who asked, only nodded."
+        ],
+        "epitaph": "In every mirror she is still braiding that hair, in the one place no one could give away.",
+        "epithet": "The Bow Without a Fiddle",
+        "execution": [
+          "A tall glass box walled with mirrors rises around her. On every wall, her own face looks back at her. Water pours in from the top and climbs past her chin, until every face in the glass is under water."
+        ],
+        "magic": {
+          "name": "Mirror Memory",
+          "text": "She can make any mirror replay anything it has ever reflected, in motion."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Self-Reliant",
+  "tag": "ALN-5_SR-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter evening, a girl tore up a witch-language volume and threw it into the fireplace. \"Nobody can read it,\" she said. \"My Magic will make you love it,\" said {WITCH_NAME}, and at once the girl knelt and gathered every page.",
+          "All winter the girls kept off a patch of thin ice on the lake. At supper one night, the girl who read beside {WITCH_NAME} in the library told her, \"Those pictures scare me. I'll never open the volumes again.\"",
+          "The next morning, a girl pulled the body of the girl from the library out of a hole in that thin ice. Only her own footprints crossed the snow to it, and everyone believed she had gone through alone.",
+          "At the trial, the girl who had pulled her out said, \"She had a witch-language volume buttoned inside her coat.\" The dead girl had buttoned it there to keep it safe out on ice she knew was thin. Overnight, a book she had sworn off had come to matter more to her than her own life, just as it had for the girl at the fireplace.",
+          "Early that morning, at the lake where the girl walked every morning, {WITCH_NAME} had used her Magic to make the girl love the volume {WITCH_NAME} loved most, and had then thrown it onto the thin ice. The girl ran out after it, crouched over it and went through.",
+          "Weeks before, {WITCH_NAME} had been working out what the volumes said, alone in the library every day, when the girl began sitting beside her to hear what the pictures meant, most of all the pictures of girls with marks on their skin. She never used her Magic on the girl; a love put there by Magic is not shared.",
+          "As a stonemason's child, she had taught herself the worn letters on the old standing stones and then taught her brother, until one evening they read on one that a dead man lay beneath it. Her brother never went back; she read the stones alone."
+        ],
+        "epitaph": "The only love for her books she could believe in was the one she had put there herself.",
+        "epithet": "The Reader No One Asked For",
+        "execution": [
+          "A tall standing stone rises from the execution stand, carved over with worn letters, and she is chained flat against its face. An iron arm sets the point of a great iron chisel against her chest. An iron hammer swings down onto the chisel's end, and the chisel sinks deep."
+        ],
+        "magic": {
+          "name": "Borrowed Heart",
+          "text": "She can make anyone love something exactly as much as she loves it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

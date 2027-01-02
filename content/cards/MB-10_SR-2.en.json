@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Self-Reliant",
+  "tag": "MB-10_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} washed her own clothes and kept her notebook in her coat pocket wherever she went. Once at dinner she set it down, and a girl picked it up. {WITCH_NAME} turned her Magic on the girl, and the girl's secrets showed up as writing across her face and hands and stayed there until the girl scrubbed them off with soap.",
+          "{WITCH_NAME}'s roommate had once washed sheets at a hotel and did the washing for any girl who asked. One evening a girl walked into the shower room and found the roommate face down in a tub of water, with a bruise on her forehead and soapy water all over the floor. The prisoners believed she had slipped, hit her head on the tub and drowned.",
+          "At the trial the girls opened the roommate's closed fist and found a few words written on her palm, the same writing the girl at dinner had worn. A girl washing herself cleans her palms first, so someone else had scrubbed the roommate's face and hands after her fist closed.",
+          "{WITCH_NAME} had shoved her roommate's head against the tub and held her face under the water until she drowned. Then she scrubbed the writing off the dead girl's face and hands and laid her face back in the water.",
+          "Long before the prison, she had lain in a hospital bed, unable to move, and woken to see the nurse who washed and fed her reading the letters from her bedside drawer. After that she did everything for herself and let no one touch her things.",
+          "On the day her roommate died, she fell ill and was sick on her coat. While she slept, her roommate washed the coat, dried the soaked notebook page by page and left it on her pillow. That evening she found her roommate alone in the shower room, washing clothes in a tub, and turned her Magic on her. Among the words that rose on her roommate's skin, she read that her roommate had read the notebook while drying it and meant never to tell her."
+        ],
+        "epitaph": "The one girl who ever read her had meant to keep it to herself forever.",
+        "epithet": "The Patient Who Refused Every Hand",
+        "execution": [
+          "An iron printing press rose from the execution stand, with {WITCH_NAME} chained by the ankles on its bed beneath its heavy iron plate. Rows of raised iron letters lined the underside of the plate, and it sank slowly toward her. She pushed it up with both hands and held it there alone. Her arms shook and gave way, and the plate pressed its iron letters down into her chest."
+        ],
+        "magic": {
+          "name": "Open Page",
+          "text": "She can make a person's secrets show up as writing on their skin for everyone nearby to read."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

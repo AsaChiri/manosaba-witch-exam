@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Self-Punisher",
+  "tag": "FAI-2_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had learned chess from a friend, who drew a board on a sheet of paper. Every evening they played on a rock by the lake, and afterward her friend stayed on to watch the sky. Once, when a girl at dinner tossed {WITCH_NAME} an apple, it bounced off empty air a hand's width from {WITCH_NAME}'s face, and {WITCH_NAME} told everyone her barrier only stopped things thrown at her, and only for a moment.",
+          "One evening heavy rain came down, and while it was still falling {WITCH_NAME} walked into the lounge dry with the chessboard and said she had brought it in before the rain. When the rain stopped, the friend's roommate went looking for her and found her dead on the stones below the rock. Everyone believed that {WITCH_NAME} had left before the rain and that her friend, alone on the rock, had slipped and hit her head.",
+          "At the trial, a girl looked at the chessboard and saw puckers in the paper, the kind dried raindrops leave. So rain had fallen on the board while {WITCH_NAME} was still at the rock, yet she had walked back through it and come in dry. Only something around her could have kept the rain off, the way her barrier had kept off the apple.",
+          "What happened was this: she pushed her friend off the rock. As she folded the board, the rain began, and she wiped the first drops off with her hand. Then she put up her barrier and walked back to the mansion through the rain, dry, with the board under her arm.",
+          "One winter before she came to the prison, while her elder sister lay sick, she won the girls' race on the frozen river, a race her sister had always won, and her father said, \"It only counts because your sister wasn't in it.\"",
+          "At the lake, she said before every game that she would lose, and she lost every game. Then, on that last evening, under gathering clouds, she won for the first time, and her friend laughed and said, \"It doesn't count, I was watching the clouds.\""
+        ],
+        "epitaph": "Her barrier kept out every blow, but never the words that said her win did not count.",
+        "epithet": "The Uncounted Winner",
+        "execution": [
+          "A narrow lane of ice rises from the execution stand, with a starting line at one end and a finish line at the other. {WITCH_NAME} stands alone at the starting line. She runs, and no one runs beside her. Just before the finish line, the ice cracks under her feet. She drops into the black water beneath, and the broken pieces drift back together over her head."
+        ],
+        "magic": {
+          "name": "Hand's-Width Wall",
+          "text": "She can put up an invisible barrier around herself that nothing outside can get through."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

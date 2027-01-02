@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Avoider",
+  "copingSub": "AV-4",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Avoider",
+  "tag": "POW-2_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning {WITCH_NAME}'s roommate, once a nursemaid, woke her, chose her seat at meals and led her to the dining hall by the wrist. One morning, in front of the others, {WITCH_NAME} used her Magic to make the roommate's fingers spring open, and the roommate just laughed and took her wrist again.",
+          "One Monday afternoon the guards found the roommate dead, bent into the incinerator under its iron lid, with a sketchbook in her hand and a broom handle beside the incinerator. Everyone believed she had propped the lid up with the handle and that the handle had slipped.",
+          "At the trial, a girl pointed out four clean, unsmeared fingerprints in the soot under the edge of the lid, soot on the dead girl's palm, and no handprint in the dust on top. So the roommate had held the lid up by hand, and no one had pushed it down. A tiring grip slides and smears, but hers had sprung open, just as they had all seen it do.",
+          "At lunch that Monday, {WITCH_NAME} had told her roommate she had thrown the sketchbook away again. After lunch she pulled the handle off the broom and hid behind the incinerator room door. When the roommate held up the lid with one hand and leaned in, {WITCH_NAME} made that hand spring open, and the lid slammed down on the roommate's neck. She left the handle by the incinerator and slipped away unseen.",
+          "Before the prison, her mother had cooked, cleaned and chosen everything for her and never let her near the fire. When she threw out her dolls, her mother took them back out of the garbage and set them on her shelf, saying, \"You'll want them later.\"",
+          "Weeks before that Monday, tired of drawing, she dropped her sketchbook down the garbage chute. The roommate fetched it out of the incinerator before the incinerator was lit and handed it back, saying, \"You loved drawing. You'll want it later.\" She told the roommate to leave her things alone, and the roommate smiled and said every child she had looked after had told her that."
+        ],
+        "epitaph": "Every hand that reached for her, she opened; she never asked what it was trying to keep.",
+        "epithet": "The Doll Put Back on the Shelf",
+        "execution": [
+          "A black iron kitchen stove taller than a girl stands with its fire door open on roaring flames, and beside it is a pair of iron fire tongs as tall as the stove. The tongs close around {WITCH_NAME}'s waist and lift her off the floor. She tries to make their grip spring open, but the iron jaws stay shut. The tongs swing her head first through the fire door into the flames."
+        ],
+        "magic": {
+          "name": "Open Hand",
+          "text": "She can make anyone's grip spring open, so they let go of whatever they hold."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

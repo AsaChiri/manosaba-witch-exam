@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-6",
+  "style": "Self-Soother",
+  "tag": "ED-6_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A prisoner who had been a nursemaid liked tossing pebbles at {WITCH_NAME}, and each one turned into a candy of the same shape before it hit her. Every evening the nursemaid made tea in an iron teapot in the dining hall, and {WITCH_NAME} sat with her, eating the candies and listening to her worries. The nursemaid always ran to any girl she heard crying, as she once had run to the children she looked after.",
+          "One evening a prisoner found her dead on the dining hall floor, her head against the corner of the table, tea spilled around her and a cup tipped over. The prisoners believed she had slipped on her own tea and hit her head.",
+          "Before the trial, a girl found a candy shaped like a teapot spout in the dining hall. Only {WITCH_NAME}'s Magic turned things into candy of the same shape, and of the teapot by the body, she would only have needed to get rid of the one that had struck the nursemaid.",
+          "She had hit the nursemaid with the iron teapot, set her head against the corner of the table, spilled the tea and tipped over the cup. Then she held the teapot over her own head and let it drop, and it turned to candy before it hit her. The candy teapot broke on the floor, and she ate every piece she could find and set another teapot on the table.",
+          "Back home, before the prison, she had sat up every night at the kitchen table, listening to the troubles of her mother and her younger brothers. One night she said, \"Something happened to me today,\" and her youngest brother began to cry, and they all turned to him. No one asked her about it again, and she ate the leftover bread until she felt nothing.",
+          "The evening before the nursemaid died, {WITCH_NAME} told her, \"I eat until I'm sick every night.\" Just then the nursemaid heard a girl crying, said, \"Wait a moment,\" went to her, and did not come back that night. The next evening the nursemaid talked only about that girl, never asked what {WITCH_NAME} had begun to say, and poured a cup of tea to carry to the girl."
+        ],
+        "epitaph": "She only wanted someone to come back and ask what she had started to say.",
+        "epithet": "The Listener No One Asked",
+        "execution": [
+          "An iron frame with a funnel full of stones rises, and she sits strapped in a chair beneath it. The stones drop toward her head one after another, and each turns into a candy before it reaches her, until the candy heaps up around her. The stones fall faster and faster. Then one stone does not turn, and it strikes the top of her head."
+        ],
+        "magic": {
+          "name": "Candy Shield",
+          "text": "Anything about to hurt her turns into candy of the same shape before it touches her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
