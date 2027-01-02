@@ -1713,6 +1713,19 @@
       "family": "MB",
       "style": "Self-Reliant"
     },
+    "MB|Self-Soother": {
+      "authoredTags": [
+        "MB-9_SS-2"
+      ],
+      "coveredCoping": [
+        "SS-2"
+      ],
+      "coveredOrigin": [
+        "MB-9"
+      ],
+      "family": "MB",
+      "style": "Self-Soother"
+    },
     "MB|Striker": {
       "authoredTags": [
         "MB-10_ST-2",
@@ -5234,6 +5247,19 @@
       ],
       "originSub": "MB-8",
       "tag": "MB-8_CT-1",
+      "variants": 1
+    },
+    "MB-9_SS-2": {
+      "cell": "MB|Self-Soother",
+      "copingSub": "SS-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-9",
+      "tag": "MB-9_SS-2",
       "variants": 1
     },
     "MB-9_TS-3": {

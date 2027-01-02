@@ -1211,6 +1211,14 @@
         ]
       }
     },
+    "MB|Self-Soother": {
+      "coping": {
+        "auto": "SS-2"
+      },
+      "origin": {
+        "auto": "MB-9"
+      }
+    },
     "MB|Striker": {
       "coping": {
         "options": [
@@ -1602,7 +1610,6 @@
     "MB|Perfectionist": "MB|Watcher",
     "MB|Ritualist": "MB|Watcher",
     "MB|Ruminator": "MB|Doomer",
-    "MB|Self-Soother": "MB|Detacher",
     "MB|Sovereign": "MB|Performer",
     "POW|Avenger": "POW|Wall-of-Anger",
     "POW|Concealer": "POW|Avoider",
