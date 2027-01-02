@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Performer",
+  "tag": "ALN-2_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} sang in the lounge, and by her Magic everyone who heard her sang and danced along. Each song ended with everyone spinning three times and falling backwards onto the sofas.",
+          "One evening during the song, her roommate was washing clothes alone in the shower room. Afterwards a girl from the roommate's orphanage found her dead on the wet floor, the back of her head broken. Everyone believed she had slipped on the tiles and fallen alone.",
+          "At the trial, a photo that a girl had taken of the floor showed soapy shoe marks looping three times in a spiral to the body. In a room no sound could get into, the roommate had spun three times and fallen backwards, like everyone at the end of the song. Only {WITCH_NAME}'s Magic made girls dance her dance, and it had reached the roommate even though the roommate could not hear the song.",
+          "That evening {WITCH_NAME} had sung in the back doorway of the lounge, a few steps from the shower room door, so that her Magic would make her roommate spin and fall backwards onto the tiles.",
+          "Back when she was ten, she had moved to an island where the children had all grown up together. For four years they spoke their dialect with one another and only the mainland language to her. She took to singing each evening, and they stopped to watch.",
+          "In the prison, her roommate was the only girl who sang with her, at night in their cell, without any Magic. Then one evening in the lounge, her roommate hummed a song, and the girl from her orphanage sang it back. The two of them sang it in two parts while the whole lounge listened, and {WITCH_NAME} did not know the words.",
+          "From then on, her roommate hummed that song in their cell every night."
+        ],
+        "epitaph": "She could make a whole room sing with her, but no one ever asked her to sing with them.",
+        "epithet": "The Voice Outside Every Chorus",
+        "execution": [
+          "A small round stage rose, with {WITCH_NAME} chained upright at its front edge. Behind her, a row of wooden singers joined hands and began a song together. She started to sing, and not one of them sang along. A heavy iron curtain dropped, and its bottom edge came down on her head and pressed her into the stage floor."
+        ],
+        "magic": {
+          "name": "Sing-Along",
+          "text": "Everyone around her joins in with whatever song or dance she starts."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

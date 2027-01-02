@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Watcher",
+  "tag": "MB-6_WT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening at eight, {WITCH_NAME} walked into the lounge, said she had just come down from the library, and stayed with the girls until lockup. Before lockup, a girl went into the reception room and found the girl who spent every evening with {WITCH_NAME} stabbed to death. {WITCH_NAME} told them that at eight, from the library doorway, she had seen her friend slip a letter into a picture book. A girl looked in that book and found a sealed envelope, so the girls believed that {WITCH_NAME}'s friend had been alive at eight and had been killed while {WITCH_NAME} sat with them.",
+          "At the trial, a girl noticed that a pressed flower in the book had dried onto the envelope, which meant the envelope had lain there for weeks and no one had slipped it in that night.",
+          "The night before the killing, {WITCH_NAME} had used her Magic and found out where her friend had hidden a letter. The next evening, before eight, she took the sword from the lounge wall and stabbed her friend in the reception room.",
+          "Long before the prison, when she was a child, her older sister taught her a language of hand signs and told her that only the two of them knew it. For a year she signed her secrets to her sister, until a classmate laughed and signed one of them back to her, and she found out her sister had taught the whole class.",
+          "In the prison, when girls asked her to, she used her Magic to find out what they were hiding. She kept a sketchbook of drawings of the girls and let only her friend see it, and she had promised her friend never to use her Magic on her. Her friend borrowed the sketchbook and showed it to the girls while {WITCH_NAME} was away, and for a week nobody told her. Then at supper, the evening before the killing, each of the girls laughed and handed her a drawing they had made of her, and she laughed along with them.",
+          "Her friend had shown the sketchbook so that they could all thank her, and every drawing beside her plate was a thank-you."
+        ],
+        "epitaph": "She could learn any secret, but never learned that the laughter was meant to let her in.",
+        "epithet": "The Last to Know",
+        "execution": [
+          "Two iron hands rose from the execution stand on either side of {WITCH_NAME}, their palms turned toward her. Iron rings closed around her ankles and held her feet to the floor between the palms. Above her head, the iron fingers made hand-signs to each other that she did not know. Then the hands clapped together with her between them, and the sound rang through the trial court like a single round of applause."
+        ],
+        "magic": {
+          "name": "In On It",
+          "text": "She can find out any secret, no matter who is keeping it or how well."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Self-Soother",
+  "tag": "ED-1_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first night, {WITCH_NAME} silenced the whole cell corridor so she could sleep, and no girl there made a sound till morning.",
+          "Her roommate had grown up on rubbish heaps, and every evening she leaned into the incinerator to dig through what came down the garbage chute. One evening the incinerator's heavy iron lid slammed shut, and every girl in the cells heard it ring.",
+          "One evening the girls watched a film upstairs, {WITCH_NAME} among them, while her roommate went down to the incinerator. A girl's comb snapped, and after the film she threw it down the chute. When the roommate missed breakfast, a girl found her leaning into the incinerator with the lid on her neck. The girls believed it had slipped during the film, with no one below to hear.",
+          "At the trial, the girl who found her said the comb was clutched in the dead girl's hand. So the roommate had picked it out after the film, while girls were coming down to the cells, yet no one had heard the lid ring. A Magic had silenced it, and {WITCH_NAME} had once silenced the whole corridor.",
+          "After the film, she went down to the incinerator room, silenced her roommate and the lid, and, as her roommate leaned in, pulled the lid down onto her neck.",
+          "Long before the prison, she and her mother, a maid in a great house, slept in an attic above the family's bedrooms. Whenever she was sick at night and called out, her mother covered her mouth, said, \"Hush, you'll wake the house,\" and went back to sleep, until {WITCH_NAME} learned to lie silent.",
+          "In the prison, her roommate gave her a blanket she had found and mended, and said, \"If you ever feel bad at night, wake me.\" When she first did, her roommate held her hand till morning.",
+          "Weeks later, sick with a fever, {WITCH_NAME} woke her roommate on two nights, and each time her roommate said, \"Hush, just go to sleep,\" and turned to the wall.",
+          "Her roommate had been asleep and remembered nothing. Each morning she cheerfully asked how {WITCH_NAME} had slept, and each morning {WITCH_NAME} said, \"Fine.\" The film was the next evening."
+        ],
+        "epitaph": "Hushed all her life, she silenced the one girl who ever came when she called.",
+        "epithet": "The Girl Told to Hush",
+        "execution": [
+          "A giant open hand with a maid's white cuff at the wrist rises over {WITCH_NAME}, who stands strapped to a post. It comes down and closes over her mouth and nose. She screams into the palm, and no sound comes out. The hand presses tighter and does not lift."
+        ],
+        "magic": {
+          "name": "Hush",
+          "text": "She can silence anything, so that it makes no sound at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
