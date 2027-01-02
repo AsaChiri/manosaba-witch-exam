@@ -1,0 +1,35 @@
+{
+  "cell": "POW|Thrill-Seeker",
+  "copingSub": "TS-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Thrill-Seeker",
+  "tag": "POW-2_TS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME}, who could not swim, leapt across the lake while the other prisoners watched.",
+          "One evening she slipped into the water as she ran to jump, and a lifeguard's daughter swam out and pulled her ashore.",
+          "The next evening, as {WITCH_NAME} ran to jump, the lifeguard's daughter looked at her and, with her own Magic, held her still at the water's edge until the girl looked away. For days after, the girl followed her wherever she went to jump and held her still.",
+          "One night {WITCH_NAME} went up to the library while the lifeguard's daughter sat on the rim of the courtyard fountain, facing the upper railing and reading by the light of her phone. Later a girl passing the open courtyard door found the lifeguard's daughter dead, her head bleeding against the rim and the path wet with spray. Girls in the lounge had watched that door all evening, and no one had gone through after her, so everyone believed she had slipped and hit her head.",
+          "At the trial, a girl said that from the upper railing she had seen a pink thread at the top of the courtyard tree. Only a girl leaping down from there, as {WITCH_NAME} leapt the lake, could have left it, and she alone wore pink.",
+          "That night, while the lifeguard's daughter had been looking at her phone, {WITCH_NAME} had leapt from the railing through the treetop, landed beside the girl, pulled her down and struck her head against the rim. Then she leapt back up and went into the library without passing the lounge.",
+          "Long before the prison, her mother, a dressmaker, stood her in the shop window every day in her dresses and set her arms and head. Once she raised an arm to wave at some children, and her mother stepped into the window and put it back down.",
+          "In the prison, the first time the lifeguard's daughter held her still, {WITCH_NAME} asked her to stop, and the girl said, \"Every time you go to jump, I will hold you still.\" The girl had pulled her from that lake once, and she meant only that she would never let her go under again."
+        ],
+        "epitaph": "For one moment in the air, no one told her where to put her arms.",
+        "epithet": "The Window Doll Who Leapt",
+        "execution": [
+          "An iron dressmaker's dummy rose from the execution stand, wearing an open iron bodice laced down the back. The bodice closed around {WITCH_NAME}'s chest and held her upright, her arms set out at her sides. The laces drew tighter, a little at each turn, until there was no room left inside it for a breath. Her arms stayed where they had been set."
+        ],
+        "magic": {
+          "name": "Boundless Leap",
+          "text": "She can jump as high and as far as she likes, in a single bound."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
