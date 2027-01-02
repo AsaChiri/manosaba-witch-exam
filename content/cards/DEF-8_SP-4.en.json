@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Self-Punisher",
+  "tag": "DEF-8_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every prisoner knew to leave {WITCH_NAME}'s hood alone. Once a girl had pulled it back and laughed at her white, drooping left eye. The girl turned to stone, then back again, and remembered nothing, and the others believed the bare eye had done it.",
+          "One evening {WITCH_NAME} asked her roommate to walk with her in the flower field, and they went out just as the ferryman's daughter went down to the lake, as she did every evening. Before dark the two came back together. Then a girl went to fetch the ferryman's daughter and found her at the lake, strangled with her own scarf. The others believed someone else had killed her, because the roommate said that {WITCH_NAME}, with her hood pulled down over her eye, had been talking with her the whole time.",
+          "At the trial, a girl who had searched the spot where the roommate had stood said that two of the roommate's boot prints were far deeper than the rest. A girl standing still could not have made prints that deep, but the weight of a girl turned to stone could have. The roommate had looked only at the hooded face, and still she had turned to stone without knowing it, just like the girl who had laughed.",
+          "That evening, as they talked, {WITCH_NAME} turned her roommate to stone and ran to the lake. There she strangled the ferryman's daughter, ran back, and turned her roommate back in the middle of the same sentence.",
+          "Years before she came to the prison, when she was eleven, she saved her coins all year and bought a ribbon. Her mother pulled it out of her hair and said a ribbon was wasted on a girl with that eye.",
+          "After the girl laughed at her, only the ferryman's daughter would sit with her, and she said that girl had deserved it. Every morning the ferryman's daughter wove her a flower crown and told her it suited her, and every evening {WITCH_NAME} gave it away, saying it was wasted on her.",
+          "One morning, the day before the walk, the ferryman's daughter handed the crown to another girl and said, \"You said it was wasted on you.\"",
+          "{WITCH_NAME} pulled her hood down over her eye and walked away."
+        ],
+        "epitaph": "Every look she met turned to stone, and she never believed a look could be kind.",
+        "epithet": "The Hand That Gave Every Gift Away",
+        "execution": [
+          "A tall iron mirror rises from the execution stand, draped in black cloth. Iron clamps close on her head and hold her face toward it. The cloth falls, and she meets her own face in the glass. Grey stone spreads out from her left eye until no part of her moves. Then a heavy iron hammer swings down, and grey pieces scatter across the floor."
+        ],
+        "magic": {
+          "name": "Stone Gaze",
+          "text": "Anyone who looks at her turns to stone until she turns them back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

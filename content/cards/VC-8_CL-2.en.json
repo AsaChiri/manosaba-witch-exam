@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Clinger",
+  "copingSub": "CL-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-8",
+  "style": "Clinger",
+  "tag": "VC-8_CL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate, a chimney sweep's daughter, climbed a tree onto the guest house roof every afternoon. Whenever she scraped herself up there, {WITCH_NAME} knew it through her Magic, said just where and how she was hurt, and ran out to the guest house to hear her call down that she was all right.",
+          "One afternoon, {WITCH_NAME} came into the library and sat down with the girls reading there. A while later she cried out that her roommate had just fallen and hit her head. The girls ran with her to the guest house and found her roommate dead on the stones below the roof, and they believed she had slipped and fallen at the very moment of that cry.",
+          "At the trial, the girl who had lifted the dead girl's head said the blood in her hair had already been dry. A wound only minutes old would still have been wet, so the roommate had been hurt long before anyone heard that cry.",
+          "That afternoon, before she ever came to the library, {WITCH_NAME} had felt her roommate scrape her hand and had run to the guest house. Her roommate called down that she was all right and started down the tree, and {WITCH_NAME} grabbed her by the ankle and pulled her down, saying, \"Now I'll never have to wait for the fall again.\" Then she walked to the library, and only once she was sitting among the girls did she cry out.",
+          "When she was little, her father drove an ambulance. Every night he told her about that day's crash and said that one night he would not come home. She lay awake every night until he came home, and he always did.",
+          "In the prison, she begged her roommate to stop climbing. Her roommate only laughed, said what her own father always said, that a sweep falls only once, and climbed on up the tree."
+        ],
+        "epitaph": "She never wished for the fall, only for the waiting to be over.",
+        "epithet": "The Siren Listener",
+        "execution": [
+          "A white stretcher rises from the execution stand beneath a tall iron arm, and from the arm hangs a great curved blade. She lies strapped to the stretcher face up, right under it. The blade begins to swing from side to side above her, dropping a little lower with each pass, until one swing comes down through her chest."
+        ],
+        "magic": {
+          "name": "Sensing Wounds",
+          "text": "She knows the moment anyone gets hurt, and how, no matter where they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

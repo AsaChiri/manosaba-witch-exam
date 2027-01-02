@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Concealer",
+  "tag": "ALN-1_CO-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl spent every day looking at the pictures in the witch-language volumes and told the others she was afraid of turning into a witch. One morning at breakfast, the girls at her table heard her tell her roommate, \"I'll walk alone in the forest and be back before free time ends.\" At lunch she still wasn't back in their cell, so her roommate went looking and found her in the forest, dead under a dead branch. Everyone believed it had fallen on her as she walked.",
+          "Before the trial, a girl watched a video she had filmed at that breakfast. In it, the dead girl told her roommate she was meeting {WITCH_NAME} in the forest and to come find them if she wasn't back by lunch. The whole table had heard other words, as had happened once at supper, when a girl asked {WITCH_NAME} about her family and the rest of the table heard a question about the rain until the girl asked again. The hidden words were the ones that named {WITCH_NAME}.",
+          "That morning in the forest, {WITCH_NAME} had hit the girl on the head with the dead branch and left it lying on her.",
+          "Long before, when {WITCH_NAME} was small, her mother told fortunes for their village. When {WITCH_NAME} said she was afraid of the dark, her mother took it as a warning, hung charms over every door and told the neighbors. Each time she said she was only afraid, they found a new sign in her words, and she never understood what they heard.",
+          "In the mansion, the girl talked to {WITCH_NAME} about herself every evening and never asked her anything. Then one evening she asked whether {WITCH_NAME} ever felt that fear too. \"Some nights I feel nothing at all,\" {WITCH_NAME} answered. The girl said a witch feels nothing, and that she would write to the others so they could all watch over her. {WITCH_NAME} said she had only meant she was lonely, and the girl said that was how it began.",
+          "{WITCH_NAME} asked her to wait until they had talked alone in the forest the next morning."
+        ],
+        "epitaph": "She gave everyone other words to hear, and still no one heard hers.",
+        "epithet": "The Misheard Omen",
+        "execution": [
+          "A doorway rose from the execution stand, with a huge iron charm hanging on a chain above its threshold. {WITCH_NAME} stood chained to the threshold beneath it. \"I'm only afraid,\" she said, and the chain above her gave way. The iron charm dropped onto her head."
+        ],
+        "magic": {
+          "name": "Misheard Words",
+          "text": "She can make everyone listening to someone hear different words from the ones spoken."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

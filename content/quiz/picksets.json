@@ -116,6 +116,7 @@
     "ABN|Pleaser": {
       "coping": {
         "options": [
+          "PL-1",
           "PL-2",
           "PL-3"
         ]
@@ -123,6 +124,7 @@
       "origin": {
         "options": [
           "ABN-1",
+          "ABN-6",
           "ABN-10"
         ]
       }
@@ -206,10 +208,16 @@
     },
     "ABN|Wall-of-Anger": {
       "coping": {
-        "auto": "WA-1"
+        "options": [
+          "WA-1",
+          "WA-3"
+        ]
       },
       "origin": {
-        "auto": "ABN-6"
+        "options": [
+          "ABN-1",
+          "ABN-6"
+        ]
       }
     },
     "ABN|Watcher": {
@@ -261,7 +269,8 @@
       "coping": {
         "options": [
           "CO-1",
-          "CO-2"
+          "CO-2",
+          "CO-4"
         ]
       },
       "origin": {
@@ -304,11 +313,15 @@
     },
     "ALN|Performer": {
       "coping": {
-        "auto": "P-2"
+        "options": [
+          "P-1",
+          "P-2"
+        ]
       },
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-2",
           "ALN-5"
         ]
       }
@@ -507,10 +520,16 @@
     },
     "DEF|Doomer": {
       "coping": {
-        "auto": "DM-1"
+        "options": [
+          "DM-1",
+          "DM-3"
+        ]
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-3",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Fantasist": {
@@ -538,7 +557,8 @@
       "origin": {
         "options": [
           "DEF-3",
-          "DEF-8"
+          "DEF-8",
+          "DEF-11"
         ]
       }
     },
@@ -588,7 +608,9 @@
       "coping": {
         "options": [
           "SP-1",
-          "SP-2"
+          "SP-2",
+          "SP-3",
+          "SP-4"
         ]
       },
       "origin": {
@@ -726,6 +748,7 @@
       "origin": {
         "options": [
           "ED-1",
+          "ED-2",
           "ED-5",
           "ED-9"
         ]
@@ -786,10 +809,14 @@
     },
     "ED|Resigned": {
       "coping": {
-        "auto": "RS-1"
+        "options": [
+          "RS-1",
+          "RS-3"
+        ]
       },
       "origin": {
         "options": [
+          "ED-1",
           "ED-4",
           "ED-9"
         ]
@@ -818,7 +845,10 @@
     },
     "ED|Self-Soother": {
       "coping": {
-        "auto": "SS-1"
+        "options": [
+          "SS-1",
+          "SS-2"
+        ]
       },
       "origin": {
         "options": [
@@ -896,7 +926,8 @@
         "options": [
           "FAI-1",
           "FAI-3",
-          "FAI-5"
+          "FAI-5",
+          "FAI-10"
         ]
       }
     },
@@ -977,6 +1008,7 @@
     "FAI|Perfectionist": {
       "coping": {
         "options": [
+          "PF-1",
           "PF-2",
           "PF-3"
         ]
@@ -1099,6 +1131,7 @@
       "origin": {
         "options": [
           "MB-2",
+          "MB-5",
           "MB-6"
         ]
       }
@@ -1291,10 +1324,16 @@
     },
     "POW|Catastrophizer": {
       "coping": {
-        "auto": "CA-4"
+        "options": [
+          "CA-3",
+          "CA-4"
+        ]
       },
       "origin": {
-        "auto": "POW-3"
+        "options": [
+          "POW-2",
+          "POW-3"
+        ]
       }
     },
     "POW|Clinger": {
@@ -1440,7 +1479,10 @@
     },
     "VC|Clinger": {
       "coping": {
-        "auto": "CL-3"
+        "options": [
+          "CL-2",
+          "CL-3"
+        ]
       },
       "origin": {
         "options": [
