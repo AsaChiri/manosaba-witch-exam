@@ -305,11 +305,13 @@
         "ALN-10_AV-2",
         "ALN-1_AV-1",
         "ALN-1_AV-2",
+        "ALN-1_AV-3",
         "ALN-5_AV-1"
       ],
       "coveredCoping": [
         "AV-1",
-        "AV-2"
+        "AV-2",
+        "AV-3"
       ],
       "coveredOrigin": [
         "ALN-1",
@@ -1644,6 +1646,19 @@
       "family": "MB",
       "style": "Doomer"
     },
+    "MB|Perfectionist": {
+      "authoredTags": [
+        "MB-10_PF-3"
+      ],
+      "coveredCoping": [
+        "PF-3"
+      ],
+      "coveredOrigin": [
+        "MB-10"
+      ],
+      "family": "MB",
+      "style": "Perfectionist"
+    },
     "MB|Performer": {
       "authoredTags": [
         "MB-6_P-2"
@@ -2094,6 +2109,7 @@
     },
     "VC|Doomer": {
       "authoredTags": [
+        "VC-1_DM-1",
         "VC-1_DM-3",
         "VC-2_DM-1"
       ],
@@ -2790,6 +2806,19 @@
       ],
       "originSub": "ALN-1",
       "tag": "ALN-1_AV-2",
+      "variants": 1
+    },
+    "ALN-1_AV-3": {
+      "cell": "ALN|Avoider",
+      "copingSub": "AV-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-1",
+      "tag": "ALN-1_AV-3",
       "variants": 1
     },
     "ALN-1_CO-1": {
@@ -3895,7 +3924,7 @@
       ],
       "originSub": "ED-1",
       "tag": "ED-1_FA-3",
-      "variants": 2
+      "variants": 3
     },
     "ED-1_P-1": {
       "cell": "ED|Performer",
@@ -4846,6 +4875,19 @@
       "tag": "FAI-6_CT-1",
       "variants": 1
     },
+    "MB-10_PF-3": {
+      "cell": "MB|Perfectionist",
+      "copingSub": "PF-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-10",
+      "tag": "MB-10_PF-3",
+      "variants": 1
+    },
     "MB-10_ST-2": {
       "cell": "MB|Striker",
       "copingSub": "ST-2",
@@ -5572,6 +5614,19 @@
       ],
       "originSub": "VC-1",
       "tag": "VC-1_CL-3",
+      "variants": 1
+    },
+    "VC-1_DM-1": {
+      "cell": "VC|Doomer",
+      "copingSub": "DM-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-1",
+      "tag": "VC-1_DM-1",
       "variants": 1
     },
     "VC-1_DM-3": {

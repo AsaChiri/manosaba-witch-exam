@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When an innkeeper's daughter tripped on the stairs in the entrance hall, {WITCH_NAME} made the stone steps soft and springy, and the girl bounced to the bottom unhurt while the other prisoners watched. After that, the innkeeper's daughter sat with her every day and did the talking for both of them. Each morning, the innkeeper's daughter also took a book up to a high branch of the unwilting cherry tree in the library and read there.",
+          "One morning a prisoner walked into the library and found her lying dead under the tree. The others believed she had slipped from her branch while reading.",
+          "At the trial, a prisoner asked where the dead girl's book was. Someone climbed the tree and saw it lying on top of a tall bookcase. A girl who slips from a branch drops her book below her, not up there. Only the tree itself, bent low and then released like a bow, could have thrown it that far. No girl could bend that trunk, but everyone had seen {WITCH_NAME} make stone soft and springy.",
+          "That morning, before the innkeeper's daughter could say a word, {WITCH_NAME} touched the tree and made it soft, and it bowed low under the girl. Then she let go. The tree turned hard and sprang upright, and it threw the innkeeper's daughter headfirst onto the floor and killed her. The book in her lap, which the blossoms had hidden from anyone standing below, flew onto the top of the bookcase.",
+          "Years before, {WITCH_NAME} had grown up alone with her father, and their talks always went wrong, until one night he said, \"Tonight we talk everything through.\" She said she was glad they were talking at last. Her father said, \"So you think I never cared,\" and left the table, and she never learned what she had said wrong. After that she put off every talk that mattered.",
+          "On the evening before the innkeeper's daughter died, the girl said, \"Come to the tree tomorrow morning, and we'll talk everything through.\" {WITCH_NAME} said she was glad they would talk at last. \"So I haven't been talking to you all along?\" the innkeeper's daughter said, and went off to her cell."
+        ],
+        "epitaph": "While nothing had been said, they had never once misunderstood each other.",
+        "epithet": "The Runner Who Never Left the Line",
+        "execution": [
+          "A giant starting pistol on a tall iron arm rose from the execution stand and pointed down at a starting line, where {WITCH_NAME} stood with her ankles chained to the line. The pistol's hammer drew back. She put her hands on the iron arm to make it soft, but it stayed hard. The pistol fired, and the shot struck her in the chest."
+        ],
+        "magic": {
+          "name": "Soft Landing",
+          "text": "She can make anything, even stone or wood, as soft and springy as a mattress."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

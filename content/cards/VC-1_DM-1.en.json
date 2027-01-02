@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Doomer",
+  "copingSub": "DM-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Doomer",
+  "tag": "VC-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners asked to see her Magic, {WITCH_NAME}'s dice came up six every time. Another girl told them her village had called her a bad-luck child.",
+          "One evening, girls in the entrance hall heard a crash and found that girl dead on a sofa in the lounge under a heavy shield; the nail it had hung from lay on the floor, and the old plaster around the spot had crumbled.",
+          "At the trial, a girl noticed that the nail had been bent one way and then back the other way, something the weight of the shield alone could not have done. The girl behind {WITCH_NAME} found white plaster grit in {WITCH_NAME}'s hair ribbon, and plaster like that could only have fallen on someone reaching up.",
+          "Earlier that evening, while the other girl showered, {WITCH_NAME} had stood on the sofa, rocked the shield loose and brushed away the plaster that fell. Then, during her own shower, she turned chance her way, and the shield fell just as the other girl sat down beneath it.",
+          "Years before, when she was nine, hail fell on her family's vineyard for ten minutes just before the harvest, and they lost everything. She never again counted on anything going her way.",
+          "In the prison, the other girl began to stick close to {WITCH_NAME} all through free time, saying that {WITCH_NAME}'s luck would keep her own bad luck away, and each evening she waited on the sofa under the shield while {WITCH_NAME} showered. Then one day in the library, a heavy book fell from a high shelf and broke two of {WITCH_NAME}'s fingers. The other girl cried that her bad luck had won, and promised to stay at her side from then on to make it up to her.",
+          "{WITCH_NAME} did not ask her to go."
+        ],
+        "epitaph": "Her luck could win anything, yet she never believed a single day would spare her.",
+        "epithet": "The Dice That Asked for Her",
+        "execution": [
+          "A tall iron frame rose over a small table and chair, with a wide bowl of iron dice hanging from the top. {WITCH_NAME} sat and threw the single die she was given. It came up one. The bowl tipped, and the dice poured over her until they covered her."
+        ],
+        "magic": {
+          "name": "All Sixes",
+          "text": "She can make her own luck good, so that chance always goes her way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
