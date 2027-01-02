@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Trickster",
+  "tag": "MB-6_TR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning {WITCH_NAME} walked to the flower field with a girl who drew flowers, and learned every flower's name for her. When the others asked to see her Magic, she became that girl in front of the girl's roommate, but stayed herself in front of the girl, who laughed and said, \"So I trust you most.\"",
+          "One rainy morning, the roommate woke to the girl saying she was going back to the field for her sketchbook. At midday the others found the girl face down in the field, her head on a bloody stone, her sketchbook beside her. They believed she had slipped in the rain and hit her head.",
+          "At the trial, someone saw that the front of the girl's dress was dry, though the back was soaked. Anyone who had been out in the rain would have been wet all over, so she must have been lying there since before it began. The girl the roommate had seen was someone else, and in front of the roommate, {WITCH_NAME} could become her.",
+          "Before the rain, she had struck the girl with a stone. Once the rain came, she slipped into the girl's cell, put on her spare dress and became her beside the sleeping roommate.",
+          "Years before, as a child, she had toured fairs in her father's strongman act, lifting him over her head each night while he called her the strongest girl in the world. One night a boy pointed at the rope holding her father up, which she could not see from beneath, and the whole crowd laughed, because they had all seen it.",
+          "In the prison, in the days before the rain, she asked the girl where she went in the evenings, and the girl said she read in the library. One evening {WITCH_NAME} found her whispering with the others in the recreation room, and on her way out heard the girl say, \"She'll believe anything I tell her,\" and the others laugh.",
+          "They had been planning a party for {WITCH_NAME}'s birthday."
+        ],
+        "epitaph": "In front of the girl who trusted her most, her own face was always enough.",
+        "epithet": "The Strongest Girl in the World",
+        "execution": [
+          "A long painted magician's box rose from the execution stand with her shut inside, her head sticking out of one end and her feet out of the other. A huge steel saw came down onto the middle of the box and cut through it, and through her."
+        ],
+        "magic": {
+          "name": "Most Trusted Face",
+          "text": "She can turn into a perfect double of whoever the person facing her trusts most."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Ruminator",
+  "tag": "ALN-1_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each day at dusk, a girl in a grey scarf, who had the solo cell, fed the birds in the courtyard tree. One afternoon, a girl who grew flowers dug and watered the earth around it. From the upper railing, {WITCH_NAME} and others on their way to watch a film saw the girl in the grey scarf standing in the dark below.",
+          "The next morning she didn't come to breakfast, and a girl found her in the solo cell, hanged by her scarf from the bunk frame. Everyone believed she had hanged herself alone that night.",
+          "At the trial, the girl who grew flowers said that by morning there had not been one footprint in the soft earth where the girl had been seen standing. The figure seen at dusk had not been a girl at all, but a see-through likeness like the one of the dead girl that {WITCH_NAME} had once called up. And {WITCH_NAME} had been at the railing. In truth, when the cells opened that evening, {WITCH_NAME} had gone into the solo cell, strangled the girl with her own scarf and hung her from the bunk frame.",
+          "When {WITCH_NAME} was twelve, her best friend told their class how the two of them had found a fox cub, and {WITCH_NAME} stood up and told the story exactly as it had happened. Her friend said, \"So you think I'm a liar,\" and never sat beside her again, and she never knew why her friend had told it differently.",
+          "Weeks before the death, while she talked with {WITCH_NAME} under the tree at dusk, the girl in the grey scarf took the scarf off, showed her a burn scar on her neck and laughed with her. Later, alone with her, {WITCH_NAME} called up a likeness of her laughing, scarf off, and said, \"This is how you look when you laugh.\" Seeing girls watching from the railing, the girl pulled her scarf tight and said, \"So you wanted them all to see it.\" After that, whenever {WITCH_NAME} asked what she had done wrong, the girl turned away without a word.",
+          "On the evening before the death, {WITCH_NAME} sat, as she did each night, beside a smiling likeness of her old friend and decided to kill the girl in the grey scarf and keep her as she remembered her, laughing."
+        ],
+        "epitaph": "Everyone she kept beside her smiled, and not one of them ever answered.",
+        "epithet": "The Keeper of Remembered Smiles",
+        "execution": [
+          "A giant hourglass rose from the execution stand, with her shut inside its lower bulb. Pale sand began to pour down on her from the bulb above. It rose over her legs and her chest and held her still against the glass. Then it closed over her face and filled the bulb higher than her head."
+        ],
+        "magic": {
+          "name": "Keepsake",
+          "text": "She can call up a see-through likeness of anything she remembers, for anyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

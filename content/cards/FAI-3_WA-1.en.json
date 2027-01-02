@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Wall-of-Anger",
+  "tag": "FAI-3_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a prisoner asked {WITCH_NAME} how she felt, she shook the floor with her Magic until the prisoner's chair slid away.",
+          "One girl put on a play each week for the prisoners in a room of the guest house. She never asked {WITCH_NAME} how she felt, and {WITCH_NAME} helped her hang the curtain, mouthing every line along with the players. So the girl gave her a part, but on the night, {WITCH_NAME} forgot her line, stood silent while some prisoners laughed, and ran out.",
+          "When the prisoners came for the next play, they found the girl dead under a fallen wardrobe, the rope she had been tying to its top still in her hand and her chair on its side beside her. They believed she had pulled the wardrobe over on herself.",
+          "But when a prisoner moved the bed and the table to make room to lift it, she found fresh scratches running back and forth under the feet of both. The bed and the table stood on opposite sides of the room, so the whole floor must have shaken, and the prisoners had only ever seen a floor shake like that under {WITCH_NAME}'s Magic.",
+          "Before the play, {WITCH_NAME} had been with the girl while she tied the rope, and when the girl spoke to her, {WITCH_NAME} shook the floor until the wardrobe fell on the girl, then left before anyone came.",
+          "Years before, when {WITCH_NAME} was ten, her mother, the town's dance teacher, had chosen her to dance alone round the maypole in front of the whole town at the spring festival. She slipped and sat down, and her mother led her off, saying, \"I won't put you up there again.\" After that her mother gave every festival dance to another pupil, saying the town would always remember her daughter falling.",
+          "Up on the chair, the girl had said, \"You hated them looking at you. I've given your part to someone else, and I won't put you up there again.\" She meant only that no one would laugh at {WITCH_NAME} again, and she said it smiling, pulling the knot tight."
+        ],
+        "epitaph": "All she ever wanted was for them to watch her one more time.",
+        "epithet": "The Dancer Who Got One Dance",
+        "execution": [
+          "A painted maypole taller than a person rises from the execution stand, long coloured ribbons hanging from its top. The pole begins to turn, and its ribbons wind round her and bind her against it. With every turn they draw tighter, until they crush her chest against the wood."
+        ],
+        "magic": {
+          "name": "Earthquake",
+          "text": "She can set off an earthquake in the ground all around her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
