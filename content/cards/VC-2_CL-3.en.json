@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Clinger",
+  "copingSub": "CL-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Clinger",
+  "tag": "VC-2_CL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} stayed at one girl's side all day, and that girl, who had once carried climbers' loads up mountains, let her. Afraid of fainting on the steps, {WITCH_NAME} always hugged the porter at the top of the stairs down to the basement and melted into her, so one girl walked down, and at the bottom they came apart again.",
+          "One morning a girl in the cell corridor heard something fall and ran to the stairs. She found {WITCH_NAME} sitting on the steps and the porter dead at the bottom, her neck broken. The prisoners believed {WITCH_NAME} had come out of the porter halfway down and let her fall.",
+          "At the trial, a girl pointed out that {WITCH_NAME} had no bruises from the stairs. Melted together, the two would have fallen as one body, so if only the porter had fallen, {WITCH_NAME} must have come out of her on the stairs. {WITCH_NAME} could have said she had fainted, which would have cleared her and left her to go on alone, but she said nothing, and the court condemned her for splitting the two of them apart.",
+          "Before the prison, she had lit her family's bread oven alone every morning, proud that her body had never once failed her. Then one morning, as she lifted a tray of loaves, she fainted and woke on the bakery floor beside the burned bread, and after that she kept close to someone wherever she went.",
+          "After months of this, on the morning she died, the porter stopped at the top of the stairs and said, \"Your legs have never once failed you here.\" So she walked down beside the porter on her own legs. Halfway down, she fainted, and the porter lunged to catch her and fell to the bottom of the stairs."
+        ],
+        "epitaph": "All she ever wanted was someone to fall with.",
+        "epithet": "The Baker's Daughter Who Never Stood Alone",
+        "execution": [
+          "An iron woman rises from the execution stand, its arms held open and its chest lined with spikes. The guards stand {WITCH_NAME} against the iron chest, facing it. The iron arms close around her in a hug, and she does not melt into it. The arms pull her tight, and the spikes drive in."
+        ],
+        "magic": {
+          "name": "Melding",
+          "text": "She can hug anyone and melt into one body with them, then come apart again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

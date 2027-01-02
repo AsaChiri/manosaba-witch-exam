@@ -29,6 +29,14 @@
         ]
       }
     },
+    "ABN|Caretaker": {
+      "coping": {
+        "auto": "CT-3"
+      },
+      "origin": {
+        "auto": "ABN-1"
+      }
+    },
     "ABN|Catastrophizer": {
       "coping": {
         "auto": "CA-1"
@@ -515,6 +523,7 @@
       "origin": {
         "options": [
           "DEF-1",
+          "DEF-3",
           "DEF-8"
         ]
       }
@@ -843,7 +852,18 @@
         "auto": "TS-2"
       },
       "origin": {
-        "auto": "ED-1"
+        "options": [
+          "ED-1",
+          "ED-4"
+        ]
+      }
+    },
+    "ED|Trickster": {
+      "coping": {
+        "auto": "TR-1"
+      },
+      "origin": {
+        "auto": "ED-2"
       }
     },
     "ED|Wall-of-Anger": {
@@ -1128,6 +1148,14 @@
         ]
       }
     },
+    "MB|Detacher": {
+      "coping": {
+        "auto": "DT-2"
+      },
+      "origin": {
+        "auto": "MB-2"
+      }
+    },
     "MB|Doomer": {
       "coping": {
         "options": [
@@ -1271,7 +1299,10 @@
     },
     "POW|Clinger": {
       "coping": {
-        "auto": "CL-1"
+        "options": [
+          "CL-1",
+          "CL-2"
+        ]
       },
       "origin": {
         "auto": "POW-2"
@@ -1291,6 +1322,14 @@
           "POW-3",
           "POW-4"
         ]
+      }
+    },
+    "POW|Detacher": {
+      "coping": {
+        "auto": "DT-4"
+      },
+      "origin": {
+        "auto": "POW-3"
       }
     },
     "POW|Doomer": {
@@ -1406,6 +1445,7 @@
       "origin": {
         "options": [
           "VC-1",
+          "VC-2",
           "VC-8"
         ]
       }
@@ -1431,10 +1471,16 @@
     },
     "VC|Doomer": {
       "coping": {
-        "auto": "DM-3"
+        "options": [
+          "DM-1",
+          "DM-3"
+        ]
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-2"
+        ]
       }
     },
     "VC|Perfectionist": {
@@ -1526,7 +1572,6 @@
     }
   },
   "redirect": {
-    "ABN|Caretaker": "ABN|Pleaser",
     "ABN|Concealer": "ABN|Avoider",
     "ABN|Performer": "ABN|Fantasist",
     "ABN|Self-Punisher": "ABN|Ruminator",
@@ -1546,7 +1591,6 @@
     "ED|Pleaser": "ED|Caretaker",
     "ED|Ritualist": "ED|Perfectionist",
     "ED|Ruminator": "ED|Doomer",
-    "ED|Trickster": "ED|Avenger",
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Clinger": "FAI|Depender",
     "FAI|Ritualist": "FAI|Perfectionist",
@@ -1554,16 +1598,14 @@
     "FAI|Watcher": "FAI|Catastrophizer",
     "MB|Clinger": "MB|Caretaker",
     "MB|Depender": "MB|Caretaker",
-    "MB|Detacher": "MB|Thrill-Seeker",
     "MB|Fantasist": "MB|Performer",
     "MB|Perfectionist": "MB|Watcher",
     "MB|Ritualist": "MB|Watcher",
     "MB|Ruminator": "MB|Doomer",
-    "MB|Self-Soother": "MB|Thrill-Seeker",
+    "MB|Self-Soother": "MB|Detacher",
     "MB|Sovereign": "MB|Performer",
     "POW|Avenger": "POW|Wall-of-Anger",
     "POW|Concealer": "POW|Avoider",
-    "POW|Detacher": "POW|Self-Soother",
     "POW|Fantasist": "POW|Perfectionist",
     "POW|Performer": "POW|Perfectionist",
     "POW|Ritualist": "POW|Perfectionist",
