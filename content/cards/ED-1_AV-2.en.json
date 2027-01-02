@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Avoider",
+  "tag": "ED-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever girls quarrelled near {WITCH_NAME}, she slid under the door as a shadow into the next room.",
+          "One morning the girl in the solo cell lay dead beside an empty bottle of sleeping drug, and everyone believed she had taken it all.",
+          "At the trial, it came out that the prisoner who had lifted her had seen dried blood in her nose and on the underside of her pillow, so the pillow must have been pressed over her face. Her door had stayed locked, so the killer must have come through the bars, as only a shadow could.",
+          "That night {WITCH_NAME} had slid between those bars and risen in the solo cell. \"I'm sick. Sit with me,\" she said. Half asleep from the drug, the girl turned to the wall, and {WITCH_NAME} pressed the pillow over her face until the girl lay still, then put it back and slid away.",
+          "Long before the prison, when she was hurt or sick she tugged at her nursemaid's sleeve, and the nursemaid kept writing letters, never looking up. After that, she hid under her bed whenever she was hurt.",
+          "In the prison, the girl, who had raised her younger sisters, always followed {WITCH_NAME}'s shadow and sat talking to it until it stood up.",
+          "That last week {WITCH_NAME} fell sick, and three times at the girl's door she said, \"Come sit with me.\" The girl lay facing the wall, silent.",
+          "That week the girl had found a dark mark on her wrist. Afraid she was turning into a witch, she let no one near her and lay with her sleeve pulled over it."
+        ],
+        "epitaph": "The girl who always came looking for her was hiding too that week.",
+        "epithet": "The Shadow Who Asked Only Once",
+        "execution": [
+          "A ring of tall iron lamps rises around the post she is strapped to. They blaze at once and leave her no shadow. She tries to become a shadow but stays herself. The lamps bend in until their flames touch her dress, and the fire climbs to her face."
+        ],
+        "magic": {
+          "name": "Shadow Slip",
+          "text": "She can melt into a shadow, slide anywhere, and rise as herself again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

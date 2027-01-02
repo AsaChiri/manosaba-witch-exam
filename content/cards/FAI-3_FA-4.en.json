@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Fantasist",
+  "copingSub": "FA-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Fantasist",
+  "tag": "FAI-3_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME} lost at anything, she laughed and said it was one more step toward winning. Once, a heavy metal shield fell on her as she was taking it down from the lounge wall, and the other prisoners watched her make it rise and hang itself back up.",
+          "A circus rope-walker's daughter walked along the top of the upper railing every evening, and the others often told her she would fall one day. Then one evening a prisoner found her dead on the courtyard path below it, and everyone believed she had slipped off while walking alone.",
+          "At the trial, a prisoner said she had found flakes of paint in the dead girl's hair. Another found the railing's paint cracked all the way round the iron in two places above that spot. Paint only cracks like that where iron has bent and been straightened, and a girl slipping off can't bend an iron railing. So someone had told the railing to move, and the only girl they had ever seen make something move just by telling it to was {WITCH_NAME}.",
+          "That evening the railing had bent outward when she told it to, thrown the rope-walker's daughter into the courtyard, and then straightened again.",
+          "Long before the prison, her aunt, who kept a riding stable, had raised her. At her first jumping show, with the whole town watching, her horse refused the first fence and threw her. \"Some girls have no seat for it,\" her aunt said, and never let her ride in a show again.",
+          "In the prison she kept asking the rope-walker's daughter to teach her to walk the railing. One evening, with the second-floor hall empty, the rope-walker's daughter helped her up onto the railing. {WITCH_NAME} froze and slipped toward the courtyard, and the rope-walker's daughter pulled her back.",
+          "\"You're not made for heights, and I'm never taking you up there again,\" she said, and climbed up to walk it herself.",
+          "In a rage, {WITCH_NAME} told the railing to throw her off."
+        ],
+        "epitaph": "She could make a fall obey her, but she could never make anyone let her try again.",
+        "epithet": "The Rider Owed a Second Try",
+        "execution": [
+          "A show-jumping fence taller than a person rises from the execution stand, its heavy top pole resting high on two iron cups. {WITCH_NAME} lies on her back at its foot, leather straps holding her wrists to its two posts. She orders the fence to stop, and it does not obey. The top pole rolls off its cups and drops across her throat."
+        ],
+        "magic": {
+          "name": "Spoils of Defeat",
+          "text": "Anything that gets the better of her has to obey her from then on."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

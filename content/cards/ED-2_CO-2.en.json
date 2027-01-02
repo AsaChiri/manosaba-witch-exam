@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Concealer",
+  "tag": "ED-2_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, a girl in the lounge saw {WITCH_NAME} at the shower room doorway, calling in to the girl from the next cell, \"Don't lean in so far!\" and then \"Leave it!\" Moments later {WITCH_NAME} ran into the lounge crying, \"She fell down the garbage chute! I couldn't reach her in time!\" The girls found the girl from the next cell dead in the incinerator, her ribbon beside her. They believed she had leaned into the chute after the ribbon and fallen while {WITCH_NAME} warned her from the doorway.",
+          "At the trial, a girl shone her phone light down the chute and found the words \"to ask\" hanging an arm's length inside it. So {WITCH_NAME} had spoken with her head in the chute. She had been there when the girl from the next cell fell, and her warnings from the doorway were only for show.",
+          "That evening, she had taken the ribbon from beside the basin and dropped it into the chute, where it caught just inside. When the girl from the next cell leaned in to reach it, {WITCH_NAME} pushed her down the chute. Then she put her head into the chute, said, \"I only wanted you to ask,\" and swept her hand through the dark to clear the words.",
+          "Long before, when {WITCH_NAME} was eleven, she had waited up to tell her grandmother, the jeweller who raised her, something she had kept to herself for weeks. Her grandmother fastened a small gold chain around her neck, sent her up to bed, and never asked what she had wanted to say.",
+          "In the prison, whenever anyone asked how she was, she answered, \"I'm fine,\" and swept the words from the air. Only the girl from the next cell, who wore a ribbon from her mother in her hair, read them and asked, \"And really?\" One night, a few days before the death, just as {WITCH_NAME} at last began to answer, the girl tied the ribbon around {WITCH_NAME}'s wrist, said, \"Keep this tonight,\" and hurried into her own cell as the cells were being locked. The next morning, {WITCH_NAME} gave the ribbon back with her usual \"I'm fine.\" Glad it had helped, the girl from the next cell tied it back in her hair without asking."
+        ],
+        "epitaph": "Everything she said stayed in the air to be read, except the one thing she waited to be asked.",
+        "epithet": "Always Fine",
+        "execution": [
+          "A jeweller's workbench as tall as a house rises in the trial court, with a velvet necklace stand at its edge. The guards set {WITCH_NAME} on her knees with her neck in the curve of the stand. A pair of giant hands comes down from above the bench and fastens a heavy gold chain around her neck. The hands turn a small key in the clasp, and the chain draws tighter with each turn. She opens her mouth to speak, and no words appear in the air. The key keeps turning until the chain closes on her throat."
+        ],
+        "magic": {
+          "name": "Words in the Air",
+          "text": "Everything she says out loud hangs in the air as writing that anyone can read."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

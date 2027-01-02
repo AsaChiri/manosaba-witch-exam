@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Doomer",
+  "copingSub": "DM-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Doomer",
+  "tag": "DEF-8_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} hid her cheek under a scarf and watched the girls dance in the lounge every evening. Once, a girl who had laughed at the scarf stopped mid-step, walked over to her and asked her to dance, then couldn't say why she'd done it.",
+          "A girl who had once been a tightrope walker often walked along the rim of the courtyard fountain at dusk. One evening {WITCH_NAME}'s scarf slipped while she danced, two girls stared at her cheek, and she ran out of the lounge.",
+          "Two mornings later, a girl found the rope walker face down in the fountain with a cut on her head, and her phone was standing on the lounge mantel. Everyone believed she had walked the rim alone after dark, slipped, struck her head on the stone and drowned.",
+          "At the trial, a girl played the last video on that phone. The rope walker was dancing alone in the lounge when she stopped mid-turn, walked out toward the courtyard with her hand held out and said, \"Come and dance with me.\" The girl who had laughed had gone to {WITCH_NAME} the same way. The rope walker had never gone out to walk the rim.",
+          "The evening before the rope walker was found, {WITCH_NAME} had waited in the dark courtyard and made the rope walker come out and ask her to dance. {WITCH_NAME} danced her over to the fountain, pushed her so that her head hit the rim, and held her face under the water until she drowned.",
+          "Back when {WITCH_NAME} was eleven, she had asked her father at the village dance if she could join the ring of girls. He looked at the lump on her right cheek and said, \"Not with that face.\" She watched from beside him, and she never asked to join anyone again.",
+          "In the prison, the rope walker, who noticed that {WITCH_NAME} always sat alone, asked her to dance every evening, and {WITCH_NAME} never once used her Magic on her. The evening after the scarf slipped, {WITCH_NAME} went to her and asked, for the first time, if she could dance with her.",
+          "\"Not tonight. They would all stare at your face,\" the rope walker said softly, stepping between her and the two girls who had stared."
+        ],
+        "epitaph": "She could make anyone ask her to join them, but never trusted the one girl who asked on her own.",
+        "epithet": "The Uninvited",
+        "execution": [
+          "A ring of iron girls rises around her, each one holding out an open iron hand. They begin to circle her, faster and faster, and every hand strikes her as it passes, again and again, until she falls in the middle of the ring."
+        ],
+        "magic": {
+          "name": "Come Along",
+          "text": "She can make anyone walk up to her and ask her to join them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

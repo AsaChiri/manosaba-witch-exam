@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Depender",
+  "copingSub": "DP-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-1",
+  "style": "Depender",
+  "tag": "VC-1_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, {WITCH_NAME} made her blue-beaded hairpin a charm. Once, when she said she couldn't reach a library book, her roommate climbed a ladder for it, fell, and landed unhurt in front of other prisoners just as her own hairpin snapped; {WITCH_NAME} had made it a charm.",
+          "One evening, prisoners in the entrance hall saw the roommate go upstairs alone, as she did every evening, and then heard screams from a film on the second floor, but no one came down. Later, a girl who went up for the film found the roommate dead under a tall cabinet of film reels in the recreation room, and found no one else on the second floor. Everyone believed the cabinet had fallen by accident.",
+          "At the trial, a prisoner held up a blue bead that had broken off a hairpin and had been found in the fountain below the upper railing. Only {WITCH_NAME} wore blue-beaded hairpins, and her charms snapped only when they spared someone harm.",
+          "She had gone up before the others, and during the film, while the roommate knelt at the cabinet, she pushed it over onto her. Then she jumped from the upper railing into the dark courtyard, landed unhurt and picked up her snapped hairpin.",
+          "Years earlier, at ten, she had fallen into a dry well while herding goats alone and called for help for two days before anyone heard. Ever since, whenever something was hard, she would say she couldn't until someone did it for her.",
+          "After the fall from the ladder, the roommate told her, \"I won't come anymore when you say you can't.\" Some days later, a heavy metal shield fell from the lounge wall and missed her as her hairpin snapped. Shaking on the floor, she phoned the roommate and said only, \"I can't get up. Please come.\"",
+          "The roommate was the eldest of seven and had taught each of her brothers and sisters to do things alone. She answered, \"You can get up by yourself,\" and did not come."
+        ],
+        "epitaph": "The one time she truly couldn't, no charm could bring anyone to her.",
+        "epithet": "The Voice That Always Said \"I Can't\"",
+        "execution": [
+          "A huge crossbow rises from the execution stand, aimed at a post where she stands chained, a single hairpin in her hair. She makes it a charm. The crossbow fires, the bolt flies wide, and the hairpin snaps. \"I can't move. Please, someone come,\" she cries, and no one comes. Slowly the crossbow's string draws back again, and a second bolt goes into her chest."
+        ],
+        "magic": {
+          "name": "Stand-In Charm",
+          "text": "She can make any object a charm that breaks to take its holder's next bad luck."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

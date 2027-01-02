@@ -25,7 +25,8 @@
       "origin": {
         "options": [
           "ABN-1",
-          "ABN-6"
+          "ABN-6",
+          "ABN-10"
         ]
       }
     },
@@ -178,7 +179,8 @@
       "coping": {
         "options": [
           "SS-2",
-          "SS-3"
+          "SS-3",
+          "SS-4"
         ]
       },
       "origin": {
@@ -267,6 +269,7 @@
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-2",
           "ALN-5",
           "ALN-6",
           "ALN-7",
@@ -345,7 +348,10 @@
         "auto": "RU-1"
       },
       "origin": {
-        "auto": "ALN-1"
+        "options": [
+          "ALN-1",
+          "ALN-10"
+        ]
       }
     },
     "ALN|Self-Punisher": {
@@ -507,10 +513,17 @@
     },
     "DEF|Doomer": {
       "coping": {
-        "auto": "DM-1"
+        "options": [
+          "DM-1",
+          "DM-3"
+        ]
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-1",
+          "DEF-3",
+          "DEF-8"
+        ]
       }
     },
     "DEF|Fantasist": {
@@ -551,6 +564,7 @@
       },
       "origin": {
         "options": [
+          "DEF-1",
           "DEF-3",
           "DEF-7",
           "DEF-8"
@@ -616,7 +630,10 @@
         "auto": "SS-1"
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-3",
+          "DEF-4"
+        ]
       }
     },
     "DEF|Sovereign": {
@@ -662,7 +679,10 @@
     },
     "ED|Avoider": {
       "coping": {
-        "auto": "AV-1"
+        "options": [
+          "AV-1",
+          "AV-2"
+        ]
       },
       "origin": {
         "options": [
@@ -701,6 +721,7 @@
       "origin": {
         "options": [
           "ED-1",
+          "ED-2",
           "ED-4",
           "ED-6"
         ]
@@ -964,7 +985,10 @@
     },
     "FAI|Fantasist": {
       "coping": {
-        "auto": "FA-1"
+        "options": [
+          "FA-1",
+          "FA-4"
+        ]
       },
       "origin": {
         "options": [
@@ -985,6 +1009,7 @@
         "options": [
           "FAI-1",
           "FAI-3",
+          "FAI-4",
           "FAI-5"
         ]
       }
@@ -1164,7 +1189,10 @@
         ]
       },
       "origin": {
-        "auto": "MB-2"
+        "options": [
+          "MB-1",
+          "MB-2"
+        ]
       }
     },
     "MB|Performer": {
@@ -1320,7 +1348,8 @@
           "POW-1",
           "POW-2",
           "POW-3",
-          "POW-4"
+          "POW-4",
+          "POW-7"
         ]
       }
     },
@@ -1452,7 +1481,10 @@
     },
     "VC|Depender": {
       "coping": {
-        "auto": "DP-2"
+        "options": [
+          "DP-2",
+          "DP-3"
+        ]
       },
       "origin": {
         "auto": "VC-1"
@@ -1556,7 +1588,10 @@
     },
     "VC|Thrill-Seeker": {
       "coping": {
-        "auto": "TS-3"
+        "options": [
+          "TS-2",
+          "TS-3"
+        ]
       },
       "origin": {
         "auto": "VC-1"

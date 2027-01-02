@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Ruminator",
+  "tag": "ALN-10_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} shared a cell with a girl who held her hand on the stairs and at every meal. At dinner one day her roommate choked on an apple, and even after a prisoner knocked it out of her throat, she lay still and wasn't breathing. {WITCH_NAME} took her hand and brought her back to life, and her roommate drew breath and opened her eyes.",
+          "Weeks later, her roommate went to the lake one evening and wasn't in the cell when it was locked for the night. In the morning the prisoners found her drowned in the shallows and carried her to a bed in the medical room. One of them asked {WITCH_NAME} to wake her the way she had at dinner, but {WITCH_NAME} said her Magic could only wake a girl who had fainted. She asked to stay alone with her roommate, and the others left the room. They believed the girl had slipped into the lake in the night and been dead ever since.",
+          "When the prisoners came back to lay her out, one of them lifted her head and found small holes where teeth had bitten through the pillowcase beneath it. The girl had lain all night in the lake, so she was already dead when they put her on that pillow, and the dead don't bite. She had come back to life on that bed. Everyone had seen {WITCH_NAME}'s Magic make a still girl breathe again, and {WITCH_NAME} had been alone with her.",
+          "{WITCH_NAME} had pressed the pillow over her roommate's face until the girl stopped moving, then put it back under her head.",
+          "Years before, when she was small, her father liked to have his children lay their broad hands beside his on the table for guests to see. When she laid her narrow hand among them, he pushed it back and said, \"Not that one. She takes after none of us.\"",
+          "That morning in the medical room, she had taken her roommate's hand and brought her back. Her roommate coughed up lake water, pulled her hand away, and said, \"What are you? You are not like us.\""
+        ],
+        "epitaph": "She could call anyone back from death, but no hand would stay in hers.",
+        "epithet": "The Narrow Hand at the Table",
+        "execution": [
+          "A great clock face rises upright, and she is strapped across its top with her neck over the twelve. Its long iron hand, sharp along one edge, begins to sweep around the face. The hand comes round toward the twelve, and its sharp edge passes across her neck."
+        ],
+        "magic": {
+          "name": "Second Breath",
+          "text": "She can bring the dead back to life, so they breathe and wake again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Avoider",
+  "copingSub": "AV-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Avoider",
+  "tag": "ABN-10_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} played pool with another girl in the recreation room, and when a game went against her, the other prisoners often watched her rewind it with her Magic until the balls sat racked again.",
+          "One morning, a prisoner went out to the flower field and found {WITCH_NAME}'s pool partner dead there, her head resting on a bloody stone. Only the dead girl's footprints crossed the ground, still wet from rain, and none led back, so the prisoners believed she had slipped and hit her head by herself.",
+          "Before the trial, a prisoner looked closer at those footprints and found the print of a smaller shoe at the bottom of some of them, and the smaller prints matched {WITCH_NAME}'s shoes.",
+          "The evening before, she had followed her partner out, stepping only in her partner's footprints. In the flower field she struck her partner's head with a stone and left her lying with her head on it. Then she rewound her own walk and stood again where she had set out, so no prints of hers came back.",
+          "Long before the prison, her brother had made up a story for her, telling a little more each night. Each night he said he would go on tomorrow, until he stopped saying it, and he never told her the story was over.",
+          "Weeks before the death, her partner began playing fewer games each evening and then walking alone to the flower field with a notebook, and {WITCH_NAME} never asked why. Once, as her partner left, she rewound the walk, and her partner, back where she had started, laughed and went out again. Then, on that last evening after the rain, her partner told her not to wait for her in the evenings any more, and {WITCH_NAME} decided to kill her that night, so that this time it would end all at once and not a little at a time.",
+          "In that notebook, her partner had been secretly writing an ending to her brother's story, which {WITCH_NAME} had once told her, so that she could give it to {WITCH_NAME}."
+        ],
+        "epitaph": "Her story had an ending after all; she never got to read it.",
+        "epithet": "The Sister Who Started Every Game Over",
+        "execution": [
+          "A huge pool table rises from the execution stand, with {WITCH_NAME} tied down at its far end. A white ball as tall as a girl strikes the racked balls, and they roll down the table into her. The balls roll back into their rack by themselves, and the white ball strikes them again, harder. At last the black ball rolls the whole length of the table and pins her head against the end rail, and this time nothing rolls back."
+        ],
+        "magic": {
+          "name": "Once More from the Start",
+          "text": "She can rewind anything already under way back to the moment it began."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

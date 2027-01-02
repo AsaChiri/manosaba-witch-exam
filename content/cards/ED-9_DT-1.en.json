@@ -1,0 +1,35 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Detacher",
+  "tag": "ED-9_DT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate, a roofer's daughter who had tied the safety ropes on her father's roofs, climbed the tallest tree in the forest every evening and came down after sunset.",
+          "Once, at the pool table, {WITCH_NAME} turned her Magic on a girl, who then missed every shot until {WITCH_NAME} held the cue with her.",
+          "One morning, prisoners found the roommate dead at the foot of the tallest tree, and they believed she had slipped while climbing down in the dark.",
+          "At the trial, a girl said she had seen the roommate's scarf hanging over a branch near the top, tied in knot after knot and fastened to nothing. A roofer's daughter wouldn't tie knots that held nothing, so the roommate must have tried again and again to tie it to the branch and failed, like the girl at the pool table under {WITCH_NAME}'s Magic.",
+          "The evening before the roommate was found, {WITCH_NAME} had followed her to the tree. When her roommate reached the top at sunset, {WITCH_NAME} turned her Magic on her so she couldn't get down without help. Then {WITCH_NAME} stood still at the foot of the tree and kept her Magic on her roommate until she fell, and walked back in the dark.",
+          "Long before, as a child, {WITCH_NAME} had carried her baby brother on her back all day, and her mother smiled at her each evening when she brought him home. From the day he first walked by himself, her mother no longer looked up when she came in.",
+          "In the prison, every evening her roommate had brought {WITCH_NAME} clothes with torn sleeves and sat talking with her while {WITCH_NAME} sewed. One night the roommate woke and saw {WITCH_NAME}, her fingers bleeding from the needle, mending the roommate's coat. The roommate told her to stop and began mending her own clothes. After that, she sat on her own bunk in the evenings and didn't look up at {WITCH_NAME}.",
+          "That last evening, from the top of the tree, her roommate called down, \"Don't climb up, it's too high for you. I'll get down by myself.\""
+        ],
+        "epitaph": "She was loved without being needed, and never knew it.",
+        "epithet": "The Sister Who Lived to Be Needed",
+        "execution": [
+          "A tall wooden frame with a chute at the top rose from the execution stand, and beneath it a wide cloth sling was strapped onto {WITCH_NAME}'s back. Heavy iron weights dropped from the chute into the sling, one after another. She stood straight and silent as it filled. The full sling bent her down onto her knees, then pressed her flat against the floor."
+        ],
+        "magic": {
+          "name": "Only With Me",
+          "text": "She can make anyone fail at whatever they try until she helps them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

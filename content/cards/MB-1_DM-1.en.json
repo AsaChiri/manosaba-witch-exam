@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Doomer",
+  "copingSub": "DM-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-1",
+  "style": "Doomer",
+  "tag": "MB-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every day {WITCH_NAME} wore a sleeve mended with red thread. Before she asked a girl for anything, the answer glowed above that girl's head, and whenever it said no, {WITCH_NAME} walked away without asking.",
+          "One evening at dinner, as a girl who loved to sew rose to leave, a glowing \"no\" appeared over her head in front of everyone, and {WITCH_NAME} stayed in her seat.",
+          "The next morning a girl found the sewing girl dead at the foot of the stairs to the second floor, her sewing scattered on the steps. Everyone believed she had fallen on her own, since {WITCH_NAME} never went near a girl after a \"no.\"",
+          "At the trial, a girl pointed to a few red stitches caught in the dead girl's fingers, and to a gap in the red mend on {WITCH_NAME}'s sleeve, the only sleeve mended that way.",
+          "After dinner {WITCH_NAME} had waited in the second-floor hall. When the girl came up, {WITCH_NAME} pushed her down the stairs, and as the girl fell, she tore those stitches away. {WITCH_NAME} had shown the \"no\" at dinner only so everyone would think she had stayed away.",
+          "Long before, as a child, she was sent from an orphanage to one family after another, and each sent her back within months. In the last house, the mother braided {WITCH_NAME}'s hair every morning and called her \"my girl,\" until one evening she told {WITCH_NAME} not to sit with her that night and drove her back the next morning.",
+          "In the prison, the sewing girl mended a tear in {WITCH_NAME}'s sleeve with red thread, and after that had {WITCH_NAME} over to sit in her cell every evening while she sewed. One evening, as {WITCH_NAME} was about to ask if she could come again the next night, a glowing \"no\" appeared above the girl's head, and {WITCH_NAME} decided to kill her.",
+          "But the girl had only wanted to keep a secret: every evening after that she sewed alone in the library, and the sewing scattered on the steps was a dress for {WITCH_NAME}, its cuffs stitched in red."
+        ],
+        "epitaph": "She never asked, so no one ever got to tell her yes.",
+        "epithet": "The Orphan Always Sent Back",
+        "execution": [
+          "A tall iron frame rose from the execution stand with {WITCH_NAME} strapped upright inside it. High above her head, a heavy iron sign hung from a chain, glowing from within with the word \"yes.\" Then the chain was released, and the yes came straight down on her at last."
+        ],
+        "magic": {
+          "name": "Answer Before Asking",
+          "text": "Before she asks anyone something, their yes or no glows above their head for all to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Doomer",
+  "copingSub": "DM-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Doomer",
+  "tag": "DEF-1_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} was always cheerful, and with her Magic she named face-down cards for the other girls.",
+          "One evening, the girls watched a horror film in the recreation room, and she sat at the back as it began. Rather than talk over it, they joked in their phone chat, and her joke about each fright came the moment it happened. At one fright, a girl in the front row turned and filmed the whole room behind her. When the lights came on, {WITCH_NAME} was in her seat.",
+          "Then a girl found {WITCH_NAME}'s roommate in the shower room, strangled with a towel. {WITCH_NAME}'s jokes had kept coming all through the film, so no one doubted she had been there.",
+          "At the trial, the girl from the front row played her recording, and {WITCH_NAME} was nowhere in it. Yet her joke about that fright had come at the same moment. She had known about it without seeing the screen, the way she knew face-down cards, so her jokes proved nothing about where she had been. She had slipped out in the dark, strangled her roommate in the shower room, and sent each joke by guessing with her Magic what the film was showing.",
+          "Years before, when she was eleven, she had thrown a tantrum and then heard her mother tell a friend, \"I love her when she's sweet. Otherwise I can hardly stand her.\"",
+          "In the prison, her roommate became her closest friend. One night a few days before the film, {WITCH_NAME} cried and shouted at her over nothing. The next morning, rather than wait to learn what her roommate thought of her, she used her Magic to guess what her roommate had written: \"I want my cheerful friend back.\"",
+          "Her roommate had once nursed her own sick mother. On the night of the shouting, while {WITCH_NAME} slept, her roommate had looked over {WITCH_NAME}'s arms for signs of turning into a witch, then written those words in her notebook."
+        ],
+        "epitaph": "She could guess every word her friend wrote, but never what the words meant.",
+        "epithet": "The Sweet Face She Wore",
+        "execution": [
+          "A round wooden target rises from the execution stand and starts to spin, with {WITCH_NAME} strapped across it and an iron arm beside it holding a stack of knives. Before each throw, she guesses where the knife will land. The arm throws them one by one, and each one sticks in the wood beside her arms and legs, until the last knife sticks in her chest."
+        ],
+        "magic": {
+          "name": "Perfect Guess",
+          "text": "She can guess anything she doesn't know, and her guess is always right."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
