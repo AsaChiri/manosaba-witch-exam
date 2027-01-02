@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Fantasist",
+  "copingSub": "FA-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Fantasist",
+  "tag": "DEF-3_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} played pool with another girl, both of them chalking their cues, and the other girl, who owned up to every foul, nearly always won. Once in the courtyard the other girl pushed her over in play, and {WITCH_NAME} bounced up as high as the upper railing for a laugh.",
+          "Later a thrown cushion knocked the shield that hung in the lounge crooked on its hook, high above the sofa where the other girl napped after dinner.",
+          "One evening a girl came in and found the other girl dead on that sofa under the shield, with the hook above bare, and everyone believed the shield had slipped.",
+          "At the trial, a girl turned the shield over and found cue chalk inside the loop of its strap, a spot that only fingers lifting it off the hook would touch. A chalked hand had taken it down from where no girl could reach, and only {WITCH_NAME} could spring that high, as everyone had seen in the courtyard.",
+          "On the evening of the death, after playing pool alone, {WITCH_NAME} had come into the lounge, where the other girl was dozing alone. Beneath the shield she had knocked her own feet out from under her with her cue, bounced up and lifted the strap off the hook, and the shield had fallen on the sleeping girl's head.",
+          "It all went back to when she was nine. When a pupil in her father's wrestling class threw her, she said she hoped the girl's arm would break. Her father stopped the bout and tied her hands in front of his pupils, saying, \"Hands that wish for a break can't be trusted.\" After that she laughed off every throw and wrote her unkind wishes only in a notebook.",
+          "In the prison, the other girl told her, \"You're the only girl who laughs when she loses.\" Then, while checking the score in that notebook, the other girl read a wish that her own hands would break, put down her cue and said, \"I can't play with someone who wishes that on me.\"",
+          "On the morning of the death, a girl at breakfast asked the two why they had stopped playing, and the other girl said only, \"I'll tell you another time.\""
+        ],
+        "epitaph": "Every fall lifted her higher, but one unkind wish was the fall she could never rise from.",
+        "epithet": "The Good Loser",
+        "execution": [
+          "A wrestling ring rose in the trial court, an iron wrestler standing in it under a roof of iron spikes. The wrestler threw her down onto the mat, and she bounced up laughing, higher than she had stood. It threw her again and again, harder each time, and each time she rose higher, until the last throw sent her straight up into the spikes."
+        ],
+        "magic": {
+          "name": "Rebound",
+          "text": "Whenever something knocks her down, she bounces back up, higher than she stood."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

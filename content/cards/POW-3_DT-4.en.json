@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Detacher",
+  "copingSub": "DT-4",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Detacher",
+  "tag": "POW-3_DT-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon one girl swam in the lake, and at every meal {WITCH_NAME} pushed her own plate across to her, going weeks without eating.",
+          "One afternoon a prisoner on the shore watched the girl swim for a long time, alone in the water, until she threw up her arms, went under and did not come up. The prisoner ran for help, and the girls who came pulled the girl out dead, her right hand clenched shut. They all took it for an accident.",
+          "At the trial, a prisoner pried that hand open and found a torn strip of bandage inside. It had been torn from someone's bandaged hand under the water, yet the prisoner on the shore had seen no one else there the whole time. So someone had stayed down without once coming up for air, and the one prisoner known to need no food at all was {WITCH_NAME}, whose hand was bandaged.",
+          "Before the girl came to swim that day, {WITCH_NAME} had walked into the lake and waited on the bottom, needing no air. She grabbed the girl's ankle with her bandaged hand, pulled her under and held her there until she stopped moving. After the girls carried the body away, she walked out of the lake, threw the soaked bandage away and wrapped her hand again by herself.",
+          "It began when {WITCH_NAME} was thirteen and went alone to the market for the first time to sell her family's eggs. Her father followed her, told her she was selling them wrong, and sold the rest himself while she stood beside him.",
+          "In the prison, the girl she fed told her, \"You're the only girl here who needs no one.\" Later {WITCH_NAME} cut her palm and didn't notice until the girl saw the blood, and then {WITCH_NAME} wrapped the cut loosely herself. The girl unwrapped it, said, \"You did it wrong. It'll go bad,\" and wrapped it again herself. When {WITCH_NAME} pulled her hand away, the girl took it back. \"I'll wrap it every morning from now on.\""
+        ],
+        "epitaph": "All she ever wanted was to get it wrong by herself.",
+        "epithet": "Needing No One",
+        "execution": [
+          "A tall iron spool wound with white bandage rises in front of {WITCH_NAME}. Iron cuffs close around her ankles and hold her upright. The end of the bandage is fixed at her ankles, and the spool begins to circle her, wrapping her from the feet up. The bandage passes over her mouth and nose, and she goes on standing, needing no air. The spool circles faster, pulling each turn tighter, until the white shape is narrower than a girl."
+        ],
+        "magic": {
+          "name": "Wanting Nothing",
+          "text": "Her body needs nothing at all, not food, not water, not even air, and she stays well."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

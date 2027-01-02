@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Caretaker",
+  "copingSub": "CT-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Caretaker",
+  "tag": "ABN-1_CT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The other girls in the prison gave her their things to keep, and they watched each one sink into her palm and come back out whenever they asked for it. Her roommate drew every day, and she left her sketchbook with {WITCH_NAME} too.",
+          "Then one day the roommate took the sketchbook back, and from then on she drew alone in the guest house every afternoon.",
+          "One afternoon, a prisoner found the roommate dead at the foot of the stairs down to the cells, with blood on the edge of the bottom step under her head and no sketchbook beside her. Everyone believed she had fallen down the stairs and left her sketchbook in the guest house.",
+          "But the girl who went there to fetch it found fresh blood in a crack in the floor, and the floor all around it clean and dry. Wiping up blood leaves a smear or damp wood, so the rest of the blood had been lifted away whole, and the roommate had bled there, not on the stairs. Only {WITCH_NAME} could take things in by touch and bring them out somewhere else.",
+          "On the afternoon of the death, she had carried a stone from the lake shore to the guest house inside her palm. She brought it out, struck her roommate on the head with it, and then took the stone, the blood on the floor, the body and the sketchbook into herself. At the foot of the empty stairs, she brought the body out and poured the blood from her palm onto the bottom step under its head.",
+          "Long before the prison, when she was a child, she had lived in a tollhouse on a bridge, and every evening a miller's daughter crossed it to play cards with her. One evening the miller's daughter walked straight past, and after that she only waved at the window and never said why.",
+          "So when her roommate took back the sketchbook, {WITCH_NAME} asked her why, and the roommate said, \"It's nothing.\" {WITCH_NAME} decided to kill her while she was still hers, and to keep the sketchbook.",
+          "All those afternoons in the guest house, her roommate had sat drawing {WITCH_NAME}'s face as a gift for her."
+        ],
+        "epitaph": "She held on to everything, and never looked inside the one gift meant for her.",
+        "epithet": "The Keeper at the Tollhouse Window",
+        "execution": [
+          "A giant iron sketchbook rises open from the execution stand. She lies chained across its right-hand page. One by one, heavy iron pages swing over from the left and fall flat onto her. Finally, the iron cover swings over and shuts the book."
+        ],
+        "magic": {
+          "name": "Keeping Palm",
+          "text": "She can pull anything she touches into her body and bring it back out."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

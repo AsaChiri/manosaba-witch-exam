@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Avoider",
+  "tag": "FAI-5_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "On her first evening, {WITCH_NAME} beat every girl at pool in the recreation room. After that, one girl called her the best player in the prison and sat with her at every meal. When that girl's cue tip split, {WITCH_NAME} touched it, and everyone watched it become as good as new. Every evening the girl asked her for a game, and every evening {WITCH_NAME} said, \"Tomorrow.\"",
+          "One evening another girl challenged her in front of everyone, and the girl who sat with her at every meal begged her to accept, so {WITCH_NAME} played and lost.",
+          "Soon after, her friend tore the skirt of her dress at the front and said she'd run down to her cell to change. Not long after, a girl on her way down to the basement found her dead at the foot of the stairs, and the prisoners believed she had fallen while hurrying down.",
+          "At the trial, the girls who had seen the torn skirt noticed that its front was whole. A fall does not mend a skirt, and her friend had never reached her cell to change, so the dress had been made as good as new, which only {WITCH_NAME} had been seen to do.",
+          "On the evening her friend died, {WITCH_NAME} came up behind her at the top of the stairs down to the basement and pushed her in the back with hands still blue from cue chalk. Her friend fell to the bottom and lay face down, and {WITCH_NAME} made the dress as good as new, which took the blue handprints off its back.",
+          "Years before she came to the prison, when she was a little girl, {WITCH_NAME} played the piano better than grown-up pianists, and her uncle paid for her lessons and brought his friends to hear her. When she no longer played any better than the other pupils, he stopped paying and told her mother the lessons would be wasted on her now.",
+          "On the evening she lost at pool, her friend turned to the winner and asked whether the two of them could play every evening from then on. {WITCH_NAME} put down her cue and walked out of the room."
+        ],
+        "epitaph": "She could make anything new again, except the evening she was the best.",
+        "epithet": "The Champion of One Evening",
+        "execution": [
+          "A long iron pool table rises from the execution stand, a heavy iron ball resting at one end. She is held by iron cuffs inside the pocket at the far end, only her head above its edge. An iron cue swings down and strikes the ball, which rolls the length of the table and drops into the pocket onto her head."
+        ],
+        "magic": {
+          "name": "Good as New",
+          "text": "She can touch anything worn or broken and make it as good as new."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
