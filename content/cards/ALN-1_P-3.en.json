@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Performer",
+  "tag": "ALN-1_P-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} acted out storms, animals and the other girls, and by her Magic everyone watching saw them as if they were really there. A girl who had never seen a play before she came to the prison clapped loudest at every show, stayed afterward to talk, and became her friend.",
+          "One evening, girls in the entrance hall saw the two of them go out toward the guest house. {WITCH_NAME} came back alone, saying, \"She's still out by the guest house,\" and then a hard rain fell for an hour. After it stopped, girls at the entrance hall doors saw the friend wave from beside the guest house and walk round behind it. The next morning, two girls found her dead by its stone step, with a wound on her head.",
+          "At the trial, a girl who had helped carry her back said, \"The ground under her was dry,\" though the rain had soaked everything around it. So the friend had lain there since before the rain, and the girl seen waving was not her. Only {WITCH_NAME}'s Magic had ever made the girls see one girl as another.",
+          "Before the rain, behind the guest house, she had shoved her friend, who fell back, struck her head on the step and died. Once the rain had passed, she slipped out through the medical room's outside door and acted out her friend for the girls at the doors.",
+          "Years before, when she was ten, a throat operation had left her unable to speak for a month. When she showed with her hands how glad she was that her mother had come, her mother took it for pain and ran for a nurse, and every visit went the same way. She never understood what her mother saw when watching her. From then on she told no one about herself and acted things out so well that people stopped guessing at what she meant and clapped instead.",
+          "That evening behind the guest house, wanting her friend to know what had happened to her, she acted out herself at ten, signing to her mother from a hospital bed. Her friend clapped and said, \"That's your saddest one yet! Who made it up?\""
+        ],
+        "epitaph": "All she wanted was for one person to stop clapping and understand her.",
+        "epithet": "The Actress Who Was Only Ever Applauded",
+        "execution": [
+          "A small round wooden stage rose from the execution stand, a bright spotlight shining down on its middle. She stepped into the light and bowed, as she had after every show. A trapdoor beneath her feet dropped open, and she fell through onto a bed of upright iron spikes under the stage. Above, the spotlight went on shining on the empty boards."
+        ],
+        "magic": {
+          "name": "Mime Made Real",
+          "text": "Whatever she acts out, everyone watching sees as if it were really there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

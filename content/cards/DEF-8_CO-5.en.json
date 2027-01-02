@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-8",
+  "style": "Concealer",
+  "tag": "DEF-8_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A dancer with black hair like {WITCH_NAME}'s once fell and knocked her nose crooked, and {WITCH_NAME} pressed it straight with a touch while the other girls watched. After that, the two of them practised a dance for two in the reception room each evening so that they could perform it for the others, and the dancer recorded every practice on her phone.",
+          "One evening a girl found the dancer dead beside a table there. The dancer's head was cut, there was blood on the corner of the table, and her phone was still recording. Its last recording showed her dancing alone, slipping and falling out of view, so everyone believed she had hit her head in the fall.",
+          "At the trial a girl paused that recording and saw a thin dark red line on the back of the dancer's thigh, just below the hem of her dress. None of her earlier recordings showed that line. So the girl in the recording was someone made to look like her, and the only girl anyone had seen change a body with Magic was {WITCH_NAME}. They had her lift her skirt, and the same mark was on the back of her thigh.",
+          "Earlier that evening she had come in carrying a dress the dancer had lent her, one like the dancer's own. She found the dancer practising alone and struck the dancer's head against the corner of the table. Then she deleted that evening's recording and reshaped herself to look like the dancer, pushing her own mark up under the hem. With the phone recording, she danced alone, slipped and fell out of view beside the body. Then she returned to her own shape and left without crossing in front of the phone.",
+          "Years before, when she was ten and living in an orphanage, a woman chose her to take home. Then the woman saw the dark red mark on the back of her thigh while the matron bathed her, and took another girl instead. In the prison she kept the mark hidden under a long skirt and black stockings.",
+          "The day after {WITCH_NAME} straightened the dancer's nose, the dancer had chosen her for the dance, and no one else had chosen her since the orphanage. Then one evening the dancer walked into the shower room while {WITCH_NAME} was washing alone and saw the mark. The next evening the dancer wanted to spare her from baring that leg in front of everyone, so all she said to her was, \"I'll dance it alone.\""
+        ],
+        "epitaph": "The only girl who ever saw all of her had never meant to give her back.",
+        "epithet": "The Girl Given Back",
+        "execution": [
+          "A tall glass cabinet with an iron frame rose from the execution stand. Iron dolls were heaped on its floor, and a huge iron claw hung from its top. The guards set {WITCH_NAME} inside among the dolls. The claw came down, closed around her legs and lifted her, head down, to the top of the cabinet. Then it opened, and she dropped head first onto the iron dolls."
+        ],
+        "magic": {
+          "name": "Shaping Touch",
+          "text": "With a touch, she can reshape anyone's body into any shape she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

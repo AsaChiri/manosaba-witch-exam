@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-4",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Ruminator",
+  "tag": "ABN-1_RU-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl wept for her mother, {WITCH_NAME} used her Magic on her. The others watched the girl, back in a lesson with her mother, laugh and answer a voice no one else heard. After that the two were always together, and the girl wrote notes in a notebook, dating every page. The night a fever took the girl's voice, {WITCH_NAME} stayed in the girl's cell.",
+          "Then the girl started wearing a bandage, went alone to the medical room every evening and kept away from everyone, including {WITCH_NAME}. One morning a prisoner found her dead on the medical room bed beside an empty bottle of sleeping drug and a cup, and everyone believed she had drunk the sleeping drug on her own.",
+          "At the trial, a prisoner noticed that the girl's last note was dated the day she died, and that the page after it had been torn out and was nowhere near her body. Pressed into the next page were the date of the fever night and the words \"Stay until I fall asleep.\" Though the girl had no fever and had her voice back, she had written to someone beside her as if it were the fever night, and someone had taken the page. The prisoners had all seen {WITCH_NAME}'s Magic make the girl relive her past, and {WITCH_NAME} was the one who had stayed with the girl on the fever night.",
+          "The evening before the girl was found, {WITCH_NAME} came into the medical room through its outside door and made her relive the fever night. {WITCH_NAME} handed the girl a cup that held a whole bottle of sleeping drug, and the girl drank from it, wrote the same words and fell asleep holding {WITCH_NAME}'s hand. {WITCH_NAME} tore out the page, kept it and left the way she had come.",
+          "When {WITCH_NAME} was a child, her father, a train driver, whistled every evening as his train passed her window, until one day he stopped for good and never said why.",
+          "On the fever night the girl had fallen asleep holding {WITCH_NAME}'s hand, and {WITCH_NAME} had kept that night's page. Then the girl started wearing the bandage, and when {WITCH_NAME} asked what she had done wrong, the girl said only \"Nothing\" and walked away.",
+          "The girl had found a dark mark on her wrist. Afraid she was turning into a witch who would kill the girls closest to her, she had wrapped it in the bandage."
+        ],
+        "epitaph": "She kept every word they gave her, and never heard the one that would have saved them both.",
+        "epithet": "The Girl Who Waited for the Whistle",
+        "execution": [
+          "A ring of iron railway track rose from the execution stand, with {WITCH_NAME} chained across its rails. A heavy iron engine started round the ring toward her. She turned her head toward it and listened, but no whistle came. The wheels rolled over her neck."
+        ],
+        "magic": {
+          "name": "Once More",
+          "text": "She can make anyone relive a moment of their past as if it were happening now."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

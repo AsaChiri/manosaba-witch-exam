@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-5",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Avoider",
+  "tag": "FAI-3_AV-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, {WITCH_NAME} dropped her tray in the dining hall, and the girls who watched could not remember it, though the food lay on the floor. \"That's my Magic,\" she said.",
+          "One evening, the girls in the entrance hall remembered only her friend going out toward the forest. At dusk her friend was found dead under a tall tree with a heavy dead branch on her head, and everyone believed it had fallen on her while she was out taking her daily photo.",
+          "At the trial, a girl found that day's photo among the deleted ones on the dead friend's phone. It showed {WITCH_NAME} going out beside her friend, in full view of the girls in the entrance hall, who had been made to forget it.",
+          "She had asked to go along that day, meaning to kill her friend. As her friend sat under the tall tree, {WITCH_NAME} lifted a branch and let it fall on her friend's head. She had never had a phone before the prison. She deleted the photo and made everyone who saw her go out or come back that evening forget it.",
+          "As a child, she had drunk from the finger bowl at her best friend's birthday supper, and the birthday girl laughed and never sat with her again.",
+          "In the prison, she kept to the library with her friend, the only one she had, who made her promise, \"Never use your Magic on me.\" Once, her friend took her to the lounge, where she could not answer the girls, and her friend laughed to smooth things over. She ran out. After that her friend went to the lounge alone and told her, \"The library is where you belong.\"",
+          "That day in the lounge, after she ran out, her friend had told the girls, \"I'll never make her face people again.\""
+        ],
+        "epitaph": "She could make anyone forget her, except the one friend she had promised to let remember.",
+        "epithet": "The Girl Who Drank from the Finger Bowl",
+        "execution": [
+          "A silver finger bowl as wide as a table rises on a tall stem, brimming with water, a slice of lemon floating on top. Long silver tongs close around her waist and lower her head first into the bowl. They hold her under until the lemon slice floats still above her."
+        ],
+        "magic": {
+          "name": "Clean Slate",
+          "text": "She can wipe any moment from the memory of everyone who saw it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

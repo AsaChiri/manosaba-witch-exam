@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Sovereign",
+  "copingSub": "SV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Sovereign",
+  "tag": "FAI-5_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} climbed a tall tree by the lake, tied her hair ribbon at the top, and dared the other girls to tie theirs higher. Girl after girl stopped just short of it and tied her own ribbon there, and {WITCH_NAME} said, \"My Magic makes me the best at anything I do.\"",
+          "One girl, a grain-weigher's daughter, kept climbing every evening at dusk, trying to tie her ribbon level with {WITCH_NAME}'s. One morning, some girls found her dead on the stones under the tree with a wound on her head. Her ribbon was no longer on the low branch where she had tied it but was tied far up the trunk, so they believed she had climbed higher than ever and fallen.",
+          "At the trial, a girl said she had climbed up to see how high the dead girl had got. She had stopped just short of {WITCH_NAME}'s ribbon, and on the far side of the trunk the dead girl's ribbon hung a hand's width above it. No one but {WITCH_NAME} had ever climbed that high.",
+          "At dusk the evening before, as the grain-weigher's daughter came down from another try, {WITCH_NAME} hit her on the head with a stone from the shore and threw the stone into the lake. After dark she climbed up and retied the dead girl's ribbon high on the trunk, without seeing her own ribbon on the other side.",
+          "Years before, as a child in her grandmother's orchard, she climbed higher than any other child, and her grandmother sat her at the grown-ups' table for it. When her cousins climbed as high, her grandmother moved her plate back to the children's table and never spoke of her climbing again.",
+          "After the dare, the grain-weigher's daughter wrote every girl's best climb in a notebook, with {WITCH_NAME} at the top, and read it out each evening because {WITCH_NAME} had asked her to. Then she played back a video she had filmed from the tree before the dare, and it showed that the branch where {WITCH_NAME} later tied her ribbon was below the spot where the video was filmed. She showed it to the girls and said, \"Her Magic doesn't make her better than anyone. It only stops the rest of us from passing her.\" Then she wrote her own name above {WITCH_NAME}'s."
+        ],
+        "epitaph": "She was always at the top of the tree, and always alone up there.",
+        "epithet": "The Ribbon No One Could Pass",
+        "execution": [
+          "A tall iron tree rises at the center of the trial court, with a hair ribbon tied to each of its lower branches. She stands on its highest branch, a ribbon from the branch above knotted around her neck. The branch drops away beneath her feet, the ribbon pulls tight, and she hangs at the top of the tree, above every other ribbon."
+        ],
+        "magic": {
+          "name": "Unsurpassed",
+          "text": "Whatever she does, no one else can ever do it better than she does."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

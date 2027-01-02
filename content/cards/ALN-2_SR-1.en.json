@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Self-Reliant",
+  "copingSub": "SR-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Self-Reliant",
+  "tag": "ALN-2_SR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, a girl invited {WITCH_NAME} to the tea she and her inseparable roommate drank each evening by the lounge fire. Soon {WITCH_NAME} was making the tea and washing both girls' clothes, and her own roommate never saw her sleep. The girl slept badly, so each evening she stirred sleeping drug into her cup and left the bottle on the tray.",
+          "One evening the roommate saw {WITCH_NAME} drink a full cup, then fell asleep. She woke before lockup to find the girl dead, face-down in the cushions of her own sofa, and {WITCH_NAME} asleep on the other sofa. Everyone believed the girl had drugged the pot by mistake and smothered in her heavy sleep.",
+          "At the trial, a prisoner turned over {WITCH_NAME}'s cushion and found a tea-brown mouth print underneath. {WITCH_NAME} had slept on top of it, so someone awake had pressed it to the girl's face, and only a girl who never slept could have stayed awake on that tea.",
+          "{WITCH_NAME} had drugged the pot herself. Once the other two were asleep, she held that cushion over the girl's face until the girl stopped breathing, laid the body face-down in the cushions of the girl's sofa, and lay back with her eyes shut.",
+          "Before the prison, she had moved to a mining town and sorted coal beside the miners' daughters, who had worked together since childhood. For three years, when one fell behind, the others filled her baskets; when {WITCH_NAME} fell behind, they went home.",
+          "Here, when the roommate fell ill, the girl sat by her bunk all day. Then one evening, days before the death, {WITCH_NAME} scalded her hand on the teapot. Seeing her keep working, the two thought she was fine and went to their cell, leaving her alone by the fire."
+        ],
+        "epitaph": "No one ever had to finish her work for her, so no one ever did.",
+        "epithet": "The Girl Who Needed No One",
+        "execution": [
+          "A deep bin of black iron rose from the stand, {WITCH_NAME} inside it with a shovel, and coal poured in from a chute above. She shoveled it over the rim alone and without stopping, but it came faster than she could throw it out, rose over her legs, packed against her chest and closed over her head."
+        ],
+        "magic": {
+          "name": "Tireless",
+          "text": "She never gets tired and never needs to rest or sleep."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

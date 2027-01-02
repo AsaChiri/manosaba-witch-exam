@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Doomer",
+  "tag": "ABN-6_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, while {WITCH_NAME} sat at supper with the others, a girl in the medical room heard a heavy thud outside its back door. She looked out and found a girl from an island where it never snowed lying dead on the step, under the snow that had slid off the roof. Everyone believed the snow had come down on her by chance as she sat watching it fall.",
+          "At the trial, a girl enlarged a photo the dead girl had taken of the snowy mansion that afternoon and found a tiny hourglass of light above the snow over the step. Only {WITCH_NAME}'s Magic made such an hourglass, and its sand showed the snow would fall at supper. So {WITCH_NAME} had known when the snow would fall, and she knew the island girl sat there in the evenings, yet she had warned no one.",
+          "That afternoon she had cast her Magic on the snow over the step. In the evening, in the medical room, she gave the island girl tea with the sleeping drug in it, carried her out onto the step asleep, and went to supper.",
+          "Years before, as a child in a snowy mountain village, she had lived with a stepmother who some days took her sledding and other days would not answer her. One morning, the day after a long sled ride together, her stepmother did not look up when she brought the sled in. From then on, on good days she put the sled away herself, before her stepmother turned cold.",
+          "In the prison, the island girl sat every evening on that step to watch the snow, and {WITCH_NAME} sat with her. Once, the island girl asked how long an icicle would last, so {WITCH_NAME} showed her, and the girls there watched its hourglass run out as the icicle fell.",
+          "After that, some evenings the island girl did not come and never said why. {WITCH_NAME} stopped going, until the island girl came to her cell and led her back by the hand. The next evening, the island girl did not come. {WITCH_NAME} could not stay away from her in the prison, so she decided to kill her at an hour she would know ahead of time.",
+          "On those empty evenings, the island girl had been pressing flowers between the pages of a notebook, to give {WITCH_NAME} something that would not run out."
+        ],
+        "epitaph": "She learned to wait for the cold day, so she never waited long enough for the flowers.",
+        "epithet": "The Sled Put Away Before the Cold",
+        "execution": [
+          "A steep wooden slope painted white like a snowy hill rose from the execution stand, with {WITCH_NAME} strapped to a wooden sled at its top. A large hourglass stood beside her, and when its last grain fell, the sled was released. It raced down the white slope toward a stone wall at the bottom and threw her headfirst into the wall."
+        ],
+        "magic": {
+          "name": "Last Grain",
+          "text": "She makes a small hourglass of light appear above anything, showing how long it has left."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

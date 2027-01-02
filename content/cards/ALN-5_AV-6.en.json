@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-6",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Avoider",
+  "tag": "ALN-5_AV-6",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} read the same picture book alone in the library every day and never spoke of it to anyone. It was about a girl who climbs a tree to the moon and falls from its top. Another girl, who climbed a tree in the courtyard every evening to watch the stars, saw the climbing girl in the book and asked {WITCH_NAME} every day to share the tale with her. One day the two of them vanished from the library in front of the others and came back together. Afterward the girl from the courtyard, who had never read the book, told everyone about the tree in the tale, which grew from shining silver sand.",
+          "One morning a girl found the girl from the courtyard dead at the foot of her tree with a wound on the back of her head, and there was frost on the branches. Everyone believed she had slipped on the frosty branches in the dark and fallen.",
+          "At the trial, the girl who had washed the wound said she had found no earth in it, only grains of silver sand that shone in the dark. There was no sand like that anywhere in the prison, only in the tale the dead girl had told everyone about. She had fallen inside the tale, and only {WITCH_NAME} could have taken her there.",
+          "The evening before, {WITCH_NAME} had told the girl from the courtyard that they would go into the tale and that the girl in it would reach the moon. Then she took her from the foot of the courtyard tree into the true tale and pushed her from the top of the tree in the tale onto the silver sand. Afterward she brought the body back to the tree and brushed the sand from her clothes and hair.",
+          "Years before, as a child, she had loved that same book. Her only friend would act it out with her only on condition that the girl in the story reached the moon, so {WITCH_NAME} always let the girl reach it. Once she asked to play the true ending, and her friend said that if they did, she would not play.",
+          "Earlier that last evening, when she was alone with {WITCH_NAME}, the girl from the courtyard said she would go back into the tale only if the girl in it reached the moon, and she cried for the girl who fell."
+        ],
+        "epitaph": "All she wanted was someone to stay with her until the story ended.",
+        "epithet": "The Keeper of the True Ending",
+        "execution": [
+          "A tall wooden tree rose from the execution stand, with an iron crescent moon hanging from its top branch. The moon's inner edge was as sharp as a blade. {WITCH_NAME} knelt at the foot of the trunk, her neck held in a notch cut into the wood. She looked up at the iron moon. It slid down the trunk and fell onto the notch."
+        ],
+        "magic": {
+          "name": "Into the Tale",
+          "text": "She can take anyone, body and all, into any story to live it beside her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

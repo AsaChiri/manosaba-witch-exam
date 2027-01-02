@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Doomer",
+  "tag": "ABN-2_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the library, {WITCH_NAME} used her Magic on a shepherd girl who had never learned to read, and a glowing thread ran from the girl to her. The shepherd girl said she had hoped {WITCH_NAME} would read to her, and from then on {WITCH_NAME} read to her from picture books every evening.",
+          "Weeks later the shepherd girl began going off alone each morning with a notebook, and only a girl who had once been a governess knew that she went to a room in the guest house. There, one morning, the governess found her dead under a tall old wardrobe.",
+          "When the girls lifted the wardrobe, the governess found the notebook hidden inside it, and the notebook's last line, written in clumsy, newly learned letters, said that a thread of light had come in at the door. The governess said that the line had not been there at their lesson the evening before, and that a glowing thread running to a girl was {WITCH_NAME}'s Magic.",
+          "Early that morning {WITCH_NAME} had used her Magic on herself, and its thread led her to a room no one had told her about. There she pulled the wardrobe's top forward, and it toppled onto the shepherd girl as she knelt.",
+          "When {WITCH_NAME} was a child, she was the only one in her family who had learned to sign with her deaf older brother, and every week she spoke for him at the market. The year she was fourteen, he began seeing a young woman who could sign, and on the next market day she found he had already left with the young woman, and no one had said a word to her.",
+          "In the prison, the shepherd girl told {WITCH_NAME} she didn't need to read to her anymore. For three evenings {WITCH_NAME} watched from the library door as the governess sat in {WITCH_NAME}'s old seat beside the shepherd girl with a book open, and each time {WITCH_NAME} walked away without asking anything. After the third evening, she decided to kill the shepherd girl.",
+          "Before any of that, the shepherd girl had taken the picture books to the governess and asked to be taught the letters in them, in lessons that would pass for reading aloud, so that one day the shepherd girl could read to {WITCH_NAME}."
+        ],
+        "epitaph": "She never asked, so she never heard the book being learned for her.",
+        "epithet": "The Voice No One Asked",
+        "execution": [
+          "A tall iron spindle rises from the execution stand, long threads hanging from it. A guard ties the loose ends of the threads around her neck, and she does not reach up to untie them. The spindle begins to turn, winding the threads in, until they draw tight."
+        ],
+        "magic": {
+          "name": "Threads of Wanting",
+          "text": "She can make a glowing thread run from anyone to each person they want near them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
