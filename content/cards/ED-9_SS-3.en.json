@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Self-Soother",
+  "tag": "ED-9_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} filled every quiet room she was in with music, rain or chatter from her Magic. Each evening a girl who had been a café singer sang in the lounge while {WITCH_NAME} played music around her, and afterwards the singer sat and talked with {WITCH_NAME}.",
+          "One evening after the singing, the girls in the lounge saw {WITCH_NAME} come out of the shower room, hold its door open and ask whether she should wait. The singer's voice answered over running water, \"No, go on, I'll be a while.\" {WITCH_NAME} shut the door and sat with them until a girl went in and found the singer dead under the running shower, her head bleeding. The girls believed the singer had slipped and hit her head after she answered.",
+          "The singer's phone had been recording her singing in the shower, and at the trial its recording held a thud, then silence, then the sound of water. So she had fallen before any water ran, someone else had turned on the shower, and the voice over the water was not hers. {WITCH_NAME}'s Magic could make voices come out of thin air. She had slammed the singer's head against the tiles, turned on the shower and made the voice herself.",
+          "Long before the prison, as a child, she had lived with her aunt's family, who let her eat at their supper table only on days she had worked in their fields. During one rainy week with no field work, her aunt set her plate in the kitchen each night so that she ate alone, and no one spoke to her.",
+          "On the night of the death, when she began to play, the singer asked her to stop and sang alone. Afterwards the girls crowded around the singer until she left to shower, while {WITCH_NAME} sat alone at the back with no sound around her.",
+          "Earlier that day, while {WITCH_NAME} was away, the singer had told the girls, \"For once, I want her to just sit and listen.\""
+        ],
+        "epitaph": "Someone wanted her even in the quiet, but she never stayed quiet long enough to hear it.",
+        "epithet": "The Accompanist Who Played for Her Seat",
+        "execution": [
+          "A giant gramophone with a wide brass horn rises from the execution stand, and {WITCH_NAME} lies strapped to its black record. The record begins to turn, but no music comes from the horn. The heavy tone arm swings over the record and lowers toward her, and its long steel needle comes down into her chest. The record keeps turning in silence."
+        ],
+        "magic": {
+          "name": "Sound from Thin Air",
+          "text": "She can make any sound she wants, music or voices, come out of thin air around her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

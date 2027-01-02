@@ -1,0 +1,37 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls laughed at the muddy footprints {WITCH_NAME} had tracked across the lounge, she wiped them all away with her Magic as they watched.",
+          "At supper after a rainy afternoon, a girl who drew the lake each evening from an oak branch at the forest's edge pressed an ink drawing on {WITCH_NAME}, who passed it back without looking. The girl's friend saw {WITCH_NAME}'s thumb smudge the still-wet ink in one corner.",
+          "When the girl wasn't back by dusk, her friend went to the oak and found her dead in the mud below her branch, with her sketchbook beside her and only her own footprints around the tree. Everyone believed she had slipped on the wet branch and fallen alone.",
+          "At the trial, the friend opened the sketchbook to that drawing and found the corner clean. Smeared wet ink can't come clean without scraping the paper, so Magic had wiped the thumbmark away, and {WITCH_NAME}'s Magic wiped away her own traces. The drawing had stayed with the dead girl since supper, so that Magic had been used at the oak.",
+          "After supper {WITCH_NAME} had climbed up beside the girl, pushed her off the branch, and wiped away every trace of herself on the way back.",
+          "As a child, she was raised by her grandmother, a truffle hunter who never praised anyone and who taught her to read the forest floor. When she found a truffle big enough to pay for the winter, her grandmother told the buyer the child had stumbled on it by luck.",
+          "In the prison, the girl at the oak had coaxed {WITCH_NAME} up onto the branch to draw, and when {WITCH_NAME} drew a perfect dragonfly, the girl showed it around, telling everyone, \"She has a gift.\"",
+          "That evening {WITCH_NAME} came to the library to fetch the girl, and from the door, where she could see only the girl, she heard her say, \"It only came out well by luck.\" She went away unseen.",
+          "She never climbed the oak again. When the girl came each day to call her back, {WITCH_NAME} told her, \"I know it was luck. You don't have to pretend.\" The girl only laughed and said, \"I'll wait for you on the branch.\"",
+          "What {WITCH_NAME} couldn't see from the door was the friend in tears, saying, \"I've drawn for months, and no one ever praised me like that.\" The girl at the oak had taken the friend's hand and told her, \"It only came out well by luck.\""
+        ],
+        "epitaph": "She wiped away every mark she ever made, and never once believed one of them was her own.",
+        "epithet": "Only a Lucky Find",
+        "execution": [
+          "A drawing board taller than two girls rises from the execution stand with {WITCH_NAME} tied flat against its white paper, and an iron eraser as big as a cart hangs over its top. The eraser comes down onto her and scrubs back and forth, pressing her into the board, and wherever it has passed, the paper is blank."
+        ],
+        "magic": {
+          "name": "Without a Trace",
+          "text": "She can wipe away every trace she has left all at once, as if she had never been there."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

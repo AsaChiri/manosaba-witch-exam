@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Ruminator",
+  "tag": "ED-9_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners knew {WITCH_NAME}'s Magic: she often vanished from a sofa in the lounge into a memory and later stepped back out onto the same sofa. For weeks she had sat each evening with one girl and gone into the girl's memory to bring back, one forgotten line at a time, the lullaby her late grandmother used to sing.",
+          "The girl napped alone on her upper bunk while the cells were locked each afternoon. One day, as the cells were being locked, a prisoner said goodbye to her at the door of her cell and saw her alone inside before the guard locked it. That evening another prisoner found her dead on the floor below the bunk, her head bloodied, and everyone believed she had fallen in her sleep, alone behind a locked door.",
+          "At the trial, a prisoner opened the dead girl's hand and found a button from the cuff of {WITCH_NAME}'s dress, which was missing one. So {WITCH_NAME} had been inside the locked cell, unseen, when the girl fell, the way she was unseen whenever she vanished into a memory and stepped back out where she had gone in.",
+          "At noon on the day the girl died, while she was at lunch, {WITCH_NAME} had gone into the girl's cell and vanished into a memory. While the cells were locked, she stepped back out and pulled the sleeping girl off the bunk, and as the girl fell headfirst to the floor, she caught at {WITCH_NAME}'s sleeve and tore the button off. {WITCH_NAME} slipped back into the memory, and when the cells were unlocked, she stepped out and left unseen.",
+          "When she was a child, she had sat still for hours as the model for her mother, a portrait painter, who looked at her and talked to her only while painting. When the last portrait of her sold, her mother put a new model in the chair and no longer looked up when she came in.",
+          "In the prison, once the lullaby was whole, she sat beside the girl in the lounge every evening, but the girl sang to the girls around them and never turned to {WITCH_NAME}. So she decided to kill the girl and keep her only in memories, where the girl still looked her way.",
+          "On the evening the last line had come back, the girl had squeezed her hand and said, \"I have the whole song now, so you don't need to go in for me again,\" and gone off to sing it to the girls by the fireplace."
+        ],
+        "epitaph": "In every memory she walked into, someone was still looking at her.",
+        "epithet": "The Model No One Looked At",
+        "execution": [
+          "A giant gilded picture frame rose upright from the execution stand, with {WITCH_NAME} standing inside it against a pane of glass at its back. A second pane slid down into the front of the frame, moved back and pressed flat against her face and chest. The two panes kept closing until she was pressed flat between them, and the spectators stood looking at the frame."
+        ],
+        "magic": {
+          "name": "Memory Walk",
+          "text": "She can step bodily into anyone's memory and stay inside until she steps back out."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
