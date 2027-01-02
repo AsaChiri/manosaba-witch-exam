@@ -1180,7 +1180,10 @@
         "auto": "PL-2"
       },
       "origin": {
-        "auto": "MB-1"
+        "options": [
+          "MB-1",
+          "MB-2"
+        ]
       }
     },
     "MB|Resigned": {

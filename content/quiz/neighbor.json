@@ -1255,10 +1255,12 @@
   },
   "MB|Pleaser": {
     "table": {
-      "MB-1|PL-2": "MB-1_PL-2"
+      "MB-1|PL-2": "MB-1_PL-2",
+      "MB-2|PL-2": "MB-2_PL-2"
     },
     "tiers": {
-      "MB-1|PL-2": 0
+      "MB-1|PL-2": 0,
+      "MB-2|PL-2": 0
     }
   },
   "MB|Resigned": {
