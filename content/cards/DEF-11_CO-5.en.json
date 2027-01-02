@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-11",
+  "style": "Concealer",
+  "tag": "DEF-11_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The schoolteacher's daughter told the other girls she went to the punishment room in the afternoons to read in peace. One evening her roommate found her dead there beside the door frame of a small cell, with blood on the corner of the frame, and the girls believed she had slipped on the stone floor and hit her head.",
+          "Before the trial, a girl found drops of blood leading from where the body had lain, down the passage between the cells and into another small cell, where they stopped in a bare corner. A girl who falls does not carry anything anywhere, and no drops led back out of that cell. Then the girls remembered a hiding game in the lounge when {WITCH_NAME} had hidden a pool ball under a sofa cushion, and they had lifted that cushion and seen only bare cloth.",
+          "She had hit her friend on the head with an iron shackle, wiped the blood on the corner of the door frame and laid her beside it. Then she carried the shackle into the other cell and hid it in that corner with her Magic.",
+          "Years before the prison, the aunt who raised her kept a list of everything in her that needed fixing, and added a new line whenever one was crossed out. She could never keep her letters straight, so \"cannot read\" stayed on that list until she left. In the prison she always carried a library book and turned its pages.",
+          "One afternoon her only friend asked her to read a line aloud, and she could not. After that her friend taught her letters every afternoon in the punishment room, where no one went, and corrected every mistake. {WITCH_NAME} asked to stop, but the lessons went on, and at the next one her friend wrote out a list of the letters she still got wrong. When {WITCH_NAME} had asked to stop, her friend had said she would not give up, and that once {WITCH_NAME} could read, the two of them would sit down and read a book together properly."
+        ],
+        "epitaph": "She hid herself so well that even kindness could not find her.",
+        "epithet": "The Closed Book",
+        "execution": [
+          "A giant open book rose from the stand, its pages filled with one long handwritten list. She lay strapped across them. The heavy front cover swung up and over her, and the book slammed shut."
+        ],
+        "magic": {
+          "name": "Never Found",
+          "text": "Anything she hides stays hidden, and no one else can ever find it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

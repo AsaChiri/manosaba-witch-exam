@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Ritualist",
+  "copingSub": "RI-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Ritualist",
+  "tag": "VC-2_RI-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At meals, {WITCH_NAME} always touched her chair in the dining hall before she sat on it, and after that no girl could pull it out.",
+          "Every evening, her roommate sat on the upper railing in the second-floor hall and leaned out over the courtyard with her hands in her lap. One evening during free time, she fell from it onto the courtyard path, right in front of a girl who was filming the fountain. The prisoners believed she had lost her balance.",
+          "At the trial, that girl played her recording. For minutes before the fall, wind blew leaves up past the railing at the top of the picture, but the roommate's hair and skirt never moved. Wind moves any girl's hair, living or dead, so something had held her fast up there. Everyone had seen what {WITCH_NAME}'s touch did to her chair.",
+          "That evening, {WITCH_NAME} had found her roommate alone on the railing in the empty hall and touched her, and her roommate went still. She could not move, not even to breathe. Then {WITCH_NAME} went down to the dining hall, and a few minutes later she let her go.",
+          "Back before the prison, she had swept chimneys, climbing up inside them with her knees and elbows pressed to the walls. One day, halfway up, her arms and legs went weak without warning, and she fell to the bottom. After that, she gripped every hold again and again before she trusted her weight to it.",
+          "One night in the cell, as she climbed the ladder to her bunk, her roommate pulled her hands off it, and her legs gave way just as they had in the chimney. She begged her to stop, but her roommate said her own legs had once given way like that, and that she would do it again every night. The next evening, {WITCH_NAME} decided to kill her roommate before night came.",
+          "Her roommate had once gathered birds' eggs on sea cliffs. She had told {WITCH_NAME} how, on those cliffs, her own mother had cured her fear of falling by pulling her hands off the rock."
+        ],
+        "epitaph": "Everything she touched stayed where she left it; only her own body would not.",
+        "epithet": "The Chimney Sweep Who Never Let Go",
+        "execution": [
+          "A tall iron ladder rises from the execution stand, almost to the ceiling. The guards make {WITCH_NAME} climb it. At every rung she pushes on it again and again before she puts her weight on it, and as soon as she steps up, the rung below her drops away. At the top, the rung under her feet drops away too. She tips backward, and the stone floor is waiting for her head."
+        ],
+        "magic": {
+          "name": "Stillhold",
+          "text": "Anything she touches stays fixed in place, and no one can move it until she lets go."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Sovereign",
+  "tag": "ALN-10_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} used her Magic to declare that at supper no girl but her might sit at the head of the table, and after that no other girl could.",
+          "Her roommate sat on the upper railing in the second-floor hall every sunset, gripping it, and laughed when girls warned her she would fall. One sunset she fell into the courtyard and died, and a girl down there who was filming herself caught the fall in the background. Everyone believed the roommate had slipped, just as they had warned she would.",
+          "At the trial, that girl played the video in slow motion. On it, the roommate lifted both hands off the railing, then reached back for it and stopped just short. A girl who slips grabs the railing. Something had held her hand in the air just short of the railing, the way girls at supper were held back from the head of the table.",
+          "On the morning of the fall, {WITCH_NAME} had gone alone to the second-floor hall and used her Magic to declare that, for a moment at sunset, no hand there might touch the railing.",
+          "Years before, after her mother died, a schoolmaster took her into his house. When she and his children broke a window, he set his children to copy lines. She sat down to copy with them, and he took her pen away, saying she was not his to punish. After that she broke every house rule, and no one stopped her.",
+          "In the prison, her roommate asked that the two of them take turns sweeping their cell, and {WITCH_NAME}, who kept no other rule, swept it on her days. Then a girl told her to wait her turn, and she answered that rules were not for her. Her roommate heard it.",
+          "The next time she took up the broom, her roommate took it from her. \"You don't have to keep our rules. I know they aren't for you.\"",
+          "{WITCH_NAME} stood there with empty hands while her roommate swept, smiling, sure this was what she wanted."
+        ],
+        "epitaph": "All she ever wanted was one rule meant for her too.",
+        "epithet": "The Unpunished Ward",
+        "execution": [
+          "A wooden school desk rose from the execution stand, with a giant iron-edged ruler raised above it on a hinge. Iron clasps closed over {WITCH_NAME}'s wrists and neck and held her bent across the desk. She declared that nothing here might strike her. The ruler did not stop. It swung down, and its edge cracked across the back of her neck."
+        ],
+        "magic": {
+          "name": "House Rule",
+          "text": "Any rule she declares becomes a law that everyone in that place must obey."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

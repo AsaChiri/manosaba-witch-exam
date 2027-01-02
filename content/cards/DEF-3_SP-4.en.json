@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Self-Punisher",
+  "tag": "DEF-3_SP-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning in the dining hall, {WITCH_NAME}'s roommate brought her a cup of tea, and {WITCH_NAME} glared at the cup until it broke apart in front of everyone.",
+          "Some days later, on a still afternoon, the prisoners found the roommate dead under the courtyard tree where she sat drawing every day, with a bare branch lying across her head. {WITCH_NAME} would not come near the body. Everyone believed a dead branch had broken off by itself and fallen on her.",
+          "At the trial, one prisoner pointed out that the wood at the broken end was green and wet. Dead wood is dry, so the branch had been alive, and a living branch does not snap off by itself when no wind blows. It had hung far above anyone's reach, so it had broken with no hand on it, just as the teacup had broken under her glare.",
+          "That afternoon, she had stood alone at the upper railing and glared at the branch above her roommate, and the branch snapped off and fell.",
+          "Years before, when she was eight, she lived with her grandmother, who kept a sweet shop. One day her grandmother gave the last gingerbread girl to a boy, and she pouted. Her grandmother then told every customer that her sulking had hurt the boy and that she was a bad girl. After that, she threw away every sweet her grandmother gave her.",
+          "In the prison, she was still sure a bad girl deserved no gift, and so she had broken her roommate's cup. Afterward the other prisoners kept their cups away from her, but her roommate was sure it had been a slip and brought her tea every day.",
+          "Then, on the evening before the roommate died, she laughed at {WITCH_NAME}'s drawing, and {WITCH_NAME} glared at her. The roommate threw up her hands and cried to the others, \"Get back, she'll break us!\" The other prisoners drew back from her, and the roommate went with them."
+        ],
+        "epitaph": "If anyone had let her frown just once, she might never have learned to break.",
+        "epithet": "The Bad Girl's Glare",
+        "execution": [
+          "A great iron cookie cutter shaped like a smiling little girl, smaller than {WITCH_NAME}, rose high above her while iron bands held her feet to the floor. She glared up at it, and it did not break. The cutter came down over her, and its sharp edges cut away every part of her that stuck out past the smiling little girl."
+        ],
+        "magic": {
+          "name": "Breaking Glare",
+          "text": "She can break anything she looks at, just by glaring at it hard."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

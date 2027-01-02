@@ -1,0 +1,35 @@
+{
+  "cell": "VC|Depender",
+  "copingSub": "DP-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Depender",
+  "tag": "VC-2_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever {WITCH_NAME}'s legs shook, she sat down and called for an arm rather than take a girl's legs, and her roommate always came.",
+          "Every afternoon the roommate ate an apple at the courtyard fountain, and one afternoon a girl found her dead there, hands at her throat, a bitten apple by her hand. Everyone believed she had choked alone.",
+          "At the trial, a girl showed a whole piece of apple she had found in the grass, and it fit the bite. The roommate's throat had been clear, yet her breath was gone. It had been taken just as everyone had seen {WITCH_NAME} take a girl's steady hands to win at pool, leaving the girl's hands shaking.",
+          "That afternoon {WITCH_NAME} had stood at the upper railing over the courtyard, and when the roommate bit into her apple, she had taken the roommate's breath by Magic so it would look like choking.",
+          "Weeks before, the roommate had begun answering her calls with \"Try to stand by yourself first.\" The evening before the death, by the lake, {WITCH_NAME}'s legs gave way, and the roommate said, \"You can do it,\" and went inside.",
+          "Before the prison, {WITCH_NAME} had skated alone on a frozen lake, until one evening far from shore her legs went dead and she lay on the ice till morning.",
+          "Back by the lake, she phoned the roommate, the only friend on her phone.",
+          "Inside, the roommate let it ring so {WITCH_NAME} would walk back alone. The roommate had grown up helping her mother, a nurse, get sick people back on their feet."
+        ],
+        "epitaph": "She trusted only the arm that came when she called.",
+        "epithet": "Always Calling for an Arm",
+        "execution": [
+          "A tall wooden frame rose, with a huge iron bell hanging high inside it. The guards stood her beneath it, with its rope in front of her. Her legs shook, and she sat and pulled the rope for a hand up. The bell dropped, and its iron rim came down on her head."
+        ],
+        "magic": {
+          "name": "Taken Body",
+          "text": "She can take any ability of someone's body for herself, and they lose it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

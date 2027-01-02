@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-10",
+  "style": "Perfectionist",
+  "tag": "FAI-10_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One night {WITCH_NAME}, who pinned her hair with blue hairpins no other girl wore, asked a girl who had a cell to herself to let her sleep there, and at lockup a guard locked the two of them in together. In the morning the two girls walked to {WITCH_NAME}'s own cell and found her roommate dead on the floor below the upper bunk. The prisoners believed that the roommate had fallen in her sleep and that {WITCH_NAME} had been locked in the other cell all night.",
+          "At the trial, one girl shone her phone light into the lock of the dead girl's cell and found the broken tip of a blue hairpin inside. Someone had opened that lock with a pin instead of a key, and only {WITCH_NAME} wore blue hairpins.",
+          "In the night, while the other girl slept, she had reached through the bars, touched the lock with a hairpin and at once known how to pick it. She went unseen to her own cell, picked that lock the same way, and pulled her sleeping roommate off the upper bunk, head first onto the floor.",
+          "Long before the prison, when she was a child by the sea, her father taught her brothers to swim and kept her on the shore mending nets. One day she slipped off the jetty, her brothers pulled her out, and her father scolded her in front of everyone for going near the water when she could not swim.",
+          "Weeks before the death, when no girl could get the projector to run, she touched it, knew at once how to work it, ran a film, and told the girls she simply knew how to do everything. After that her roommate taught every girl to waltz except her. On the evening before the death the girls danced, and the roommate led her out first. She stumbled, the girls laughed, and the roommate said in front of everyone, \"Stop pretending. You know everything right away.\"",
+          "Her roommate had believed her all along. The roommate had left {WITCH_NAME} out of the lessons only because, as she told the others, {WITCH_NAME} would know the steps at once anyway."
+        ],
+        "epitaph": "All anyone had to do was take her hand and show her the first step.",
+        "epithet": "The Untaught Know-It-All",
+        "execution": [
+          "A giant music box rises with its lid open, and {WITCH_NAME} is strapped upright on the turning base inside it, where the little dancer would be. Her hand touches the box, and at once she knows how it works. A waltz begins, and the base turns her round and round until the waltz slows and stops. Then the heavy lid swings down onto her head."
+        ],
+        "magic": {
+          "name": "First Touch",
+          "text": "She touches anything and at once knows how to work it, as if she had always known how."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

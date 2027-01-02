@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Avoider",
+  "copingSub": "AV-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Avoider",
+  "tag": "DEF-1_AV-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} smiled at everyone, and whenever she was unhappy she used her Magic to hide until she could smile again. Her roommate was the one girl she talked with every night.",
+          "One snowy night, a girl found the roommate dead in melted snow by the medical room's outside door. There was blood on the corner of the bed frame, and one line of footprints in the snow led to the door. The girls believed she had come in alone, slipped on the wet floor and hit her head.",
+          "In daylight, a girl saw that the footprints came up just short of the door and went past it again and again before they turned in. The girls had once seen the same thing in the courtyard, when the roommate searched for {WITCH_NAME} and kept walking past the same tree until {WITCH_NAME} stepped out from behind it. So the roommate had been looking for her, and could only have got in once {WITCH_NAME} let herself be found.",
+          "When the roommate turned to leave, {WITCH_NAME} grabbed her to hold her back. The roommate pulled free, slipped in the melted snow and hit her head on the bed frame. {WITCH_NAME} left her lying there, went out by the inside door and told no one.",
+          "Back when she was nine, her dog died, and she ran crying into the woods and hid there all afternoon. No one came looking for her. At dark she walked home smiling, and her mother said she had known her daughter would come back once she cheered up.",
+          "On that snowy evening, she had been sitting in the medical room crying, hidden by her Magic, and for the first time she let her Magic go, hoping her roommate would find her. The roommate came in by the outside door with snow on her boots. The roommate had been raised in a convent and always left a crying girl alone, so she said gently that she would leave {WITCH_NAME} be until {WITCH_NAME} felt better, and turned to go."
+        ],
+        "epitaph": "She hid so well that she never knew someone had come looking for her.",
+        "epithet": "The Smile That Came Home at Dark",
+        "execution": [
+          "A tall wooden post rises from the execution stand, and above it a huge iron mask painted with a wide smile hangs face down on a chain. {WITCH_NAME} is chained upright to the post, her face turned up toward the mask. Then the chain is released, and the iron smile drops onto her face."
+        ],
+        "magic": {
+          "name": "Astray",
+          "text": "Anyone who tries to find her loses their way and wanders in circles."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

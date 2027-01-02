@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-10",
+  "style": "Self-Soother",
+  "tag": "ED-10_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At meals {WITCH_NAME} made the cups and spoons play any song the girls asked for. Each evening her roommate read picture books in the reception room, her chair tipped back, then played a ferry song on her phone before lockup.",
+          "One evening {WITCH_NAME} cut her finger on a broken cup in the lounge and said, \"I'll show my roommate.\" Soon after she came back bandaged, the girls heard the ferry song coming from the reception room. At lockup she and another girl found the roommate dead on the floor beside her overturned chair, her head bleeding. Everyone believed the roommate had played her song and then tipped her chair back too far.",
+          "At the trial a girl played the roommate's recording from that evening: the reading stopped with a crash, and minutes later the ferry song began, though no alarm had been set. The roommate had fallen before the song, and her phone, busy recording, had not played it; only {WITCH_NAME}'s Magic could have.",
+          "From the medical room, she had gone round by a side corridor, pulled the roommate's chair over backward so that her head struck the floor, and left a cup beside her; then, from the lounge, she made the cup play the ferry song.",
+          "When she was eight, she burned her hand cooking her own supper and showed it to her father, who said, \"Put it under the tap,\" without looking up. She wrapped it in a dish towel herself and never again showed him when she was hurt.",
+          "In the prison, her roommate wrapped her blistered heel without being asked, and after that {WITCH_NAME} showed the roommate every scrape. That last evening she held out her cut finger, and the roommate said, \"The bandages are in the medical room,\" without looking up.",
+          "The roommate, a ferryman's daughter who never went to school, was teaching herself to read by recording her voice on her phone, and had told no one. Her finger had been on a line she was still sounding out."
+        ],
+        "epitaph": "She could make the whole world sing, and all she wanted was for someone to look up.",
+        "epithet": "The Song in Every Silence",
+        "execution": [
+          "A music box as tall as a girl rose from the execution stand, its lid open. Guards tied {WITCH_NAME} face up along its brass drum, among the pins. The drum began to turn, and the steel comb played a lullaby as the pins passed under it. Each turn carried her under the comb, and its steel teeth pressed down on her chest. The lullaby slowed with every turn, and then the music box went silent."
+        ],
+        "magic": {
+          "name": "Everything Sings",
+          "text": "She can make any object play whatever music she wants, out loud for anyone to hear."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

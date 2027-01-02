@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Catastrophizer",
+  "tag": "POW-3_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "An older girl who had once worked in a laundry washed {WITCH_NAME}'s clothes along with her own, and {WITCH_NAME} hardly ever left her side. The older girl couldn't write, so every morning she spoke a diary into her phone in the soundproof shower room.",
+          "One morning, when the cells were unlocked, she was found dead in bed in her single cell, with an empty cup beside her. On her phone the prisoners heard her diary entry from the morning before: she was sleeping badly and would take some sleeping drug that night. Everyone believed she had taken it herself and died of it alone in her locked cell.",
+          "At the trial, a girl searching the older girl's clothes found a sealed packet of sleeping drug in one of the pockets. The older girl had never taken her dose, so someone who had heard her alone in the shower room had drugged her cup, and only {WITCH_NAME}'s Magic could hear a girl wherever she was.",
+          "On the morning before the death, {WITCH_NAME} had heard that diary entry. That afternoon the older girl slipped one packet into her pocket without telling anyone. That evening, while the older girl was doing the washing, {WITCH_NAME} crept unseen into her cell and stirred several packets into the cup of water by her bed.",
+          "Long before the prison, {WITCH_NAME}'s mother had done everything for her. When {WITCH_NAME} was twelve, she was to sing a verse at the harvest feast, and she practised it on her own. Her mother heard her, told her she was singing it wrong, and sang it at the feast herself.",
+          "In the prison, afraid of being alone, she listened to the older girl through her Magic whenever they were apart. To repay her, she took over the washing for both of them, and one evening she shrank the older girl's wool jumper. The next morning she heard the older girl say into her phone, \"She shrank my jumper. I'll do all the washing myself from now on.\""
+        ],
+        "epitaph": "She could hear every voice in the prison, yet the only one she ever heard was her mother's.",
+        "epithet": "The Daughter Never Allowed to Do It Herself",
+        "execution": [
+          "Two tall iron walls rise on either side of {WITCH_NAME}, an arm's length apart. Behind one, a faint voice begins to speak, too low to make out. She presses her ear to the iron to catch the words, and the walls slide together and close on her."
+        ],
+        "magic": {
+          "name": "Every Word",
+          "text": "She can hear anything anyone says, wherever in the prison they are."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

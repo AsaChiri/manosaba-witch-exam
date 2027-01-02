@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Catastrophizer",
+  "tag": "FAI-3_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate, the first girl to speak to her, had kept the register in her own village, and now she was writing a page about each girl so that any girl who died would be remembered. Every evening she wrote on a rock by the lake, and the others could see her phone light from the lounge.",
+          "One day a thud came from behind the library shelves. Sure that a girl had fallen, {WITCH_NAME} ran over and lit up the thing that had made the thud, a fallen book, and the other girls laughed.",
+          "The next evening the light by the lake shone from nightfall until just before lockup, and from soon after dark {WITCH_NAME} sat in the lounge. In the morning a girl found the roommate dead in the lake below the rock, with a wound on her head, her phone on her and her notebook floating beside her, too soaked to read. The others believed that the roommate had turned off her light to come in, then slipped, hit her head and fallen in while {WITCH_NAME} sat with them.",
+          "Then a girl found the roommate's pen shining under a pebble in a crack in the rock. It shone the way the book had, so {WITCH_NAME} must have been on the rock to hear it make a sound, and anything she lit up there would have looked like the phone light from the lounge.",
+          "At dusk that evening she had struck her roommate with a stone, and the pen had dropped into the crack. She pushed the girl and the notebook into the lake and dropped a pebble, which clicked on the pen. She lit up the pebble that had clicked, without seeing the pen glowing beneath it, and from the lounge she let the light go dark before lockup.",
+          "When she was ten, her aunt, a river pilot she adored, took her out on her boat one night to see whether she could do the work. A far-off horn sounded in the dark, and she screamed that they would be hit and hid under a bench. Her aunt told the family she was too timid for the river and never took her out again.",
+          "On the night after the book fell in the library, her roommate told her that the page about her was done. She begged her roommate to rewrite it about a different day, but the roommate wrote each girl's page only once, so that she would finish before anyone died, and if a page was lost she would write it again the same way. Sure that the page would call her a coward forever, she followed her roommate to the lake the next evening to kill her.",
+          "That page, which {WITCH_NAME} never saw, said she lit up every sound so no one would have to be afraid."
+        ],
+        "epitaph": "She killed for fear of one page, and it was the kindest thing anyone ever wrote of her.",
+        "epithet": "The Frightened Lamplighter",
+        "execution": [
+          "A tall iron stand rose over an iron chair, with a blazing lamp at its top and, below the lamp, a magnifying glass as wide as a table. She was strapped into the chair. The glass tipped until the lamp's light narrowed to one small white point on her chest. The point burned through her dress and into her."
+        ],
+        "magic": {
+          "name": "Sound Lantern",
+          "text": "When she hears something make a sound, she can make it shine brightly for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

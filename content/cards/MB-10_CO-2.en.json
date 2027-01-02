@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Concealer",
+  "copingSub": "CO-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Concealer",
+  "tag": "MB-10_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate, who had cleaned the guests' rooms at her own mother's inn, tidied their cell every day and took their rubbish to the garbage chute each evening, with {WITCH_NAME} beside her.",
+          "One Monday evening, a girl dropped her empty soap box down the chute after her shower. Later, {WITCH_NAME} said she had dropped a hairpin and sent another girl down to the incinerator to find it, and that girl opened the incinerator lid alone and saw nothing inside. {WITCH_NAME} sat with the others in the lounge until lockup and told them her roommate had gone back to tidy the shower room.",
+          "The next morning she told them her roommate hadn't come back to the cell, and she opened the lid in front of them. Her roommate lay dead inside, her rubbish basket beside her. They believed she had fallen head first down the chute while tidying, sometime after the second girl had looked.",
+          "At the trial, the girl who had dropped the soap box pointed out that it lay on the roommate's back. So the roommate had already been inside when the soap box fell, before the second girl looked, and the incinerator had only seemed empty.",
+          "That Monday evening, {WITCH_NAME} had pushed her roommate head first down the chute, then gone down and shut the lid with her Magic. There was no hairpin; she had sent the girl so that someone would see the incinerator empty.",
+          "Before the prison, she had come home one day to find that her mother had cleaned her room and laid out on her bed every note and drawing she had hidden there.",
+          "In the prison, she had shut her notebook and let the girls open it and find it empty, then opened it herself to find it full of writing.",
+          "On that Monday afternoon, she had fallen asleep over the open notebook. Her roommate read the page and put the notebook away on the shelf, and when {WITCH_NAME} woke, her roommate told her that she had read it and from now on would keep {WITCH_NAME}'s things tidy too. Then her roommate added gently, \"You don't have to smile for me.\""
+        ],
+        "epitaph": "All she wanted was one thing that no one else could open.",
+        "epithet": "The Smile With Nothing Inside",
+        "execution": [
+          "A tall iron mangle with two heavy rollers rose from the execution stand. Iron hands laid {WITCH_NAME} flat on its board and smoothed her clothes neatly. The rollers turned and drew her in feet first, pressing slowly over her legs and up onto her chest."
+        ],
+        "magic": {
+          "name": "Shut and Empty",
+          "text": "Whatever she shuts, a book, a box or a lid, looks empty to anyone else who opens it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

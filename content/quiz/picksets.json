@@ -65,7 +65,10 @@
         "auto": "DP-2"
       },
       "origin": {
-        "auto": "ABN-1"
+        "options": [
+          "ABN-1",
+          "ABN-10"
+        ]
       }
     },
     "ABN|Detacher": {
@@ -86,6 +89,7 @@
       "origin": {
         "options": [
           "ABN-1",
+          "ABN-2",
           "ABN-6",
           "ABN-10"
         ]
@@ -234,6 +238,7 @@
         "options": [
           "ALN-1",
           "ALN-5",
+          "ALN-6",
           "ALN-10"
         ]
       }
@@ -389,7 +394,9 @@
       "origin": {
         "options": [
           "ALN-1",
-          "ALN-5"
+          "ALN-2",
+          "ALN-5",
+          "ALN-10"
         ]
       }
     },
@@ -443,7 +450,10 @@
         ]
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-1",
+          "DEF-3"
+        ]
       }
     },
     "DEF|Caretaker": {
@@ -485,7 +495,8 @@
           "DEF-3",
           "DEF-6",
           "DEF-7",
-          "DEF-8"
+          "DEF-8",
+          "DEF-11"
         ]
       }
     },
@@ -588,7 +599,8 @@
       "coping": {
         "options": [
           "SP-1",
-          "SP-2"
+          "SP-2",
+          "SP-4"
         ]
       },
       "origin": {
@@ -818,13 +830,18 @@
     },
     "ED|Self-Soother": {
       "coping": {
-        "auto": "SS-1"
+        "options": [
+          "SS-1",
+          "SS-3"
+        ]
       },
       "origin": {
         "options": [
           "ED-1",
+          "ED-2",
           "ED-4",
-          "ED-9"
+          "ED-9",
+          "ED-10"
         ]
       }
     },
@@ -910,7 +927,10 @@
     },
     "FAI|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
         "options": [
@@ -985,7 +1005,8 @@
         "options": [
           "FAI-1",
           "FAI-3",
-          "FAI-5"
+          "FAI-5",
+          "FAI-10"
         ]
       }
     },
@@ -1144,7 +1165,8 @@
       "origin": {
         "options": [
           "MB-2",
-          "MB-6"
+          "MB-6",
+          "MB-10"
         ]
       }
     },
@@ -1291,7 +1313,10 @@
     },
     "POW|Catastrophizer": {
       "coping": {
-        "auto": "CA-4"
+        "options": [
+          "CA-3",
+          "CA-4"
+        ]
       },
       "origin": {
         "auto": "POW-3"
@@ -1452,10 +1477,16 @@
     },
     "VC|Depender": {
       "coping": {
-        "auto": "DP-2"
+        "options": [
+          "DP-2",
+          "DP-3"
+        ]
       },
       "origin": {
-        "auto": "VC-1"
+        "options": [
+          "VC-1",
+          "VC-2"
+        ]
       }
     },
     "VC|Detacher": {
@@ -1507,7 +1538,10 @@
         ]
       },
       "origin": {
-        "auto": "VC-8"
+        "options": [
+          "VC-2",
+          "VC-8"
+        ]
       }
     },
     "VC|Ruminator": {

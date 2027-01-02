@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Sovereign",
+  "copingSub": "SV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-2",
+  "style": "Sovereign",
+  "tag": "ALN-2_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every afternoon {WITCH_NAME}'s roommate climbed the courtyard tree and sat on its highest branch, level with the second-floor hall. One night snow fell, and by the next afternoon the girls' feet had worn the courtyard paths bare. Late that afternoon a girl cutting across to the fountain found the roommate dead on the stone path under the tree. In the snow beneath it the only footprints were the roommate's own, leading to the trunk, and the prisoners believed she had slipped on the snowy branch and fallen.",
+          "At the trial, a girl showed a photo she had taken from the second-floor hall. On the branch, the roommate's footprints ran from her seat out toward its thin end, toes pointing back at the trunk. A girl climbing down walks toward the trunk, and a girl who slips leaves no footprints, so the roommate had stood up and stepped backward off her seat. The girls had all seen others step backward out of their chairs whenever {WITCH_NAME} wanted to sit among them.",
+          "That afternoon, while her roommate sat alone on the branch, {WITCH_NAME} had stood on the path below, where she could see only the underside of the branch, and used her Magic to take the seat. Her roommate got up and stepped backward along the branch until there was nothing under her feet, and fell onto the stone.",
+          "Years before she came to the prison, when she was eleven, her father bought the mill where every family in the valley worked, and she went to live among the valley children, who had grown up together. At every village dance they stepped back to give her the middle of the floor and danced in a ring around her, holding each other's hands and not hers.",
+          "In the prison that autumn, her roommate had pulled her up onto the branch, and the two of them had sat there together every afternoon. Then one day she found two other girls up there with her roommate, passing one apple from hand to hand. All three climbed down when they saw her. \"Go on, it's yours,\" her roommate said, and went off to the fountain with the other two."
+        ],
+        "epitaph": "Every place was given to her, and no one ever made room for her beside them.",
+        "epithet": "The Middle of Every Ring",
+        "execution": [
+          "An iron throne rises from the execution stand over a bed of glowing coals, with her chained in its seat. Wooden girls around it bow to her, step back, and turn away to join hands with one another. The coals blaze up, the seat turns red-hot beneath her, and the iron arms glow red around her wrists."
+        ],
+        "magic": {
+          "name": "Make Way",
+          "text": "Whoever is in the spot she wants steps back and leaves it to her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
