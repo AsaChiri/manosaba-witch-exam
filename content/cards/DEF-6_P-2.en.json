@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Performer",
+  "copingSub": "P-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Performer",
+  "tag": "DEF-6_P-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} pulled her cheeks a yard wide, and the prisoners laughed. One girl laughed hardest of all, and the two of them were always together.",
+          "Then one evening {WITCH_NAME} stretched her neck a yard long, and that girl turned and walked away. From then on she left whenever {WITCH_NAME} began a show, though she still laughed at every other girl's jokes.",
+          "One morning a prisoner walking down the cell corridor saw that girl through the bars, dead on the floor by her bunk, alone in a cell that had been locked all night.",
+          "At the trial, a girl pointed out that two bars of the door were rubbed clean of dust on the sides facing each other, from the floor up to a girl's height. Someone had squeezed between them, and no one would do that unless the door was locked. No girl's body could fit through, but {WITCH_NAME}'s Magic could stretch hers.",
+          "The night before, just before lockup, she had gone to the girl's cell and begun a show for her alone. The girl turned her back and said, \"It's nothing. Go to bed.\" {WITCH_NAME} shoved her hard, the girl's head struck the edge of the bunk, and she never moved again. While {WITCH_NAME} knelt by her, a guard locked the door, and in the dark she pulled herself thin, slipped out between the bars, and got into her own locked cell the same way.",
+          "Years before, on the street where she grew up, her older sister laughed with every girl there and sent her indoors. When she asked what she had done, her sister said, \"Nothing. Go in.\" So she clowned until people laughed, and then they let her stay.",
+          "In the prison, when she asked the other girl what was wrong, the girl looked away and said, \"Nothing.\"",
+          "That girl never spoke of home, where she had found her father hanging by the neck."
+        ],
+        "epitaph": "She could stretch into any shape except the one they would have loved.",
+        "epithet": "The Clown Sent Indoors",
+        "execution": [
+          "A long wooden rack rises, with a crank at each end and a laughing wooden clown at each crank. {WITCH_NAME} lies on it, with ropes from the cranks tied to her wrists and ankles. The clowns turn and turn the cranks, and the ropes pull her longer and longer, until her body, stretched thin as a string, tears apart in the middle."
+        ],
+        "magic": {
+          "name": "Taffy",
+          "text": "She can stretch her body like taffy, pulling it into any shape she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME}'s roommate had fits that came without warning, day or night. {WITCH_NAME} told the others, \"I sleep only by day, when someone's with her, and I lie awake every night picturing the worst.\" Even at meals, she pulled a cloth from her bag before each fit began, and held her roommate's head.",
+          "One morning she woke to find her roommate dead, face down in the pillow. The prisoners believed she had kept watch that night, as always.",
+          "At the trial, a prisoner pointed out scratches on her wrists. The court decided her roommate had clawed her while being smothered, and since only the two of them had been locked in all night, it ruled that {WITCH_NAME} had done it.",
+          "Years before, when she was eleven, a wasp stung her father on the neck as he rowed her across a river. His throat swelled shut while she sat with empty hands and watched him die.",
+          "In the prison, she told her roommate, \"I'll never again sit empty-handed and watch someone die.\" Her roommate begged, \"Sleep, just one night,\" but {WITCH_NAME} refused, until one evening her roommate stirred the sleeping drug into {WITCH_NAME}'s tea. That night {WITCH_NAME} woke too drugged to move, and watched her roommate have a fit face down in the pillow and stop breathing.",
+          "At the trial, {WITCH_NAME}'s hand came out of her bag holding her roommate's note: \"I drugged your tea so you would sleep.\" It would have cleared her and left her to live on with nothing ready. She put it back without showing anyone."
+        ],
+        "epitaph": "For once in her life, she saw it coming.",
+        "epithet": "The Night Watch That Never Slept",
+        "execution": [
+          "A frame rose with a huge cloth bag hanging open beneath its top beam. She stood inside the bag, its mouth gathered around her neck, its drawstring running up over a wheel on the beam to a heavy iron weight. The weight sank slowly, and she watched it come all the way down until the string pulled tight around her neck."
+        ],
+        "magic": {
+          "name": "Ready Before Need",
+          "text": "She reaches into any bag she carries and pulls out whatever she's about to need."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "{WITCH_NAME} often told the other prisoners, in full detail, how a chair, a stair or a cup could hurt them. Once she looked at her own cup and said it would crack, and it cracked. When the others drew back, she told them that a harm she brought about herself could never take her by surprise.",
           "Only a cheerful girl who had grown up juggling became her friend. Every afternoon, the juggler sat on a bench under a big bare tree in the courtyard.",
           "One windless afternoon, {WITCH_NAME} was watching a film with others in the dark recreation room, which had no view of the courtyard. A prisoner crossing the courtyard found the juggler dead on the bench under a fallen branch, and everyone believed the branch was dead and had snapped off by itself.",

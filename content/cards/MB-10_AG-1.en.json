@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Avenger",
+  "tag": "MB-10_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate, once a street singer, was the only girl she talked with. Once, she made her roommate remember a whole page of songs, and told the girls watching that her Magic only kept what a girl had really seen.",
+          "One evening she sat down with a girl in the library just as a short shower of rain began. After the rain stopped, another girl found the roommate by the fountain, strangled with her own scarf. The girl from the library said, in the same words every time, that {WITCH_NAME} had never left her side, and that the roommate had dropped in during the rain to say she'd sing at the fountain anyway.",
+          "At the trial, a girl noticed that the roommate's coat was dry on the back and soaked on the front, which meant the roommate had been lying there since before the rain and was already dead before that visit. Only a Magic could make a girl describe, word for word, a visit that never happened, and planting memories was {WITCH_NAME}'s Magic.",
+          "She had strangled her roommate at the fountain before the rain, then gone up to the library and planted the memory of the visit in the girl's head.",
+          "Before she came to the prison, she used to go alone to her mother's grave and talk to her. One evening the aunt who had raised her listened from behind the churchyard wall, then repeated every word to the village women as a touching story. After that she showed no one anything of her own, and in every fight she threw what her aunt had done in the aunt's face.",
+          "In the prison, she sang her mother's songs only in the shower room. One evening her roommate walked in and recorded her singing. The evening before the rain, {WITCH_NAME} walked into the lounge as her roommate was playing the recording to the other girls. \"A voice like that has to be heard,\" the roommate was telling them."
+        ],
+        "epitaph": "She could make a memory last forever, but never make one fade.",
+        "epithet": "The Girl Who Sang for No One",
+        "execution": [
+          "An iron frame rose, a huge iron bell hanging from it. She knelt beneath it in chains as the bell came down over her head and shoulders. Then it rang, its clapper striking her head again and again, until the ringing went dull."
+        ],
+        "magic": {
+          "name": "Indelible Memory",
+          "text": "She can plant any memory she wants in someone's head, and it stays there forever."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

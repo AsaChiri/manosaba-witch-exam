@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Concealer",
+  "copingSub": "CO-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Concealer",
+  "tag": "FAI-1_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Most evenings one prisoner climbed the tree in the courtyard. At meals {WITCH_NAME} would sink a cup of tea into her shadow and let it rise from the shadow's far end, beside that girl's chair. One evening the climber fell and broke her arm, and {WITCH_NAME} splinted it.",
+          "The night after the splint came off, the climber never came back to her cell, and her roommate was locked in alone. Just after the cells opened, a girl at the upper railing saw her lying under the tree. The girls who ran down found her cold and stiff, with a wound on her head, and believed she had stayed out after lockup to sit in the tree and fallen in the night.",
+          "But the grass under her was as wet with dew as the rest of the lawn, and the only footprints were the girls' own. She had been dead for hours, yet someone had laid her there only a little while before. The tree stood too far from the walls for anyone to drop her there. And before dawn, the lamps of the second-floor hall threw the shadow of a girl at the railing all the way to the tree.",
+          "On the evening the splint came off, the climber had come alone to the medical room, and {WITCH_NAME} struck her on the head with a heavy bottle and sank the body into her shadow. The next morning, in the dark just after the cells opened, she stood at the railing and let the body out where her shadow ended.",
+          "Years before, helping her father with his patients, she had set a carter's broken leg alone, and when it healed straight her father told the carter it had knit by luck. In the prison, the climber told her she was cleverer than any doctor. Then the splint came off, the arm was straight, and the climber told the girls she had been lucky it was a clean break, while {WITCH_NAME} smiled beside her."
+        ],
+        "epitaph": "Every bone she set healed straight, yet she never trusted the hands that set them.",
+        "epithet": "Lucky Hands",
+        "execution": [
+          "A roll of white bandage taller than two girls rises. Its loose end wraps around her ankles, and the roll circles her again and again, winding up over her legs, body and arms and over her mouth and nose, and it stops only when nothing of her shows."
+        ],
+        "magic": {
+          "name": "Shadow Pocket",
+          "text": "She can sink anything into her shadow, carry it there unseen, and let it out again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
