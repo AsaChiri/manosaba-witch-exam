@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Resigned",
+  "copingSub": "RS-1",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-6",
+  "style": "Resigned",
+  "tag": "POW-6_RS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The other girls had once watched a tall shelf topple onto {WITCH_NAME}, and an instant later she was standing unhurt a few steps away. She could read only a few words, so every evening she sat alone in the empty cell next to hers, sounding out a picture book and copying each word she managed to read into her sketchbook.",
+          "One morning, when the cells were unlocked, she came out of that empty cell. Through the door of her own cell, the others saw her roommate lying dead on the floor below the upper bunk, with blood on her head. She stood still in the corridor and did not go in. The others believed she had been locked in the empty cell overnight while reading, and that her roommate had fallen from the upper bunk in her sleep.",
+          "At the trial, a girl spotted a smear of dried blood under the cuff of {WITCH_NAME}'s sleeve. Her roommate had bled only inside that locked cell, and she had not gone in that morning, so the blood had got on her in the night. And since she had come out of the locked empty cell, she must have got from one locked cell into the other, which only the Magic that saved her from the shelf could do.",
+          "The night before, locked in with her roommate, she had pulled the sleeping girl off the upper bunk, and the girl fell head first onto the floor. In the dark she felt her roommate's head, wiped her wet hand on a blanket, then climbed up and let herself fall head first from the upper bunk, and her Magic whisked her into the locked cell next door.",
+          "When she was small, every time she began to sound out a word, her older sister smiled, took the page from her and read it aloud for her.",
+          "In the prison, her roommate read the timetable and messages on the phone aloud to her. The roommate came into the empty cell on the evening before she died, took the picture book from {WITCH_NAME}'s hands and read it to her. Back in her village, she had read out letters for everyone who could not read, and now she said, \"I'll read to you every night for as long as we're both here, so you never have to read alone.\""
+        ],
+        "epitaph": "Someone always did it for her, even saving her life.",
+        "epithet": "The Little Sister Who Was Always Read To",
+        "execution": [
+          "A towering iron bookshelf full of picture books rises in the trial court. She stands at its foot, one ankle chained to the floor. Slowly the bookshelf leans forward over her, and picture books slide from its shelves and rain down around her. She shuts her eyes and waits to be whisked away. The iron bookshelf falls."
+        ],
+        "magic": {
+          "name": "Whisk Away",
+          "text": "In a flash, she can teleport herself out of harm's way to a safe spot nearby."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

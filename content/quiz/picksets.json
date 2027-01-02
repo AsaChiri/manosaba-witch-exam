@@ -19,13 +19,15 @@
       "coping": {
         "options": [
           "AV-2",
-          "AV-3"
+          "AV-3",
+          "AV-6"
         ]
       },
       "origin": {
         "options": [
           "ABN-1",
-          "ABN-6"
+          "ABN-6",
+          "ABN-10"
         ]
       }
     },
@@ -49,14 +51,16 @@
       "coping": {
         "options": [
           "CL-1",
-          "CL-2"
+          "CL-2",
+          "CL-4"
         ]
       },
       "origin": {
         "options": [
           "ABN-1",
           "ABN-6",
-          "ABN-7"
+          "ABN-7",
+          "ABN-10"
         ]
       }
     },
@@ -227,12 +231,16 @@
       "coping": {
         "options": [
           "AV-1",
-          "AV-2"
+          "AV-2",
+          "AV-3",
+          "AV-4",
+          "AV-5"
         ]
       },
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-4",
           "ALN-5",
           "ALN-10"
         ]
@@ -358,7 +366,10 @@
     },
     "ALN|Self-Reliant": {
       "coping": {
-        "auto": "SR-1"
+        "options": [
+          "SR-1",
+          "SR-4"
+        ]
       },
       "origin": {
         "options": [
@@ -482,6 +493,7 @@
       "origin": {
         "options": [
           "DEF-1",
+          "DEF-2",
           "DEF-3",
           "DEF-6",
           "DEF-7",
@@ -538,7 +550,8 @@
       "origin": {
         "options": [
           "DEF-3",
-          "DEF-8"
+          "DEF-8",
+          "DEF-11"
         ]
       }
     },
@@ -546,7 +559,8 @@
       "coping": {
         "options": [
           "P-1",
-          "P-2"
+          "P-2",
+          "P-3"
         ]
       },
       "origin": {
@@ -701,6 +715,7 @@
       "origin": {
         "options": [
           "ED-1",
+          "ED-2",
           "ED-4",
           "ED-6"
         ]
@@ -824,7 +839,8 @@
         "options": [
           "ED-1",
           "ED-4",
-          "ED-9"
+          "ED-9",
+          "ED-10"
         ]
       }
     },
@@ -889,7 +905,8 @@
       "coping": {
         "options": [
           "AV-2",
-          "AV-3"
+          "AV-3",
+          "AV-4"
         ]
       },
       "origin": {
@@ -959,7 +976,10 @@
         "auto": "DM-1"
       },
       "origin": {
-        "auto": "FAI-3"
+        "options": [
+          "FAI-3",
+          "FAI-10"
+        ]
       }
     },
     "FAI|Fantasist": {
@@ -1191,6 +1211,14 @@
         "auto": "MB-5"
       }
     },
+    "MB|Ruminator": {
+      "coping": {
+        "auto": "RU-1"
+      },
+      "origin": {
+        "auto": "MB-6"
+      }
+    },
     "MB|Self-Punisher": {
       "coping": {
         "auto": "SP-1"
@@ -1201,12 +1229,16 @@
     },
     "MB|Self-Reliant": {
       "coping": {
-        "auto": "SR-1"
+        "options": [
+          "SR-1",
+          "SR-4"
+        ]
       },
       "origin": {
         "options": [
           "MB-1",
           "MB-2",
+          "MB-4",
           "MB-6"
         ]
       }
@@ -1364,7 +1396,10 @@
         "auto": "RS-1"
       },
       "origin": {
-        "auto": "POW-2"
+        "options": [
+          "POW-2",
+          "POW-6"
+        ]
       }
     },
     "POW|Ruminator": {
@@ -1422,7 +1457,8 @@
       "origin": {
         "options": [
           "VC-1",
-          "VC-2"
+          "VC-2",
+          "VC-8"
         ]
       }
     },
@@ -1594,14 +1630,13 @@
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Clinger": "FAI|Depender",
     "FAI|Ritualist": "FAI|Perfectionist",
-    "FAI|Ruminator": "FAI|Self-Punisher",
+    "FAI|Ruminator": "FAI|Doomer",
     "FAI|Watcher": "FAI|Catastrophizer",
     "MB|Clinger": "MB|Caretaker",
     "MB|Depender": "MB|Caretaker",
     "MB|Fantasist": "MB|Performer",
     "MB|Perfectionist": "MB|Watcher",
     "MB|Ritualist": "MB|Watcher",
-    "MB|Ruminator": "MB|Doomer",
     "MB|Self-Soother": "MB|Detacher",
     "MB|Sovereign": "MB|Performer",
     "POW|Avenger": "POW|Wall-of-Anger",
