@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Ruminator",
+  "copingSub": "RU-4",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-3",
+  "style": "Ruminator",
+  "tag": "DEF-3_RU-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a cheerful girl who sat with her every evening and once brought her a daisy. With the others watching, {WITCH_NAME} turned the daisy to stone so it would never wilt. Her cellmate could not sleep, so each night she took one dose of the sleeping drug from her own bottle.",
+          "One morning, {WITCH_NAME} called the others to the cell, where her cellmate lay dead in her bunk beside her empty bottle. The prisoners believed she had swallowed every pill.",
+          "But when they drew back the blanket, the dead girl's hand was closed around a thin piece of stone with the blanket's pattern on it, the same shape as a gap in the blanket's edge. That piece had broken off in her hand while the blanket on top of her was stone. Turning things to stone was {WITCH_NAME}'s Magic.",
+          "In the night, while her cellmate slept, {WITCH_NAME} had turned the blanket tucked around her to stone, and it held the girl's chest still until she stopped breathing. {WITCH_NAME} then turned the blanket back to cloth and emptied her cellmate's bottle, hiding the pills left in it inside her own pillow.",
+          "Years before, when {WITCH_NAME} was nine, she whispered to her mother at a family supper, \"I wish my cousin would go home.\" Her mother made her stand up in front of the whole table and tell her cousin, \"I'm sorry I hurt you.\" That night in bed, she wished her mother would never speak again.",
+          "On the evening before her cellmate died, the girl showed the others the stone daisy, and it slipped from her hand and broke. {WITCH_NAME} whispered to her, \"Clumsy.\" The girl burst into tears and told them all, \"Her words hurt me.\"",
+          "She had only wanted everyone to see the flower her friend had made to last forever, and she knelt there crying, picking up the broken stone petals."
+        ],
+        "epitaph": "She kept every gift safe in stone, but never believed a cross word could be forgiven.",
+        "epithet": "The Good Girl with a Heart of Stone",
+        "execution": [
+          "A stone statue of a woman rose from the execution stand, holding {WITCH_NAME} high in its arms like a small child. The statue turned its stone face away from her. Then its arms opened, and she fell onto the stone floor and lay as still as the statue above her."
+        ],
+        "magic": {
+          "name": "Keeping Stone",
+          "text": "She can turn anything to stone, and turn it back again whenever she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

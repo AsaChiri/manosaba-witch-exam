@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Doomer",
+  "copingSub": "DM-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Doomer",
+  "tag": "ED-4_DM-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening one girl kept the prisoners laughing, and every night she hugged {WITCH_NAME} goodnight. When the girls asked about {WITCH_NAME}'s Magic, {WITCH_NAME} wrote a word on paper and sent it silently into that girl's mind, and the girl said the word out loud.",
+          "One evening after supper, the girls in the lounge saw that girl walk off alone down the back corridor. Later that evening, a girl went to the medical room for something for a headache and found her dead on the floor under the top shelf, with a chair tipped over beside her, a roll of bandage by her hand and blood on the iron rail of the bed. The prisoners believed she had climbed the chair to reach the shelf, fallen, and hit her head on the rail.",
+          "At the trial, a girl brought out a notebook she had found in the dead girl's pocket. {WITCH_NAME}'s name was written on the first page. The first line read, \"I feel as if I live behind glass, and no one can reach me,\" and the last line read, \"Come to the medical room after supper. Tell no one.\" The girls concluded that {WITCH_NAME} had sent these words into the dead girl's mind, and that the last line had called her there alone.",
+          "On the evening of the death, right after supper, {WITCH_NAME} had gone in through the medical room's outside door and waited there to kill her. When the girl came in, {WITCH_NAME} pushed her so that her head struck the iron bed rail. Then she tipped a chair over beside the body and laid a roll of bandage from the top shelf by its hand.",
+          "When {WITCH_NAME} was ten, she had said those same words about glass to her father, a lighthouse keeper. He laughed, hugged her, and let her light the great lamp with him.",
+          "One evening in the prison, she sent the same words into the girl's mind. The girl laughed, hugged her, said, \"Silly, I'm right here,\" and took her up to the library to look at the unwilting cherry tree. After that, the girl went on hugging her every night and never once spoke of it.",
+          "But on that first page, under those words, the girl had written, \"How do I answer her?\""
+        ],
+        "epitaph": "Someone was already writing her an answer, on a page she never saw.",
+        "epithet": "The Girl Behind Glass",
+        "execution": [
+          "A lighthouse lamp room rises from the execution stand: a small round room of glass with a great oil lamp at its center, and {WITCH_NAME} chained to the floor beside it. The lamp lights, and its beam sweeps round over the spectators outside the glass. She presses her hands to the panes and calls out, but no one outside hears her. Then the great lamp tips over, its burning oil pours over her head and shoulders, and the fire runs down her from her hair to her feet."
+        ],
+        "magic": {
+          "name": "Telepathy",
+          "text": "She can send any thought of hers straight into anyone else's mind, without speaking."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-2",
+  "style": "Catastrophizer",
+  "tag": "FAI-2_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "For weeks, {WITCH_NAME} warned the other prisoners that the creaking iron upper bunk she slept in would give way one day and fall on her roommate below. The roommate, who had grown up helping her midwife mother, napped on the lower bunk after lunch every day.",
+          "One afternoon, a prisoner passing their cell found the upper bunk lying on the lower one, with the roommate crushed beneath it. Everyone believed the old bunk had finally given way by itself.",
+          "At the trial, a prisoner pointed out that the iron slats of the lower bunk were bent down to the floor. An empty bunk would only have rested on the girl, so something very heavy must have lain on top as it fell. No girl weighs enough to bend iron, but once, during a horror film, {WITCH_NAME} had turned her body to steel at a scary scene, and the chair under her had broken.",
+          "That afternoon, while the roommate napped below, she had lain on the upper bunk and turned to steel, and the bunk tore loose and dropped onto the roommate.",
+          "Before she came to the prison, she had sung in the choir her mother led, always the low part beneath the baker's daughter, who sang every solo. When she asked to sing one verse alone, her mother said, \"Beside her you sound thin, so you will not sing alone.\"",
+          "In the prison, one night in their cell, she sang alone for the first time, and the roommate told her that her voice was lovely. The next evening she stood up to sing alone in the lounge, but her hands shook, so the roommate stepped up beside her and sang with her, and afterward the other prisoners praised the roommate's voice.",
+          "That night she said she would sing alone next time. The roommate laughed. \"I'll never leave you up there shaking alone.\"",
+          "On the upper bunk she lay awake, picturing every song to come with that voice beside hers, and only the roommate getting the praise."
+        ],
+        "epitaph": "She braced for every disaster but a kind voice beside her own.",
+        "epithet": "The Second Voice",
+        "execution": [
+          "A huge bronze bell rises from the execution stand, hanging in a tall frame. She hangs by her wrists inside it, where the clapper should be. The bell begins to swing, and her body strikes its side, and it rings out alone. It swings harder, and she strikes it again and again, until the ringing fills the trial court."
+        ],
+        "magic": {
+          "name": "Steel Body",
+          "text": "She can turn her whole body into heavy steel, then back into flesh."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

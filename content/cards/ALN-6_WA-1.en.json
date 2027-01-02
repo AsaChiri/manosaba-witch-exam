@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-6_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The girls had kept away from her ever since one of them leaned close to ask what was wrong, and the air went so cold that the tea that girl had spilled froze solid.",
+          "One morning, when the grass was white with frost, a girl went down to the lake and found {WITCH_NAME}'s friend lying dead on the ice at its edge, the back of her head broken. The friend had gone there alone every morning, and the girls believed she had slipped on the ice and struck her head.",
+          "Then they lifted her body and saw her blood frozen inside the ice beneath her. If the ice had been there when she fell, her blood would have lain on top of it, so the water must have frozen after she bled. Frost could not freeze water that fast, and the girls had seen water freeze at once around only one girl.",
+          "That morning at the lake, {WITCH_NAME} had shoved her friend backwards onto the shore stones to kill her. Her friend broke the back of her head and died, and {WITCH_NAME} froze the water around the body without moving it. She saw no blood.",
+          "Years before she came to the prison, she had grown up between two fishing villages that raced their boats every summer, her mother from one and her father from the other. She rowed for her mother's village until her hands bled, and when the boat lost, the crew said she had held back so her father's village would win. The next summer they gave her seat to another girl.",
+          "In the prison, a quiet girl from another cell, who asked her nothing, kept sitting beside her in the cold where no one else would come. Then this friend fell out with {WITCH_NAME}'s roommate, and {WITCH_NAME} heard her friend tell another girl, \"Don't add her to our phone group; she sleeps in that girl's cell.\" She walked away. That evening, when her friend sat down beside her, she made the air freezing cold until her friend left.",
+          "After she had walked away, her friend, who had grown up carrying messages between her quarrelling parents, went on: \"I won't put her in the middle.\""
+        ],
+        "epitaph": "All her life she wanted to be wholly someone's, and she never let the one who was wholly hers come close enough to say so.",
+        "epithet": "The Rower of Neither Shore",
+        "execution": [
+          "A tall wooden post rises from the execution stand with a long oar balanced across its top and a weight hanging from the oar's handle. {WITCH_NAME} lies tied on her back beneath the oar's blade. Water drips onto the blade, and her Magic, which she cannot stop, freezes each drop there, layer upon layer. At last the blade, heavy with ice, becomes heavier than the weight and swings down onto her chest."
+        ],
+        "magic": {
+          "name": "Hoarfrost",
+          "text": "She can turn the air around her freezing cold, cold enough to freeze water."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

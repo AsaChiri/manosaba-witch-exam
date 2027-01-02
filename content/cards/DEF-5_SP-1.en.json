@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-5",
+  "style": "Self-Punisher",
+  "tag": "DEF-5_SP-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} wore a long metal hairpin that no other girl wore. When her roommate's cup turned up broken, she used her Magic to name the girl who had broken it, and that girl owned up.",
+          "One afternoon a girl came into the recreation room and found the roommate dead by the projector, its back open, and {WITCH_NAME} against the wall, saying nothing. The prisoners believed the roommate had touched the inside of the open projector and died of an electric shock.",
+          "At the trial, a girl found the hairpin stuck inside the projector, burned black. Since only {WITCH_NAME} wore one, the court decided she had set it there to shock whoever touched the machine. Asked to use her Magic to find out who was to blame for the death, she said she didn't need to. \"It was me.\" She said nothing about lending the pin.",
+          "Long before she came to the prison, she had grown up in a convent lit only by oil lamps. One night a lamp set the dormitory on fire; she woke and climbed out unhurt, but the girl in the next bed never woke, and died. The nun who had raised her asked her in front of everyone why she hadn't woken that girl, and after that drew back whenever she came near.",
+          "In the prison, whenever anything went wrong near her, she said it was her fault before anyone could ask. Her roommate told her not everything was her fault, and took her every afternoon to watch films on the projector.",
+          "On the afternoon of the death, the film stuck and the projector went dark. Her roommate opened its back and borrowed the hairpin to free the film, but the pin touched a live part, and she shook with her hand locked on it. When {WITCH_NAME} reached for her, her roommate cried, \"It's your pin! Get away from me!\" Because she had grown up with only oil lamps, {WITCH_NAME} did not know that an electric shock could pass into her if she touched someone. She backed away, unhurt, while her roommate died."
+        ],
+        "epitaph": "Her Magic could name the one to blame for anything, and she never once asked it about herself.",
+        "epithet": "Guilty Before the Question",
+        "execution": [
+          "A tall judge's bench rises from the execution stand, with a block at its foot and a huge iron gavel held high on an arm above the block. {WITCH_NAME} is strapped on her back across the block. On top of the bench, a carved wooden hand turns until it points at her. A rope holding the gavel up is lowered into her hand. She pulls it, and the iron gavel swings down onto her chest."
+        ],
+        "magic": {
+          "name": "Blame Sight",
+          "text": "She can tell at once who is to blame for anything that has gone wrong."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

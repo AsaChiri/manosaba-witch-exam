@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-6",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Avoider",
+  "tag": "FAI-1_AV-6",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s roommate was the best pool player among the girls and the only one she talked with. The others had often watched {WITCH_NAME} use her Magic to toss paper across the room into the bin.",
+          "Every afternoon, her roommate sat alone under an old tree on the lake shore. One afternoon, girls on the far shore, {WITCH_NAME} among them, saw a dead branch fall from the tree onto her roommate, and they found her dead beneath it. To them, the old tree had simply let go.",
+          "At the trial, the girl who had lifted the branch said there was wet lake mud in the crack where it broke. Only a wet stone from the water's edge could leave mud that high, so someone had thrown a stone into the crack. No girl had been near the tree, so the stone must have crossed the water and hit that narrow crack exactly, as only {WITCH_NAME}'s throws did.",
+          "While skipping stones on the far shore, she had used her Magic to throw one into the crack, where the dead branch above her roommate hung by a strip of bark.",
+          "Years before the prison, as a little girl, she had practised for a year in her father's church choir and sung the Easter solo without a slip. Her father told the priest that her voice had held up by luck. She never sang again.",
+          "Earlier that season, she had practised pool alone every morning for a month. Then she beat her roommate while the girls watched, and her roommate laughed and told them {WITCH_NAME} couldn't miss, because her Magic sent everything where she aimed. Soon after, {WITCH_NAME} asked the warden to move her to another cell.",
+          "Her roommate was proud of her, and in their cell she often smiled and told {WITCH_NAME}, \"With Magic like yours, you could beat anyone.\""
+        ],
+        "epitaph": "For once, no one said it was luck.",
+        "epithet": "The Lucky One",
+        "execution": [
+          "A fairground coconut shy, twice as tall as a girl, rose from the execution stand, and {WITCH_NAME} was held like a coconut in a cup on a post at the back. An iron arm at the front of the stall threw heavy wooden balls at her, one after another. The first balls flew wide. Then one struck her head and knocked her off the post."
+        ],
+        "magic": {
+          "name": "True Aim",
+          "text": "Anything she throws lands exactly where she aims it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

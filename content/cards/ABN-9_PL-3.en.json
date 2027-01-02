@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Pleaser",
+  "copingSub": "PL-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-9",
+  "style": "Pleaser",
+  "tag": "ABN-9_PL-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} did every favour any girl asked of her, and she stopped time to do it, so a girl's washing lay folded in its basket the moment the girl asked.",
+          "One evening she played pool in the recreation room with three girls, and all four chalked their cue tips blue. As she bent over the table, the other three heard a scream and a crash from the stairs, and they ran out to find {WITCH_NAME}'s roommate dead at the foot of the stairs, her neck broken. Everyone believed the roommate had tripped at the top alone while {WITCH_NAME} stood at the table.",
+          "At the trial, the girl who had turned the body over said there were faint blue streaks, like the marks of fingertips, on the back of the roommate's dark coat. Only the four players had cue chalk on their fingers that evening, and all four had stayed in one another's sight, so one of them must have reached the roommate without anyone seeing her move, which is just what happens when {WITCH_NAME} stops time.",
+          "In fact, {WITCH_NAME} had seen her roommate walk past the open door toward the stairs. She wiped the chalk off her fingers and stopped time. She walked out and pushed the frozen girl forward until the girl leaned out over the steps, then went back, bent over the table and let time run again.",
+          "Long before the prison, {WITCH_NAME} had been raised by her older sister, and whenever {WITCH_NAME} said no, the sister stopped speaking to her and slept with her back turned until {WITCH_NAME} gave in.",
+          "Her roommate never asked her for anything and told the other girls to do their own chores. A few weeks before the fall, {WITCH_NAME} gave her coat to a girl who asked for it, and then she stood there shivering without it. Her roommate said, \"You'll make yourself ill. I won't speak to you until you say no to someone.\" That night and every night after, the roommate lay facing the wall and said nothing to her.",
+          "The next time a girl asked her a favour, {WITCH_NAME} began to say no, then said yes."
+        ],
+        "epitaph": "She could stop time for the whole world, but she could not make one girl turn back to her.",
+        "epithet": "The Yes That Never Ran Out",
+        "execution": [
+          "A giant hourglass rose from the execution stand, with {WITCH_NAME} standing inside its empty lower glass. The neck opened above her, and sand began to pour onto her head. She raised her hand to stop time, but the sand kept falling. The sand rose past her waist and her chest and held her fast, then closed over her mouth and nose, and it kept pouring until the upper glass was empty."
+        ],
+        "magic": {
+          "name": "Time Stop",
+          "text": "She can stop time, moving freely while everyone else stands frozen."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
