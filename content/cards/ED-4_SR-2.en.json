@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Reliant",
+  "copingSub": "SR-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Self-Reliant",
+  "tag": "ED-4_SR-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The first snow fell during supper, and a girl left the table early. The snow stopped before supper ended, and several prisoners played out front under a clear sky until lockup.",
+          "In the morning, a prisoner found that girl dead under fresh snow beside the courtyard fountain, her head cut on its rim, and there were no other footprints. The prisoners believed she had gone out into the snow during supper, slipped and struck her head, and that the falling snow had covered her and her tracks.",
+          "At the trial, a prisoner found a photo on the dead girl's phone, taken after supper, that showed snow falling past the courtyard doorway. Out front the sky had stayed clear all evening, so the snow had fallen on the courtyard alone, while the girl was still alive. Only a Magic that controlled the weather could do that, and the prisoners had all once watched {WITCH_NAME} dry her hair with a wind she made.",
+          "After supper, she had found that the snow had killed the flower she was growing by the fountain, and as she wept there alone, she made snow fall. The girl took the photo from the doorway before {WITCH_NAME} noticed, then ran out and hugged her. {WITCH_NAME} shoved her away hard, and the girl's head struck the fountain's rim, killing her. Then {WITCH_NAME} stood in the doorway and kept the snow falling until it buried the body and every footprint.",
+          "Long before the prison, when she was eight, she broke the glass bird she loved most and stood crying as the first snow began to fall. As always, her parents laughed, hugged her and said she was crying for joy at the snow. She grew up doing everything for herself. In the prison she trusted only the girl who died, and she told that girl that her own weather always showed what she felt.",
+          "So in the courtyard that night, when {WITCH_NAME} said through her sobs that she was sad, the girl laughed and said, \"Your snow says you are happy!\"",
+          "The girl had grown up on a hot island. As she left supper that night, she had said with a laugh that snow was the happiest thing in the world, and she had run out into it to hold her friend."
+        ],
+        "epitaph": "She made the sky say what she felt, and still no one heard sorrow in it.",
+        "epithet": "Tears Taken for Joy",
+        "execution": [
+          "A white iron arch rises from the execution stand. A giant glass bird hangs from its top on a thin chain, and {WITCH_NAME} is chained to the floor beneath it. Snow begins to fall from the top of the arch onto the bird. It piles up on the glass wings, higher and heavier, until the thin chain snaps, and the bird falls beak first into her chest."
+        ],
+        "magic": {
+          "name": "Heart's Weather",
+          "text": "The weather around her changes to match whatever she is feeling."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

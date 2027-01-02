@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-12",
+  "style": "Sovereign",
+  "tag": "DEF-12_SV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning, one girl went out to the courtyard fountain and broke the night's ice so the birds could drink. One morning a prisoner found her there, face down in the knee-deep water, dead, with a bruise on her forehead. The prisoners believed she had slipped on the icy rim, struck her forehead on the bottom and drowned while she was unconscious.",
+          "At the trial, a prisoner found slime from the fountain's floor packed under all ten of her fingernails, and no bruise on her neck or back. An unconscious girl cannot grip anything, and no hands had held her down, so she had held on to the bottom herself, awake. A girl who is awake stands up in knee-deep water unless she is made to stay down, and the only Magic the prisoners had seen make girls obey was {WITCH_NAME}'s.",
+          "Early that morning, before the others were up, {WITCH_NAME} had followed the girl to the fountain and ordered her to fall face down into the water and stay under. Then she turned away and went back inside without looking back.",
+          "Long before she came to the prison, when she was ten, she lived alone with her father, who kept his savings in a glass jar. She took coins from it and bought a ribbon, and when he found the ribbon, he told her, \"You are a thief, and nobody could love a thief.\" After that she stopped asking and simply took what she wanted. Later she used her Magic to take things: she gave orders, and doors and girls obeyed.",
+          "She never gave one to the girl from the fountain. The evening before that girl died, {WITCH_NAME} ordered a younger girl to hand over her mirror, and the younger girl, crying, gave it up. The girl from the fountain told her, \"Give it back. Nobody will love you if you take things like that.\"",
+          "She had wanted the mirror only to see her new braid. The girl from the fountain had braided it for her that evening without being asked, as she did every evening."
+        ],
+        "epitaph": "Everything she ordered obeyed her; only love had come to her unordered.",
+        "epithet": "The Thief No One Could Love",
+        "execution": [
+          "A tall glass savings jar rises from the execution stand with {WITCH_NAME} standing inside it. Coins begin to pour in through the slot in its lid. She orders them to stop, and they keep pouring. They rise over her chest, then over her mouth and nose, until the jar stands full and still."
+        ],
+        "magic": {
+          "name": "Word of Command",
+          "text": "Anyone or anything she gives an order to, a door or a girl, does exactly as she says."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Detacher",
+  "copingSub": "DT-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Detacher",
+  "tag": "ALN-1_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s face showed nothing, but the others often saw her lift a strong feeling into a see-through double that showed it openly at her side. Her roommate said she liked the double because it let her see what {WITCH_NAME} felt, and {WITCH_NAME} kept it out whenever the two were together. The roommate sang only when she was alone, each evening under an old tree in the forest, and she filmed herself as she sang.",
+          "One morning {WITCH_NAME} said her roommate had not come back the night before, and the others found the girl dead under the old tree with a heavy dead branch across her broken head. Her phone lay beside her, and on it was a video of her singing alone the evening before.",
+          "At the trial, a girl studying the video saw, at the edge of the picture, a faint see-through girl in {WITCH_NAME}'s clothes beside a tree. Only {WITCH_NAME}'s Magic made such a double, so the court decided she had stood behind that tree and killed her roommate.",
+          "That evening she had hidden there, and her dread had gone into the double, but at dusk even she could not see the double, and she had never learned that a phone camera sees more at dusk than eyes do. When her roommate stopped filming, {WITCH_NAME} raised a branch and let it fall on the girl's head.",
+          "As a child, she had lived with her grandmother, a portrait painter, in a village without electricity. She sat smiling for a portrait, and the finished painting showed a sullen child. \"That is how you always look at me,\" her grandmother said, and she never understood what her grandmother saw.",
+          "As a child, her roommate had been laughed at for her singing, and she had told no one. A few days before the death, {WITCH_NAME} came upon her singing under the tree, and the double laughed with delight until the roommate stopped singing. \"So you were laughing at me all along,\" the roommate said, and from then on she turned her back whenever {WITCH_NAME} tried to explain."
+        ],
+        "epitaph": "Every feeling she had was out in the open, and still no one saw it.",
+        "epithet": "The Smile No One Saw",
+        "execution": [
+          "A giant wooden easel rose from the execution stand, holding a canvas taller than a girl, with {WITCH_NAME} tied flat against it. A huge brush, heavy with thick grey paint, swept up the canvas over her legs and body. The last stroke passed over her face and painted her mouth and nose shut."
+        ],
+        "magic": {
+          "name": "Glass Twin",
+          "text": "She can lift her feelings out into a see-through copy of herself that shows them."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

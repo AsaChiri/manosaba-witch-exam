@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Performer",
+  "copingSub": "P-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Performer",
+  "tag": "ALN-1_P-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At every meal, {WITCH_NAME} sent notes and apples flying across the dining hall into girls' hands, and everyone watched and laughed. Her roommate kept to herself. Every evening she climbed the courtyard tree with both hands and sat at the top until dark, holding nothing.",
+          "One evening after dark, girls crossing the courtyard found the roommate dead under the tree with a dead branch beside her. They believed she had grabbed the dead branch, it had snapped, and she had fallen.",
+          "At the trial the next day, in daylight, a girl saw that the bark on the branch was red like the pines in the forest, while the bark of the courtyard tree was grey. The roommate climbed with both hands, so she could not have carried it up. It had flown to her at the top, the way {WITCH_NAME}'s apples flew.",
+          "On the evening the roommate died, {WITCH_NAME} went into the forest at dusk. In the dark she picked up a heavy dead branch she could not see and sent it to her roommate with her Magic. It landed in the roommate's empty hands at the top of the tree, and its weight pitched her forward off the tree.",
+          "Years before the prison, when {WITCH_NAME} was small, she lived in a coal-mining town, and she began waiting at the pit gate each evening to walk home beside her father. One evening, in front of the other miners, he said, \"So your mother sends you to fetch me now,\" and from then on he went home by another road. She never understood what he had read into her waiting.",
+          "In the prison, at supper each day, she used her Magic to send her roommate a little gift, and each time the roommate let it drop to the floor while the girls laughed. One night in their cell, the roommate told her, \"Find someone else to make a clown of.\" After that the roommate would not speak to her, and {WITCH_NAME} could not tell why.",
+          "The roommate had grown up in a travelling circus. As a child she had climbed high on the tent ropes and watched crowds throw rotten fruit at the clowns for laughs."
+        ],
+        "epitaph": "Everything she sent arrived; nothing she meant ever did.",
+        "epithet": "The Undelivered",
+        "execution": [
+          "A tall iron winding tower from a coal pit stood on the execution stand, and an iron miners' cage hung from its top. She stood shut inside the cage. The great wheel at the top of the tower spun loose, and the cage dropped down the tower. It slammed into the floor, and she was flung down onto its iron bottom."
+        ],
+        "magic": {
+          "name": "Air Mail",
+          "text": "Anything she sends flies straight to whoever she chooses, wherever they are, and lands in their hands."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

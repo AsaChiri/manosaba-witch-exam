@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-1",
+  "style": "Depender",
+  "tag": "POW-1_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon, a girl walked into the library and found a bookcase lying face-down on {WITCH_NAME}'s roommate, with picture books scattered around it. The roommate often stood on its lowest shelf to reach the picture books on top, so the prisoners believed she had climbed it and pulled it down on herself.",
+          "When the girls lifted the bookcase, one of them found four dents in the front edge of a shelf, the size of the roommate's fingertips. No girl's fingers could dent hard wood. But once, when {WITCH_NAME} said, \"I can't reach my pen,\" and pointed under the pool table, a small girl who helped her lifted the whole table with one hand, and as soon as the pen was out, that girl couldn't lift the table again. So the roommate had been holding up the full bookcase with {WITCH_NAME}'s Magic, and {WITCH_NAME} had been with her when it fell.",
+          "In the library, {WITCH_NAME} had said, \"My phone fell behind this bookcase, and I can't reach it,\" though the phone was in her pocket. Her roommate took a shelf edge in one hand and tipped the whole bookcase toward herself to look behind it. Then {WITCH_NAME} said, \"I don't need it anymore.\" The strength left the roommate, and the bookcase fell forward onto her.",
+          "Years before, when {WITCH_NAME} was a child, her mother chose every song for her to sing, saying, \"You love the old hymns as I do.\" Once, the girls in her village asked her to sing a song of her own choosing, and she stood silent until her mother called out a hymn.",
+          "In the prison, her roommate filled her plate at every meal with the food the roommate liked, saying, \"We like the same things,\" and {WITCH_NAME} ate it. Then she began watching horror films alone, and wrote their titles on the first page of her notebook. On the afternoon of the death, the roommate found her watching one, switched off the projector and said, \"You don't like these any more than I do.\" {WITCH_NAME} went with her to the library without a word.",
+          "The roommate had grown up as the oldest girl in an orphanage, where every day she had filled the little ones' plates and made their choices for them."
+        ],
+        "epitaph": "The first thing she ever chose for herself was a death.",
+        "epithet": "The Girl of Borrowed Wishes",
+        "execution": [
+          "An iron ring snaps shut around her ankle and holds her to the floor. A tall wooden arm rises in front of her, ending in a great carved hand. She says, \"I can't get up,\" and holds up her arms to it. The great hand lowers and closes around her body, and its fingers squeeze shut."
+        ],
+        "magic": {
+          "name": "Helping Hand",
+          "text": "Anyone who helps her gets whatever strength or skill it takes to do what she needs."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
