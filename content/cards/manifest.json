@@ -1538,6 +1538,19 @@
       "family": "FAI",
       "style": "Wall-of-Anger"
     },
+    "FAI|Watcher": {
+      "authoredTags": [
+        "FAI-1_WT-3"
+      ],
+      "coveredCoping": [
+        "WT-3"
+      ],
+      "coveredOrigin": [
+        "FAI-1"
+      ],
+      "family": "FAI",
+      "style": "Watcher"
+    },
     "MB|Avenger": {
       "authoredTags": [
         "MB-2_AG-1",
@@ -4545,6 +4558,19 @@
       ],
       "originSub": "FAI-1",
       "tag": "FAI-1_WA-1",
+      "variants": 1
+    },
+    "FAI-1_WT-3": {
+      "cell": "FAI|Watcher",
+      "copingSub": "WT-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-1",
+      "tag": "FAI-1_WT-3",
       "variants": 1
     },
     "FAI-2_ST-1": {

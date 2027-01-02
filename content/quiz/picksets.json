@@ -1089,6 +1089,14 @@
         ]
       }
     },
+    "FAI|Watcher": {
+      "coping": {
+        "auto": "WT-3"
+      },
+      "origin": {
+        "auto": "FAI-1"
+      }
+    },
     "MB|Avenger": {
       "coping": {
         "options": [
@@ -1595,7 +1603,6 @@
     "FAI|Clinger": "FAI|Depender",
     "FAI|Ritualist": "FAI|Perfectionist",
     "FAI|Ruminator": "FAI|Self-Punisher",
-    "FAI|Watcher": "FAI|Catastrophizer",
     "MB|Clinger": "MB|Caretaker",
     "MB|Depender": "MB|Caretaker",
     "MB|Fantasist": "MB|Performer",
