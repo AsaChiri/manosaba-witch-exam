@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Sovereign",
+  "copingSub": "SV-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Sovereign",
+  "tag": "DEF-1_SV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} smiled at every girl, and in her notebook she ranked them all below herself. When her roommate beat her at pool, she took the roommate's pool skill with her Magic, and from then on the roommate missed every shot. The roommate only laughed, and went on diving alone off a rock in the lake every evening.",
+          "One evening a girl walking by the lake found the roommate drowned below her diving rock, with a bruise on her forehead. The others believed she had hit her head on the rock as she dove, and drowned.",
+          "Before the trial, a girl found the roommate's phone propped in a crack of the rock, where it had filmed each of her dives. Its last video showed the roommate come up unhurt from her dive, then thrash and sink without a single stroke, hitting her head as she clawed at the rock. The court said a girl who dove every day could lose her ability to swim all at once only if someone took it, just as {WITCH_NAME} had taken the roommate's pool skill. At lunch on the day the roommate drowned, {WITCH_NAME} had taken the roommate's ability to swim, knowing the roommate would dive that evening.",
+          "When {WITCH_NAME} was eight, she cried the whole time she sat for her portrait, so her mother told the painter to paint her smiling instead. Her mother hung the portrait in the hall and said that was her real daughter.",
+          "The night before the roommate drowned, {WITCH_NAME} cried in their cell and snapped at her roommate for asking what was wrong. The roommate said she would leave her be until she was cheerful again. The next morning {WITCH_NAME} smiled at breakfast, and the roommate hugged her and said, \"There's the real you.\"",
+          "The roommate's own mother had always let her cry alone, so that night the roommate had only turned to the wall and let {WITCH_NAME} cry."
+        ],
+        "epitaph": "She could take anything from anyone, but she could not make anyone like her for herself.",
+        "epithet": "The Painted Smile",
+        "execution": [
+          "A tall wooden easel rises from the execution stand, with her strapped flat against its canvas. A paintbrush as long as a girl swings down, dripping thick pink paint, and paints a wide smile across her face, over her mouth and nose. It paints the smile on again and again, until the pink lies thick over her whole face."
+        ],
+        "magic": {
+          "name": "Stolen Knack",
+          "text": "She can take anyone's skill for herself, leaving them unable to do it at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

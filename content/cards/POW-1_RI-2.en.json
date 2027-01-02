@@ -1,0 +1,34 @@
+{
+  "cell": "POW|Ritualist",
+  "copingSub": "RI-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-1",
+  "style": "Ritualist",
+  "tag": "POW-1_RI-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME} sat under a tree in the courtyard and used her Magic to make one falling leaf fall over and over, until she got up to shower and it dropped to the ground.",
+          "One cold evening, girls in the second-floor hall saw the leaf falling again and again below the branches that hid her spot, and saw her roommate go down to light the fire in the lounge for her. While the leaf was still falling, a short gust of wind shook leaves down all over the courtyard. At her usual time, {WITCH_NAME} came into the shower room, where two girls were washing. Soon after, a girl found the roommate dead in front of the lounge fireplace, stabbed in the back. Everyone believed someone had stabbed her while {WITCH_NAME} sat under the tree and then showered.",
+          "At the trial, a girl pointed out that the ground under the tree had been evenly covered with the leaves from the wind, with no bare patch where anyone had sat. Nobody had been sitting there while the wind blew, so the leaf had kept falling on its own, and only her Magic could make a leaf do that.",
+          "She had set the leaf falling, slipped in through a back corridor, stabbed her roommate with the sword from the lounge wall and hung it back up, and then let the leaf drop from that corridor before her shower.",
+          "When she was twelve, she had found a page in her mother's notebook headed \"What my daughter loves.\" Every line on it was something her mother loved. Her mother had never asked her about any of them, and she could not find one line she was sure she didn't love.",
+          "In the prison, her roommate, an innkeeper's daughter who had always picked the guests' suppers for them, did everything with her. As the evenings turned cold, the roommate began meeting her at the courtyard door, saying, \"You love a fire, just like me,\" and leading her to the lounge fireplace. When a girl at the fire asked which she liked better, the leaf or the fire, she said nothing until her roommate answered, \"The fire, like me.\" The next evening, she went out to the tree before her roommate came, meaning to kill her.",
+          "It had started the evening before that first fire, when she came in from the courtyard and her roommate took her hands and felt how cold they were."
+        ],
+        "epitaph": "Of everything she loved, one falling leaf was surely her own.",
+        "epithet": "The Daughter on Her Mother's Page",
+        "execution": [
+          "A giant book with covers of thick oak boards rises from the execution stand and falls open, pressed leaves lying across both of its pages. She is laid on the right-hand page, and her wrists are strapped down to it. The left-hand cover swings up and over and slams shut on her, pressing her flat among the leaves."
+        ],
+        "magic": {
+          "name": "Once More",
+          "text": "She can make anything repeat what it is doing, again and again, exactly the same each time."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

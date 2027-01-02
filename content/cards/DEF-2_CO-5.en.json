@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-5",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-2",
+  "style": "Concealer",
+  "tag": "DEF-2_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} shared a cell with a girl who wrote her father a letter every week, though no letter could ever leave the prison. Once, when the roommate opened {WITCH_NAME}'s notebook, its pages went blank in front of everyone, and {WITCH_NAME} said that was her Magic.",
+          "One evening two prisoners coming back from a walk found the roommate dead in the flower field, with an empty bottle of sleeping drug beside her and her newest letter: \"I am sorry. I will not come home. Do not wait for me.\" The prisoners believed she had written goodbye to her father and drunk the drug herself.",
+          "At the trial, a prisoner noticed lines pressed into the blank part of the letter. She rubbed a pencil over them, and words came up: \"The flowers are out. I will write again next week.\" The rest of the letter had gone from the page without leaving any ink, and only {WITCH_NAME} was known to make writing vanish.",
+          "On the afternoon of the death, she had made every word of that letter vanish except its opening. Then she poured the sleeping drug into her roommate's teapot, and when the roommate fell asleep among the flowers, {WITCH_NAME} laid the letter and the empty bottle beside her.",
+          "Long before the prison, when {WITCH_NAME} was a little girl at boarding school, she wrote to her parents every day, until they sent all her letters back with a note: \"This is too much. Write once a month.\"",
+          "In the prison she wrote to her roommate in her notebook every night and never gave her a single letter. Two nights before the death, she fell asleep with the notebook open, and the roommate read all the letters. The next morning the roommate told her, \"You don't need to write me so much. Spend free time with the others too.\" That night she made every page of her notebook go blank.",
+          "The roommate had only wanted {WITCH_NAME} to have more than one person in her life: back home, she had watched her widowed father stop eating and stop working because he had no one else."
+        ],
+        "epitaph": "Every word she erased had only asked someone to stay.",
+        "epithet": "The Writer of Too Many Letters",
+        "execution": [
+          "A giant open notebook rose from the execution stand. The guards stood {WITCH_NAME} in the middle of it, between two pages filled with her own handwriting. She tried to make the words vanish, but every line stayed, until the heavy covers swung shut and pressed her flat between the pages."
+        ],
+        "magic": {
+          "name": "Blank Page",
+          "text": "She can make any written words vanish from the page and bring them back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

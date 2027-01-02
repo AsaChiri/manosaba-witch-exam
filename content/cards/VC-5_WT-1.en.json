@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Watcher",
+  "copingSub": "WT-1",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-5",
+  "style": "Watcher",
+  "tag": "VC-5_WT-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the evenings, {WITCH_NAME} and the other prisoners played hide-and-seek in the library. She counted at the door, switched off the lamp and searched while holding her lit phone so the hiders could see where she was. Yet in the dark she found every one of them and called out where each one was crouching, and she was always right once the lamp came on. One girl always hid up in the unwilting cherry tree, which dropped petals only when she climbed it.",
+          "One evening, after the lamp went off, the hiders watched the light of her phone stay by the door until a crash came from the tree. {WITCH_NAME} switched the lamp back on, and the girl was lying dead at the foot of the tree. Everyone believed the girl had slipped in the dark while {WITCH_NAME} stood at the door.",
+          "At the trial, a prisoner saw a cherry petal caught in the back of her hair. The tree had shaken when the girl fell, so {WITCH_NAME} must have been standing under it then. And since her light never left the door, she must have crossed the dark library without it, which only someone who could see in the dark could have done.",
+          "She had set her lit phone down by the door, walked to the tree in the dark, and pulled the girl down by the ankle, so that she fell head first onto the floor. Back at the door, she brushed the petals off her shoulders and picked up her phone before switching on the lamp.",
+          "Years before, as a child walking home along a forest lane, she had nearly been struck by a wild boar that burst out of the dark.",
+          "A few evenings before the death, the girl from the tree used her Magic to turn invisible during the game, crept up behind {WITCH_NAME} in the dark and tapped her on the shoulder. Laughing, the girl said that as a magician's assistant she had learned that a vanishing trick is spoiled once people know how it works, so she had never shown her Magic to anyone. \"If you turned into a witch,\" {WITCH_NAME} asked, \"how would I ever see you coming?\" The girl laughed. \"You wouldn't. That's the trick.\"",
+          "After that, {WITCH_NAME} turned around at every sound behind her, even when her back was to a wall."
+        ],
+        "epitaph": "She could see through any darkness, but never saw the one girl who only wanted to play.",
+        "epithet": "The Seeker Who Feared What Stood Behind Her",
+        "execution": [
+          "A tall iron box rose from the execution stand in the center of the trial court. Inside, {WITCH_NAME} sat chained to a chair, her back against one of the iron walls of the box. The door shut, and in the darkness inside she saw nothing at all. She turned her head from side to side. Then a long iron spike drove through the wall behind her and into her back."
+        ],
+        "magic": {
+          "name": "Dark Sight",
+          "text": "She can see clearly in total darkness, even where there is no light at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

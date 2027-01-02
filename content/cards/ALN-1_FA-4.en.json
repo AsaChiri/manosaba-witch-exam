@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Fantasist",
+  "tag": "ALN-1_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when a fallen tree blocked the forest path, {WITCH_NAME} turned it into stairs in front of the other girls and climbed over, and behind her the stairs became a tree again. Later, when some girls asked her to get them into the warehouse, she said her Magic worked only on fallen things.",
+          "In the evenings, one girl watched films in the recreation room with a chair wedged under the door handle, and {WITCH_NAME}, who called her the first to understand her, sat beside her. One night before lockup, that girl didn't answer her roommate's knocking, so the girls forced the door open against the chair and found her dead beside the pool table. They believed she had been alone and had fallen against its corner.",
+          "The next morning, a girl found a fresh, long, straight-edged dent in the wet earth beside the path below the recreation room wall. Something heavy had stood against that wall in the night and was gone by morning, and the dent lay just the way the foot of {WITCH_NAME}'s stairs had lain by the fallen tree. The evening before, {WITCH_NAME} had turned the wall below the recreation room window into stairs and climbed down to the path, and behind her the stairs had become a wall again, with the chair still under the handle.",
+          "Years before, the school in {WITCH_NAME}'s village stood at the top of a long flight of stone steps, and when her best friend broke a leg, she helped the friend up them every morning for a month. The teacher praised her for it in front of the class, and her friend said, \"You only did it to be praised,\" and never walked with her again. She never understood why. After that, whenever someone turned away from her, she told herself it was one more step toward the friend who would understand her in the end.",
+          "On that last evening, during the film, the girl showed {WITCH_NAME} a dark mark on her arm and, crying, said she was afraid she was turning into a witch. {WITCH_NAME} smiled and said, \"It's just one more step; in the end we'll win.\"",
+          "\"You don't hear me at all,\" the girl said, and told her to go.",
+          "\"You were the last step!\" {WITCH_NAME} shouted, and shoved her, and the girl's head struck the corner of the pool table."
+        ],
+        "epitaph": "Every wall in her way became a stair, except the one between her and another heart.",
+        "epithet": "Climber of Every Wall but One",
+        "execution": [
+          "A tall stone stairway rose from the execution stand, with a closed door at its top. She climbed it step by step toward the door. Just below the door, the steps behind her folded up flat into a smooth stone wall, and then the last step folded away under her feet. She fell from the top and struck the stone floor headfirst at the foot of the wall."
+        ],
+        "magic": {
+          "name": "Stairway Upward",
+          "text": "She can turn anything in her way into stairs, then climb up and over it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

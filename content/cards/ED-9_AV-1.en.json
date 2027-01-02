@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Avoider",
+  "copingSub": "AV-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Avoider",
+  "tag": "ED-9_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The girl in the cell next to {WITCH_NAME}'s sat beside her at every meal. The first time she reached over to touch {WITCH_NAME}'s shoulder, her hand passed straight through it, and the whole dining hall saw. Not long after, the girl sprained her ankle.",
+          "One morning, a prisoner walking past the girl's barred cell door saw her lying dead beside her bunk bed, her head bloody. The prisoners believed she had climbed out of bed on her bad ankle, fallen and hit her head on the floor.",
+          "At the trial, a girl noticed white hairs in the dead girl's closed hand. They were {WITCH_NAME}'s, so she had been within the girl's reach when the girl fell. The cell had been locked all night, so {WITCH_NAME} had come in through the wall, just as that hand had once gone through her shoulder.",
+          "The night before, the girl had knocked on the wall, and {WITCH_NAME} had walked through it into her cell. Just as the girl leaned on her to stand, {WITCH_NAME} turned intangible. The girl fell right through her and struck her head on the floor, and {WITCH_NAME} walked back out through the wall.",
+          "Back when {WITCH_NAME} was little, her older sister, who had never once played with her, braided her white hair every evening for a week. Then the sister asked her to herd the goats, and once she said yes, the sister never braided it again.",
+          "In the weeks before the death, here in the prison, the girl next door never asked {WITCH_NAME} for anything, so in time {WITCH_NAME} let her, and no one else, hold her hand. After the sprain, the girl asked her to come through the wall whenever she knocked at night. \"I sat with you,\" she said, smiling, \"so now you help me stand.\"",
+          "Leaning on her that night, the girl had slipped her fingers into that white hair."
+        ],
+        "epitaph": "She was so sure she was only needed that she never learned she was wanted.",
+        "epithet": "The Goatherd No Hand Could Hold",
+        "execution": [
+          "A giant iron goat bell rises from the execution stand, hanging open from a wooden frame above her. It drops and shuts her inside. The bell begins to swing, and its heavy clapper strikes her head again and again, ringing out over the trial court until the bell hangs still."
+        ],
+        "magic": {
+          "name": "Intangibility",
+          "text": "She can turn intangible, letting hands, walls and anything else pass straight through her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Ruminator",
+  "copingSub": "RU-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-5",
+  "style": "Ruminator",
+  "tag": "ABN-5_RU-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Early on, {WITCH_NAME} showed the other prisoners her Magic. She brought back a girl she had played with one summer, let them touch the girl's hand, and then made her vanish.",
+          "Another prisoner, a twin, had never slept apart from her sister before she came to the prison. When her roommate was shut in the punishment room for a week, she couldn't sleep alone, so every night she fetched one tablet of the sleeping drug and took it in her cell with tea.",
+          "On the morning the week ended, her roommate came back and found her dead in her bunk bed beside a cup with traces of white powder. The prisoners believed that on her last night alone she had crushed a pile of tablets into her tea and taken too many.",
+          "At the trial, a prisoner checked the bottle of the sleeping drug. So that others would know what she had taken, the twin had written on its label the number of tablets left after each night's tablet, and the bottle held exactly as many tablets as the last number. Only one tablet had been taken from it that night, and there was no other sleeping drug in the prison, so Magic had made the rest. {WITCH_NAME} was the prisoner who could bring back anything she remembered.",
+          "On that last evening, while the twin was out fetching her tablet, {WITCH_NAME} conjured a handful of the same tablets and stirred them into the sweet tea waiting in the twin's cell.",
+          "It all went back to her childhood summers at her grandmother's guesthouse by the sea. Every year a guest's daughter became her closest friend until the daughter's own friends arrived, and then the daughter played only with them while {WITCH_NAME} watched.",
+          "During the week her roommate was away, the twin asked {WITCH_NAME}, the only other girl sleeping alone, to watch films with her every evening, and afterwards had {WITCH_NAME} sit with her in her cell while the twin took her tablet. On the last evening the twin smiled and said, \"My roommate's back tomorrow, so I'll spend my evenings with her again. Thank you for this week.\" {WITCH_NAME} decided to kill her that night and, after the trial, to bring her back just as she had been that week, for herself alone."
+        ],
+        "epitaph": "Only what she had lost ever stayed with her.",
+        "epithet": "The Keeper of Summers",
+        "execution": [
+          "A white wooden garden gate rose from the execution stand, with {WITCH_NAME} tied to it by rope and a straw hat on her head. A tall glass tube rose around her and the gate, and seawater poured in, climbing past her waist. The straw hat lifted off her head and floated away on the water. Then the water rose over her face."
+        ],
+        "magic": {
+          "name": "Keepsake",
+          "text": "She can make anything she remembers appear before her, solid and just as she remembers it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

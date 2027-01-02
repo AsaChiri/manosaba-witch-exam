@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Doomer",
+  "tag": "ALN-6_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had split the courtyard between the ball players and the gardeners, who grew flowers in its flower beds, and {WITCH_NAME} was the only girl in both groups. When the two sides began accusing each other of helping the enemy, she put a sash on every girl, green for gardeners and red for ball players, and none on herself.",
+          "Later the gardeners turned their backs on her friend, the girl who weeded beside her every morning, and her friend said she had no one left. One morning the gardeners found her friend hanging by a green sash from a low branch of a courtyard tree, and everyone believed she had hanged herself with her own sash.",
+          "At the trial a gardener noticed a thin red edge on the sash, though the dead girl's had been plain green. Every sash {WITCH_NAME} had made was a single color, so this one had been made later, and only a girl who stood with both sides could wear a sash of green and red.",
+          "The evening before the body was found, she had put a sash on herself, sure it would come out green, and strangled her friend with it from behind as her friend watered the flowers. Then she tied the sash to the branch and threw her friend's own sash down the garbage chute.",
+          "Years earlier, back home, her mother sewed in a factory where her father was the foreman. When the workers struck, she brought her mother lunch on the picket line every day, until the women began saying she would carry their plans to her father and fell silent whenever she came, and her mother told her to stay away.",
+          "In the prison, it was her friend who had taught her how to plant flowers. When the gardeners told her friend that the girl with no sash must be the ball players' spy, her friend asked her, in front of them all, to put a sash on herself. {WITCH_NAME} said they would doubt her whatever it showed, and walked away.",
+          "Her friend had told the gardeners that {WITCH_NAME} would prove them wrong, and now she was left standing among them, waiting for the green."
+        ],
+        "epitaph": "She never dared to look, and her sash was nearly all green.",
+        "epithet": "No Colors of Her Own",
+        "execution": [
+          "A wooden post rose from the execution stand, with a green winch on one side and a red winch on the other. The guards tied her upright to the post and wound a sash around her chest, green at one end and red at the other, each end fixed to the winch of its color. Then both winches began to turn, pulling the sash tighter and tighter from both sides, and neither one let go."
+        ],
+        "magic": {
+          "name": "True Colors",
+          "text": "She can put a sash on anyone, colored for the side they truly stand with."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

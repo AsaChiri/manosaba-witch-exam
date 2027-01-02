@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-5",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Concealer",
+  "tag": "ALN-5_CO-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the prisoners asked to see her Magic, she pulled them into a meadow she had dreamed up and back again between one blink and the next.",
+          "One evening a girl went up to the library and found another prisoner dead under a fallen bookcase, with a chair beside it. A girl from the lounge said {WITCH_NAME} had sat with her there until the news came. The lounge girl had called her roommate and got no answer, and then the dead girl had come in, said she was going up to the library, and gone out. So the prisoners believed the dead girl had climbed onto the chair to reach a high shelf and pulled the bookcase down on herself.",
+          "At the trial, the lounge girl's roommate said her phone had been on all evening and showed no call. A call gets through anywhere in the prison, so the lounge girl and {WITCH_NAME} had not been in the prison at all, and only {WITCH_NAME}'s Magic could take a girl out of it into a place {WITCH_NAME} imagined.",
+          "She had pushed the tall bookcase over onto the girl as she sat below it, and set the chair beside it. Then she went down, sat beside a girl alone in the lounge, and pulled her into an exact copy of the room, where a dreamed-up likeness of the dead girl walked in, said she was going to the library, and left.",
+          "It had begun years before, when she was twelve. She drew a made-up city and talked aloud with its people every day, and when she showed her parents the drawings and told them what the people said, her mother took her to a doctor the next morning.",
+          "In the prison, the girl who would die found {WITCH_NAME}'s sketchbook of streets in the library and asked about every street in it. {WITCH_NAME} took her into the city, and from then on they went there from the library every evening. Outside the city, {WITCH_NAME} talked about its people as if they were real.",
+          "Then one evening in the library, the girl said she would tell the prisoners at breakfast, so they could all help keep {WITCH_NAME} out of her city. {WITCH_NAME} begged her not to. The girl had once looked after her grandmother while the old woman's mind failed, and she took {WITCH_NAME}'s hands and said, \"It's for your own good.\""
+        ],
+        "epitaph": "All she wanted was someone to walk her streets and never ask her to leave them.",
+        "epithet": "The Only Citizen of a Hidden City",
+        "execution": [
+          "Iron streets and houses rise from the execution stand and lay themselves out around a square, where {WITCH_NAME} is chained. At the edge of the square stands an iron clock tower, taller than she is. It tips toward her, slowly, and comes down across her head and shoulders."
+        ],
+        "magic": {
+          "name": "Daydream Door",
+          "text": "She can pull anyone, body and all, into a world she imagines, to see it with her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
