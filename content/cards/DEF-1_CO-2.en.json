@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-1",
+  "style": "Concealer",
+  "tag": "DEF-1_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} smiled at everyone and wore white lace cuffs she had sewn herself, and no other girl wore lace. Once her roommate bet her she couldn't eat an apple without being seen, so everyone watched her sit and sew, and then she set down an apple core.",
+          "One evening the girls played pool in the recreation room, and all of them saw her sewing in the corner the whole time. When the game ended, they went down and found her roommate dead on the lounge sofa. The heavy metal shield that had hung above the sofa lay on the floor beside her, and its hook had fallen out of the wall. They believed the shield had dropped onto her head.",
+          "At the trial, one girl found a white lace thread caught on the shield. Everyone had seen {WITCH_NAME} sewing upstairs all evening, but they had also watched her sew while she ate that apple. That evening, while the others saw her sewing, she went down to the lounge, struck her roommate's head with the shield and pulled its hook out of the wall.",
+          "When she was ten, she sulked at the town fair, and her father took her home early, saying he would bring only his sweet girl next year. The next year she smiled all day, and he called her his girl again.",
+          "A few evenings before the pool game, she cried and shouted in their cell for the first time. Her roommate covered her ears, turned to the wall and said, \"Please stop. I like you the way you always are.\" The next morning she smiled at her roommate as before, and decided to kill her rather than smile for her every day.",
+          "Her roommate had grown up with a father who shouted, and whenever the pool games got loud, she went downstairs alone to read."
+        ],
+        "epitaph": "They all remember her smile, but none of them ever saw her.",
+        "epithet": "The Pleasant Picture",
+        "execution": [
+          "A sewing machine taller than a girl rose from the execution stand. Under its needle lay a white cloth embroidered with a picture of {WITCH_NAME} smiling. She was strapped flat on the cloth, over the picture of herself. The wheel turned, and the needle stitched across the cloth toward her, then down through her chest, again and again."
+        ],
+        "magic": {
+          "name": "Pleasant Picture",
+          "text": "She can cast an illusion so everyone sees her doing whatever she pictures, not what she really does."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

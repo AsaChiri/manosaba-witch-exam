@@ -1,10 +1,10 @@
 {
-  "assetsVersion": "0xa8768407",
+  "assetsVersion": "0x4bec3a66",
   "bankVersion": "v5",
-  "contentVersion": "0xae9cbb7f",
+  "contentVersion": "0xf3d6575a",
   "counts": {
     "authoredCells": 150,
-    "cardLocaleFiles": 1116,
+    "cardLocaleFiles": 1176,
     "characterLocaleFiles": 4,
     "characters": 13,
     "fallbackRedirects": 42,
@@ -13,12 +13,12 @@
     "originBlocks": 15,
     "quizStringLocaleFiles": 4,
     "redirects": 50,
-    "shippedCards": 318,
-    "shippedTags": 290,
+    "shippedCards": 333,
+    "shippedTags": 304,
     "slots": 87,
     "styles": 25
   },
-  "generatedAt": "2027-01-02T11:09:12.301Z",
+  "generatedAt": "2027-01-02T12:14:10.610Z",
   "locales": [
     "en",
     "ja",

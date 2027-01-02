@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Concealer",
+  "tag": "ALN-5_CO-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Each night {WITCH_NAME} brought her roommate into her snowy dream, and each morning the roommate told the others about it. One evening the roommate showed three balls she had made to a girl she juggled with, then laid them across her pillow, and the girl asked to see the snow too.",
+          "At dawn {WITCH_NAME} cried out, and the others found the roommate dead on the floor below her bunk. The juggling girl said the roommate had suddenly fallen off a cliff in the dream and vanished, and that {WITCH_NAME} had dreamed on with her till morning. Everyone believed the roommate had rolled off in her sleep and the dream had shown her fall.",
+          "Before the trial, the juggling girl climbed up for the balls and found them still across the pillow. The roommate had never laid her head down, so she had fallen while awake, and no one awake is in a dream. {WITCH_NAME} had made the roommate's figure fall in the dream to hide the fact that she alone had been awake with her.",
+          "That night, as the roommate climbed up in the dark, {WITCH_NAME} pulled her down by the ankle, and the roommate hit the stone floor head first and did not move. So that no guard would see, {WITCH_NAME} did not turn on her phone's light; she pulled the roommate's blanket down beside the body, then went to sleep, brought the juggling girl into her dream and made the roommate fall off an ice cliff there.",
+          "As a child, {WITCH_NAME}, a glassblower's daughter, studied snowflakes through her father's lens. One winter evening she asked her family to come and look, but her father called her to the furnace, her mother to singing and her brothers to sledding, and she went with each. In the prison she was loud at the pool table and quiet in the library, and every night she still dreamed of snow.",
+          "That last night, as the roommate climbed to her bunk, she said she had seen enough snow and asked instead for a dream of juggling with her friend. The three balls lying across her pillow had been her gift for {WITCH_NAME}."
+        ],
+        "epitaph": "In the end she made her own companion in the snow, and she was still alone there.",
+        "epithet": "A Face for Every Caller",
+        "execution": [
+          "A tall iron frame rises with {WITCH_NAME} strapped upright at its center, ringed by iron arms that each hold a white mask with a different face. The first arm swings in and presses a laughing mask over her face. Arm after arm presses its mask over the one before, until the masks lie thick and tight over her mouth and nose. The last arm presses a mask with no face at all over the rest."
+        ],
+        "magic": {
+          "name": "Shared Dream",
+          "text": "She can pull anyone into the dream she is dreaming, so they dream it with her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

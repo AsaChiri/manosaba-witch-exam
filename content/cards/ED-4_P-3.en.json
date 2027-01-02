@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Performer",
+  "copingSub": "P-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Performer",
+  "tag": "ED-4_P-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} stammered so badly she spoke by miming. At her shows the girls pushed on her unseen walls and watched her climb stairs into the air, while her only friend called out what each mime was.",
+          "The morning after the first snow, a girl found that friend dead in the flower field with a bloody stone under her head. Only her own footprints crossed the smooth snow, so the girls believed she had gone out alone in the night, slipped and hit her head.",
+          "Then a girl recalled a thin sheet of snow by the body with two shoe-shaped holes in it. It had settled on something flat just above the ground and dropped when that thing was gone. Someone had stood in the air there, and only {WITCH_NAME} had ever been seen on mimed stairs.",
+          "After her show that evening, she had asked her friend to meet her there, then walked out on steps of air and waited as the snow fell. When her friend came, she struck her with a stone from the path, left it under her head and walked back on air.",
+          "Once, at her birthday supper at home, she had tried to tell her family she was unhappy, but the words would not come. Her sister laughed, hugged her and said to everyone, \"She means she's happy!\" Everyone cheered.",
+          "At the show that snowy evening, she mimed a girl shut in a box, beating on its walls and crying without a sound, to let her friend see what that prison felt like. Her friend laughed and, as at every show, called out to everyone what she was miming: \"She's stuck in a box!\" The room clapped."
+        ],
+        "epitaph": "Everything she mimed came true, and still no one saw how she felt.",
+        "epithet": "The Mime Spoken For",
+        "execution": [
+          "A wooden ventriloquist's dummy as tall as two girls rises, its painted mouth open. Its wooden hand lifts {WITCH_NAME} onto its knee. Its jaw clacks, and a cheerful voice tells the spectators she is very happy. She presses her palms flat against the air, but nothing is there. The hand closes over her mouth and nose and squeezes tighter as the voice goes on about how happy she is."
+        ],
+        "magic": {
+          "name": "Real Mime",
+          "text": "Anything she mimes, like a wall or a flight of stairs, becomes real."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

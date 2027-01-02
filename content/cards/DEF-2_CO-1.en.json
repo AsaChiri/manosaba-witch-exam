@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Concealer",
+  "copingSub": "CO-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-2",
+  "style": "Concealer",
+  "tag": "DEF-2_CO-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, a girl playing tag grabbed at {WITCH_NAME} and caught only air, and {WITCH_NAME}, a step to one side, said her Magic reached no farther than that. During free time she always sat in the library beside a girl who drew faces, as she always had.",
+          "One afternoon the others instead saw her on a sofa in the lounge the whole time. Before free time ended, a girl went up to the library and found the girl who drew faces dead beside a fallen ladder; she had hit her head on the corner of a table. Everyone believed she had fallen while she was alone.",
+          "At the trial, a girl opened the dead girl's clenched hand and found a pale blue glass button. She looked at {WITCH_NAME} and saw that her cardigan, the only one with buttons like that, had lost one from its cuff. So the dead girl had caught at {WITCH_NAME} as she fell. And since the others had seen {WITCH_NAME} on the sofa the whole time, her Magic could show her far from where she really was, not just a step away.",
+          "That afternoon she had left the others seeing her on the sofa and gone up to the library unseen. The door opened with no one in the doorway. The girl, who was up the ladder hiding her sketchbook on a high shelf, said, \"I know it's you. I asked you not to come. Go away.\" {WITCH_NAME} shoved the ladder over, and as the girl fell, her hand caught at {WITCH_NAME}'s sleeve and slipped off. Then {WITCH_NAME} went back down to the sofa the same way.",
+          "Years before the prison, when she was a child, she went to her best friend's house every day and stayed until she was sent home. When they were twelve, her friend met her at the gate and said, \"You're here every day. It's too much.\"",
+          "Then, in the prison, on the morning of the day the girl who drew faces died, she said to {WITCH_NAME}, \"Please don't come to the library for a few days.\" For weeks that girl had been drawing {WITCH_NAME}'s face from memory as a present, and whenever {WITCH_NAME} came near, she shut the sketchbook."
+        ],
+        "epitaph": "Only one girl ever looked at her closely enough to draw her face.",
+        "epithet": "The Girl Who Stood a Step Away",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, covered with long wooden arms that ended in open hands. She was chained to its middle. She tried to make everyone see her a step away, and nothing changed. The wooden hands closed on her one after another, on her arms, her shoulders and her throat, and the hands on her throat squeezed tighter and tighter."
+        ],
+        "magic": {
+          "name": "Elsewhere",
+          "text": "She can make everyone see her wherever she likes, while no one sees where she really is."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

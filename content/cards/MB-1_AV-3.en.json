@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Avoider",
+  "copingSub": "AV-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-1",
+  "style": "Avoider",
+  "tag": "MB-1_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Early one morning, a girl found {WITCH_NAME}'s roommate dead at the foot of the stairs down to the cells, lying among scattered paper flowers, and took a photo of her with her phone. The prisoners believed she had missed a step on the way down, because the flowers in her arms hid her feet.",
+          "At the trial, the girl who found the body showed her photo. In it, the collar of the roommate's cardigan was torn at the back, but on the body the collar had no tear and no stitching. Everyone had seen something fixed like that once before, when {WITCH_NAME} dropped a cup and her Magic mended it in front of them.",
+          "That morning, when the doors opened, {WITCH_NAME} had not stayed in the cell but had waited at the top of the stairs. As her roommate came down with her arms full of flowers, {WITCH_NAME} grabbed the back of her collar and threw her down, and the collar tore. When she heard a cell door open, she ran. Later, before the trial, she was alone beside the body; she touched the torn collar, and the cardigan went back to how it had been before she grabbed it.",
+          "Long before the prison, when she was small, her stepmother would kiss her, give her a sweet, and then lock her in the woodshed until morning, again and again.",
+          "In the cell, her roommate brushed her hair every morning, and for weeks {WITCH_NAME} left her roommate's friend request unanswered. Then one night her roommate kissed her cheek, gave her a paper flower and said, \"Tomorrow, when the doors open, stay in here until I come for you.\"",
+          "Out of {WITCH_NAME}'s sight, her roommate had been folding one paper flower for every day they had shared the cell, and the next morning she was carrying them all down the stairs to {WITCH_NAME}."
+        ],
+        "epitaph": "On her phone, her roommate's friend request is still waiting for an answer.",
+        "epithet": "A Kiss, a Sweet, and the Woodshed",
+        "execution": [
+          "A giant hourglass rose, with her strapped to a post inside its empty lower bulb. Its upper bulb was packed with fine white sand, and the sand began to pour through the narrow neck onto her head and shoulders. It rose past her waist, then her chest, then her chin. It covered her face and kept pouring until the lower bulb was full."
+        ],
+        "magic": {
+          "name": "As It Was",
+          "text": "She can put anything she has touched back exactly the way it was before."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

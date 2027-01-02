@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-3",
+  "style": "Catastrophizer",
+  "tag": "VC-3_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a loud noise startled {WITCH_NAME}, she raised a stone shelter around herself, and the other girls had watched it happen many times.",
+          "One lunchtime, as a storm gathered, her roommate said she was going to the lake before the rain to fetch a stone to close the cupboard she was making in their wall, and went out. A few minutes later the first thunder cracked, and girls in the second-floor hall saw a shelter rise in the courtyard. They watched it until the rain came, and no one came out.",
+          "After the rain, {WITCH_NAME} walked into the lounge from the back corridor and said she had sat in her shelter through the storm. Then girls found her roommate dead by the lake, a wound on the back of her head, a bloody stone beside her and dry ground beneath her. Everyone believed the roommate had slipped before the rain and hit her head while {WITCH_NAME} was sitting in her shelter.",
+          "Before the trial, girls opened that shelter and found its floor heaped with dry leaves no one had pressed down. She had never been in it. She had followed her roommate to the lake, raised the shelter in the courtyard at the first thunderclap, struck her roommate with a stone and hurried back indoors before the rain.",
+          "Years before, she had lived on a river barge, her family's only home, until one night the river ice crushed it and she watched it sink. After that she trusted only stone to keep her safe.",
+          "In the prison, her cell was too narrow for a shelter, so she slept without one. Her roommate, a stonemason's daughter, began spending each night working a stone loose from the wall above their bunk beds to make a cupboard. When {WITCH_NAME} begged her to stop, the roommate laughed and said one loose stone never brought down a wall. One night a chip fell from the wall onto {WITCH_NAME}'s pillow. She sat awake watching the ceiling, and by morning she had decided to kill her roommate before the wall came down."
+        ],
+        "epitaph": "She could raise a roof anywhere, and never once felt safe beneath one.",
+        "epithet": "Daughter of the Sunken Barge",
+        "execution": [
+          "A small stone hut rises around {WITCH_NAME} from the execution stand. She puts her hands on its walls and sits down on the floor. The door swings shut. Then the stone roof begins to sink toward her, slowly, until it rests on her bowed head and shoulders, and keeps coming."
+        ],
+        "magic": {
+          "name": "Stone Roof",
+          "text": "She can raise a stone shelter out of thin air, anywhere she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

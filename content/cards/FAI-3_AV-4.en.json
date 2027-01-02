@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Avoider",
+  "tag": "FAI-3_AV-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every morning after {WITCH_NAME} stopped going with her, her roommate slid on the frozen lake and filmed herself with her phone set on a rock on the shore. One morning in the thaw, she missed breakfast, and girls found a hole in the ice with her body in the water beneath it. Her phone showed her alone, chatting to it at the edge, then walking out until the ice broke under her. Everyone believed the thaw had simply caught her.",
+          "At the trial, the girl who had once refused {WITCH_NAME} her seat pointed out that the roommate had stopped in the middle of a word. \"That's how I stopped when she used her Magic on me,\" she said, \"and then I gave her my seat.\"",
+          "That morning {WITCH_NAME} had hidden among the trees, unaware of the phone below the bank. She waited until her roommate said she would not go out, then changed her roommate's mind.",
+          "When she was ten, her father, who trained sheepdogs, let her handle one of his dogs at a contest in front of a crowd. Her whistles came out wrong, and the dog scattered the sheep. \"The dogs won't listen to you,\" her father said, and he never let her whistle to a dog again.",
+          "In the prison she dropped every game and every friend as soon as they began to matter. Then her roommate taught her to slide on the lake, and {WITCH_NAME} went with her every morning. The first time {WITCH_NAME} slid out in front of other girls, she fell at once, and they laughed. \"I won't take you out on the ice again,\" her roommate told her, and she stopped going. She would not use her Magic to change her roommate's mind, because then the change would not be her roommate's own. She could not leave the cell they shared, so she decided to kill her roommate.",
+          "When {WITCH_NAME} was not there, her roommate had told another girl, \"I won't make her go out in front of everyone again. She looked so frightened.\""
+        ],
+        "epitaph": "All she wanted was one mind that would change on its own, and she never stayed long enough to see it.",
+        "epithet": "The Silenced Whistle",
+        "execution": [
+          "A tall iron weathervane rose, and its arrow, as long as a spear, turned on top of its pole at the height of a girl's chest. {WITCH_NAME} was chained to a post beside the pole, inside the arrow's sweep. The arrow pointed away from her, and she shouted at it to stay that way. It swung round, and its iron point drove into her chest."
+        ],
+        "magic": {
+          "name": "Change of Heart",
+          "text": "She can make anyone change their mind about anything, so they decide the other way."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
