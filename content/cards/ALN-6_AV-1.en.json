@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-6",
+  "style": "Avoider",
+  "tag": "ALN-6_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Whenever a girl asked {WITCH_NAME} where she came from, she stepped through a door in the empty air, and the door swung shut and was gone. Another girl sang every evening in the guest house, where the others never went, and walked back after dark.",
+          "One morning a girl found the singer dead at the foot of the guest house step, with a wound on her head, her songbook beside her and leaves all over the path. Everyone believed she had slipped on the leaves in the dark.",
+          "At the trial, the girl who found her said the leaves had lain in a curved heap over the dead girl's outstretched hand, just as a door swinging open would have pushed them after she fell. The only door anyone had seen open in empty air was {WITCH_NAME}'s.",
+          "The evening before, {WITCH_NAME} had brought the songbook out of her hidden room and handed it to the singer, then struck her on the head with a stone from the path as she went down the step. In the dark she opened her door beside the body, put the stone inside, kicked the leaves back over the patch the door had swept clear and walked away.",
+          "Long before, when she was a little girl in her hometown, her mother's people and her father's had feuded for generations. When the feud flared, she carried bread across the bridge to her mother's mother, who broke every loaf open in front of her, looking for a message from the other side.",
+          "In the prison, her roommate, kept awake by the singing next door, had torn a page from the songbook, so the singer asked {WITCH_NAME} to keep the book in her hidden room. Each evening {WITCH_NAME} brought it out at the guest house and listened.",
+          "On the singer's last afternoon, she found {WITCH_NAME} sharing an apple with the roommate on the roommate's bunk. The singer held out her hand. \"A girl who shares a cell with her shouldn't keep my songbook.\""
+        ],
+        "epitaph": "At last she had a room where no one doubted her, and no one left to let in.",
+        "epithet": "The Bridge Neither Side Trusted",
+        "execution": [
+          "A stone mill rose, a heavy millstone hanging over a flat one where she lay bound on her back. The two stones began to turn in opposite directions, and the upper one sank onto her chest and kept grinding."
+        ],
+        "magic": {
+          "name": "Room of One",
+          "text": "She can open a door in thin air into a secret room only she can enter."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

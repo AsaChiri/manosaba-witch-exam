@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Doomer",
+  "copingSub": "DM-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Doomer",
+  "tag": "ABN-2_DM-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening it snowed from supper on into the night, and a girl told her roommate she was going out to watch. She was not back by lockup. When the cells opened, her roommate found her dead in the courtyard below the upper railing, with snow on her hair and no footprints around her. Everyone believed she had leaned out to watch, fallen while it snowed, and lain there all night.",
+          "At the trial, her roommate said the snow beneath the girl was as deep as anywhere else, and the others went out and saw that it was. A body lying there through the snowfall would have kept the ground bare, so someone had laid her there after it stopped. Yet no footprints led to her, and if she had been carried through the mansion, the snow in her hair would have melted. Then they remembered that when the girl was late to supper, {WITCH_NAME} had turned the girl's hot tea into a picture and back, and the tea was still steaming.",
+          "That snowy evening, she had followed the girl to the flower field and struck her head with a stone. She turned the snowy body into a picture and kept it under her pillow all night. When the cells opened, she held it over the upper railing and turned it back, and the body fell.",
+          "Back home, from the age of ten, she had cooked supper while her mother worked late. When she was fifteen, her brother brought home a wife who cooked that first evening, and her mother told her, \"You can rest now.\"",
+          "In the prison, she braided the girl's hair every morning. While she lay with a fever, the girl's roommate did it instead. On the morning of that snowy day, she was well again and came with her comb, and the girl said the roommate would braid it from then on. {WITCH_NAME} stood there, holding the comb.",
+          "\"So you can rest,\" the girl said."
+        ],
+        "epitaph": "No picture ever told her she could rest.",
+        "epithet": "The Daughter Told She Could Rest",
+        "execution": [
+          "A large picture frame rises flat, with its thick glass raised. Guards strap her onto the backing. The glass swings down onto her face and chest, and its edges clamp shut. Her breath clouds the glass, and the cloud slowly fades. The frame tilts upright, with her flat behind the glass."
+        ],
+        "magic": {
+          "name": "Keepsake Snapshot",
+          "text": "She can turn anything into a picture of itself, and back again."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

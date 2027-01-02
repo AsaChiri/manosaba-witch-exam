@@ -1,0 +1,35 @@
+{
+  "cell": "ALN|Wall-of-Anger",
+  "copingSub": "WA-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-5",
+  "style": "Wall-of-Anger",
+  "tag": "ALN-5_WA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, girls in the library heard {WITCH_NAME} singing below, inside the thorn hedge she had grown around her bench in the courtyard. A girl who had laughed at her songs poured tea over the upper railing into the hedge, and the singing went on. When it stopped, the girls leaving the library saw the hedge sink away and her standing beside the bench.",
+          "Soon after, a girl found {WITCH_NAME}'s roommate dead in the medical room under a tall cabinet, with a stool tipped over and a bottle of sleeping drug in her hand. Everyone believed the roommate had climbed the stool for the drug and pulled the cabinet onto herself during the song.",
+          "At the trial, a girl pointed to a tea stain in the middle of the bench, where {WITCH_NAME} always sat. Tea poured into the hedge would have landed on anyone sitting there, so the bench had been empty, and the song had come from her phone.",
+          "Before the singing began, she had left her phone on the bench playing recordings of her songs, grown the hedge around it and followed her roommate to the medical room. As the roommate stood on the stool reaching for the drug, {WITCH_NAME} pushed the cabinet over onto her, then went back to the courtyard.",
+          "Years before, she had sung at supper one evening, and her father sent her out to the hen house to sing. After that she sang only there.",
+          "In the prison she sang softly in her cell at night, and her roommate asked for another song every night. Soon she sang aloud each evening on the courtyard bench with the roommate beside her, and she grew a hedge around it whenever girls gathered to stare.",
+          "The day before the death, her roommate got only as far as telling her to sing in the shower room, where no one would hear. She shouted at her roommate and stormed out before the girl could say more.",
+          "The roommate had been laughed at in every village as a peddler's daughter. Earlier, she had heard a girl laugh at the singing where {WITCH_NAME} could not hear and say that next time she would pour tea into the hedge."
+        ],
+        "epitaph": "All she ever wanted was one listener inside the thorns with her.",
+        "epithet": "The Songbird Inside the Thorns",
+        "execution": [
+          "An iron birdcage rises from the execution stand with {WITCH_NAME} shut inside, its bars covered in iron thorns. The bars draw in toward her, and the thorns press into her arms and shoulders. Then the bars close on her, and the thorns drive into her chest."
+        ],
+        "magic": {
+          "name": "Briar Wall",
+          "text": "She grows a thick hedge of thorns around anything, and no one can get through it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

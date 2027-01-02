@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-2",
+  "style": "Self-Soother",
+  "tag": "ED-2_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had watched {WITCH_NAME} pull a crying girl's sadness out as a glossy sweet, and the girl stopped crying. Every night {WITCH_NAME}'s roommate, afraid of turning into a witch, had her pull that fear out too, and {WITCH_NAME} ate the sweet, which tasted only of sugar.",
+          "One evening, girls in the lounge heard a thud from the courtyard, but no scream. They found her roommate dead on the path below the upper railing, and the second-floor hall above was empty. The prisoners believed her fear had driven her to climb over the railing herself.",
+          "At the trial, a girl said she had found a piece of a sweet in the dead girl's hair. Only {WITCH_NAME}'s Magic made sweets like that, and the piece had fallen from above, from a sweet that broke as the girl fell. Her fear had just been pulled out, which meant she had no reason to jump and was why she never screamed.",
+          "{WITCH_NAME} had pulled out her roommate's fear at the railing and pushed her over. The sweet broke against the railing as she pushed, so she picked up the pieces and went into the library.",
+          "When she was eight, she was on the children's ward where her father was the doctor, and on the night before her operation she told him that she was scared. He gave her a lollipop from the jar he kept for crying patients and went on with his rounds.",
+          "On the evening of the fall, at the railing, {WITCH_NAME} asked her roommate, the only girl who sat beside her at meals, to listen to something she had never told anyone. Her roommate laughed and said, \"Just pull it out and eat it, like you do mine. Now do mine.\""
+        ],
+        "epitaph": "Just once, she wanted her fear heard, not eaten.",
+        "epithet": "The Girl Handed Sweets",
+        "execution": [
+          "A white hospital bed rises, with her strapped to it. A giant hand in a white coat sleeve comes down over her, holding a glossy lollipop as big as her head. It pushes the lollipop into her mouth and keeps pushing until the candy fills her mouth and throat."
+        ],
+        "magic": {
+          "name": "Heartcandy",
+          "text": "She can pull any feeling out of someone as a sweet, and the feeling is gone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

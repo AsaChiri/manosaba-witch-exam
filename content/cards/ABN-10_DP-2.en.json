@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Depender",
+  "copingSub": "DP-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-10",
+  "style": "Depender",
+  "tag": "ABN-10_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon it rained, and then a strong wind blew. After the rain, {WITCH_NAME} sat with some girls in the lounge until another girl came in and said that {WITCH_NAME}'s roommate was lying dead under a tree by the lake, with a heavy branch beside her. {WITCH_NAME} showed them a message from her roommate, sent after the rain: \"Going to draw the lake. Don't wait for me.\" The girls believed her roommate had gone to the lake after the rain, got wet from the dripping branches, and been killed when the wind brought the branch down.",
+          "At the trial, one girl said that when they lifted the roommate, the ground under her had been dry. So the roommate had been lying there before the rain, and someone else had unlocked her phone and sent that message. Then everyone remembered the day a girl forgot the passcode to her phone and the roommate told {WITCH_NAME} to try it: the right numbers glowed, and the phone unlocked.",
+          "That afternoon, before the rain, {WITCH_NAME} had found her roommate drawing by the lake and hit her on the head with a heavy dead branch. Once the rain stopped, she took the phone from her roommate's pocket, unlocked it with her Magic, sent herself the message and put the phone back.",
+          "It had started before the prison, when her father married again. After that he spoke to her a little less each month, and he never said anything had changed.",
+          "In the prison she asked her roommate what to wear, where to sit and what to do, and she did just what her roommate said. Then her roommate started drawing the lake every afternoon, and each week her answers got shorter, until she answered without looking up. One evening {WITCH_NAME} asked her what she should do, and her roommate kept drawing and said, \"Whatever you like.\"",
+          "That night {WITCH_NAME} wrote a date in her notebook."
+        ],
+        "epitaph": "The one thing she ever chose for herself was the day it all ended.",
+        "epithet": "The Daughter Who Always Asked",
+        "execution": [
+          "A ring of high-backed chairs rose in the trial court, a heavy blade hanging above each one. Words above the chairs told {WITCH_NAME} to sit in the best one. One chair began to glow. She sat down in it, and the blade above it fell."
+        ],
+        "magic": {
+          "name": "The Lit Choice",
+          "text": "Whenever she has to choose, the best choice glows softly where everyone can see it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
