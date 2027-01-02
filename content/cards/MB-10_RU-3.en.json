@@ -1,0 +1,33 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-3",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-10",
+  "style": "Ruminator",
+  "tag": "MB-10_RU-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl said {WITCH_NAME} had pushed her on the stairs, {WITCH_NAME} used her Magic to make the girl do again what she had done there, and everyone watched the girl trip over her own feet.",
+          "Her roommate, her one friend, liked to stand close to the lounge fireplace on cold evenings before supper. Once, in a game of hide-and-seek, the roommate hid upright in the cold fireplace with her head in the chimney, and {WITCH_NAME}, the seeker, found her last. While she was hiding, the roommate sent another girl the chat message \"Stil not found,\" spelled with one l.",
+          "Some days later the roommate missed supper, and afterward the girls found her dead in the burning fireplace. They believed she had fallen in while warming herself alone.",
+          "At the trial, the girl who had got that message found it again in her chat, still unread; it had been sent during supper. A girl falling into a fire does not type a game message. Before supper, as the roommate warmed herself, {WITCH_NAME} had made her do again what she had done while hiding, and had then gone to supper. The roommate stepped into the fire and stood with her head up the chimney for as long as she had hidden in the game.",
+          "Back before the prison, {WITCH_NAME}'s father, a portrait photographer, took a picture of her through her door while she cried alone, and put it in his shop window.",
+          "Before the prison, her roommate had taken pictures of strangers, and in the prison she took pictures of the girls when they weren't looking and then showed them the pictures. Early one morning, a few days before the fire, she photographed {WITCH_NAME} crying alone at the courtyard fountain. That evening she showed the picture to the girls, {WITCH_NAME} among them, and said it was the best she had ever taken."
+        ],
+        "epitaph": "She could make anyone live a moment over again, and only wanted one of her own left alone.",
+        "epithet": "The Girl in the Shop Window",
+        "execution": [
+          "A tall iron shop window rose from the execution stand with {WITCH_NAME} kneeling inside its frame, her wrists chained to the sill and her neck laid across it under the raised iron sash. The heavy sash dropped onto the back of her neck, rose, and dropped again, and again."
+        ],
+        "magic": {
+          "name": "Do It Again",
+          "text": "She can make anyone do again exactly what they did at any moment she picks."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

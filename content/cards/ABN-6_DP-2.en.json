@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Depender",
+  "copingSub": "DP-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-6",
+  "style": "Depender",
+  "tag": "ABN-6_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "A girl with a weak heart had spent her childhood in a hospital bed, and she kept a habit from there. Every night, once her solo cell was locked, she wrote in her notebook who had come to her that day. She called {WITCH_NAME}'s name for every little thing. One evening she called from the lounge, and {WITCH_NAME} appeared dripping from the shower in only a towel and asked what she needed. After that the sick girl never called her again, and {WITCH_NAME} sat in the lounge every day where she could see her.",
+          "Weeks later the sick girl was found dead in her bed in the locked solo cell, without a mark on her. Everyone believed her heart had stopped in her sleep.",
+          "At the trial, a girl found the last page of the notebook torn out. She rubbed a pencil over the page beneath it and read: \"Tonight I called {WITCH_NAME}, and she came.\" The sick girl only wrote after her cell was locked, so only Magic could have put {WITCH_NAME} inside it that night.",
+          "That night the sick girl had lain short of breath and called her name. She held her hand and said, \"Stay until I fall asleep. Just for tonight.\" Once she slept, {WITCH_NAME} pressed the pillow over her face, tore out the page, and waited for the doors to unlock before she slipped back to her own cell.",
+          "Years before, as a child, she had lived with her older brother. Some nights he called her name from the street and took her riding on his bicycle, and some nights he went in without calling. One night he rode her all over town and said she was the best thing he had. The next night she waited at the window, and he walked in below it without looking up.",
+          "In the prison, the day after the towel, she asked the sick girl, \"Did I do something wrong?\" The girl smiled and said, \"Nothing. You don't have to come any more. Do what you like.\"",
+          "The night before, the sick girl had written in her notebook that she would stop calling, so that {WITCH_NAME} could have some time of her own."
+        ],
+        "epitaph": "If you had called me tomorrow too, I would have come.",
+        "epithet": "The Girl at the Window",
+        "execution": [
+          "A narrow iron bell tower rises from the execution stand, with a large bell at its top and its rope tied around {WITCH_NAME}'s neck. The bell begins to swing and ring. Each swing pulls her higher, until her feet leave the floor and sway in time with the bell."
+        ],
+        "magic": {
+          "name": "Called to Your Side",
+          "text": "Whenever anyone calls her name, she appears right beside them in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

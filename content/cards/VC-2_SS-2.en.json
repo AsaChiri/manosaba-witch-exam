@@ -1,0 +1,32 @@
+{
+  "cell": "VC|Self-Soother",
+  "copingSub": "SS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Self-Soother",
+  "tag": "VC-2_SS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, girls in the entrance hall saw {WITCH_NAME}'s roommate, in her black coat, come out of the lounge alone and walk calmly up the stairs, while {WITCH_NAME} sat eating in the dining hall. Later, a girl found the roommate dead in the library, with a small wound in her back. The prisoners believed someone had stabbed her there after she went upstairs.",
+          "At the trial, a girl found a fresh bloodstain on the back of a lounge sofa. So the roommate had been bleeding before she went up, yet she had climbed the stairs calmly. No girl who felt such a wound could have done that, so someone must have numbed her body. The girls remembered the day the roommate burned her hand: {WITCH_NAME} had touched it and numbed it, and the roommate laughed while they dressed the burn.",
+          "That evening, while the others ate, the roommate had lain face down on a lounge sofa and asked {WITCH_NAME} to numb her sore back. {WITCH_NAME} numbed her and, once the roommate fell asleep, took down the sword that hung on the wall, drove it into her back, wiped it and hung it back up. The blood soaked into the black coat where no one could see it, and {WITCH_NAME} left her on the sofa and went to eat.",
+          "Before she came to the prison, {WITCH_NAME} had been proud that her body never tired, and she often sewed through the night. Then one morning after a night of sewing, her whole body shook so hard that she fell to the floor, and from then on she never went a night without sleep.",
+          "In the prison, she numbed her own body every night to fall asleep, but her Magic did not numb her hearing, and her roommate cried out in her sleep and woke her. In the mornings, the roommate remembered nothing and said sorry. One night {WITCH_NAME} numbed her too, but the cries went on. After many nights without sleep, she looked down and saw her own hand shaking."
+        ],
+        "epitaph": "She made her body feel nothing, so it could never warn her again.",
+        "epithet": "The Seamstress Who Silenced Her Own Body",
+        "execution": [
+          "A tall iron sewing machine rose from the execution stand, with a needle as long as a spear hanging above its plate. The guards laid her on the plate and strapped her down. She touched her own arm, numbed her body, and closed her eyes as if to sleep. The machine's wheel turned, and the needle stitched down through her chest again and again."
+        ],
+        "magic": {
+          "name": "Numbing Touch",
+          "text": "With a touch, she can numb anyone's body so they feel nothing at all."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
