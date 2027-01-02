@@ -19,7 +19,8 @@
       "coping": {
         "options": [
           "AV-2",
-          "AV-3"
+          "AV-3",
+          "AV-5"
         ]
       },
       "origin": {
@@ -39,7 +40,10 @@
     },
     "ABN|Catastrophizer": {
       "coping": {
-        "auto": "CA-1"
+        "options": [
+          "CA-1",
+          "CA-3"
+        ]
       },
       "origin": {
         "auto": "ABN-1"
@@ -219,6 +223,7 @@
       "origin": {
         "options": [
           "ABN-1",
+          "ABN-2",
           "ABN-6"
         ]
       }
@@ -304,11 +309,15 @@
     },
     "ALN|Performer": {
       "coping": {
-        "auto": "P-2"
+        "options": [
+          "P-2",
+          "P-5"
+        ]
       },
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-4",
           "ALN-5"
         ]
       }
@@ -422,6 +431,7 @@
       "origin": {
         "options": [
           "ALN-1",
+          "ALN-2",
           "ALN-5",
           "ALN-10"
         ]
@@ -485,7 +495,8 @@
           "DEF-3",
           "DEF-6",
           "DEF-7",
-          "DEF-8"
+          "DEF-8",
+          "DEF-12"
         ]
       }
     },
@@ -538,7 +549,8 @@
       "origin": {
         "options": [
           "DEF-3",
-          "DEF-8"
+          "DEF-8",
+          "DEF-9"
         ]
       }
     },
@@ -581,7 +593,10 @@
         ]
       },
       "origin": {
-        "auto": "DEF-3"
+        "options": [
+          "DEF-1",
+          "DEF-3"
+        ]
       }
     },
     "DEF|Self-Punisher": {
@@ -621,7 +636,10 @@
     },
     "DEF|Sovereign": {
       "coping": {
-        "auto": "SV-1"
+        "options": [
+          "SV-1",
+          "SV-3"
+        ]
       },
       "origin": {
         "options": [
@@ -673,10 +691,14 @@
     },
     "ED|Caretaker": {
       "coping": {
-        "auto": "CT-1"
+        "options": [
+          "CT-1",
+          "CT-2"
+        ]
       },
       "origin": {
         "options": [
+          "ED-1",
           "ED-4",
           "ED-9"
         ]
@@ -793,6 +815,14 @@
           "ED-4",
           "ED-9"
         ]
+      }
+    },
+    "ED|Ruminator": {
+      "coping": {
+        "auto": "RU-2"
+      },
+      "origin": {
+        "auto": "ED-9"
       }
     },
     "ED|Self-Punisher": {
@@ -977,6 +1007,7 @@
     "FAI|Perfectionist": {
       "coping": {
         "options": [
+          "PF-1",
           "PF-2",
           "PF-3"
         ]
@@ -1014,6 +1045,14 @@
           "FAI-1",
           "FAI-3"
         ]
+      }
+    },
+    "FAI|Ruminator": {
+      "coping": {
+        "auto": "RU-1"
+      },
+      "origin": {
+        "auto": "FAI-5"
       }
     },
     "FAI|Self-Punisher": {
@@ -1242,7 +1281,8 @@
         "options": [
           "MB-1",
           "MB-2",
-          "MB-6"
+          "MB-6",
+          "MB-10"
         ]
       }
     },
@@ -1267,6 +1307,7 @@
       },
       "origin": {
         "options": [
+          "MB-3",
           "MB-6",
           "MB-7",
           "MB-10"
@@ -1340,7 +1381,10 @@
         ]
       },
       "origin": {
-        "auto": "POW-2"
+        "options": [
+          "POW-2",
+          "POW-3"
+        ]
       }
     },
     "POW|Perfectionist": {
@@ -1507,7 +1551,10 @@
         ]
       },
       "origin": {
-        "auto": "VC-8"
+        "options": [
+          "VC-1",
+          "VC-8"
+        ]
       }
     },
     "VC|Ruminator": {
@@ -1590,11 +1637,9 @@
     "ED|Catastrophizer": "ED|Watcher",
     "ED|Pleaser": "ED|Caretaker",
     "ED|Ritualist": "ED|Perfectionist",
-    "ED|Ruminator": "ED|Doomer",
     "FAI|Avenger": "FAI|Trickster",
     "FAI|Clinger": "FAI|Depender",
     "FAI|Ritualist": "FAI|Perfectionist",
-    "FAI|Ruminator": "FAI|Self-Punisher",
     "FAI|Watcher": "FAI|Catastrophizer",
     "MB|Clinger": "MB|Caretaker",
     "MB|Depender": "MB|Caretaker",

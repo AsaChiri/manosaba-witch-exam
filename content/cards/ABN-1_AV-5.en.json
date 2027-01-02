@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Avoider",
+  "copingSub": "AV-5",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Avoider",
+  "tag": "ABN-1_AV-5",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening {WITCH_NAME} stood at the courtyard fountain while her roommate read on its rim, and each morning she made her roommate's image appear there.",
+          "One evening a girl at the upper railing, on the phone with a girl in the cell corridor, photographed {WITCH_NAME} at the fountain and laughed that she looked like a ghost. Before they hung up, the other girl heard a crash from the incinerator room and found the roommate dead under the garbage chute, her phone beside her. Everyone believed she had dropped it and fallen in after it.",
+          "At the trial, a girl enlarged the photo and saw the fountain's rim through {WITCH_NAME}'s skirt.",
+          "On the evening of the death, while her roommate showered, {WITCH_NAME} had made her own image appear by the fountain, then gone into the shower room, dropped her roommate's phone down the chute and, as the roommate leaned in after it, pushed her in headfirst. Back at the fountain, she stepped into the place of her image as it faded.",
+          "Long before, as a child, she slept beside her mother each night and told her about her day. When her brother was born, her mother moved her bed to the attic while she was at school, without a word.",
+          "Four evenings before the death, she asked her roommate if she would be at the fountain the next evening, and her roommate said, \"Where else would I be?\" That night her roommate, who had run her father's projector as a child, agreed when the others asked her to run the one in the recreation room every evening. For three days the image {WITCH_NAME} made of her roommate each morning stood by the projector, which played horror films {WITCH_NAME} could not bear, and the roommate never came to the fountain or mentioned it.",
+          "Each night her roommate stood at the projector, sure the image had already told {WITCH_NAME} where to find her."
+        ],
+        "epitaph": "She always knew where everyone would be, and never where she was wanted.",
+        "epithet": "The Ghost Who Waits Before You Come",
+        "execution": [
+          "An iron fountain rises with a glass figure of {WITCH_NAME} on top. {WITCH_NAME} stands chained by the ankles in its basin, the rim above her head. Water pours from the glass figure's cupped hands onto her head and climbs past her waist and shoulders until it closes over her."
+        ],
+        "magic": {
+          "name": "Where You Will Be",
+          "text": "She can make a see-through image of anyone appear wherever that person will be."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

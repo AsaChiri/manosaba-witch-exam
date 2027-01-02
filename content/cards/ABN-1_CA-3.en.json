@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Catastrophizer",
+  "copingSub": "CA-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Catastrophizer",
+  "tag": "ABN-1_CA-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening a girl wrote a riddle for {WITCH_NAME}, though she wrote plainly to everyone else, and the two of them solved it together on the lounge sofa. Once at supper, when {WITCH_NAME} was stuck, she used her Magic, and the riddle's ink turned into plain words in the girl's own hand while the other prisoners watched. The girl said, \"Yes, that's what I meant.\"",
+          "Then the girl stopped coming to the lounge and spent every evening alone by the lake. One morning a prisoner found her drowned there, and under a stone on the shore lay a page in the girl's handwriting: \"Goodbye. I am going away from you, and you must not look for me.\" The prisoners took it for her farewell and believed she had drowned herself.",
+          "At the trial, a prisoner fitted the page to a torn stub in the girl's notebook and rubbed a pencil over the next page. The lines pressed into the paper showed a riddle, not the farewell, so the ink had changed after the girl wrote it, just as it had at supper.",
+          "The evening before, {WITCH_NAME} had seen the girl write on a notebook page in the dining hall, tear it out and throw it in the bin. She fished it out, and her Magic turned the riddle into that goodbye. That evening by the lake she hit the girl on the back of the head with a stone, and the girl fell into the water and never came up. {WITCH_NAME} laid the page on the shore under a stone.",
+          "When {WITCH_NAME} was small, she stayed after school every afternoon to help her teacher mark slates, and the teacher praised her every day, until the teacher began locking the schoolroom at the last bell and walking home alone, never saying why.",
+          "At the lake that last evening, she had called out to the girl, and the girl had turned her back and walked off along the shore without a word.",
+          "The day the girl stopped coming to the lounge, she had found a dark mark on her arm and taken it for a sign she was turning into a witch. So that she would never hurt or frighten {WITCH_NAME}, she pulled her sleeve down over it and stayed away without a word."
+        ],
+        "epitaph": "She read what every page meant, and never once asked the girl who wrote them.",
+        "epithet": "The Reader of Unsaid Goodbyes",
+        "execution": [
+          "A giant black slate in an iron frame rises from the execution stand, with {WITCH_NAME} chained flat against its face. At its left edge stands a heavy iron eraser as tall as the slate. The eraser begins to slide, wiping the slate clean as it comes, until it reaches her and passes over her, pressing her flat against the slate. It slides on to the far edge and stops, and behind it the slate is clean."
+        ],
+        "magic": {
+          "name": "Plain Ink",
+          "text": "She can turn any writing into plain words that say what its writer meant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

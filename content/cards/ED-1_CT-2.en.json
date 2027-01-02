@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Caretaker",
+  "copingSub": "CT-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Caretaker",
+  "tag": "ED-1_CT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate told everyone about her own aches, so {WITCH_NAME} brought her meals and rubbed her back. When the roommate could not sleep, she turned her into a small child, rocked her to sleep in front of the others, and let her grow back. The roommate promised to look after her whenever she was sick, and from then on kept a bottle of sleeping drug by her bunk.",
+          "One evening the roommate told the others her back hurt worse than ever. That night, a half-asleep girl in the next cell heard muffled crying from the roommate's cell and recorded it, to show the roommate how loud she had been. In the morning {WITCH_NAME} called out that her roommate would not wake, and the others found her dead beside the empty bottle. When they heard about the recording, they believed the roommate had cried out in pain and swallowed every pill.",
+          "At the trial, a girl played the recording aloud, and the voice crying \"Mama\" was a small child's. There was no small child in the prison, but {WITCH_NAME}'s Magic could make one, and only the two of them had been locked in that cell.",
+          "That night, after her roommate had taken her dose, {WITCH_NAME} had turned her into a small child. The child cried \"Mama\" and fell asleep, and the drug, too strong for such a small body, stopped her breathing. Then she let her roommate grow back and emptied the rest of the bottle into her own pocket.",
+          "Before the prison, she had measured out medicine for her mother, who was often ill. Whenever she told her mother she had a fever, her mother talked about her own pains and sent her to fetch the medicine.",
+          "Then, in the prison, she came down with a fever. For three days, each time she told her roommate, the roommate talked about her own aches and asked her for tea. On the third evening, shaking with fever, she set the cup down beside the bottle by her roommate's bunk."
+        ],
+        "epitaph": "All her life, she waited for someone to fetch the medicine for her.",
+        "epithet": "The Nurse No One Nursed",
+        "execution": [
+          "A huge stone mortar rises from the execution stand, and she lies curled up at the bottom. Above her hangs a stone pestle as long as a girl is tall. It comes down onto her and grinds round and round. She calls out that she is sick, and the pestle grinds on, pressing harder with each turn, until stone grinds against stone."
+        ],
+        "magic": {
+          "name": "Back to the Cradle",
+          "text": "She can turn anyone back into a small child, for as long as she likes."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

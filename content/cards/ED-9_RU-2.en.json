@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Ruminator",
+  "copingSub": "RU-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Ruminator",
+  "tag": "ED-9_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate had grown up in a cinema her father ran, and every evening she showed a film on the projector in the recreation room. Once, when the picture kept tilting, {WITCH_NAME} made a crack in one leg of the projector's stand glow, and from then on the roommate had her sit beside her at every showing.",
+          "One evening the prisoners came for the film and found the roommate dead under the fallen projector, the cracked leg snapped. They asked {WITCH_NAME} what had caused it, and she made the crack glow again, so everyone believed the leg had given way while the roommate worked alone.",
+          "But as a prisoner lifted the projector, she saw light through a vent in its case: a loose screw by the lens was glowing too. A loose screw could tilt a picture but never tip a stand, so what glowed was what had made the picture tilt before, not what had caused the death. That evening, before the film, {WITCH_NAME} had pushed the stand over onto the roommate as she knelt alone at its foot.",
+          "Long before the prison, she counted the day's money each evening with her father at his shop counter, the only time he sat with her. One evening she came up a coin short, and he took the money box and counted the money himself. From then on he counted alone and never called her to the counter again.",
+          "The evening before the death, she threaded the film wrong and it tore, and that night she lay whispering the threading steps until dawn, while the roommate lay awake in the other bunk, listening. The next evening the roommate told her she would see to the projector herself from then on."
+        ],
+        "epitaph": "She could show anyone why a thing went wrong, but never stopped recounting one evening's coins.",
+        "epithet": "One Coin Short",
+        "execution": [
+          "A giant iron money box rises from the execution stand, lid open, with a wide chute hanging over it and {WITCH_NAME} standing inside. Coins pour down the chute and strike her head and shoulders, piling past her waist, then her chest. They pour over her head and fill the box to the rim. The iron lid swings shut over the coins."
+        ],
+        "magic": {
+          "name": "Fault Light",
+          "text": "She can make whatever caused something to go wrong glow for everyone to see."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

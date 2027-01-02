@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Watcher",
+  "copingSub": "WT-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Watcher",
+  "tag": "ABN-2_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME}'s friend was afraid of horror films, so she asked {WITCH_NAME} to sit beside her at each one. Her friend held her sleeve, and {WITCH_NAME} watched her friend's face instead of the screen, ready to calm her each time she got scared. After every film her friend took one sleeping drug tablet. Once, when her friend could not choose between two films, {WITCH_NAME} told her in front of the others which one she had just picked, and her friend said that was right.",
+          "One evening a girl from another cell asked in chat if her friend was still up, and got the reply: \"Bring the fox book tomorrow, as we agreed. I took a tablet and I'm sleeping on the sofa.\" Before lockup, that girl went to wake her friend and found her dead on the lounge sofa, beside an empty cup and an empty sleeping drug strip. The prisoners believed she had been drowsy and taken the rest without realizing it.",
+          "At the trial, that girl said she had only looked at a fox picture book in the library, put it back, and decided to bring it without a word to anyone. Only a girl who could know what someone had decided without saying it aloud could have written the reply, and {WITCH_NAME} was that girl.",
+          "Earlier that evening, {WITCH_NAME} had given her friend tea with a whole strip crushed into it. Then she had answered the message on her friend's phone. She had felt that girl decide on the fox book, and she was sure the two had settled it together.",
+          "Long before the prison, from the age of nine, {WITCH_NAME} had rowed a two-seat boat with her best friend in a race every summer. Then one year the race list showed that friend paired with a newcomer, as the two of them had agreed a week before.",
+          "In the prison, her friend caught {WITCH_NAME} watching her face during a film. In that moment {WITCH_NAME} knew her friend had decided to watch films with the girl from another cell instead. The next evening, shortly before the tea, her friend told her that she would watch the next film with that girl and that {WITCH_NAME} did not need to come anymore.",
+          "That afternoon in the library, her friend had told that girl, \"She never looks at the screen. She only comes for me.\""
+        ],
+        "epitaph": "She always knew what they had decided, and never once why.",
+        "epithet": "The Watcher of Faces",
+        "execution": [
+          "A tall wooden frame rose from the execution stand, with a heavy blade hanging from its top and a girl's face made of iron set in front of the frame at eye level. Guards locked {WITCH_NAME}'s neck in a wooden stock under the blade, so that she was looking straight at the iron face. She stared at the face, which never changed, until the blade dropped onto the back of her neck."
+        ],
+        "magic": {
+          "name": "Reading Resolve",
+          "text": "She knows what anyone has decided the moment they make up their mind."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

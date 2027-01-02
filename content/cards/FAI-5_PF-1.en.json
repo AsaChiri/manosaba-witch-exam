@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Perfectionist",
+  "tag": "FAI-5_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening in the lounge, {WITCH_NAME} drew a sketch for another girl, and the prisoners watched its crooked lines straighten at her touch. The girl, who laughed at her own crooked drawings, pinned every sketch above her bunk bed and showed them off to visitors.",
+          "One afternoon the girl had the other girls draw the fountain without Magic and vote for the best one. {WITCH_NAME} rubbed hers out and redrew it again and again until the vote.",
+          "That evening, while the others were in the shower room, the girl stood on a chair pinning the drawings up around a heavy shield on the wall. A prisoner back from the shower room found her dead under the empty hooks where the shield had hung, with the shield and chair beside her, and everyone believed she had knocked the shield down onto her own head.",
+          "Before the trial, a prisoner saw a fleck of dried blood by a rug, lifted the rug and found a wide stain on the floor beneath, but the rug itself was clean and dry. Blood could not have soaked through without staining it, nor been washed out without leaving it wet. Someone had made it flawless, the way {WITCH_NAME}'s Magic did.",
+          "The girl had been kneeling on that rug when {WITCH_NAME} took the shield off the wall and struck her on the head. {WITCH_NAME} then dragged the body under the hooks, tipped the chair over, laid the shield beside it and touched the rug until the blood was gone.",
+          "Long before the prison, {WITCH_NAME} had been the cleverest child in her village, and the villagers paid to send her to a city school. Her marks there were no better than anyone's, and that summer a villager told her father the money had been wasted.",
+          "On the afternoon of the vote, the girl picked another prisoner's drawing. \"Without your Magic, you draw just like the rest of us!\" she said, laughing.",
+          "That evening, kneeling on the rug, she held out the winning drawing and asked {WITCH_NAME} to touch it so that it could hang flawless in the middle of the others."
+        ],
+        "epitaph": "She straightened every line, never believing a crooked one could be loved.",
+        "epithet": "The Village Prodigy Gone Ordinary",
+        "execution": [
+          "A long wooden board rose from the execution stand with her strapped across it on her back. A giant iron carpenter's plane set off from one end and slid along the board, and curls of wood flew up as it shaved the board smooth. When the plane reached her, it did not lift, and its blade ran on across her chest."
+        ],
+        "magic": {
+          "name": "Flawless Touch",
+          "text": "Anything she touches becomes flawless, with every crack, stain and crooked line gone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
