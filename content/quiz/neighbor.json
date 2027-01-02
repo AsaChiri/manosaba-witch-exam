@@ -117,6 +117,14 @@
       "ABN-9|PF-1": 0
     }
   },
+  "ABN|Performer": {
+    "table": {
+      "ABN-1|P-1": "ABN-1_P-1"
+    },
+    "tiers": {
+      "ABN-1|P-1": 0
+    }
+  },
   "ABN|Pleaser": {
     "table": {
       "ABN-10|PL-2": "ABN-10_PL-2",
@@ -227,7 +235,7 @@
   },
   "ALN|Avoider": {
     "table": {
-      "ALN-10|AV-1": "ALN-10_AV-2",
+      "ALN-10|AV-1": "ALN-10_AV-1",
       "ALN-10|AV-2": "ALN-10_AV-2",
       "ALN-1|AV-1": "ALN-1_AV-1",
       "ALN-1|AV-2": "ALN-1_AV-2",
@@ -235,7 +243,7 @@
       "ALN-5|AV-2": "ALN-5_AV-1"
     },
     "tiers": {
-      "ALN-10|AV-1": 1,
+      "ALN-10|AV-1": 0,
       "ALN-10|AV-2": 0,
       "ALN-1|AV-1": 0,
       "ALN-1|AV-2": 0,
@@ -301,10 +309,12 @@
   },
   "ALN|Doomer": {
     "table": {
-      "ALN-1|DM-3": "ALN-1_DM-3"
+      "ALN-1|DM-3": "ALN-1_DM-3",
+      "ALN-5|DM-3": "ALN-5_DM-3"
     },
     "tiers": {
-      "ALN-1|DM-3": 0
+      "ALN-1|DM-3": 0,
+      "ALN-5|DM-3": 0
     }
   },
   "ALN|Fantasist": {
@@ -609,6 +619,14 @@
     },
     "tiers": {
       "DEF-3|PL-2": 0
+    }
+  },
+  "DEF|Resigned": {
+    "table": {
+      "DEF-3|RS-3": "DEF-3_RS-3"
+    },
+    "tiers": {
+      "DEF-3|RS-3": 0
     }
   },
   "DEF|Ritualist": {
@@ -959,6 +977,14 @@
       "ED-1|WT-2": 0
     }
   },
+  "FAI|Avenger": {
+    "table": {
+      "FAI-3|AG-1": "FAI-3_AG-1"
+    },
+    "tiers": {
+      "FAI-3|AG-1": 0
+    }
+  },
   "FAI|Avoider": {
     "table": {
       "FAI-1|AV-2": "FAI-1_AV-2",
@@ -1033,9 +1059,11 @@
   },
   "FAI|Doomer": {
     "table": {
+      "FAI-1|DM-1": "FAI-1_DM-1",
       "FAI-3|DM-1": "FAI-3_DM-1"
     },
     "tiers": {
+      "FAI-1|DM-1": 0,
       "FAI-3|DM-1": 0
     }
   },
@@ -1293,7 +1321,7 @@
     "table": {
       "MB-10|ST-2": "MB-10_ST-2",
       "MB-10|ST-3": "MB-10_ST-2",
-      "MB-2|ST-2": "MB-2_ST-3",
+      "MB-2|ST-2": "MB-2_ST-2",
       "MB-2|ST-3": "MB-2_ST-3",
       "MB-6|ST-2": "MB-6_ST-2",
       "MB-6|ST-3": "MB-6_ST-2"
@@ -1301,7 +1329,7 @@
     "tiers": {
       "MB-10|ST-2": 0,
       "MB-10|ST-3": 1,
-      "MB-2|ST-2": 1,
+      "MB-2|ST-2": 0,
       "MB-2|ST-3": 0,
       "MB-6|ST-2": 0,
       "MB-6|ST-3": 1
@@ -1445,10 +1473,12 @@
   },
   "POW|Pleaser": {
     "table": {
-      "POW-2|PL-3": "POW-2_PL-3"
+      "POW-2|PL-3": "POW-2_PL-3",
+      "POW-3|PL-3": "POW-3_PL-3"
     },
     "tiers": {
-      "POW-2|PL-3": 0
+      "POW-2|PL-3": 0,
+      "POW-3|PL-3": 0
     }
   },
   "POW|Resigned": {

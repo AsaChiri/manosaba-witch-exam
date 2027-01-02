@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Avoider",
+  "tag": "ALN-10_AV-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon a girl in the second-floor hall heard a crash, opened the library door at once, and found {WITCH_NAME}'s roommate dead under a fallen bookcase, with no one else inside. The girls believed it had tipped over by itself as she took a book.",
+          "At the trial, a girl saw grey dust in {WITCH_NAME}'s dark hair, like the thick dust on top of the bookcase, a bookcase taller than any of the girls. Only a push at the top of the bookcase could have shaken that dust down, and since the room was empty a moment after the crash, whoever pushed the bookcase must have left by stepping into thin air, as {WITCH_NAME} did whenever someone took her hand.",
+          "That afternoon, while her roommate read alone, {WITCH_NAME} had reached up behind the bookcase and pushed it over onto her. Then she stepped into her hidden space and came back out after everyone had left.",
+          "Long before that, when her parents died, her aunt took her in to live with her cousins, and every night the aunt kissed the cousins goodnight and shook {WITCH_NAME}'s hand.",
+          "In the prison, her roommate, the eldest of six sisters, braided {WITCH_NAME}'s long hair every morning, and {WITCH_NAME} let her. One evening the girls gathered in the lounge for a group photo, and someone asked the roommate to fetch her. \"Leave her out. She is not like us,\" the roommate said, and {WITCH_NAME}, at the door, walked away. The next morning she stepped into thin air as the roommate reached for her hair.",
+          "In the lounge, after she walked away, the roommate had gone on: \"She cannot bear so many hands, and she would only vanish.\""
+        ],
+        "epitaph": "She always left before anyone could finish what they meant to say.",
+        "epithet": "The Goodnight Handshake",
+        "execution": [
+          "A tall iron post rose behind {WITCH_NAME}, with jointed iron fingers at the top. The fingers gathered up her hair and braided it, pulling her head back against the post, then wound the braid around her neck and drew it tight."
+        ],
+        "magic": {
+          "name": "Out of Reach",
+          "text": "She can step into a hidden space of her own, out of everyone's reach, and back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

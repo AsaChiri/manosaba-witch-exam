@@ -10,6 +10,28 @@
     {
       "fields": {
         "crime": [
+          "{WITCH_NAME} healed every cut the girls brought her and checked each one twice. After lunch, her roommate always poured tea for them both, then slept on her bunk until free time ended.",
+          "One day her roommate poured two cups from the blue teapot, and {WITCH_NAME} drank hers in front of the others, then healed girls all afternoon. When free time ended, she found her roommate dead on her bunk, with an empty packet of sleeping drug by the pillow. Everyone believed her roommate had taken too much of it on her own.",
+          "At supper, a girl drank from that teapot and fell asleep. Its spout was crusted white. So the drug had been in {WITCH_NAME}'s tea too, yet she had stayed awake, even though only healing could undo it.",
+          "At the table she had secretly emptied a packet into the pot, then healed herself right after drinking. She rinsed the pot, but powder stayed caught in the spout, and she left the empty packet by her roommate's pillow before calling the others.",
+          "Years before, when she was eight, she had told her big brother, who had eaten her plums, that she hoped he would choke on them. Her mother, sure that a spiteful wish did harm, made her beg his forgiveness in front of the family as if she had hurt him.",
+          "The day before the tea, she told her roommate, the only one she grumbled to, that she wished a girl who kept coming with scraped knees would stay hurt. Her roommate said feelings like that turned girls here into witches, and that at supper the next day she would tell everyone, so they would keep that girl away. {WITCH_NAME} begged, and her roommate would not change her mind."
+        ],
+        "epitaph": "She could close any wound but the one a cross word had left in her.",
+        "epithet": "The Healer Who Believed She Was the Harm",
+        "execution": [
+          "A great iron bramble, taller than a girl, rose around her. Its thorny branches closed in, and she healed each scratch as it came. They pressed harder, and the thorns went in faster than she could heal herself. She let her hands fall, and the thorns drove through her chest."
+        ],
+        "magic": {
+          "name": "Healing Touch",
+          "text": "She can heal anyone with her hands, leaving them whole and well again."
+        }
+      },
+      "variant": 1
+    },
+    {
+      "fields": {
+        "crime": [
           "Most days after lunch, a girl went alone to the library, stood on a chair and lifted down the heavy witch-language volumes to copy their pictures. One afternoon another girl found her dead by a fallen chair, with a volume bloody at one corner beside her head. Everyone believed she had fallen with the heavy book and it had hit her.",
           "At the trial, the girl who had found her held up a small grey chip that she had picked from the dead girl's hair, with one edge lined like the edges of a book's pages. They had all seen {WITCH_NAME} turn a wilting daisy to stone with a glare, every petal still in place. This chip had come from a book turned to stone. Only {WITCH_NAME}'s glare could turn things to stone, so it was {WITCH_NAME} who had turned that book to stone.",
           "That afternoon, alone with {WITCH_NAME} in the library, the girl covered her eyes at {WITCH_NAME}'s frown, laughed and climbed the chair for a volume. {WITCH_NAME} glared, and the book turned to stone in the girl's hands, fell on her head and knocked her off the chair. {WITCH_NAME} smeared the girl's blood on the corner of another volume, laid that volume by her head and dropped the stone book down the garbage chute.",

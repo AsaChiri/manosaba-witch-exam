@@ -1,0 +1,32 @@
+{
+  "cell": "FAI|Avenger",
+  "copingSub": "AG-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-3",
+  "style": "Avenger",
+  "tag": "FAI-3_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a prisoner mocked {WITCH_NAME}, she replayed that girl's most shameful moment before everyone.",
+          "One evening she went to the lake with her roommate and came back alone. After a heavy rain had passed, she and others at the front door heard the roommate singing at the lake, out of sight, until her voice broke. By nightfall the roommate had not returned, and they found her dead on the lakeside rocks, the back of her head broken. They believed she had slipped on the wet rocks.",
+          "But when they lifted her body, the rocks beneath were dry: she had been lying there since before the rain, and so since before the singing. {WITCH_NAME} had struck her with a stone before the rain, then from the door replayed her broken song around the body.",
+          "As a child, she had climbed the high rock where the children of her village jumped into the river, and with her father watching, she could not jump. He carried her down, saying, \"It's all right, it isn't for you,\" and never let her climb it again, though she asked.",
+          "In the prison, her roommate, who had sung in church, taught her to sing and told her that her own voice had broken in a solo before the whole church. One evening she asked {WITCH_NAME} to sing with her for the prisoners, and {WITCH_NAME}'s voice failed mid-song. The roommate told her, \"It's all right, you never have to sing in front of anyone again.\" She only meant to spare her that shame, and from then on she sang alone at the lake each evening."
+        ],
+        "epitaph": "She only asked for one more try, and left her roommate none.",
+        "epithet": "The Girl Who Was Carried Down",
+        "execution": [
+          "A tall rock rose over an ankle-deep pool, and she stood on top of it, at the edge. It tipped, and she fell headfirst onto the stone beneath the water."
+        ],
+        "magic": {
+          "name": "Encore",
+          "text": "She can replay anyone's most shameful moment around them, for all to see and hear."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
