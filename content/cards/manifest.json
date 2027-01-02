@@ -1659,13 +1659,15 @@
     },
     "MB|Pleaser": {
       "authoredTags": [
-        "MB-1_PL-2"
+        "MB-1_PL-2",
+        "MB-2_PL-2"
       ],
       "coveredCoping": [
         "PL-2"
       ],
       "coveredOrigin": [
-        "MB-1"
+        "MB-1",
+        "MB-2"
       ],
       "family": "MB",
       "style": "Pleaser"
@@ -5000,6 +5002,19 @@
       ],
       "originSub": "MB-2",
       "tag": "MB-2_DT-2",
+      "variants": 1
+    },
+    "MB-2_PL-2": {
+      "cell": "MB|Pleaser",
+      "copingSub": "PL-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-2",
+      "tag": "MB-2_PL-2",
       "variants": 1
     },
     "MB-2_SP-1": {
