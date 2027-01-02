@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Concealer",
+  "copingSub": "CO-2",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-5",
+  "style": "Concealer",
+  "tag": "FAI-5_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners brought their worries to {WITCH_NAME}, and she met each one with the same calm smile. When she touched the metal shield on the lounge wall, it turned to gold while the others clapped. A younger prisoner brought {WITCH_NAME} her worries every evening and told everyone that {WITCH_NAME} was never afraid.",
+          "One evening a prisoner found the younger girl dead by the lounge fireplace with spilled tea by her feet, and everyone believed she had slipped on it and hit her head on the stone edge.",
+          "Before the trial, as the prisoners looked over the lounge, one of them noticed a lump under the gold on the shield's rim, scratched it and found blood. The gold lay over the blood, so the shield had been coated after it struck the girl, and they had all watched {WITCH_NAME} turn it to gold.",
+          "That evening she had followed the younger girl into the empty lounge, taken the shield off the wall and hit her on the head with its rim. The blow scraped gold off, so she wiped away the blood, coated the shield again and hung it back up. Then she laid the girl by the fireplace with her bleeding head on the stone edge and poured the tea on the floor by her feet.",
+          "Years before the prison, at nine, she swam across her town's lake, and her mother told every neighbor about it. At fourteen she finished in the middle of the field in the girls' race on the town's lake, and her mother wrapped her in a towel and told the neighbors not to expect so much of her anymore.",
+          "On the evening of the death, the younger girl had found her crying in the library over a picture of a girl turning into a witch. \"You're as scared as the rest of us,\" she said. {WITCH_NAME} said she was fine. \"You always say that,\" the younger girl answered, and she said she would stop bringing {WITCH_NAME} her worries so that {WITCH_NAME} would have only her own to carry. Then the younger girl took her tea down to the lounge."
+        ],
+        "epitaph": "She of all people knew that gold changes nothing underneath.",
+        "epithet": "The Smile That Was Never Afraid",
+        "execution": [
+          "An iron frame rose from the execution stand, holding her upright with iron bands at her wrists and waist. In front of her, a gold mask with a calm, smiling face hung from an iron arm. The arm swung in and pressed the mask over her face, covering her mouth and nose. The edges of the mask pressed tight against her skin, and the smile did not change."
+        ],
+        "magic": {
+          "name": "Golden Touch",
+          "text": "Anything she touches, she can cover in a coat of real gold."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

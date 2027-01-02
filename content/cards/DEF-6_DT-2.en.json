@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Detacher",
+  "copingSub": "DT-2",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Detacher",
+  "tag": "DEF-6_DT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening an artist dropped her sketchbook into the lounge fireplace, and {WITCH_NAME} pulled it out with her hand turned to grey stone. Later the artist drew every other prisoner and gave each girl her portrait.",
+          "One afternoon a prisoner found the artist dead by the pool table, with blood on its corner and a pool ball by her foot, and the prisoners believed she had slipped on the ball and hit her head.",
+          "At the trial, a prisoner saw grey stone dust packed under the artist's nails. The artist had not slipped. She had clawed hard at skin turned to stone, and only {WITCH_NAME} had ever been seen with skin like that.",
+          "That afternoon she had turned her skin to stone so the artist's nails could not mark her, and slammed the artist's head against the corner of the table. Then she rolled a ball to the body's foot and wiped the dust from its fingertips.",
+          "When she was a child, her mother, a dressmaker, sewed a new dress every spring for each niece she had taken in, and handed their old ones down to her. Once she asked why she never got a new one, and her mother said, \"Those fit you well enough,\" and went on sewing.",
+          "In the prison, she had only shrugged at the artist's thanks, yet after that only the artist sat beside her at every meal. On the afternoon of the death, with every other girl drawn, she asked the artist why she herself had not been drawn, and the artist laughed and said, \"Not yet.\"",
+          "She never saw the last pages of the closed sketchbook, where the artist had drawn {WITCH_NAME}'s face again and again, crossed out each drawing and written, \"Still not her.\""
+        ],
+        "epitaph": "She hid her face from everyone, yet someone could not stop trying to draw it.",
+        "epithet": "The Girl Left Undrawn",
+        "execution": [
+          "A huge sewing machine rose from the execution stand with {WITCH_NAME} chained flat on its plate under the needle. She turned her skin to grey stone, and the needle hammered down on her chest again and again until the stone cracked and the needle drove on through."
+        ],
+        "magic": {
+          "name": "Stone Skin",
+          "text": "She can turn her skin into hard grey stone, as tough as a statue."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

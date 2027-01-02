@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-4",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Catastrophizer",
+  "tag": "FAI-1_CA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, who had herded goats on mountain ledges as a girl, sat on the upper railing every evening. Once, in the dining hall, the girls had watched {WITCH_NAME} fumble a teapot her roommate handed her, and then watched her roommate drop it instead.",
+          "On the first snowy afternoon, her roommate stood her phone against the railing bars to film the snow falling into the courtyard. Soon a cry rang out below, and the girls ran down to find her roommate dead on the courtyard paving. They believed her roommate had finally lost her balance on the railing.",
+          "At the trial, a girl played the video from the phone. Down by the fountain, {WITCH_NAME} lost her footing on its rim and yet did not fall, and just as she stood upright again, her roommate went over the railing. Her Magic had begun that slip with {WITCH_NAME} and finished it with her roommate, just as it had moved the teapot into her roommate's hands.",
+          "She had walked the snowy rim until her foot slid, then passed the slip up to her roommate, who fell in her place.",
+          "Years before, as a little girl, she had learned every signal at her father's railway station, and one night she switched the points in time to keep two trains apart. Her father told the inspector, \"She was lucky,\" which was what he said whenever she did well.",
+          "In the prison, sure that every right choice she had made was only luck, she froze whenever she had to make a choice in front of others that could turn out wrong, so her roommate chose for her. When the projector broke, her roommate said, \"A girl who worked railway signals can mend that,\" and she mended it. The other girls brought her more broken things, and she stood frozen before each one. Then, outside the recreation room door, she heard her roommate tell them, \"She was only lucky with the projector,\" and she walked away.",
+          "Behind the door, her roommate went on: \"So stop bringing her things to mend.\""
+        ],
+        "epitaph": "Every mistake she made, she gave away, except the one that was truly hers.",
+        "epithet": "The Stationmaster's Lucky Daughter",
+        "execution": [
+          "A stretch of railway track rises from the execution stand and splits into two branches, with {WITCH_NAME} tied across both. A points lever stands beside her hand, and an iron engine rolls down the track toward the split. She grips the lever and pulls it neither way, holding it still as the wheels roll onto her chest."
+        ],
+        "magic": {
+          "name": "Not My Mistake",
+          "text": "She can pass any mistake she makes on to someone else, who makes it instead."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

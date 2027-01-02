@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Avenger",
+  "copingSub": "AG-1",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Avenger",
+  "tag": "ALN-10_AG-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week, {WITCH_NAME} found a girl in her seat at dinner who would not move, so she turned the end of the girl's braid to stone. The girl cut the stone off, and every prisoner took a turn holding it. After that the others kept away from {WITCH_NAME}, and only her roommate still walked with her and sat beside her at meals.",
+          "One Monday night, her roommate's bunk stayed empty, and the next morning the warden announced a trial. The prisoners found the roommate's rubbish basket beside the open garbage chute in the shower room, and broken black shapes in the ash left in the incinerator from the fire the afternoon before. They believed she had leaned in too far while pushing rubbish down, fallen, and burned.",
+          "Then a prisoner looked down the chute and saw a clean grey stone caught inside it, shaped like the roommate's hair ribbon, folds and all. The girls wiped the black shapes in the ash and found grey stone under the soot. A cloth ribbon does not burn into stone, and every one of them had held the stone braid.",
+          "That Monday, before the incinerator ran at three, {WITCH_NAME} had followed her roommate to the chute to make her pay. She found her leaning in to push down a bag of rubbish, turned her to stone, and tipped the statue down the chute.",
+          "Long before she came to the prison, she had been the only dark-haired child in a family of fair-haired children. Once a ribbon seller asked her mother whether the dark girl was the family's maid, and her mother laughed and did not say no.",
+          "One evening in the week before that Monday, she found her roommate's sketchbook lying open. On the page, all the girls stood together around the fountain, and her roommate had drawn her alone at the far edge."
+        ],
+        "epitaph": "She kept count of every wrong done to her, and never once counted her own.",
+        "epithet": "The Daughter Taken for a Maid",
+        "execution": [
+          "A tall grey stone slab rose before her, its face covered with rows of scratched tally marks. Iron cuffs at its foot closed around her ankles. The slab slowly leaned forward over her, then fell flat and pinned her to the floor, every mark pressed against her."
+        ],
+        "magic": {
+          "name": "Turn to Stone",
+          "text": "She can turn anyone she chooses into a statue of solid stone."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

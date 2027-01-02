@@ -1,0 +1,32 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-4",
+  "style": "Trickster",
+  "tag": "MB-4_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One winter morning, a girl found {WITCH_NAME}'s roommate drowned under a hole in the middle of the frozen lake, with one line of footprints in the frost leading out to it from the shore. On the dead girl's phone the prisoners found a note she had written before dawn: walk to the middle of the lake on the ice at first light, and leave the fear on the shore. They believed she had gone out to do what it said and had fallen through.",
+          "At the trial, a girl reading the note saw that it called the roommate by the pet name only {WITCH_NAME} used for her, and that no girl writing down her own idea would call herself by a name someone else had for her. Then the girls remembered an evening by the lounge fireplace, when {WITCH_NAME} had told a girl to go and shower while the water was hot. That girl had stood up and told everyone, word for word, that she had just thought of it, and {WITCH_NAME} had taken her seat.",
+          "The night before that morning on the lake, in their dark cell, {WITCH_NAME} had used Magic to tell her roommate to make that walk at first light, and her roommate had taken it for her own idea. {WITCH_NAME} knew from life on a river that new ice breaks in the middle, but her roommate came from the desert and had never seen ice.",
+          "Long before the prison, her brother had raised her alone on a river barge. On evenings when he wanted something from her, he cooked her favorite soup and asked about her day, then sent her ashore to beg from a shopkeeper with a story he had made up. One evening she said no before the soup was ready, and he poured it into the river.",
+          "In the prison, from that evening by the fireplace on, her roommate sat with her each evening, shared an apple with her and asked about her day. Then, the night before that morning on the lake, the roommate asked something she had wanted to ask ever since she first saw that Magic: would {WITCH_NAME} use Magic to tell her that she wasn't afraid, so that she could sleep?"
+        ],
+        "epitaph": "Some kindness asked nothing in return, and she never learned which kind it was.",
+        "epithet": "Little Sister of the Soup with a Price",
+        "execution": [
+          "A tall wooden figure with a smiling painted face rose from the execution stand, holding its arms open, with iron spikes standing out from its chest and from the insides of its arms. The guards pushed {WITCH_NAME} into its arms, and the arms swung shut around her, driving the spikes into her back and chest while the painted face smiled on over her shoulder."
+        ],
+        "magic": {
+          "name": "Your Own Idea",
+          "text": "Whatever she suggests, the listener takes as an idea they thought of themselves."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

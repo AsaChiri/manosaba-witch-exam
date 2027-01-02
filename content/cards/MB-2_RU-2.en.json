@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Ruminator",
+  "copingSub": "RU-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Ruminator",
+  "tag": "MB-2_RU-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "The prisoners had all seen {WITCH_NAME} rewind her spilled tea back into its cup. Every evening she danced in the reception room with a girl who laughed at her own faults in front of everyone, until {WITCH_NAME} stopped coming. One night at supper, which {WITCH_NAME} missed, the girl laughed and showed everyone a photo of a crack she had made in the glass vase in the reception room, then went off to dance there alone, as she had every evening since.",
+          "Later a prisoner found her dead by a table, her phone still playing music, and nothing in the room broken or moved. Everyone believed she had slipped while dancing and hit her head.",
+          "At the trial, a prisoner who had seen the photo looked at the vase and found no crack. Cracked glass does not mend, and only {WITCH_NAME} was known to rewind things.",
+          "After supper that night, she had hit the girl on the head with the vase, and the girl fell against the corner of the table. {WITCH_NAME} rewound the shattered vase back onto its stand, let it run back a little longer to be sure, and left without anyone seeing her.",
+          "When she was twelve, she had been a dancer who could not tell left from right. She told only her partner in the troupe about it and asked her to tell no one, but when she turned the wrong way at a dance, her partner told the whole troupe why.",
+          "One evening in the prison, she turned the wrong way and told the girl why. Days later, a prisoner kindly told her that everyone would call out her turns using the door instead of left and right. After that she kept away from everyone, going over and over the evening she had told the girl why.",
+          "Earlier on the day of that kind offer, while {WITCH_NAME} was away, the others had asked the girl why {WITCH_NAME} danced only with her, and she had told them, so that no one would think {WITCH_NAME} unfriendly."
+        ],
+        "epitaph": "She could rewind anything she watched, except a thing once told.",
+        "epithet": "The Girl Who Turned the Wrong Way",
+        "execution": [
+          "A giant film reel rose on its edge from the execution stand, the loose end of its film wrapped around {WITCH_NAME}'s waist. The reel turned backward, winding in its film, and drew her up against it until the film wrapped round and round her, over her arms and chest. The film wrapped over her mouth and nose, and the reel wound on, pulling tighter with each turn, until nothing under the film moved."
+        ],
+        "magic": {
+          "name": "Rewind",
+          "text": "She can rewind anything she watches back to how it was at any moment she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

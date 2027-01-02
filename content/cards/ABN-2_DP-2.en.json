@@ -1,0 +1,35 @@
+{
+  "cell": "ABN|Depender",
+  "copingSub": "DP-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-2",
+  "style": "Depender",
+  "tag": "ABN-2_DP-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One afternoon, rain fell while the prisoners were locked in their cells, and it stopped before the doors were opened. When the cells were unlocked, some girls saw {WITCH_NAME}'s roommate come out of the cell the two of them shared and walk toward the lake.",
+          "Early the next morning, a girl from another cell went down to the lake and found the roommate dead on the wet rocks at the water's edge, with a bloody stone by her head. Everyone believed she had slipped on the wet rocks and hit her head.",
+          "At the trial, the girl who found her said that when she lifted the body, the ground under it was dry. So the roommate had lain there since before the rain, and the girl who walked out of the cell afterward had only worn her shape. Only {WITCH_NAME} had been locked in that cell during the rain, and everyone had watched her turn into whatever she was asked to, even an old woman.",
+          "That afternoon, just before the cells were locked and after the girl who would find the body had gone back inside, {WITCH_NAME} struck her roommate on the head with a stone at the water's edge. When the doors opened, she shapeshifted into her roommate, walked out toward the lake, and changed back where no one could see.",
+          "Years earlier, when she lived in an orphanage, a childless couple took her out every Sunday and called her their girl. One Sunday when she was eleven, she waited at the gate in her best dress and watched them walk away with a younger girl; they did not say a word to her.",
+          "In the prison, she sat on a flat rock by the lake every afternoon and turned into whatever her roommate wanted to draw, while other girls watched. One day she held the shape of a heron for hours, and afterward her hands shook.",
+          "On the afternoon of the rain, she came to the lake and found the girl from another cell sitting on the rock while her roommate drew her. Her roommate smiled and said, \"You don't need to sit for me any more.\"",
+          "The day before, where {WITCH_NAME} could not hear, her roommate had told that girl that so much Magic might turn {WITCH_NAME} into a witch, and asked, \"Will you sit for me instead?\""
+        ],
+        "epitaph": "She could become anything at all, and only ever wanted to be the one they asked for.",
+        "epithet": "The Model Who Took Any Shape",
+        "execution": [
+          "An iron mould shaped like a small girl rises from the execution stand, hinged in two halves that stand open. The guards push her into the back half, which is too narrow for her shoulders. The front half swings shut on her, its iron edges pressing into her arms and hips, and the two halves grind together until they close."
+        ],
+        "magic": {
+          "name": "Shapeshifting",
+          "text": "She can shapeshift into any person, animal or thing at all, and then change back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

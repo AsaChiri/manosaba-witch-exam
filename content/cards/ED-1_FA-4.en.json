@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Fantasist",
+  "copingSub": "FA-4",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-1",
+  "style": "Fantasist",
+  "tag": "ED-1_FA-4",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When her roommate lost her sketchbook, {WITCH_NAME} laid a trail of glowing footprints to it, and the girls in the lounge watched her roommate make a game of stepping in each small print.",
+          "That winter the lake froze, and her roommate, who had never seen a frozen lake, kept saying she wanted to draw it from the middle. One evening she didn't come back to their cell, and at lockup {WITCH_NAME} told the girls in the cell corridor that she was missing. In the morning the girls found one line of her footprints in the snow, running from the medical room's outside door across the ice to a hole, and her body in the water below. They believed she had gone out alone to draw the lake and fallen through.",
+          "At the trial, a girl pointed out that every step was the same short length, half the usual stride of {WITCH_NAME}'s roommate. They had all seen her walk like that once, in the lounge. No other prints lay under hers, so she had been stepping in footprints that left no mark, and those footprints had led her to the hole. At dusk on the evening her roommate didn't come back, {WITCH_NAME} had told her at the medical room's outside door that the trail led to where the ice was thickest, but she had laid it to where the ice was thinnest and shut the door before her roommate set off.",
+          "Long before the prison, she had lived on a barge with her father. One winter, sick with fever in the cabin, she knocked on the ceiling every night, and he steered on and never came down. After that she told herself that each knock no one answered brought her nearer to one that someone would answer.",
+          "In her first week in the prison she had a fever again, and her roommate sat by her bunk all night. Every afternoon her roommate sketched the courtyard from the upper railing, and {WITCH_NAME} called up to her and waved, and her roommate waved back.",
+          "One afternoon, before the lake froze, she slipped on the fountain's rim, twisted her ankle and dropped her phone in the water. Three times she waved and called up that she was hurt, and each time her roommate waved back and went on sketching.",
+          "Up at the railing, her roommate had heard none of it over the splashing of the fountain, and had taken each wave for the usual hello."
+        ],
+        "epitaph": "Her steps could find her anything, but they never brought anyone to her.",
+        "epithet": "The Girl Who Knocked from Below",
+        "execution": [
+          "A low wooden barge cabin with glass walls rises in the trial court with {WITCH_NAME} shut inside, and on its roof a wooden steersman stands at the tiller. Icy water pours in and climbs past her knees, then her chest. She knocks on the ceiling under his feet, and he steers on. The water closes over her face, and the knocking stops."
+        ],
+        "magic": {
+          "name": "Lantern Steps",
+          "text": "She lays a trail of glowing footprints across the ground to anything she's looking for."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

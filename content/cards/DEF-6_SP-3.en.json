@@ -1,0 +1,35 @@
+{
+  "cell": "DEF|Self-Punisher",
+  "copingSub": "SP-3",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Self-Punisher",
+  "tag": "DEF-6_SP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In her first week in the prison, {WITCH_NAME} took the sewing skill of a girl who hated sewing and mended everyone's clothes with it, and the others saw that the girl could no longer sew.",
+          "Every evening she served tea to the girls in the library. One evening she left with the others as usual, while her roommate stayed at the table, drawing.",
+          "Later a girl came in and found the roommate dead there, holding an empty bottle of sleeping drug. Beside her lay a portrait of the roommate in her own hand, with the words \"Forgive me.\" The girls believed she had drawn her farewell and drunk the drug alone.",
+          "At the trial, a girl holding the portrait the roommate had drawn of her saw that the farewell portrait had no gray smear across its lines, though every drawing by the roommate had one from her left hand. Someone had drawn it with her skill but right-handed, and the only girl anyone had seen take another girl's skill was {WITCH_NAME}.",
+          "That evening she had poured a whole bottle of the sleeping drug into her roommate's tea. Later she went back alone, found her asleep, took her drawing skill, drew the farewell in her hand and left the empty bottle in her fingers.",
+          "Before the prison, she had worked four years at a cotton mill, at the loom of a girl who had been let go. The girls beside her shared their bread with every new girl but never with her, and when she asked the girl at the next loom why, the girl said, \"Ask yourself.\" After that she brought bread for all of them every day.",
+          "Earlier on the day of the death, in the library, her roommate, who drew every girl who asked, handed another girl a portrait of that girl. When {WITCH_NAME} asked to be drawn, the roommate looked away, said, \"No,\" and would not say why.",
+          "The roommate loved her and had never dared to say so. Each night, while {WITCH_NAME} slept, she drew her in a hidden sketchbook."
+        ],
+        "epitaph": "She died never knowing hers was the face on every page.",
+        "epithet": "Penitent of a Fault She Never Found",
+        "execution": [
+          "A huge teacup rises from the execution stand, with {WITCH_NAME} chained upright inside it. Above the cup hangs a huge teapot, its spout turned toward her. The teapot tips, and hot tea pours down over her, filling the cup until the tea rises past her mouth and closes over her head."
+        ],
+        "magic": {
+          "name": "Taking Others' Gifts",
+          "text": "She can take any quality from anyone and make it her own, and they lose it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

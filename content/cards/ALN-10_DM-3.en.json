@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-10",
+  "style": "Doomer",
+  "tag": "ALN-10_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate loved horror films but scared easily, and took the sleeping drug after every film night.",
+          "One film night the roommate felt ill at supper and went to lie down in the medical room. {WITCH_NAME} sat in the lounge with the girls who had skipped the film until just before lockup, then went alone to fetch the roommate and came running back. The girls found the roommate dead and cold in the bed beside an open bottle of the sleeping drug, and they believed she had taken too much and died soon after lying down.",
+          "At the trial, the girl who had lifted the roommate off the bed said the sheet under her had been warm. So the roommate had died not after supper but just before she was found, after {WITCH_NAME} went in. Yet a body does not go cold in minutes, and the girls remembered the first film night, when {WITCH_NAME}, too tense to sit through it, had made the film race to its end in a blink.",
+          "Just before lockup that night, she had found her roommate asleep and smothered her with a pillow, then used her Magic to make the body go cold at once.",
+          "Long before the prison, she was the only one in her family who could hear, and she signed as well as any of them. At supper, while the others talked in sign, her mother would turn her chair toward the radio to give her something to listen to.",
+          "In the prison, her cheerful roommate took her everywhere and sat her among her friends at every meal. Before the second film night, the roommate told her she needn't come, and she nodded and said nothing. The roommate had meant it kindly. \"You're not a scaredy-cat like the rest of us,\" she had said, smiling. \"These films just bore you.\""
+        ],
+        "epitaph": "She never could wait for the end, not even her own.",
+        "epithet": "The Daughter Who Could Hear",
+        "execution": [
+          "A cinema screen rises, with a heavy iron curtain hanging high above it. Iron bands hold her to a seat beneath the curtain, facing the screen. A horror film begins, and the curtain sinks a little with every minute. She makes the film race to its end in a blink, and the curtain slams all the way down onto her head as the credits roll."
+        ],
+        "magic": {
+          "name": "Skip to the End",
+          "text": "She can make anything already under way reach its end in an instant."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
