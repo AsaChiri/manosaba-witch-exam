@@ -1,0 +1,34 @@
+{
+  "cell": "DEF|Doomer",
+  "copingSub": "DM-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-6",
+  "style": "Doomer",
+  "tag": "DEF-6_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One rainy evening, a prisoner found the girl who always sat beside {WITCH_NAME} at meals dead by the bed in the medical room. The room's door to the outside stood open, and the dead girl's wet footprints led in. Everyone believed she had slipped coming in from the rain and hit her head on the bed.",
+          "At the trial, a prisoner noticed that the door's handles left rust on any hand, but the dead girl's hands were clean. No one had turned them, so the door had opened by itself for someone wanted inside, and opening a door that way was {WITCH_NAME}'s Magic.",
+          "She had waited there that afternoon, swung the door open for the girl coming back from the flower field, and struck the girl's head against the bed's iron frame.",
+          "Years before, in her aunt's house, her cousins let every other village girl into their room and shut the door on her. When she asked through the door what she had done, no one answered, and she never knocked again.",
+          "Weeks before the death, she had used her Magic to open the recreation room door for the dead girl, and the girls inside said they had wanted the dead girl with them. From then on, the girl sat beside her at every meal and picked flowers in the flower field every afternoon, then shut herself in the reception room.",
+          "One afternoon, {WITCH_NAME}'s Magic swung that door open for other prisoners, but not for {WITCH_NAME} herself. The girl never mentioned it, and {WITCH_NAME} never asked.",
+          "Inside, the girl had been pressing flowers into a book, a secret present for {WITCH_NAME}'s birthday."
+        ],
+        "epitaph": "She never knocked, so no one could ever tell her it was only \"not yet.\"",
+        "epithet": "The Hand That Never Knocked",
+        "execution": [
+          "A tall iron door in an iron frame rises, and she is chained to the floor in front of it. From behind it comes the sound of girls laughing together. She lifts her hand toward the door, then lowers it without knocking. The door tips out of its frame and falls flat onto her."
+        ],
+        "magic": {
+          "name": "Welcome Door",
+          "text": "She can make a door swing open by itself for anyone who is wanted on the other side."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

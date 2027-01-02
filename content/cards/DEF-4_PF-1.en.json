@@ -1,0 +1,33 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-4",
+  "style": "Perfectionist",
+  "tag": "DEF-4_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening snow fell over the courtyard, and in the night the wind shook twigs from the tree there down onto the snow. After daybreak, a prisoner looking down from the second-floor hall saw {WITCH_NAME}'s roommate lying by the fountain with her head against its rim. Only the roommate's own footprints led through the snow from the courtyard door to the fountain, so the prisoners believed she had slipped and fallen there alone.",
+          "At the trial, the girl from the second-floor hall said that a narrow strip of snow ran beside those footprints from the door to the fountain, with not one twig or mark on it. No girl could clear snow without leaving a mark, but they had all watched {WITCH_NAME} make her chipped cup flawless with her Magic.",
+          "That morning she had walked out to the fountain, pushed her roommate's head hard against its rim, and then, back at the courtyard door, made the snow along her own footprints flawless.",
+          "Long before the prison, when she was a child, she had stolen a loaf of bread. Years later she brought home a loaf she had bought with her first wages, and her mother asked her who she had taken it from.",
+          "In the prison, her roommate was the only girl she spent her evenings with. The roommate carried a handkerchief her late mother had darned. As a gift, {WITCH_NAME} made it flawless, and the darn vanished. The roommate cried, because those stitches were the last thing her mother's hands had made, and she darned it again herself. For weeks after, {WITCH_NAME} touched nothing of hers, and still the roommate hid the handkerchief from her.",
+          "On the morning after the snow, before daybreak, the roommate dropped the handkerchief on the floor of their cell as she went out to feed the birds at the fountain, just as her mother had fed them every morning. {WITCH_NAME} picked it up and carried it out to her. At the fountain, the roommate unfolded it and asked, \"Did you erase it?\""
+        ],
+        "epitaph": "She could erase every flaw but the one they always saw in her.",
+        "epithet": "The Thief of a Single Loaf",
+        "execution": [
+          "A tall wall of wet white plaster rose from the execution stand, with a giant trowel hanging above it. The trowel came down and pressed her flat into the wet plaster, then swept over her again and again, smoothing it across her face and body. At last the wall stood white and smooth, without a single mark."
+        ],
+        "magic": {
+          "name": "Without Flaw",
+          "text": "She can make anything flawless, wiping away every crack, stain, mark or mend."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

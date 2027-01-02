@@ -1,0 +1,33 @@
+{
+  "cell": "VC|Perfectionist",
+  "copingSub": "PF-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Perfectionist",
+  "tag": "VC-2_PF-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, an apothecary's daughter, went into the forest every afternoon to dig up herbs, kneeling at a patch under a dead tree that leaned over it.",
+          "One afternoon, the other prisoners found her dead beneath the fallen tree, and they lifted the trunk off her together. Everyone believed the old dead tree had finally come down on its own.",
+          "Then a prisoner standing by the stump felt her foot sink into loose earth, and under it were two deep shoe prints, pressed hard into the ground. No girl standing still could press prints that deep, so someone had stood there holding up a great weight before the tree came down. No ordinary girl could hold up a whole tree, but everyone remembered the day a ball rolled under the pool table and {WITCH_NAME} lifted the table with her Magic while her roommate reached under it.",
+          "Earlier that same afternoon, {WITCH_NAME} had snapped the dead tree off its stump and swung it straight down onto her kneeling roommate. Then she swept the earth smooth where she had stood.",
+          "The reason went back to the days before the prison, when she struck iron with a heavy hammer for her father, a blacksmith, and was proud of her strong arms. One day, as she raised the hammer over the hot iron, her arms went dead without warning, and the hammer fell from her hands. After that she trained them every night until they could lift twice what any job needed, and in the prison she lay awake each night storing up strength, so that her body would never give out on her again.",
+          "The night before the tree fell, her roommate put the sleeping drug in {WITCH_NAME}'s evening tea. {WITCH_NAME} slept until morning and stored nothing at all. That morning her roommate came and told her what she had done. \"My mother gave sleeping drops to people who wouldn't rest,\" she said. \"I'll put some in your food or drink every night until you sleep on your own.\""
+        ],
+        "epitaph": "She stored strength enough for anything, except a friend who only wanted her to rest.",
+        "epithet": "The Sleepless Blacksmith's Daughter",
+        "execution": [
+          "An iron bench rose from the execution stand, with a heavy iron bar resting in a rack above it. The guards strapped her onto the bench and lowered the bar into her hands, and she held it up with her Magic. They hung iron weights on both ends of the bar, one pair after another. Her arms began to shake, her stored strength ran out, and the bar came down across her throat."
+        ],
+        "magic": {
+          "name": "Stored Strength",
+          "text": "She stores up strength in her body, far beyond any girl her size, to spend whenever she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

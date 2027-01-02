@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-8",
+  "style": "Doomer",
+  "tag": "FAI-8_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the dining hall, {WITCH_NAME} called up a girl's double and asked it if she could sit beside the girl. It said yes, and the real girl laughed and said yes too. From then on, the girl had {WITCH_NAME} come to her cell each evening and tell stories about the pottery {WITCH_NAME}'s mother made.",
+          "One night she brought tea to that cell in a cup she had made. Just before lockup, the girl next door heard her say good night and the girl's voice answer, \"Good night, see you at breakfast.\"",
+          "In the morning the girl lay dead, alone in her locked cell, an empty bottle of sleeping drug in her hand. The prisoners believed she had drunk it herself to end her life.",
+          "At the trial, the girl next door played a recording found still running on the dead girl's phone; the dead girl had secretly recorded the stories every night so she could fall asleep to them. In it, the dead girl's voice broke off mid-word while {WITCH_NAME} was talking, and the sound of the girl breathing in her sleep went on under that good night. The voice at the door had been a double, and only {WITCH_NAME} could call one up.",
+          "She had stirred the whole bottle into the tea, watched the girl drink it and fall asleep, put the empty bottle in the girl's hand, then stepped out and called up a double to answer her good night.",
+          "Before {WITCH_NAME} was born, her mother, a potter, carved the family's mark into a potter's wheel for her. At twelve she made her first bowl, and her mother said it was not yet a bowl of their house and put it on the shelf of seconds.",
+          "Back in the prison, the others told {WITCH_NAME} that the girl had promised each of them a cup that {WITCH_NAME} would make. She said nothing against it, shaped the first cup and baked it in the lounge fireplace. Alone, she asked the girl's double if the cup was as good as the girl had hoped. \"Not yet,\" it said, \"but you are a potter's daughter, so the next one will be just right.\"",
+          "The girl had made that promise one evening when {WITCH_NAME} missed dinner, telling the others, \"She sits alone too much. She'll make a cup for every one of you.\""
+        ],
+        "epitaph": "She asked every double what it thought of her, but never once asked the girl herself.",
+        "epithet": "The Bowl on the Shelf of Seconds",
+        "execution": [
+          "A brick kiln rose from the execution stand, with a shelf of cracked bowls inside it. The shelf slid out, and guards set {WITCH_NAME} on it among the cracked bowls. The shelf slid back in, and the kiln door shut on her. Fire rose from the kiln floor and closed around her."
+        ],
+        "magic": {
+          "name": "Asking Double",
+          "text": "She can call up a double of anyone, and it answers her just as they would."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

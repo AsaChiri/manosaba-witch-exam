@@ -1,0 +1,34 @@
+{
+  "cell": "ABN|Wall-of-Anger",
+  "copingSub": "WA-2",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Wall-of-Anger",
+  "tag": "ABN-1_WA-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had given her sketchbook, with a small bird she had drawn on a corner of the cover, to a girl who visited {WITCH_NAME}'s cell every afternoon, and the girl carried it everywhere. Once, after a quarrel, {WITCH_NAME} had called back a pen she had given another prisoner, and it flew out of that prisoner's hand into hers.",
+          "One afternoon a prisoner found the girl dead at the foot of a ladder in the library, and everyone believed she had slipped and fallen on her own.",
+          "At the trial, a prisoner found a torn corner of the cover, with the little bird on it, on top of a bookcase, but the sketchbook itself was gone. {WITCH_NAME} said at once that the girl who found the body must have taken it. But the corner could only have torn off while the dead girl was holding the book down on top of the bookcase, far out of reach of anyone on the floor, so no one had pulled the book by hand. The sketchbook had been {WITCH_NAME}'s gift, and everyone had seen her Magic pull a gift out of someone's hand.",
+          "On the afternoon the girl died, as she stood at the top of the ladder laying the sketchbook on top of the bookcase, {WITCH_NAME}, at the library door, called the book back to make the girl fall. The book tore out from under the girl's fingers, leaving its corner behind, and flew into {WITCH_NAME}'s hands as the girl fell head first. Without looking at it, she dropped it down the garbage chute, and the incinerator burned it.",
+          "Long ago, as a child, she had shelled peas every evening with her best friend, until one evening the friend said, \"I want to be by myself for a while,\" and never sat with her again or said why.",
+          "One afternoon in the prison, the girl told her, \"I want to be by myself in the afternoons for a while,\" would not say why, and stopped coming. The day before the fall, she watched from the library door as the girl climbed a ladder and laid the sketchbook on top of the tall bookcase.",
+          "All those afternoons in the library, the girl had been drawing a picture book of the two of them in that sketchbook, for {WITCH_NAME}'s birthday."
+        ],
+        "epitaph": "Everything she gave came back to her hands; the one gift on its way to her, she never let arrive.",
+        "epithet": "The Hand That Takes Back Its Gifts",
+        "execution": [
+          "A tall iron birdcage rose from the execution stand with {WITCH_NAME} chained upright inside it, her hands held open in front of her by chains. Hundreds of small iron birds with sharp beaks sat on the bars all around her, every beak turned toward her. All at once they left the bars and flew to her open hands, their beaks driving into her hands, her arms and her chest, until not one bird was left on the bars."
+        ],
+        "magic": {
+          "name": "Return to Hand",
+          "text": "She can call anything that was once hers flying back into her hands, from anywhere."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cell": "MB|Trickster",
+  "copingSub": "TR-1",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-6",
+  "style": "Trickster",
+  "tag": "MB-6_TR-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When the girls showed one another their Magics, {WITCH_NAME} wrote a line that came out in her roommate's handwriting, which she had never seen. Her roommate laughed and kept the page, and the two became close friends.",
+          "One afternoon her roommate and the other girls were busy making paper flowers with red ink in the recreation room, and the ink came off on her roommate's fingers, so that she left marks on any paper she touched. When the others went to supper, her roommate stayed behind to clear up the paper scraps and said she would follow.",
+          "After supper they found a note in her roommate's handwriting on the recreation room door: \"Throwing the scraps down the chute; back soon.\" They went down to the incinerator room and found her dead at the foot of the garbage chute, a bag of paper scraps beside her. They believed she had leaned in to push the scraps down and fallen headfirst.",
+          "At the trial, one girl noticed that the note had no red mark, though the dead girl's fingers were red. Those fingers would have left prints on the note, so someone had used Magic to put the dead girl's handwriting there, and {WITCH_NAME}'s was the only Magic they had seen that could write in another girl's hand.",
+          "Before supper, {WITCH_NAME} had followed her roommate as the girl carried the scraps to the shower room, pushed her headfirst down the chute, and then written the note.",
+          "Long ago, when she was small, her sister told her to hide in the hayloft for a game and promised to come and find her. She hid until dark, then climbed down and found her sister playing with the other children, who had all known there was no game.",
+          "On the morning of the death, her roommate told her to wait in their cell after supper until she came for her. That afternoon, outside the closed recreation room door, she heard her roommate say, \"She has no idea; she'll wait in our cell until I fetch her,\" and the others laughed.",
+          "Inside, her roommate and the others were hanging up the paper flowers for {WITCH_NAME}'s birthday, which she had told no one about."
+        ],
+        "epitaph": "This time, the secret they all kept from her was a gift.",
+        "epithet": "The Hider No One Came For",
+        "execution": [
+          "A hayloft heaped with hay rises from the execution stand, and she lies hidden in the hay. From its ladder hangs a note in a child's handwriting: \"I will come and find you.\" A pitchfork comes down from above and stabs into the hay, and its prongs drive through to her chest."
+        ],
+        "magic": {
+          "name": "Borrowed Hand",
+          "text": "Anything she writes comes out in the handwriting of anyone she chooses."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Avenger",
+  "copingSub": "AG-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-2",
+  "style": "Avenger",
+  "tag": "MB-2_AG-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At the roommate's birthday breakfast, a girl filmed the table singing to the roommate and set her phone down still recording. The roommate, who every day made tea from flowers she picked, said she wanted new kinds of flowers for her birthday.",
+          "That evening a girl found her dead in the library beside her teapot. {WITCH_NAME} said the leaves inside were foxglove, a poison, and the girls believed the roommate had picked it herself by mistake.",
+          "At the trial, the girl who had filmed the breakfast played the rest of the video. In it the roommate asked {WITCH_NAME}, who knew which wild flowers were safe, to pick the new flowers for her, and she agreed. No one remembered the request, though everyone remembered the wish. In the same way, when a girl had once joked at dinner that {WITCH_NAME} always took apples, {WITCH_NAME} had made the table forget the joke, and had told the girls she had done so.",
+          "{WITCH_NAME} had put foxglove among the flowers, and once the roommate had drunk the tea, she made everyone at breakfast forget the request.",
+          "Years before, when she was twelve, in a hungry winter in the woods where her father burned charcoal, she ate from a pig trough. She told only the village priest, who repeated the story in his sermon without naming her, and the whole parish knew whom he meant.",
+          "In the prison, the roommate found {WITCH_NAME}'s apples and asked her why she had them. {WITCH_NAME} trusted her, told her about the trough and asked her to tell no one. Later a girl handed {WITCH_NAME} an apple and said the roommate had told the girls about the trough. She said nothing, and went on sitting beside the roommate every day.",
+          "The roommate had written it in the girls' group chat, which {WITCH_NAME} had never joined, so the others would stop joking about the apples."
+        ],
+        "epitaph": "She could unsay any word except the one she had trusted someone to keep.",
+        "epithet": "The Unsayer Who Never Forgot",
+        "execution": [
+          "A wooden confessional booth rose, with a small window in the wall between its two sides. {WITCH_NAME} knelt chained on one side, her neck through the window. From the other side, a voice said aloud that she had eaten from a pig trough, then said it again. A heavy wooden shutter above the window dropped."
+        ],
+        "magic": {
+          "name": "Unsaying",
+          "text": "She can make everyone who heard something said aloud forget it was ever said."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

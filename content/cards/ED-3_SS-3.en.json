@@ -1,0 +1,33 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-3",
+  "style": "Self-Soother",
+  "tag": "ED-3_SS-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One frosty dawn, a girl found {WITCH_NAME}'s roommate dead on the stone path beside the fountain, the back of her head broken. The roommate had walked the fountain's rim alone every dawn, so the prisoners believed she had slipped on the frost and hit her head.",
+          "At the trial, the girl who found her said that on the outer side of the rim, just below its edge, the frost had small round bare spots, each ringed in white. Fountain water melts frost without leaving a ring, but a popped soap bubble leaves one, and only {WITCH_NAME} made soap bubbles out of thin air.",
+          "That dawn she had shoved her roommate off the rim, and the roommate's head struck the path. Then she filled the air over the rim with bubbles and pressed them flat on the stone with her palms until it was slick, and a few drifted over the edge and burst on the frost below.",
+          "Back when she was small, she climbed further out along the harbor wall each day, waiting for her mother to call her down. One day she stood at the very end, and her mother, who had played on that wall as a girl, looked up and turned back to her customers.",
+          "In the prison, she filled every quiet room with soap bubbles, and the other girls liked to pop them. Whenever she sat on the upper railing, her roommate told her to get down, so she started sitting there every evening. One evening she stood up and walked along it, and her roommate looked up from her book and turned back to it. The next dawn she stepped onto the fountain rim in front of her roommate, and her roommate turned her back.",
+          "Her roommate had grown up in a circus, where children who climbed to be watched stopped once no one was watching. On the evening {WITCH_NAME} walked along the railing, her roommate had turned back to her book, then gone to the shower room and cried."
+        ],
+        "epitaph": "She could bear any silence but someone holding their breath for her.",
+        "epithet": "The Climber No One Called Down",
+        "execution": [
+          "A wooden frame rises from the execution stand with {WITCH_NAME} bound upright in it, her head held still. Beside her, a wide iron ring dips into a tub of soapy water and lifts out with a film stretched across it. The ring swings forward and presses the film flat over her face. She breathes in, and the film is sucked into her mouth and nose and does not burst."
+        ],
+        "magic": {
+          "name": "Soap Bubbles",
+          "text": "She can fill the air around her with soap bubbles out of nothing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

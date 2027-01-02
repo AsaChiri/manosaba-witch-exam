@@ -1,0 +1,32 @@
+{
+  "cell": "POW|Pleaser",
+  "copingSub": "PL-2",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-3",
+  "style": "Pleaser",
+  "tag": "POW-3_PL-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening, several girls heard a crash from the lounge and ran in, along with {WITCH_NAME}, who had been standing at its door. They found her roommate dead on a sofa, under the heavy metal shield that had hung on the wall above her. Her book still lay open on her lap, and no one else was in the room. Everyone believed the shield's strap had slipped off its hook.",
+          "At the trial, one girl hung the shield back up and told the court that the hook hidden behind it curved up at the tip. A shield hanging that firmly could not fall by itself, and no one had been near it, so something had pushed the strap off the hook from across the room. All the prisoners had watched {WITCH_NAME} pull apart girls who had grabbed each other without ever touching them, so the Magic was hers. She had stood at the lounge door and held the strap and the hook apart, and the shield had dropped onto her roommate's head.",
+          "Long before the prison, she had grown up in a lighthouse kept by her parents, who did everything for her. Once she climbed up alone to light the lamp, but her father followed her and said, \"You're doing it wrong,\" and lit it himself. After that, she never tried anything unless her parents were beside her.",
+          "In the prison she couldn't get through a day alone, so she stayed at her roommate's side. The one thing she did by herself was stop fights, which she couldn't bear; her Magic held apart girls who had grabbed each other, and it took no skill, so she could not get it wrong. Then one day two girls kept shouting across the gap she held between them, and her roommate said, \"You're doing it wrong,\" and settled the fight herself by talking them into making peace.",
+          "That night, lying in the bunk below her roommate's, she decided to kill her."
+        ],
+        "epitaph": "All she wanted was someone beside her who would let her do it herself.",
+        "epithet": "The Lighthouse Keeper's Daughter",
+        "execution": [
+          "A tall iron figure rose before {WITCH_NAME}, one hand clenched into a fist as big as her head. The fist swung at her face, and she raised her hand and stopped it a hand's width short with her Magic. The figure's other hand took her raised hand and gently lowered it to her side. Then the iron fist struck her face."
+        ],
+        "magic": {
+          "name": "Hand's Breadth",
+          "text": "She can hold any two things apart without touching either one."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
