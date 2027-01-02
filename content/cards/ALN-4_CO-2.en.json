@@ -1,0 +1,33 @@
+{
+  "cell": "ALN|Concealer",
+  "copingSub": "CO-2",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-4",
+  "style": "Concealer",
+  "tag": "ALN-4_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate, raised in a traveling theater, set out to stage a picture-book play in costumes cut from torn sheets. {WITCH_NAME} made the sheets look whole with her Magic, though the other girls could still feel the rips. The roommate gave the other girls every part and asked {WITCH_NAME} to stay offstage to make any costume that tore look whole, and {WITCH_NAME} smiled and said she was glad to help. Each evening they rehearsed in the reception room, with a shield as a prop.",
+          "On the evening before the show, a girl found the roommate lying in blood at the foot of the stairs in the entrance hall, the picture book open on the steps above. Everyone believed she had tripped while reading on the way up.",
+          "The next morning, a girl putting the costumes away found one that looked clean but was stiff with blood, just as the torn sheets had looked whole.",
+          "The evening before, {WITCH_NAME} had struck the roommate with the shield in the reception room, spattering the costumes. Then she wrapped the roommate's head in a costume sheet, dragged her to the stairs and left the book open above her. Back in the reception room, she wiped the floor and the shield with the sheet and took the sheet to her cell.",
+          "Long before the prison, she had minded the children at every family party so that her parents and three older sisters could have fun. At her eldest sister's wedding, the bride raised a cup to her sisters, named the two middle ones, and thanked {WITCH_NAME} for minding the children so the rest of them could dance.",
+          "In the prison, the roommate had brought her along to every game and meal from the first day. On the evening before the show, the roommate read out the parts and thanked her last of all, for keeping everything looking fine from offstage. When the others left for the shower room, the roommate took her hands and said, beaming, \"No show of mine could ever go on without you offstage.\""
+        ],
+        "epitaph": "She kept everything looking fine, and no one ever asked if she was.",
+        "epithet": "The Glad Helper in the Wings",
+        "execution": [
+          "A small wooden stage rises, with painted puppet girls in costume lined up on it and a heavy iron curtain rolled up above its front edge. {WITCH_NAME} lies strapped on her back along that edge, under the curtain. The puppets bow together, and the curtain drops, pressing her flat against the boards."
+        ],
+        "magic": {
+          "name": "Nothing Amiss",
+          "text": "She can cast an illusion that makes anything look as if nothing is wrong with it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

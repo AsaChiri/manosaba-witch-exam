@@ -1,0 +1,36 @@
+{
+  "cell": "ABN|Clinger",
+  "copingSub": "CL-1",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-9",
+  "style": "Clinger",
+  "tag": "ABN-9_CL-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} often used her Magic on her roommate's eyes, and the other prisoners saw {WITCH_NAME}'s face in them.",
+          "One afternoon a prisoner walking along the trial-court corridor heard the roommate tell her, \"I'll never speak to you again.\"",
+          "That evening the same prisoner reached the top of the basement stairs and saw {WITCH_NAME} standing there, with her roommate lying at the bottom. {WITCH_NAME} ran down, held her roommate and used her Magic on the roommate's eyes to look into them; the girl died in {WITCH_NAME}'s arms. The prisoners believed {WITCH_NAME} had pushed her roommate because the roommate was leaving her.",
+          "At the trial, the prisoners pointed out that the roommate had fallen headfirst, the way a pushed girl falls. {WITCH_NAME} had been alone above her roommate on the stairs, and together with the quarrel that was enough for the court to rule that she had pushed her. When the court asked what her roommate had forbidden her to tell, she would not say.",
+          "In fact, that evening the roommate had heard footsteps in the corridor, let go of {WITCH_NAME}'s arm, gone down alone and missed a step she could not see.",
+          "Years before, as a child in an orphanage, {WITCH_NAME} had been the only one the matron let sleep in the bed in the matron's own room. Whenever she did not do as she was told, the matron would say, \"I can give this bed to any of the others.\"",
+          "In the prison, her roommate made her a lace collar, and she wore it every day. Some weeks before the fall, the roommate's sight began to fail. \"I won't have them pity me,\" she told {WITCH_NAME}, and on the stairs she held {WITCH_NAME}'s arm and let go of it whenever anyone came. On the day she died, she nearly fell, and {WITCH_NAME} said, \"I'll ask the others to help.\"",
+          "Her roommate said, \"Tell anyone, and I'll never speak to you again.\"",
+          "{WITCH_NAME} touched the lace collar at her throat and said nothing more."
+        ],
+        "epitaph": "While I kept her secret, it was my face in her eyes.",
+        "epithet": "The Favorite Who Never Said No",
+        "execution": [
+          "A huge stone face of a girl rises from the execution stand, its eyes wide open. {WITCH_NAME} stands chained inside the pupil of one eye. Above her, the heavy stone eyelid starts to come down. It presses down on her head and shoulders and pushes her into the bottom of the eye. Then the stone eye closes."
+        ],
+        "magic": {
+          "name": "Face in the Eyes",
+          "text": "She can make anyone's eyes show the face of the person they are thinking of."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

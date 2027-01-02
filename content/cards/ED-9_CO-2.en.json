@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Concealer",
+  "copingSub": "CO-2",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-9",
+  "style": "Concealer",
+  "tag": "ED-9_CO-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} carried anything a prisoner asked her to. Once she lifted the whole pool table so a girl could reach a ball underneath it, saying, \"It's nothing.\"",
+          "One night a storm blew through the forest. Rain fell the next day until the afternoon, and the wind blew hard all evening. The following morning, in the forest, prisoners found a girl who used to sell roasted chestnuts lying dead under a fallen trunk, with her basket of chestnuts beside her. {WITCH_NAME} lifted the trunk off the body. Everyone believed the wind had blown the tree down on the girl while she gathered chestnuts alone that evening.",
+          "At the trial, one prisoner said the earth where the trunk had lain was dry, though the ground all around it was soaked. Rain can't reach the ground under a trunk that is already lying on it, so the trunk must have come down before the rain. Several girls together couldn't lift it, and the only one anyone had seen lift it was {WITCH_NAME}.",
+          "At dusk on the evening the rain stopped, she had gone to the forest with the chestnut seller, and no one had seen them go. Coming back in the dark, she raised a trunk the storm had blown across the path and held it up. When the chestnut seller walked beneath it, {WITCH_NAME} let it fall back where it had lain.",
+          "Long before the prison, when she was a little girl in an orphanage, she had stood in a line while a farmer's wife felt each girl's arms. The woman chose her, saying, \"This one can carry.\" On the farm, the woman spoke to her only to give her a load to carry.",
+          "In the prison, the chestnut seller was the only girl who sat with her, and after every storm, when the chestnut seller gathered chestnuts in the forest, {WITCH_NAME} carried her basket. One day {WITCH_NAME} asked her, \"Why me?\" The chestnut seller laughed. \"Who else would carry my basket?\"",
+          "{WITCH_NAME} smiled and said, \"Of course.\""
+        ],
+        "epitaph": "She could carry any weight but the thought that it was all she was wanted for.",
+        "epithet": "Picked for Her Arms",
+        "execution": [
+          "A giant wooden farm yoke rose from the execution stand, hanging from an iron beam, with a heavy iron bucket at each end. It came down across {WITCH_NAME}'s shoulders, and she stood straight beneath it, smiling. A wooden collar at the middle of the yoke closed around her neck and drew tighter and tighter, while she went on holding the yoke up and the buckets hung perfectly still."
+        ],
+        "magic": {
+          "name": "Unburdened",
+          "text": "She can lift and carry anything, however heavy, as if it weighed nothing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "ED|Detacher",
+  "copingSub": "DT-3",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-4",
+  "style": "Detacher",
+  "tag": "ED-4_DT-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the mansion, whenever the projector in the recreation room showed a horror film, she took her heart out and watched unmoved, holding it beating and bloody in her palm. When a girl asked to hold it, she said, \"It will stop if it leaves my hand.\"",
+          "After lunch one day, her roommate sat alone in the lounge. All afternoon, girls passing the library door saw the top of {WITCH_NAME}'s beating heart over the arm of her high-backed chair, which faced away from the door. Before afternoon free time ended, a girl found the roommate dead on a sofa, stabbed through the chest with the sword from the lounge wall. Everyone believed someone had killed her while {WITCH_NAME} read in the library.",
+          "Before the trial, a girl pressed the arm of that chair and felt a round crust of dried blood in the dark red velvet. If a hand had been under the heart, no blood could have reached the velvet, so the heart had lain there alone. {WITCH_NAME} had set it on a folded handkerchief on the chair arm, gone down to the lounge, stabbed her roommate, and come back for the heart and the handkerchief.",
+          "Long before, when she was ten, she had told her mother, a schoolteacher, that she felt sad all the time. Her mother hugged her, listed every reason she had to be happy, and asked if she understood now. She said yes, and never again told her mother what she felt.",
+          "Her roommate, a doctor's daughter who explained away other girls' fears, hugged her every night and asked her to keep her heart in. The night before the killing, {WITCH_NAME} told her she felt alone even in her arms. Her roommate hugged her again, kindly listed every reason she was not alone, and asked if she saw now. {WITCH_NAME} said yes, took her heart out, and lay awake beside the girl she would share a cell with until one of them died."
+        ],
+        "epitaph": "She never needed reasons, only someone to feel it with her.",
+        "epithet": "The Heart in Her Palm",
+        "execution": [
+          "A giant open schoolbook, taller than two girls, rose from the execution stand. {WITCH_NAME} hung chained upright against one of its open pages. One by one, its pages, covered in neat handwriting, turned over toward her. Then the heavy cover swung across and slammed shut on her, and the closed book pressed tighter until her chest could no longer rise."
+        ],
+        "magic": {
+          "name": "Heart in Hand",
+          "text": "She can take her heart out of her chest and live on, feeling nothing."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

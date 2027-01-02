@@ -1,0 +1,33 @@
+{
+  "cell": "FAI|Catastrophizer",
+  "copingSub": "CA-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-8",
+  "style": "Catastrophizer",
+  "tag": "FAI-8_CA-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} liked to draw with a green pen. An older girl kept asking her to play cards, and {WITCH_NAME} called out each card before the girl laid it down.",
+          "One day a girl in the entrance hall dropped a stack of books and called up for help. The older girl ran from the second-floor hall onto the stairs and fell headfirst from the top. She was dead at the bottom. The girl below had looked up as the older girl fell and had seen no one on the stairs above, so the prisoners believed the older girl had missed her footing in her rush.",
+          "At the trial, the girl below said that when she knelt by the older girl, green ink was still wet on the sole of the older girl's shoe. There were no green marks along the second-floor hall the older girl had crossed, so she must have stepped in the ink on the top step. Then another girl saw that the green pen in {WITCH_NAME}'s pocket was cracked.",
+          "When the call came, {WITCH_NAME} knew the older girl would run down, so she dropped her pen on the top step. After the fall, she put it in her pocket without looking at it.",
+          "Before {WITCH_NAME} was born, her parents had lost their first daughter. They gave her the same name and raised her to be the girl her sister would have been. When she was nine, she won second prize in a drawing contest, and her mother said, \"Your sister would have won first.\"",
+          "In the prison, weeks before the fall, the older girl told the others, \"She's our lookout, like my little sister was in scouts.\" When the older girl twisted her ankle, she said, \"My little sister would have seen that coming.\" {WITCH_NAME} said, \"I never agreed to that,\" and the older girl laughed. After that, whenever a girl tripped, the older girl turned to {WITCH_NAME} and asked, \"Why didn't you warn us? My sister would have.\""
+        ],
+        "epitaph": "She always knew what everyone would do next, but never who she was allowed to be.",
+        "epithet": "Her Dead Sister's Name",
+        "execution": [
+          "A tall wooden measuring post rose from the execution stand, with height marks cut down its side. Guards strapped {WITCH_NAME} upright with her back against it. Low on the post, at a small child's height, one mark was carved with her own name. A heavy wooden bar slid down the post onto the top of her head and kept pressing her down toward that mark."
+        ],
+        "magic": {
+          "name": "One Step Ahead",
+          "text": "She can tell what anyone is about to do, just before they do it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
