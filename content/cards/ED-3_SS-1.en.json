@@ -1,0 +1,34 @@
+{
+  "cell": "ED|Self-Soother",
+  "copingSub": "SS-1",
+  "family": "ED",
+  "locale": "en",
+  "originSub": "ED-3",
+  "style": "Self-Soother",
+  "tag": "ED-3_SS-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One evening in the dining hall, {WITCH_NAME} brewed a pot of tea and poured all of it into two cups, one for herself and one for the girl who used to read beside her. The girls at the table watched them both drink their cups to the bottom.",
+          "At lockup, that girl's roommate went looking for her and found her dead in a library chair, with an empty packet of sleeping drug in her pocket. Since {WITCH_NAME} had drunk the same tea, the prisoners believed it was harmless and that the dead girl had taken the drug herself.",
+          "Before the trial, a girl poured water through the teapot, and crumbs of crushed tablets washed out of the spout. They were the sleeping drug, so the drug had been in the tea, yet {WITCH_NAME} had drunk a full cup and stayed well. Some girls had once seen a burning log roll out of the lounge fireplace at her and vanish into her mouth, so only her Magic, working the same way, could have kept the drug from hurting her. It worked only when she chose, so she had known the drug was there.",
+          "She had crushed the tablets into the pot, slipped the empty packet into the other girl's pocket, and rinsed the pot after tea.",
+          "Long before the prison, as a young girl, she came home later every night, waiting for her mother to forbid it. When she stayed out until morning, her mother only asked whether she had eaten.",
+          "In the prison, she ate apple after apple from the dining hall bowl, and each time the other girl, who had once nursed a sick little brother of her own, took the bowl away. Then she began to hold her hand over the lounge fireplace, and each time the other girl pulled her back. After the evening of the burning log, the other girl told her, \"Nothing can hurt you now, so you don't need me,\" and then stopped taking the bowl away and stopped pulling her back.",
+          "The next evening, {WITCH_NAME} sat beside her eating apple after apple, and the other girl never looked up from her book. That night, {WITCH_NAME} decided to kill her, and the next evening she brewed the tea."
+        ],
+        "epitaph": "She never wanted to be safe, only for someone to stop her.",
+        "epithet": "The Hand Over the Fire",
+        "execution": [
+          "A tall glass column rose from the execution stand around {WITCH_NAME}, its open top beneath a chute. Apples began to pour down onto her, faster and faster. She swallowed each one that was about to strike her, but they came faster than she could swallow. They piled up around her to her chest, and then they closed over her head."
+        ],
+        "magic": {
+          "name": "Last Gulp",
+          "text": "She can swallow anything that is about to hurt her, and then it can't hurt her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

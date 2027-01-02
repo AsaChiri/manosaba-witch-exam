@@ -1,0 +1,32 @@
+{
+  "cell": "ALN|Avoider",
+  "copingSub": "AV-6",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-1",
+  "style": "Avoider",
+  "tag": "ALN-1_AV-6",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Once, when a girl kept shouting at her, {WITCH_NAME} used her Magic to make the girl hear every word as gibberish, until the girl cried that everyone was babbling.",
+          "One evening, a prisoner sat in the lounge writing down the words of a song as she listened, her hand moving along without her looking at it. A country girl, whose way of talking the others laughed at, came in from the back corridor with blood running from her head. She spoke nothing but babble to the girl on the sofa and fell dead. The prisoners found her blood on the rim of the fountain where she always sat, and they believed she had slipped on the wet stone, struck her head, and babbled from the blow before dying.",
+          "At the trial, the girl from the lounge showed her notebook. The last line she had written down before the country girl came in was a string of meaningless sounds, though the song's words at that point were plain. In that moment, she had heard even plain words as gibberish. {WITCH_NAME} had followed the country girl, and from the back corridor she made the girl in the lounge hear everything as gibberish while the country girl said, \"{WITCH_NAME} pushed me.\"",
+          "Long before the prison, {WITCH_NAME} had been raised by her grandmother, an uneducated woman who talked in old sayings. When {WITCH_NAME} was ten, she asked what one of her grandmother's sayings meant, and her grandmother said, \"So now you laugh at how I talk,\" and from then on took every question as mockery. In the prison, {WITCH_NAME} nodded at everything and never asked what anyone meant.",
+          "The country girl sat talking with her on the rim of the fountain every evening. That evening, before the country girl staggered into the lounge, she used a saying, and {WITCH_NAME} asked what it meant. The country girl said, \"Not you too.\" {WITCH_NAME} said she only wanted to know, and the country girl turned her back on her. {WITCH_NAME} pushed her, and the country girl fell and struck her head on the fountain's wet rim."
+        ],
+        "epitaph": "She only ever wanted to know what people meant, until she made sure no one heard her friend.",
+        "epithet": "The Swallowed Question",
+        "execution": [
+          "A giant glass drinking bird on an iron stand rose beside a huge glass of water, with {WITCH_NAME} strapped to its head. The bird began to nod, and each nod dipped her head into the water. On its last nod, it dipped her head under and did not rise again."
+        ],
+        "magic": {
+          "name": "Babble",
+          "text": "She can make anyone hear every word spoken around them as nothing but gibberish."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

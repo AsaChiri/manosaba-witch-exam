@@ -1,0 +1,34 @@
+{
+  "cell": "FAI|Avoider",
+  "copingSub": "AV-3",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-9",
+  "style": "Avoider",
+  "tag": "FAI-9_AV-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "In the prison, {WITCH_NAME} didn't start anything until her roommate asked for a portrait. When the roommate spilled ink on a half-done one, the ink bottle stood itself back up, and {WITCH_NAME} told the watching girls, \"My Magic won't let anything I'm still working on be spoiled.\"",
+          "The roommate climbed the library ladder every afternoon to read the picture books on the top shelf. When a rung broke, she asked {WITCH_NAME} to mend it, so {WITCH_NAME} wound a few turns of string around the break, and the rung held for weeks.",
+          "Then one afternoon, a girl reading in the library saw the rung give way under the roommate near the top of the ladder while {WITCH_NAME} sat across the room. The roommate fell to her death, and the girls blamed the old string.",
+          "At the trial, a girl unwound the string and found the broken ends dark and worn smooth. The rung had lain in two pieces all along, and string alone could never have held it. Because {WITCH_NAME} had never finished the mending, her Magic had held the rung until, with the roommate near the top, she stopped working on it to kill her.",
+          "Years before, as a child, she had started a birthday cake for her mother and left it half made. At the table, her mother listed everything else {WITCH_NAME} had left unfinished, her father and brothers agreed with each one, and her mother said, \"You'll never finish anything.\"",
+          "The evening before the fall, the roommate laid out seven unfinished portraits of herself in front of the girls, counted them aloud, added the rung as the last one, and said with a laugh, \"You never finish anything!\"",
+          "The roommate had grown up as the youngest child in a loud family that worked at a market, where teasing was how people showed they cared. She teased every girl about her habits, and that evening, as always, the girls laughed along with her."
+        ],
+        "epitaph": "Of all the things she left unfinished, she let go only of the one holding someone up.",
+        "epithet": "The Painter Who Never Finished",
+        "execution": [
+          "A tall glass tank rose, a giant pot of paint sat tilted on a frame above it, and {WITCH_NAME} stood chained at the bottom of the tank. The pot tipped, and she raised her hands toward it, but it did not stand itself back up. Paint poured over her head and filled the tank until the paint rose above her face."
+        ],
+        "magic": {
+          "name": "Work in Progress",
+          "text": "Nothing she is still working on can be spoiled or damaged, or fall apart."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

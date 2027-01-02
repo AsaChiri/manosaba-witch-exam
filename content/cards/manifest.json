@@ -66,7 +66,8 @@
         "ABN-1_CL-1",
         "ABN-1_CL-2",
         "ABN-6_CL-1",
-        "ABN-7_CL-2"
+        "ABN-7_CL-2",
+        "ABN-8_CL-1"
       ],
       "coveredCoping": [
         "CL-1",
@@ -75,7 +76,8 @@
       "coveredOrigin": [
         "ABN-1",
         "ABN-6",
-        "ABN-7"
+        "ABN-7",
+        "ABN-8"
       ],
       "family": "ABN",
       "style": "Clinger"
@@ -112,10 +114,12 @@
       "authoredTags": [
         "ABN-10_DM-2",
         "ABN-1_DM-2",
+        "ABN-1_DM-4",
         "ABN-6_DM-2"
       ],
       "coveredCoping": [
-        "DM-2"
+        "DM-2",
+        "DM-4"
       ],
       "coveredOrigin": [
         "ABN-1",
@@ -305,11 +309,13 @@
         "ALN-10_AV-2",
         "ALN-1_AV-1",
         "ALN-1_AV-2",
+        "ALN-1_AV-6",
         "ALN-5_AV-1"
       ],
       "coveredCoping": [
         "AV-1",
-        "AV-2"
+        "AV-2",
+        "AV-6"
       ],
       "coveredOrigin": [
         "ALN-1",
@@ -351,6 +357,7 @@
       "authoredTags": [
         "ALN-10_CO-1",
         "ALN-11_CO-1",
+        "ALN-11_CO-5",
         "ALN-1_CO-1",
         "ALN-1_CO-2",
         "ALN-5_CO-1",
@@ -360,7 +367,8 @@
       ],
       "coveredCoping": [
         "CO-1",
-        "CO-2"
+        "CO-2",
+        "CO-5"
       ],
       "coveredOrigin": [
         "ALN-1",
@@ -402,13 +410,15 @@
     "ALN|Fantasist": {
       "authoredTags": [
         "ALN-10_FA-2",
-        "ALN-10_FA-4"
+        "ALN-10_FA-4",
+        "ALN-2_FA-4"
       ],
       "coveredCoping": [
         "FA-2",
         "FA-4"
       ],
       "coveredOrigin": [
+        "ALN-2",
         "ALN-10"
       ],
       "family": "ALN",
@@ -417,14 +427,16 @@
     "ALN|Performer": {
       "authoredTags": [
         "ALN-1_P-2",
-        "ALN-5_P-2"
+        "ALN-5_P-2",
+        "ALN-6_P-2"
       ],
       "coveredCoping": [
         "P-2"
       ],
       "coveredOrigin": [
         "ALN-1",
-        "ALN-5"
+        "ALN-5",
+        "ALN-6"
       ],
       "family": "ALN",
       "style": "Performer"
@@ -746,7 +758,9 @@
     },
     "DEF|Perfectionist": {
       "authoredTags": [
+        "DEF-12_PF-2",
         "DEF-3_PF-1",
+        "DEF-7_PF-1",
         "DEF-8_PF-1",
         "DEF-8_PF-2"
       ],
@@ -756,7 +770,9 @@
       ],
       "coveredOrigin": [
         "DEF-3",
-        "DEF-8"
+        "DEF-7",
+        "DEF-8",
+        "DEF-12"
       ],
       "family": "DEF",
       "style": "Perfectionist"
@@ -764,6 +780,7 @@
     "DEF|Performer": {
       "authoredTags": [
         "DEF-3_P-2",
+        "DEF-4_P-1",
         "DEF-7_P-1",
         "DEF-8_P-2"
       ],
@@ -773,6 +790,7 @@
       ],
       "coveredOrigin": [
         "DEF-3",
+        "DEF-4",
         "DEF-7",
         "DEF-8"
       ],
@@ -825,12 +843,14 @@
         "DEF-1_SP-1",
         "DEF-3_SP-1",
         "DEF-6_SP-1",
+        "DEF-6_SP-4",
         "DEF-8_SP-1",
         "DEF-8_SP-2"
       ],
       "coveredCoping": [
         "SP-1",
-        "SP-2"
+        "SP-2",
+        "SP-4"
       ],
       "coveredOrigin": [
         "DEF-1",
@@ -1112,12 +1132,14 @@
     "ED|Self-Punisher": {
       "authoredTags": [
         "ED-1_SP-1",
+        "ED-1_SP-2",
         "ED-3_SP-1",
         "ED-4_SP-1",
         "ED-9_SP-1"
       ],
       "coveredCoping": [
-        "SP-1"
+        "SP-1",
+        "SP-2"
       ],
       "coveredOrigin": [
         "ED-1",
@@ -1144,6 +1166,7 @@
     "ED|Self-Soother": {
       "authoredTags": [
         "ED-1_SS-1",
+        "ED-3_SS-1",
         "ED-4_SS-1",
         "ED-9_SS-1"
       ],
@@ -1152,6 +1175,7 @@
       ],
       "coveredOrigin": [
         "ED-1",
+        "ED-3",
         "ED-4",
         "ED-9"
       ],
@@ -1248,7 +1272,8 @@
         "FAI-1_AV-3",
         "FAI-3_AV-3",
         "FAI-5_AV-2",
-        "FAI-5_AV-3"
+        "FAI-5_AV-3",
+        "FAI-9_AV-3"
       ],
       "coveredCoping": [
         "AV-2",
@@ -1257,7 +1282,8 @@
       "coveredOrigin": [
         "FAI-1",
         "FAI-3",
-        "FAI-5"
+        "FAI-5",
+        "FAI-9"
       ],
       "family": "FAI",
       "style": "Avoider"
@@ -1472,6 +1498,7 @@
     "FAI|Sovereign": {
       "authoredTags": [
         "FAI-1_SV-3",
+        "FAI-2_SV-3",
         "FAI-3_SV-3"
       ],
       "coveredCoping": [
@@ -1479,6 +1506,7 @@
       ],
       "coveredOrigin": [
         "FAI-1",
+        "FAI-2",
         "FAI-3"
       ],
       "family": "FAI",
@@ -1541,7 +1569,8 @@
     "MB|Avenger": {
       "authoredTags": [
         "MB-2_AG-1",
-        "MB-6_AG-3"
+        "MB-6_AG-3",
+        "MB-7_AG-1"
       ],
       "coveredCoping": [
         "AG-1",
@@ -1549,7 +1578,8 @@
       ],
       "coveredOrigin": [
         "MB-2",
-        "MB-6"
+        "MB-6",
+        "MB-7"
       ],
       "family": "MB",
       "style": "Avenger"
@@ -2034,14 +2064,17 @@
       "authoredTags": [
         "VC-1_CA-1",
         "VC-2_CA-1",
+        "VC-4_CA-3",
         "VC-8_CA-1"
       ],
       "coveredCoping": [
-        "CA-1"
+        "CA-1",
+        "CA-3"
       ],
       "coveredOrigin": [
         "VC-1",
         "VC-2",
+        "VC-4",
         "VC-8"
       ],
       "family": "VC",
@@ -2389,6 +2422,19 @@
       "tag": "ABN-1_DM-2",
       "variants": 1
     },
+    "ABN-1_DM-4": {
+      "cell": "ABN|Doomer",
+      "copingSub": "DM-4",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ABN-1",
+      "tag": "ABN-1_DM-4",
+      "variants": 1
+    },
     "ABN-1_DP-2": {
       "cell": "ABN|Depender",
       "copingSub": "DP-2",
@@ -2649,6 +2695,19 @@
       "tag": "ABN-6_WT-2",
       "variants": 1
     },
+    "ABN-8_CL-1": {
+      "cell": "ABN|Clinger",
+      "copingSub": "CL-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ABN-8",
+      "tag": "ABN-8_CL-1",
+      "variants": 1
+    },
     "ABN-9_PF-1": {
       "cell": "ABN|Perfectionist",
       "copingSub": "PF-1",
@@ -2766,6 +2825,19 @@
       "tag": "ALN-11_CO-1",
       "variants": 1
     },
+    "ALN-11_CO-5": {
+      "cell": "ALN|Concealer",
+      "copingSub": "CO-5",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-11",
+      "tag": "ALN-11_CO-5",
+      "variants": 1
+    },
     "ALN-1_AV-1": {
       "cell": "ALN|Avoider",
       "copingSub": "AV-1",
@@ -2790,6 +2862,19 @@
       ],
       "originSub": "ALN-1",
       "tag": "ALN-1_AV-2",
+      "variants": 1
+    },
+    "ALN-1_AV-6": {
+      "cell": "ALN|Avoider",
+      "copingSub": "AV-6",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-1",
+      "tag": "ALN-1_AV-6",
       "variants": 1
     },
     "ALN-1_CO-1": {
@@ -2987,6 +3072,19 @@
       "tag": "ALN-1_WA-3",
       "variants": 1
     },
+    "ALN-2_FA-4": {
+      "cell": "ALN|Fantasist",
+      "copingSub": "FA-4",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-2",
+      "tag": "ALN-2_FA-4",
+      "variants": 1
+    },
     "ALN-5_AV-1": {
       "cell": "ALN|Avoider",
       "copingSub": "AV-1",
@@ -3169,6 +3267,19 @@
       "tag": "ALN-6_CO-1",
       "variants": 1
     },
+    "ALN-6_P-2": {
+      "cell": "ALN|Performer",
+      "copingSub": "P-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ALN-6",
+      "tag": "ALN-6_P-2",
+      "variants": 1
+    },
     "ALN-7_CL-2": {
       "cell": "ALN|Clinger",
       "copingSub": "CL-2",
@@ -3219,6 +3330,19 @@
       ],
       "originSub": "DEF-10",
       "tag": "DEF-10_RI-3",
+      "variants": 1
+    },
+    "DEF-12_PF-2": {
+      "cell": "DEF|Perfectionist",
+      "copingSub": "PF-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-12",
+      "tag": "DEF-12_PF-2",
       "variants": 1
     },
     "DEF-1_FA-3": {
@@ -3520,6 +3644,19 @@
       "tag": "DEF-3_WT-2",
       "variants": 1
     },
+    "DEF-4_P-1": {
+      "cell": "DEF|Performer",
+      "copingSub": "P-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-4",
+      "tag": "DEF-4_P-1",
+      "variants": 1
+    },
     "DEF-6_AG-1": {
       "cell": "DEF|Avenger",
       "copingSub": "AG-1",
@@ -3572,6 +3709,19 @@
       "tag": "DEF-6_SP-1",
       "variants": 2
     },
+    "DEF-6_SP-4": {
+      "cell": "DEF|Self-Punisher",
+      "copingSub": "SP-4",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-6",
+      "tag": "DEF-6_SP-4",
+      "variants": 1
+    },
     "DEF-6_SR-1": {
       "cell": "DEF|Self-Reliant",
       "copingSub": "SR-1",
@@ -3622,6 +3772,19 @@
       ],
       "originSub": "DEF-7",
       "tag": "DEF-7_P-1",
+      "variants": 1
+    },
+    "DEF-7_PF-1": {
+      "cell": "DEF|Perfectionist",
+      "copingSub": "PF-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "DEF-7",
+      "tag": "DEF-7_PF-1",
       "variants": 1
     },
     "DEF-8_CO-1": {
@@ -3936,6 +4099,19 @@
       "tag": "ED-1_SP-1",
       "variants": 1
     },
+    "ED-1_SP-2": {
+      "cell": "ED|Self-Punisher",
+      "copingSub": "SP-2",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-1",
+      "tag": "ED-1_SP-2",
+      "variants": 1
+    },
     "ED-1_SS-1": {
       "cell": "ED|Self-Soother",
       "copingSub": "SS-1",
@@ -4038,6 +4214,19 @@
       ],
       "originSub": "ED-2",
       "tag": "ED-2_TR-1",
+      "variants": 1
+    },
+    "ED-3_SS-1": {
+      "cell": "ED|Self-Soother",
+      "copingSub": "SS-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "ED-3",
+      "tag": "ED-3_SS-1",
       "variants": 1
     },
     "ED-4_AV-1": {
@@ -4560,6 +4749,19 @@
       "tag": "FAI-2_ST-1",
       "variants": 1
     },
+    "FAI-2_SV-3": {
+      "cell": "FAI|Sovereign",
+      "copingSub": "SV-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-2",
+      "tag": "FAI-2_SV-3",
+      "variants": 1
+    },
     "FAI-3_AV-3": {
       "cell": "FAI|Avoider",
       "copingSub": "AV-3",
@@ -4844,6 +5046,19 @@
       ],
       "originSub": "FAI-6",
       "tag": "FAI-6_CT-1",
+      "variants": 1
+    },
+    "FAI-9_AV-3": {
+      "cell": "FAI|Avoider",
+      "copingSub": "AV-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "FAI-9",
+      "tag": "FAI-9_AV-3",
       "variants": 1
     },
     "MB-10_ST-2": {
@@ -5208,6 +5423,19 @@
       ],
       "originSub": "MB-6",
       "tag": "MB-6_WT-1",
+      "variants": 1
+    },
+    "MB-7_AG-1": {
+      "cell": "MB|Avenger",
+      "copingSub": "AG-1",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "MB-7",
+      "tag": "MB-7_AG-1",
       "variants": 1
     },
     "MB-7_WT-3": {
@@ -5780,6 +6008,19 @@
       ],
       "originSub": "VC-2",
       "tag": "VC-2_SR-2",
+      "variants": 1
+    },
+    "VC-4_CA-3": {
+      "cell": "VC|Catastrophizer",
+      "copingSub": "CA-3",
+      "locales": [
+        "en",
+        "ja",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "originSub": "VC-4",
+      "tag": "VC-4_CA-3",
       "variants": 1
     },
     "VC-5_RU-2": {

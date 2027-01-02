@@ -1,0 +1,32 @@
+{
+  "cell": "DEF|Perfectionist",
+  "copingSub": "PF-1",
+  "family": "DEF",
+  "locale": "en",
+  "originSub": "DEF-7",
+  "style": "Perfectionist",
+  "tag": "DEF-7_PF-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Her roommate brought every girl to {WITCH_NAME}, the girl who was never wrong, and {WITCH_NAME} fixed the wrong words in their notes with her Magic. \"That's all it does,\" she told them, so that her own perfect pages would never look like the work of her Magic.",
+          "One morning she cried out, \"She won't wake up!\" An empty bottle of sleeping drug lay by her roommate's bunk, next to a notebook open at a line in the roommate's own hand: \"I took it myself.\" Every girl believed it.",
+          "At the trial, a girl tilted the notebook to the light and found lines pressed into the page below. She rubbed a pencil over them, and a reminder about breakfast came up in the same hand. The ink didn't match the dents, so the words had been changed without a pen after they were written. The only Magic the girls had seen change writing was hers. The night before, she had slipped the sleeping drug into her roommate's water, then turned the reminder into that note and set the empty bottle by the bunk.",
+          "Long before the prison, when she was a child, her foster parents showed off her perfect school reports to every visitor. When a report came home with a low mark, her foster mother hid it. \"Girls with marks like this get sent back,\" she said.",
+          "On that last evening, her roommate found a word {WITCH_NAME} had corrected wrongly. \"I'm telling everyone at breakfast,\" she said. {WITCH_NAME} begged, but her roommate only laughed and wrote in her notebook. Some girls had come to the roommate, ashamed to bring their notes to someone who was never wrong. The line in her notebook read: \"At breakfast, tell everyone she was wrong once, so the girls stop being afraid of her.\""
+        ],
+        "epitaph": "Every page she touched came out perfect; she never believed anyone would keep her if one didn't.",
+        "epithet": "The Girl Who Was Never Wrong",
+        "execution": [
+          "A giant school desk rose from the execution stand, a sheet of lined paper spread across its top. She was strapped flat on the paper, lying between the lines like a written word. A pink eraser as big as a cart came down over her on an iron arm, pressed onto her and scrubbed back and forth across the page. When it lifted, only rubber crumbs were left on the lines."
+        ],
+        "magic": {
+          "name": "Erratum",
+          "text": "She can change any writing so that it says whatever she wants."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
