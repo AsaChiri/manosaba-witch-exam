@@ -1,0 +1,35 @@
+{
+  "cell": "FAI|Doomer",
+  "copingSub": "DM-1",
+  "family": "FAI",
+  "locale": "en",
+  "originSub": "FAI-1",
+  "style": "Doomer",
+  "tag": "FAI-1_DM-1",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "When a girl at the pool table asked to see her Magic, {WITCH_NAME} touched her, and the girl could not play, write or tie her shoes until she got her skills back.",
+          "Each evening, the daughter of a sword swallower from a travelling fair filmed herself practising alone in the lounge, taking down the sword that hung on the wall and swallowing it. The girls had once seen her gag on it, since it was longer than her swords at the fair.",
+          "One evening a girl came in and found her dead, the sword in her throat and the phone still recording. The video showed her alone until she suddenly choked and fell, and the girls believed the sword had finally beaten her.",
+          "At the trial, one girl zoomed in on the video and saw, reflected in a shield on the wall behind the daughter, someone in {WITCH_NAME}'s clothes crouch and touch the daughter's ankle. The daughter had choked the instant she was touched, like the girl at the pool table.",
+          "{WITCH_NAME} had crept in while the blade was down the daughter's throat and, keeping low out of the phone's view, touched her ankle and wiped out her skills, so the daughter choked and the blade cut her throat. {WITCH_NAME} left the phone recording, since it showed a girl choking alone, and was gone before anyone came.",
+          "As a child, she had sat up all night with hairpins and opened the church strongbox after the priest lost its key. Her father, never one to boast, told the priest she had got lucky with the old lock.",
+          "In the prison, only the daughter sat with her, often telling her she could do more than she believed. A few evenings before the death, the lock on the daughter's diary jammed, and when the daughter begged her to, {WITCH_NAME} opened it with a hairpin as the girls watched. \"It was broken already,\" the daughter told them. \"She just got lucky.\"",
+          "Her friend had said it so no one would take {WITCH_NAME} for a lock-picker, the first girl any trial would blame."
+        ],
+        "epitaph": "The last girl to call her lucky was only trying to keep her safe.",
+        "epithet": "The Lucky Locksmith",
+        "execution": [
+          "A brass padlock taller than two girls rises from the execution stand. The guards lay {WITCH_NAME} on her back inside its keyhole, beneath a row of iron pins that hang in the lock, each as thick as an arm. One after another, the pins drop into her chest, and the lock clicks shut."
+        ],
+        "magic": {
+          "name": "Beginner's Touch",
+          "text": "With a touch, she makes anyone forget every skill they have, until she gives them back."
+        }
+      },
+      "variant": 2
+    }
+  ]
+}

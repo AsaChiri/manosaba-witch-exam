@@ -1,0 +1,34 @@
+{
+  "cell": "VC|Resigned",
+  "copingSub": "RS-2",
+  "family": "VC",
+  "locale": "en",
+  "originSub": "VC-2",
+  "style": "Resigned",
+  "tag": "VC-2_RS-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "Every evening, {WITCH_NAME}'s roommate swept the entrance hall and then the stairs, starting from the top, just as she had in her father's gym.",
+          "One evening a prisoner came into the entrance hall and found the roommate dead at the foot of the stairs, her palms grey with dust and her broom lying beside her with its head off. The prisoners believed she had tripped on the broom while carrying it up. {WITCH_NAME} said she had been in the library all evening.",
+          "At the trial, a prisoner said that when the body was found, she had seen two grey handprints on the back of {WITCH_NAME}'s dress. The prints matched the dead girl's dusty palms, so the roommate must have pushed {WITCH_NAME} at the top of the stairs on her way up.",
+          "That evening {WITCH_NAME} had stood at the top of the stairs with her back to them, using her Magic to hold herself still. Her roommate came up and pushed her from behind with dusty hands, and was thrown back down the stairs.",
+          "Before she came to the prison, {WITCH_NAME} had walked the tightrope in her family's show, proud that her legs never failed her, until one day they gave way without warning and she fell into the net.",
+          "In the prison she used her Magic to hold herself still whenever anyone came near, proud that whoever shoved her was thrown back. Then one day her roommate pushed her from behind before she could hold still, and her legs gave way. {WITCH_NAME} begged her to stop.",
+          "\"My father was a wrestler, and he pushed me without warning until I learned to fall,\" her roommate said. \"I'll keep pushing you until you learn too.\""
+        ],
+        "epitaph": "She held so still that her body could never let her fall again.",
+        "epithet": "The Rope Walker Who Would Not Fall",
+        "execution": [
+          "A tall glass tank rose from the execution stand with {WITCH_NAME} standing inside it. Water poured in from above. As it climbed past her waist and then her shoulders, she used her Magic to hold herself still and did not float up. The water closed over her head, and she stayed standing on the bottom, perfectly still."
+        ],
+        "magic": {
+          "name": "Stand Fast",
+          "text": "She can make her body stand so still that no force in the world can move it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
