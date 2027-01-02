@@ -1,0 +1,33 @@
+{
+  "cell": "POW|Depender",
+  "copingSub": "DP-3",
+  "family": "POW",
+  "locale": "en",
+  "originSub": "POW-2",
+  "style": "Depender",
+  "tag": "POW-2_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning the girl who helped {WITCH_NAME} dress every day was missing. A prisoner searching for her found her in the basement incinerator, dead, with her neck broken. Everyone had seen her shove her bag of rubbish down the garbage chute with her arm when the bag stuck, so the prisoners believed she had leaned in too far and fallen.",
+          "At the trial, the prisoner who found her held up a hair clip that had been lying by the dead girl's head. It was as small as a doll's, and it matched the one missing from her hair. Once, when the prisoners asked to see {WITCH_NAME}'s Magic, she had turned this same girl into a doll and back, and a button that fell off the doll's sleeve had stayed tiny. So the girl had been a doll when she lost the clip, and only {WITCH_NAME}'s Magic had ever done that to anyone. The court turned to her.",
+          "The evening before, the girl had come to {WITCH_NAME}'s cell to lay out her clothes. {WITCH_NAME} turned her into a doll and put her in her pocket. Then, in the empty shower room, she held the doll head down inside the chute and let go, turning it back into a girl as it fell.",
+          "Long before the prison, {WITCH_NAME}'s mother had chosen her clothes, her meals and her hours, and each morning a maid dressed her in what her mother picked. Once she came down to breakfast half-buttoned in a dress she had chosen herself, and her mother sent her back upstairs to be put into the one laid out for her.",
+          "In the prison she could not reach the buttons down her back, so the girl did them up for her every morning. When {WITCH_NAME} said she could never decide anything, the girl began laying out her clothes at night and choosing her meals and her bedtime too.",
+          "On the morning of the day the girl died, {WITCH_NAME} put on a dress she had picked herself and asked the girl just to do up the buttons. The girl pulled it off her and put her into the one laid out, the way the maid used to. \"That one is warmer,\" she said, doing up the collar, \"and you can't even do up your own buttons, so leave the choosing to me.\""
+        ],
+        "epitaph": "She only ever wanted to choose her own dress, and she never learned to button one.",
+        "epithet": "The Doll Who Waited to Be Dressed",
+        "execution": [
+          "The execution stand rose with a stiff lace dress like a doll's hanging open on it and two huge white-gloved hands waiting above it. The hands lifted {WITCH_NAME} into the dress and drew her arms through the sleeves. Then they did up the buttons down her back one by one, from the hem upward, until the last button pulled the high collar tight around her throat. The hands smoothed the lace down over her and straightened the collar."
+        ],
+        "magic": {
+          "name": "Dollmaking",
+          "text": "She can shrink anyone into a little doll in her hands, and turn them back."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

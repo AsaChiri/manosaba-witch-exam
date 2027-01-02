@@ -1,0 +1,34 @@
+{
+  "cell": "ALN|Doomer",
+  "copingSub": "DM-3",
+  "family": "ALN",
+  "locale": "en",
+  "originSub": "ALN-7",
+  "style": "Doomer",
+  "tag": "ALN-7_DM-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "At meals {WITCH_NAME} held each cup before drinking, and by her Magic the cracked ones broke in her hand.",
+          "One afternoon her roommate picked flowers in the flower field. That evening the girls came up to the library for a reading and found {WITCH_NAME} outside its half-open door, and while she stood among them a crash came from inside. Inside lay the roommate, dead by the table beside an old stool with a broken leg, and no one else was there. They believed the roommate had stood on the stool to reach the top shelf, that the stool's cracked leg had given way, and that her head had hit the table.",
+          "At the trial, one girl pointed out that the roommate's soles were yellow with pollen, but the stool's pale seat was clean, so no one had been standing on it when it broke. A stool's cracked leg doesn't snap by itself in an empty room with no one on the stool, so a Magic had broken it right then, and {WITCH_NAME}'s Magic did just that to cups: it broke at once what was about to break.",
+          "Before the others came, she had beaten her roommate over the head with a heavy old book until the roommate lay still, and had stood the stool beside her. Then, standing in the doorway among the girls, she broke its leg with her Magic.",
+          "As a child, at a dance in her village, she had stood by the wall all evening, because every ring of girls filled before she reached it and no girl looked round for her. After that she left every dance before the rings formed.",
+          "Here, her roommate read picture books aloud to her in their cell every night. When other girls asked to listen, the roommate moved the readings to the library, where the girls sat in a ring and {WITCH_NAME} sat outside it. On the evening of the death, alone with {WITCH_NAME} in the library, the roommate said, \"You needn't come to the readings anymore,\" and turned to take a book from the top shelf.",
+          "Days before, while {WITCH_NAME} was away, the roommate had asked one of the girls in the ring to lead the reading on some evenings, so that she could read to {WITCH_NAME} alone in their cell again."
+        ],
+        "epitaph": "She broke everything that might leave her, and never saw what meant to stay.",
+        "epithet": "The Wallflower Who Leaves First",
+        "execution": [
+          "A tall frame rises from the execution stand, with a giant iron bell hanging from it by one fraying rope, and {WITCH_NAME} lies chained to the floor beneath it. The rope's strands snap one at a time, with long pauses between them. She looks up at the rope, and by her Magic it gives way at once. The bell drops over her head and shoulders and rings out once."
+        ],
+        "magic": {
+          "name": "Foregone End",
+          "text": "Anything that is bound to break or fail, she can make break or fail at once."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

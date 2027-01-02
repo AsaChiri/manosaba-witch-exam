@@ -1,0 +1,33 @@
+{
+  "cell": "ABN|Depender",
+  "copingSub": "DP-3",
+  "family": "ABN",
+  "locale": "en",
+  "originSub": "ABN-1",
+  "style": "Depender",
+  "tag": "ABN-1_DP-3",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "One morning a girl went into the shower room and found {WITCH_NAME}'s roommate dead, kneeling at a washtub with her face under the water and a bruise on her forehead. The roommate had been keeping away from everyone and eating almost nothing, so the prisoners believed she had grown faint, slipped, struck her head on the tub and drowned without waking.",
+          "At the trial, a prisoner pointed out that the soap scum on the rim of the tub was scraped away in streak after streak under the dead girl's fingers. She had been awake, then, grabbing the rim again and again, and still she could not lift her face out. The others remembered a supper when a girl doubted {WITCH_NAME}'s Magic: when that girl had walked a few steps away, her knees gave way, and they held steady only when she came back.",
+          "That morning {WITCH_NAME} had used her Magic on her roommate from the shower room doorway and walked off to the lounge, and the farther she went, the weaker her roommate grew, until she fell against the tub with her face in the water.",
+          "Years before, when {WITCH_NAME} was a small child, she lived at the bottom of a steep, icy lane, and every winter morning a coal carrier's daughter pulled her up the lane to school on a sled. Then one morning the coal carrier's daughter walked up the lane past her door with the empty sled, and never stopped for her again or said why.",
+          "In the prison, whenever she said she could not wring out her wet clothes, her roommate took them and wrung them out at once. Then her roommate found a dark mark on her own arm and wrapped it in a bandage. When {WITCH_NAME} next held out her wet dress and said she could not wring it out, her roommate walked past her without a word.",
+          "On the night before her roommate died, {WITCH_NAME} asked her what she had done wrong. Her roommate turned to the wall and said nothing; she had taken the mark for a sign that she was turning into a witch, and had kept away only so she could never hurt {WITCH_NAME}."
+        ],
+        "epitaph": "The one who walked past her had only been trying to keep her safe.",
+        "epithet": "The Girl Who Waited to Be Carried",
+        "execution": [
+          "A steep iron slope, white with frost, rose from the execution stand, with a heavy iron sled waiting at its top. {WITCH_NAME} lay on her back at the foot of the slope, chained down with her arms stretched up toward the sled. The sled started down the slope toward her, gathering speed, and its sharp iron runners passed over her neck and chest."
+        ],
+        "magic": {
+          "name": "Stay at My Side",
+          "text": "She can make anyone grow weaker the farther they go from her, and strong again only beside her."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}

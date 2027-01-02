@@ -1,0 +1,34 @@
+{
+  "cell": "MB|Watcher",
+  "copingSub": "WT-2",
+  "family": "MB",
+  "locale": "en",
+  "originSub": "MB-9",
+  "style": "Watcher",
+  "tag": "MB-9_WT-2",
+  "variants": [
+    {
+      "fields": {
+        "crime": [
+          "{WITCH_NAME} had never been to school and had taught herself to read. When her spoon went missing, she used her Magic to name the girl whose hands had been on it, and that girl gave it back.",
+          "Another prisoner, who had been raised at a convent school, wrote in the library every evening without a single spelling mistake, and she always turned away from the others to draw the pattern that unlocked her phone. One evening, the girls who were going to watch a film left {WITCH_NAME} alone with her in the library. {WITCH_NAME} joined them soon after and stayed until lockup. During the film, the convent-school girl's phone sent her roommate a message saying she would be back before lockup.",
+          "She never came back. At the morning unlock, her roommate found her dead in the library beside a step stool that had tipped over. Everyone believed she had sent the message herself and then fallen off the stool on her own.",
+          "At the trial, a girl reading the message saw that one word in it was misspelled. The convent-school girl never misspelled a word, so someone else had written the message after unlocking her phone with a pattern no one had seen, and only {WITCH_NAME}'s Magic could have shown that pattern.",
+          "That evening, {WITCH_NAME} had pulled the step stool out from under the convent-school girl, who fell and struck her head on the corner of a reading table. Then {WITCH_NAME}'s Magic showed her the path the girl's finger had drawn on the phone, so she unlocked it, wrote the message, set it to send later, and slipped the phone back into the fallen girl's pocket.",
+          "Years before, in the tenement where she had grown up, she had taken off her only boots to wash her feet, and a neighbor had walked off in them. In the prison, she wore a scarf every day.",
+          "Earlier on the day of the death, she had washed the scarf at the lake, hung it on a branch, and walked along the shore, sure that her Magic would show her whose hand touched it. When she came back, the convent-school girl had taken it down and was tearing it into strips. Then the girl knelt and wound the first strip around another girl's cut leg."
+        ],
+        "epitaph": "She knew every hand that reached for what was hers, and never what one meant.",
+        "epithet": "The Watcher of Every Hand",
+        "execution": [
+          "A ring of iron arms rises from the execution stand around {WITCH_NAME}, each arm ending in an open iron hand. The hands seize her wrists, her waist and her throat. Under each one, her Magic makes a handprint glow on her skin. The hand at her throat tightens, and tightens again, until the print beneath it is the only thing still glowing."
+        ],
+        "magic": {
+          "name": "Touch Sight",
+          "text": "She can see every touch a thing has ever had, and whose hand made it."
+        }
+      },
+      "variant": 1
+    }
+  ]
+}
